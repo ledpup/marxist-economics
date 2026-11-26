@@ -68,6 +68,7 @@ The brief's "Consumable", widened. A *kind* of thing; quantities of it are [batc
 | category | `circulating` (raw material, consumable: c), `fixed` (machine, building: f), `consumer` (for households), `service` (freight, electricity, water, which are used as they are made) |
 | branch | Which branch's social average applies |
 | initialHoursPerUnit | Production time on day one, before the books have any history. Split into f/c/l where known. Given as a money price (*estimate*) and converted by the key number, or in hours directly |
+| volume | m³ per unit, packed. What it takes up in a building's storage or a vehicle ([gap 27](gaps-decided.md#the-data)) |
 | wearDays | Consumer durables only: how long it lasts in use. Shoes: 365 days ([gap 18](gaps-decided.md#the-economics)); with three kinds of shoe, leather 730, synthetic 365, textile 274 ([gap 51](gaps-decided.md#the-economics)) |
 
 ### Function
@@ -105,7 +106,7 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | --- | --- |
 | id, nameKey, productionHours, lifeHours | As for MachineType (life in hours of driving) |
 | speed | Cells per simulated minute |
-| capacity | Batches, or volume |
+| capacity | m³, loaded by the products' [volume](#product) ([gap 27](gaps-decided.md#the-data)) |
 | energy | kWh or fuel per cell travelled |
 
 ## The world
@@ -147,8 +148,8 @@ From the brief.
 | kind | For drawing only: `dwelling`, `works`, `store`, `warehouse`, `depot`, `public`, `power`, `gate` (the edge of the map). What a building does follows from its functions ([gap 28](gaps-decided.md#the-data)) |
 | functions | Functions it hosts, each with a number of workstations |
 | machines | Machine instances in it |
-| stock | Batches held, with a storage capacity |
-| capacity | Separate limits: residents (dwellings), workers on shift, storage |
+| stock | Batches held. Their total [volume](#product) can't exceed the storage limit |
+| capacity | Only the limits that fit the building ([gap 27](gaps-decided.md#the-data)). Homes and workplaces are separate buildings. `residents` for a dwelling; `workersOnShift` for a workplace; `storage` in m³ for a workplace or a building that distributes goods (store, warehouse, depot). A delivery that won't fit waits; a function whose output won't fit stops |
 | productionHours, lifeYears | Buildings wear too: part of f |
 
 ### Machine

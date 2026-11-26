@@ -74,6 +74,10 @@ The *Fundamental Principles* set beside other systems and experiments, or carrie
 | [The payout factor at the scale of a world](notes-opus5_5/payout-factor-at-scale.md) | Whether the GIC's payout factor can be worked out for a large economy. It is a ratio of two sums, so regions combine exactly if they report both sums, not their factors. Estimates 3.5 billion workers and tens of millions of operational units. The social average is per product across the whole industry, a different aggregation from the factor. What the book leaves open is how far one set of books reaches, and resources. | 2026-11-19 | Claude |
 | [The outside and the edges](notes-opus5_5/the-outside-and-the-edges.md) | Where a labour-time economy ends: at its books, not a border. Slavery (TNS's argument that unpaid-by-the-hour labour is never economised; the history checked; 50 million in modern slavery today), domestic labour, cheating when there is no tax to evade, money reinvented (from POW-camp cigarettes to crypto) and why it stays petty without access to means of production, and where sex work would sit. Added 2026-11-23: the black market and the old money left in people's hands (Deutsche Marks, East Germany 1957, Cuba 1961); where certificates are kept, and what a blockchain would and wouldn't add; and the indirect ways certificates could pay for illicit drugs. Revised 2026-11-24: sex work as a legal public health service, ledpup's decision, with the Spanish Republic's 1935 law and the anarchists' response. | 2026-11-24 | Claude |
 
+## To read list
+
+https://jacobin.com/store/product/the-blueprint
+
 ## Plans
 
 | Area | What it holds | Date | Author |

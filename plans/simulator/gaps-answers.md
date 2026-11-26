@@ -311,6 +311,14 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 *Outcome:* the ten are decided as proposed, with ledpup's additions. 23: every quantity is metric; US customary units, if they come, are a display layer in the interface only. 25: a person can hold several employments at once, with different units. 26: a household has a kind (family, sharehouse or commune); Claude made pooling depend on it, since housemates don't share an income: a family or a commune pools its certificates, and in a sharehouse each adult keeps their own. 29: the shoe town gains a medical centre (a public unit: a doctor and a nurse), bringing into phase 1 the clinic planned for phase 5. 32 adds being at the medical centre to the activities. Gap 27 (building capacity) stays open, with gap 48.
 
+## 2026-11-26: building capacity (gap 27)
+
+*Context:* gap 27 was still open, with the proposal of separate limits on each building for residents, workers and storage.
+
+> Residents will be homes/houses. Workers for workplaces. They'll be separate buildings. But yes, we'll need storage for workplaces and distribution centres. That can probably be a volume or maybe we need shelf space and each item will take up some space. We want to keep it simple to begin with.
+
+*Outcome:* gap 27 is decided. A dwelling has a limit on residents, a workplace a limit on workers on shift, and workplaces and distribution buildings (store, warehouses, freight depot) a storage limit. Claude chose volume over shelf space, as the simpler of ledpup's two: a building holds so many m³, and each product has a volume per unit. A delivery that won't fit waits, and a function whose output won't fit stops; vehicles load by the same volume. Shelf space is left for later. Gap 48 is the only one still open.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
