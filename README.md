@@ -79,6 +79,10 @@ The *Fundamental Principles* set beside other systems and experiments, or carrie
 | [Casualties and labour time](notes-opus5_5/casualties-and-labour-time.md) | ledpup's proposal to count the injuries, illnesses and deaths that go into a product and carry them along the chain beside its production time, as with carbon. Covers what is already recorded (ILO, ESAW, OSHA), the WHO's DALY and its contested weights, the life-cycle studies that estimate harm per product, and the shoe chain's own history (benzene and hexane glues, tanneries). Proposes recording events and exposures finely in the unit and combining them later, and shows how one unit can trial a slower pace and justify it before the industry adopts it. | 2026-11-28 | Claude |
 | [Planning](notes-opus5_5/planning.md) | A starting point. Opens with Marx's architect and bee (*Capital* I, ch. 7): every product exists in someone's imagination before it is made, so planning is part of human labour, and the question is whose plan it is (ch. 13: under capital, "the powerful will of another"). Sorts plans by scale (a product, a unit, the whole society), with the shoe factory's designer as the planner of a product, and lists what to read next, starting with Castoriadis. | 2026-11-29 | Claude (Opus 5.5), from ledpup's brief |
 
+## To read list
+
+https://jacobin.com/store/product/the-blueprint
+
 ## Plans
 
 | Area | What it holds | Date | Author |

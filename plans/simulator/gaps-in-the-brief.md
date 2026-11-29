@@ -6,8 +6,8 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided.
 
-**Open: 2.** Each has a proposal that stands as the default until overruled.
-**Decided: 52.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 1.** Each has a proposal that stands as the default until overruled.
+**Decided: 53.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
@@ -22,10 +22,6 @@ ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps
   - **Those who refuse to work** get no certificates and keep the free services: child care, school, electricity and water at home.
 
   → [Workers' democracy](workers-democracy.md#dismissal-where-we-break-with-tns)
-
-### The data
-
-- **27. Building capacity, of what?** *Proposal:* separate limits for residents, workers and storage. → [Data model](data-model.md#building)
 
 ---
 

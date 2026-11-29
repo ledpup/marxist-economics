@@ -37,6 +37,7 @@
 - Time per batch is the recipe's machine time plus its hand time divided by the crew's pace. Each person's pace is set at the start from the seed, with a small daily variation, and can rise with experience. A fast crew shortens the hand work, but never the machine time ([gap 10](gaps-decided.md#the-economics)).
 - The minutes actually worked go to the work log. A slower crew therefore raises the batch's l, while each worker is still credited hour for hour.
 - Finished batches go to the building's stock, ready for the next function or for shipping. Moves inside a building are not transfers.
+- Stock can't exceed the building's storage, in m³ by each product's volume ([gap 27](gaps-decided.md#the-data)). A function whose finished batch won't fit doesn't start it, and a delivery that won't fit waits on its vehicle or in the freight queue until there is room.
 - Joint outputs are marked main or by-product ([Accounting](accounting.md#joint-products-the-by-product-method)).
 
 ## Demand and orders
