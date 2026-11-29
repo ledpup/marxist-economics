@@ -50,7 +50,6 @@ The book itself: what it says, where its arguments come from, and how it was rec
 | [General social work and productive work](notes-opus5_5/general-social-work.md) | What the GIC's split between free "public" and certificate-paying "productive" units rests on. Covers the 2026 German debate on paying certificates for home care work, plus digital goods and AI. | 2026-10-28 | Claude (Opus 5.5) |
 | [Reception of the *Fundamental Principles*](notes-opus5_5/fundamental-principles-reception.md) | How the book was answered, and by whom: from the groups of the communist left in the 1930s to the reprints from the 1970s onward. Compiled from secondary sources; points marked *unverified* still need checking. | 2026-10-28 | Claude (Opus 5.5) |
 | [Sources quoted in the *Fundamental Principles*](fundamental_principles-sources/README.md) | Everyone the GIC quotes in the book: 125 quotations from 22 authors, plus congresses and periodicals. Each author has a short biography, the works cited with their dates, and a table of quotations linking to the book and to the original text online. | 2026-10-28 | Claude (Opus 5.5) |
-| [ledpup's quotes from the *Fundamental Principles*](notes-ledpup/fundamental_principles-quotes.md) | Passages from the book collected by ledpup, with page numbers. | 2026-10-27 | ledpup |
 
 ### On *Towards a New Socialism*
 
