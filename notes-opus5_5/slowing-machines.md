@@ -6,10 +6,6 @@
 
 The simulator plans say "Machines set the pace of machine work" ([README](../plans/simulator/README.md#decisions-taken-from-the-brief), from [gap 10](../plans/simulator/gaps-decided.md#the-economics)). ledpup asked how far the machines of the shoe chain, and others, can be slowed to a pace that suits the people working them, and whether that needs new machines or can be done to the old ones. This note works through it. It is a research note by Claude, written from a brief by ledpup. Points marked *my reading* or *my calculation* are interpretation or arithmetic, not something the sources say.
 
-## ledpup's prompt
-
-> There is a comment by Claude somewhere (marxist-economics) that says "machines determine the rate of production". Research, for the shoe factory and precursors, perhaps beyond, the extent to which machines can be altered to slow down. Do new machines need to be produced to operate at a comfortable speed for humans (i.e., not for the interests of capital) or can they be refurbished?
-
 ## Summary
 
 - **The comment overstates it.** What the plans mean is narrower: a fast worker cannot make a machine's own cycle shorter. That is true. But it doesn't follow that machines set the pace of the *people*. In most of the shoe chain they don't.
@@ -17,7 +13,7 @@ The simulator plans say "Machines set the pace of machine work" ([README](../pla
 - **Slowing is mostly a setting or a cheap retrofit.** A conveyor gets a variable-frequency drive; a sewing machine's clutch motor is swapped for a servo motor with a top-speed limit; a rotary moulding table's index time is lengthened; buffers go in between stations so no one waits on, or is chased by, the line. None of these needs a new machine. The limits are a drive's lowest stable speed and, in some processes, quality (an over-cured sole, a coating line that only works at one speed). Neither of those paces a person.
 - **The bigger change is organisation, not machinery.** Volvo's Uddevalla plant (1989–93) built whole cars at stationary docks, with no line and so no machine pacing, at productivity about the European average and better than Volvo's own line plants. The line is a choice.
 - **What slowing costs in hours.** In the book's shoe factory, wear on machines and building is 1,250 of 125,000 hours a year, 1%. Even doubling the machines to run each at half speed adds about 1% to a pair (*my calculation*). The real cost is labour: if tending hours rise with machine time, 20% slower work adds about 12,500 hours, and a pair goes from 3.125 to about 3.44 hours. That is a choice the books make visible. One unit can try it first, if it can show what the slower pace saves in injuries and illness; see [Casualties and labour time](casualties-and-labour-time.md).
-- **Capital speeds machines up; it doesn't need special machines to do it.** Marx describes intensification after the Factory Acts as raising the speed of the machinery and giving each worker more machines to tend (*Capital* I, ch. 15, 3 c). Both are settings of the same machines, and both can be turned back.
+- **Capital speeds machines up, and builds them to be sped up.** Marx describes intensification after the Factory Acts as "increasing the speed of the machinery, and … giving the workman more machinery to tent" (*Capital* I, ch. 15, 3 c). He adds that this needed improved machines. Running a machine slower doesn't: speed and the number of machines per worker are settings of the machine, and both can be turned back (*my reading*).
 
 ## Where the comment comes from
 
@@ -80,7 +76,11 @@ Mostly neither: a setting, a part, or a change of layout.
 
 New machines come in where the harm is in the design, not the speed: a task that needs a pinch grip thousands of times a day, or a cycle too short to vary. That is an ergonomic redesign, and in a society that counts in hours it would be done when the machine is replaced anyway, since its wear is already in the books (*my reading*).
 
-The reason capitalist machines run fast is that the machine is an investment that must be paid off, and every hour it stands idle is lost interest. Marx's account of intensification is that once the Factory Acts shortened the working day, capital squeezed more labour into each hour in two ways: by raising the speed of the machinery and by giving each worker more machinery to tend (*Capital* I, [ch. 15, 3 c](https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm); paraphrased here, because the page couldn't be reached from this session to check the wording). Both are uses of the same machine, and both can be undone.
+The reason capitalist machines run fast is that the machine is an investment that must be paid off, and every hour it stands idle is lost interest. Marx's account of intensification is that once the Factory Acts shortened the working day, capital squeezed more labour into each hour:
+
+> So soon as that shortening becomes compulsory, machinery becomes in the hands of capital the objective means, systematically employed for squeezing out more labour in a given time. This is effected in two ways: by increasing the speed of the machinery, and by giving the workman more machinery to tent. Improved construction of the machinery is necessary, partly because without it greater pressure cannot be put on the workman, and partly because the shortened hours of labour force the capitalist to exercise the strictest watch over the cost of production.
+
+(*Capital* I, [ch. 15, 3 c, "Intensification of Labour"](https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm#S3c), Moore and Aveling translation as on marxists.org; "tent" is an old form of "tend".) His examples are redesigns: faster pistons, lighter shafting, and "imperceptible alterations of detail, such as those which ten years ago increased the speed of the spindles in self-acting mules by one-fifth". So speeding up took new or rebuilt machines. *My reading:* slowing down is the easy direction. A machine built to run fast can run slower, and a worker can be given fewer machines, without rebuilding anything. Marx's own example of a speed change in the same section is small: when the Preston mill owner Robert Gardner cut the day to eleven hours in 1844, his spinning and carding rooms ran "an increase of 2% in the speed of the machines".
 
 ## What slowing costs in the books
 
@@ -109,9 +109,13 @@ Suggestions only; nothing in the plans has been changed.
 - **Line pacing as an option.** A function could be marked line-paced (a conveyor or rotary table) or not. Where it is, the slowest member of the crew sets the batch time; where it isn't, buffers let each person work at their own pace. That would let the simulation show the difference.
 - **A unit's trial of a slower pace**, justified by a casualty record and then adopted by the branch, with the social average moving, as a later scenario ([Casualties and labour time](casualties-and-labour-time.md#for-the-plans)).
 
+## ledpup's prompt
+
+> There is a comment by Claude says something similar to "machines determine the rate of production". Research, for the shoe factory and precursors, perhaps beyond, the extent to which machines can be altered to slow down. Do new machines need to be produced to operate at a comfortable speed for humans (i.e., not for the interests of capital) or can they be refurbished?
+
 ## Sources
 
-- Marx, *Capital* I, [ch. 15, section 3 c, "Intensification of Labour"](https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm) (not reached from this session; paraphrased); *[Critique of the Gotha Programme](../Documents/Critique_of_the_Gotha_Programme-certificates.md)*
+- Marx, *Capital* I, [ch. 15, section 3 c, "Intensification of Labour"](https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm#S3c); *[Critique of the Gotha Programme](../Documents/Critique_of_the_Gotha_Programme-certificates.md)*
 - GIC, *[Fundamental Principles](../Documents/fundamental_principles/README.md)*, [8 d](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity)
 - Watson, [*Counter-Planning on the Shop Floor*](../notes/From_Wildcat_Strike_to_Total_Self-Management/Counter-Planning_on_the_Shop_Floor.md)
 - Pace and health: [NIOSH (Purdue 1981, poultry inspection)](https://stacks.cdc.gov/view/cdc/198907/cdc_198907_DS1.pdf); [NIOSH (pace and object transfers)](https://stacks.cdc.gov/view/cdc/211680/cdc_211680_DS1.pdf); [*Ergonomics* 2010 (autonomy and piecework)](https://informahealthcare.com/doi/abs/10.1080/00140139.2010.520745); [Silverstein, Fine and Armstrong (via NIOSH)](https://stacks.cdc.gov/view/cdc/185178/cdc_185178_DS1.pdf)
