@@ -473,7 +473,7 @@ And in 9 i the conclusion: "all functions in social life, whether mental or manu
 
 The GIC calls these the "generally valid rules" that the revolution must enforce ([13 c](../Documents/fundamental_principles/13_The_Expansion_of_Production.md#c-the-general-rule-for-the-expansion-of-the-operational-unit), [14b](../Documents/fundamental_principles/14b_The_Control_of_Operational_Life_II.md#b-control-under-communism), [16](../Documents/fundamental_principles/16_The_Economic_Dictatorship_of_the_Proletariat.md)):
 
-1. **Every unit calculates the production time of its product**, (f + c) + l, in socially average hours.
+1. **Every unit calculates the production time of its product**, (f + c) + l: its own hours worked, the wear on its own equipment, and its inputs at the production time they were passed on at. It passes the product on at its *branch's* social average, not at its own figure ([8 d](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity)). (The book's "socially average working hour" is also its name for the unit of account, in which every hour counts as one, whoever works it ([3 a](../Documents/fundamental_principles/03_The_Unit_of_Account_in_Communism.md#a-the-regulation-of-production)). The two uses are easy to confuse.)
 2. **Working time is the measure of individual consumption**: one hour worked = one hour of claim, times the FIC, for everyone.
 3. **Expansion follows a fixed rule** set by the congress (e.g. no more than 10 % a year).
 4. **Units stay within the production plan and their budgets.**
@@ -510,6 +510,52 @@ In words:
 7. Technical progress lowers a product's production time, which lowers the c of every unit downstream, which lowers prices for consumers. With certificates fixed to hours, the gain "directly falls **automatically** to all consumers, without anyone **assigning** anything" ([9 e](../Documents/fundamental_principles/09_Average_Working_Hour_as_Basis_of_Consumption.md#e-the-wage-by-leichter)).
 8. Over time more branches become free ("taking as needed"). The FIC falls, and labour time measures less and less of consumption.
 
+### The pipeline: what is recorded, and when
+
+An average can only be computed once every unit in the branch has reported, and the FIC only once every unit in the economy has. But goods move and workers shop every day. So a running system needs a figure to use *during* a period, and a reckoning *at its close*. The book says what is recorded and who computes it. It doesn't say when: how the accounts are kept "does not fall within the framework of general theoretical considerations … There are many ways of achieving this" ([8 d](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity)), and its FIC is worked out for a single year in a single warehouse, as a simplification ([10 g](../Documents/fundamental_principles/10_The_General_Social_Work.md#g-the-payout-factor)). The left-hand column below is the book's. The provisional figures and the reckoning at the close are *my reading*, and the [simulator plans](../plans/simulator/accounting.md#the-social-average) take the same line.
+
+```
+            DURING THE PERIOD                                    AT THE CLOSE
+ ──────────────────────────────────────────────────────    ──────────────────────────────────
+
+ TANNERY        records its actual f + c + l                tanning branch:
+    │           passes leather on at the tanning     ───►   actual average = Σ (f + c + l)
+    │ leather   branch's provisional average                   ÷ Σ m² of leather
+    ▼                                                        each tannery's over or under
+ SHOE FACTORY   c: leather and the rest, at the                (they sum to zero)
+    │             production times received
+    │           f + l: its own, actual                      footwear branch:
+    │ shoes     passes shoes on at the footwear      ───►   actual average (3.18 in 8 d)
+    ▼           branch's provisional average                 each factory's over or under
+ FREIGHT        adds its own (f + c) + l
+    ▼
+ DISTRIBUTION   adds its own (f + c) + l
+ CENTRE
+    ▼
+ FREIGHT        adds its own (f + c) + l
+    ▼
+ COOPERATIVE    price = production time: the shoes as
+ STORE            received, plus its own share.
+    │           No FIC and no surcharge on the price.
+    │ shoes, for certificates, which are cancelled
+    ▼
+ WORKER    ◄─── certificates = hours worked × provisional   giro office:
+                FIC (hours are logged in every unit) ───►   actual FIC = N ÷ D,
+                                                             from every unit's totals
+
+ Every arrow is a giro entry. Every unit's actual           Provisional minus actual, on the
+ (f + c) + l stays in its own books.                        goods already passed on: an
+                                                             adjustment in the branch's books.
+                                                             Next period's provisional figures
+                                                             = this period's actual ones.
+```
+
+- **Each unit's actual hours are never lost.** They stay in its books, set against what it passed on. The difference, its "over" or "under", is public: the signal that a unit is faster or slower than its branch ([11 d](../Documents/fundamental_principles/11_Accounting_as_Summary_of_Production_and_Distribution.md#d-transformation-of-terms-no-gain-no-loss78)).
+- **The average is applied at every branch, not only to the finished shoe.** Leather passes on at the tanning branch's average, and the shoes at the footwear branch's ([8 e](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#e-the-progress-of-technology)). If each unit passed on its own actual figure instead, a factory with a slow tannery behind it would show "under" for its supplier's hours, not its own. Averaging at each step keeps every unit's over or under to its own step.
+- **The averaging is done in the books, not in a warehouse.** Pairs from three factories can sit in one distribution centre, but the average is a sum over the branch's accounts, done by the producers' own accounting and the giro office ([8 d](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity)). Nothing about the shoe has to be re-labelled when it passes through.
+- **The FIC never touches prices.** The consumer pays the production time; the FIC reduces the certificates issued instead. Adding social costs to prices is Leichter's surcharge, which the book rejects (E4, [10 d](../Documents/fundamental_principles/10_The_General_Social_Work.md#d-leichter-solution)).
+- **One alternative** (*my reading*): let each batch carry its unit's actual figure during the period, and re-charge the receivers once the average is known. That is what the simulator plans leave open as "charged back to the receivers" ([accounting](../plans/simulator/accounting.md#the-social-average)). It reaches the same figures at the close, at the cost of revising every downstream unit's books.
+
 ### Control
 
 "Production is controlled by reproduction" ([14b](../Documents/fundamental_principles/14b_The_Control_of_Operational_Life_II.md#b-control-under-communism)). A unit that takes more hours than the social average for its output cannot replace its inputs, and the books show it at once. If the social average is set too high, more hours are transferred than consumed; too low, and units cannot reproduce. Either shows up as an imbalance. Public units have no such check; they can only be held to their budget, and compared by measures like hours per kilometre of tram or per pupil.
@@ -524,7 +570,7 @@ The GIC says outright that some things fall outside its "fundamental principles"
 
 - **Planning.** The production plan "grows" out of cooperative demand and units' proposals ([14b](../Documents/fundamental_principles/14b_The_Control_of_Operational_Life_II.md#b-control-under-communism)), but how it is drawn up "does not fall within the scope of this writing" ([7 b](../Documents/fundamental_principles/07_The_Communist_Production.md#b-the-production-time)).
 - **Shortage.** Prices are fixed at production time and do not move with demand. When demand exceeds supply, the book says production expands within the plan; it does not say who gets the shoes meanwhile.
-- **Timing of the FIC.** The example uses a year's totals. The book notes that distribution happens "at every minute of the day", but not how a running FIC is set before the year's totals are known.
+- **Timing of the social average and the FIC.** Both are computed from totals, a branch's or the whole economy's. The example uses a year. The book notes that distribution happens "at every minute of the day", but not what figure is used before the totals are known. See [The pipeline](#the-pipeline-what-is-recorded-and-when).
 - **Foreign trade.** Mentioned once, as the "'international' movement of goods" that price surcharges would confuse ([10 f](../Documents/fundamental_principles/10_The_General_Social_Work.md#f-the-marxist-solution)).
 - **Unpaid work, natural resources, environment.** None appears in f, c or l. See [General social work and productive work](general-social-work.md) and [Carbon and labour time](carbon-and-labour-time.md).
 
