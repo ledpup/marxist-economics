@@ -24,7 +24,7 @@ What it relies on in libcom's markup (the Drupal site of 2021 on):
 libcom's texts carry no headings as such: section and chapter headings are
 plain paragraphs, so mark them up by hand after converting.
 
-Usage: python libcom_to_markdown.py <url-or-file> output.md
+Usage: python scripts/libcom_to_markdown.py <url-or-file> output.md
 """
 import argparse
 import re

@@ -25,7 +25,7 @@ What it relies on in SI Online's markup:
                (the "next chapter" link) is dropped; other links are kept
                as absolute URLs
 
-Usage: python sionline_to_markdown.py <index-url-or-file> output.md
+Usage: python scripts/sionline_to_markdown.py <index-url-or-file> output.md
 """
 import argparse
 import re

@@ -1,9 +1,9 @@
 """Build EPUB 3 e-books from the single-file Markdown texts in Documents/.
 
-    python markdown_to_epub.py                       # the books in BOOKS
-    python markdown_to_epub.py Documents/<slug>.md   # any single-file text
-    python markdown_to_epub.py Documents/<slug>.md --split 2
-    python markdown_to_epub.py --out-dir somewhere --no-cover
+    python scripts/markdown_to_epub.py                       # the books in BOOKS
+    python scripts/markdown_to_epub.py Documents/<slug>.md   # any single-file text
+    python scripts/markdown_to_epub.py Documents/<slug>.md --split 2
+    python scripts/markdown_to_epub.py --out-dir somewhere --no-cover
 
 Output goes to epub/<slug>.epub. For a Kindle, send the file with Send to
 Kindle (the app, amazon.com/sendtokindle, or by email): Amazon converts the
@@ -21,6 +21,7 @@ What the script relies on in the Markdown:
   by its first chapter shares that chapter's page. Everything before the
   second such heading is the title page. The table of contents lists the
   same headings, nested by level.
+- YAML front matter at the top of the file (`---` … `---`) is skipped.
 - Footnotes are GFM `[^label]` markers with `[^label]: …` definitions, which
   may sit anywhere in the file. Each definition goes to the end of the
   chapter that first cites it. The note shows its label as the book numbers
@@ -48,7 +49,7 @@ from pathlib import Path
 from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 # The books built when no file is named: the PDF whose first page is the
 # cover, and the deepest heading level that starts a chapter.
@@ -135,6 +136,16 @@ def split_chapters(markdown, split=1):
         current.append(line)
     parts.append(current)
     return ["\n".join(p).strip() + "\n" for p in parts]
+
+
+FRONT_MATTER = re.compile(r"\A---\n.*?\n---\n", re.S)
+
+
+def read_markdown(md_path):
+    """The file's text without its YAML front matter, which is metadata for
+    readers of the Markdown, not part of the book."""
+    text = md_path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    return FRONT_MATTER.sub("", text, count=1)
 
 
 DEF_START = re.compile(r"^\[\^([^\]\s]+)\]:")
@@ -248,7 +259,7 @@ class Chapter:
 
 
 def build_chapters(md_path, md, split):
-    text, defs = extract_definitions(md_path.read_text(encoding="utf-8"))
+    text, defs = extract_definitions(read_markdown(md_path))
     parts = split_chapters(text, split)
     placed, images, chapters = set(), {}, []
     for n, part in enumerate(parts):
@@ -388,7 +399,7 @@ def build_epub(md_path, out_dir, cover_file, split=1, cover_clip=None):
     md_path = Path(md_path).resolve()
     slug = md_path.stem
     chapters, images = build_chapters(md_path, make_renderer(), split)
-    title, authors = title_and_authors(split_chapters(md_path.read_text(encoding="utf-8"), split)[0])
+    title, authors = title_and_authors(split_chapters(read_markdown(md_path), split)[0])
     book_id = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'marxist-economics/' + slug)}"
     modified = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     cover = render_cover(cover_file, cover_clip) if cover_file else None

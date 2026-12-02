@@ -33,7 +33,7 @@ What it does with MIA markup:
   dropped      <head>, scripts, styles, <hr>, empty paragraphs and the
                classes skip, updat, footer, toc, link, title (MIA navigation)
 
-Usage: python html_to_markdown.py <url-or-file> output.md [--base URL]
+Usage: python scripts/html_to_markdown.py <url-or-file> output.md [--base URL]
                                   [--levels h1=1,h2=1,h3=2,h4=3] [--keep-caps]
                                   [--figures DIR]
 """

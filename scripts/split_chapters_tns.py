@@ -19,7 +19,7 @@ The chapter folder is generated: make corrections in the single file (or the
 converter) and re-run this script. Old numbered .md files in the folder that
 this run did not write are deleted; figures/ is left alone.
 
-Usage: python split_chapters_tns.py [Documents/towards_a_new_socialism.md [Documents/towards_a_new_socialism]]
+Usage: python scripts/split_chapters_tns.py [Documents/towards_a_new_socialism.md [Documents/towards_a_new_socialism]]
 """
 import os
 import re

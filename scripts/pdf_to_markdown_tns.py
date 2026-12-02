@@ -24,7 +24,7 @@ print (2020) of the text of the 2000 Swedish edition. Layout facts:
   glyphs       ligatures (ﬁ ﬀ ﬂ ﬃ ﬄ) and TeX accents (` ´ ˆ) set as separate
                glyphs over the letter; a word space after a ligature is lost
 
-Usage: python pdf_to_markdown_tns.py "PDFs/TOWARDS A NEW SOCIALISM.pdf" Documents/towards_a_new_socialism.md
+Usage: python scripts/pdf_to_markdown_tns.py "PDFs/TOWARDS A NEW SOCIALISM.pdf" Documents/towards_a_new_socialism.md
 """
 import os
 import re
