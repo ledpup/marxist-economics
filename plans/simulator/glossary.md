@@ -71,7 +71,7 @@ The model holds no gender, so in Spanish a role is named by its trade or activit
 
 | English | Spanish label |
 | --- | --- |
-| Cordwainer | Zapatería |
+| Shoemaker | Zapatería |
 | Designer | Diseño |
 | Chemical worker | Trabajo químico |
 | Electrician | Electricidad |

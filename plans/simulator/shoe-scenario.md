@@ -10,7 +10,7 @@ The first scenario: the shoe chain from [Following a shoe through the chain](../
 
 The book's factory makes 40,000 pairs a year with 62,500 hours of work. Over 250 working days that is **160 pairs and 250 hours of work a day**. A full-time week is 32 hours, four days of 8 ([gap 44](gaps-decided.md#the-economics)), or about 1,600 hours a year, so the factory needs **about 39 full-time equivalents**, with about 31 at work every day. Small enough to simulate every person, and large enough to need a map.
 
-The book's 62,500 hours are everyone's hours in the factory, not only the cordwainers'. The 39 include the people who keep the books, run the office and the stores, maintain the machines and clean ([gap 55](gaps-decided.md#the-economics)): about 31 work on the shoes and 8 on everything else.
+The book's 62,500 hours are everyone's hours in the factory, not only the shoemakers'. The 39 include the people who keep the books, run the office and the stores, maintain the machines and clean ([gap 55](gaps-decided.md#the-economics)): about 31 work on the shoes and 8 on everything else.
 
 ## Units, buildings and functions
 
@@ -18,7 +18,7 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 
 | Operational unit | Type | Building | Functions | Roles (people) |
 | --- | --- | --- | --- | --- |
-| Shoe factory | productive | Shoe factory | cutting, closing, lasting, finishing | cordwainer (32, two of them part-time child carers), designer (1); support (7): see [Support work](#support-work) |
+| Shoe factory | productive | Shoe factory | cutting, closing, lasting, finishing | shoemaker (32, two of them part-time child carers), designer (1); support (7): see [Support work](#support-work) |
 | Tannery | productive | Tannery | tanning, leather finishing | chemical worker (5); support |
 | Components works | productive | Components works | sole moulding, flash grinding, thread works, braiding works | chemical worker (4), textile worker (1); support |
 | Power station | mixed | Power station | generation | electrician (3); support |
@@ -35,7 +35,7 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 
 The designer works in the factory ([gap 14](gaps-decided.md#the-economics)). The factory makes one mainline shoe, strong and durable, for everyday use. Its design is done before the run and passes its hours to the pairs as f, like a machine.
 
-About 85 workers and 8 child carers; about 145 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: bookkeeper, clerk, storeperson, maintenance fitter, cleaner) are *new*; the brief's home carer is renamed child carer.
+About 85 workers and 8 child carers; about 145 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: bookkeeper, clerk, storeperson, maintenance fitter, cleaner) are *new*; the brief's home carer is renamed child carer, and its cordwainer shoemaker.
 
 A child under 1 is looked after full-time by their primary carer, who is a child carer for that year; the centre takes the infant part-time only. From 1 to 5, children spend the working day at the centre, or at home with a child carer. Of the four carers at home, one has an infant, one cares at home only, and two also work part-time in the shoe factory, on a morning or an afternoon shift; their children are at the centre during those hours. From 6, children go to school. The numbers are *invented*.
 
@@ -165,13 +165,13 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 - Everyone has one pair of shoes, which lasts a year ([gap 18](gaps-decided.md#the-economics)). In the later version with three kinds of shoe, a leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months ([gap 51](gaps-decided.md#the-economics)). At the start, each pair has a random age, so pairs wear out on different days. When a pair is worn out, its owner goes to the store for a new one, paid from the household's certificates.
 - Most households are families; a few are sharehouses, and one is a commune ([gap 26](gaps-decided.md#the-data)). The mix is *invented*. Some people work for two units ([gap 25](gaps-decided.md#the-data)), like the child carers who also work in the shoe factory.
 - Each household draws its daily basket from the store.
-- Each person has a pace of their own, set at the start from the seed. In the shoe factory, cutting and closing are mostly hand work, so the cordwainers' pace shows in the factory's hours per pair. Sole moulding is mostly machine time, so it hardly shows there.
+- Each person has a pace of their own, set at the start from the seed. In the shoe factory, cutting and closing are mostly hand work, so the shoemakers' pace shows in the factory's hours per pair. Sole moulding is mostly machine time, so it hardly shows there.
 - Random: who is absent, each person's pace and its daily variation, machine breakdowns, when a household shops, the age of each pair of shoes at the start.
 
 ## Later versions
 
 - Three shoe factories, as in [8 d](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity): 40,000, 65,000 and 100,000 pairs, to show the social average.
-- Boutique lines ([gap 46](gaps-decided.md#the-economics)): small runs led by the designer, much more labour a pair, made on 0, 1 or 2 days of a cordwainer's week (trainees 2), with the designer designing and teaching, bought by people with an interest in shoes at their higher production time.
+- Boutique lines ([gap 46](gaps-decided.md#the-economics)): small runs led by the designer, much more labour a pair, made on 0, 1 or 2 days of a shoemaker's week (trainees 2), with the designer designing and teaching, bought by people with an interest in shoes at their higher production time.
 - Synthetic and textile mainline shoes beside the leather one ([gap 51](gaps-decided.md#the-economics)). Each has its own recipe and social average. The synthetic upper (polyurethane-coated fabric, from a coating works) and the textile upper (canvas or knit, from a weaving or knitting mill) come through the gate instead of from the tannery. By default about one person in six prefers leather, one in two synthetic and one in three textile. A leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months.
 - The slaughterhouse inside the map, applying the by-product method directly.
 - Waste collection, a mixed unit: free from homes, charged to units ([gap 49](gaps-decided.md#the-economics)).
