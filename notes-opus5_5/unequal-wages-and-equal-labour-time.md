@@ -63,6 +63,34 @@ Equal hours bring an equal share, so the parent of five lives on what the single
 | Equal pay is | "an inane wish never to be fulfilled" on that basis | built in: an hour is an hour |
 | Remaining inequality | Wage scales by trade and skill | Whoever works longer gets more. Marx also names intensity, but only hours are recorded. Nobody gets extra for dependants, so a larger household is poorer on the same hours |
 
+## Intensity: Marx and Engels, the GIC and TNS
+
+Gotha measures labour "by its duration or intensity". Duration can be counted from a clock. Intensity, how much labour someone supplies in an hour, can't be: someone has to judge it. Marx doesn't say how it would be done. The three texts handle the gap differently.
+
+**Marx and Engels.** Marx names intensity as part of the measure and counts the stronger worker's extra as one of the "defects" of the first phase. Engels says the difference can't be removed. Against Dühring's claim that every hour of labour produces equal value, he writes ([*Anti-Dühring*, Part II, ch. VI](https://www.marxists.org/archive/marx/works/1877/anti-duhring/ch18.htm)):
+
+> If we take two workers, even in the same branch of industry, the value they produce in one hour of labour-time will always vary with the intensity of their labour and their skill—and not even an economic commune, at any rate not on our planet, can remedy this evil
+
+Neither says whether the difference should show up in what the worker receives.
+
+**The GIC.** Intensity is measured only for the whole unit, never for each person. A unit's production time is compared with the social average for its product, so a slow unit shows up in the books ([ch. 8](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md)). Within the unit every hour gets the same certificate. The GIC rejects graded pay on political grounds: wage scales wouldn't stop labour-time accounting from working, but with any scale "the struggle for the distribution of the product is continued. This struggle is and will be a struggle for power" ([ch. 7 e](../Documents/fundamental_principles/07_The_Communist_Production.md#e-reproduction-of-labor-power)).
+
+**TNS.** Cockshott and Cottrell grade each person by intensity ([ch. 2, "Differential payment for 'personal qualities'?"](../Documents/towards_a_new_socialism/02_Eliminating_Inequalities.md#differential-payment-for-personal-qualities)):
+
+> One way of gearing reward to effort would be an economy-wide system for the grading of labour. For instance, there could be three grades of labour, A, B and C, with B labour representing average productivity, A above average and C below average. New workers might start out as 'B' workers and then have their performance reviewed (either at their own initiative or at the instigation of the project for which they work) with the possibility of being regraded as A or C.
+
+A grade B worker gets one token per hour, an A worker more and a C worker less. The rates are set so that the total of tokens issued equals the total of hours worked, so the grades move pay between workers without adding to it. The grades also count in planning: a project needing 1000 hours of average labour needs about 800 of grade A. The book's reasons are morale (no one should feel they are working harder "for nothing" while a colleague coasts) and getting the surplus produced once there is no threat of the sack.
+
+| | Marx and Engels | GIC | TNS |
+| --- | --- | --- | --- |
+| Is intensity part of the measure? | Yes: "duration or intensity" | Only for a unit, against the social average | Yes, for each person |
+| How it is found | Not said | The unit's books: production time compared with the average | A performance review, which the worker or the project can ask for |
+| Does the worker get more? | Not said. The stronger worker's extra is a "defect" of the first phase | No: one hour, one certificate | Yes: grade A more per hour, C less |
+| Effect on the total paid out | — | — | None: total tokens equal total hours |
+| Reason given | Unequal individuals measured by "an equal standard" | Any pay scale continues "a struggle for power" | Morale, and getting a surplus produced without the sack |
+
+*My reading:* Gotha's text allows TNS's grades, since it counts intensity as part of the measure, but doesn't require them. The GIC's equal hour is the simpler reading, and it is the one that can be measured without anyone judging anyone else. What TNS adds is a judgement, and that brings back what the GIC warned of, and what the article worried about with piece rates: someone has to decide who works harder, and the decision is about pay.
+
 ## Engels on who owns the training
 
 The article's hidden step is that skilled workers cost more to produce, so they must be paid more. Engels answers exactly this in *Anti-Dühring* (1877–78), Part II, ch. VI, ["Simple and Compound Labour"](https://www.marxists.org/archive/marx/works/1877/anti-duhring/ch18.htm):
@@ -85,7 +113,7 @@ The GIC makes the same argument in the *Fundamental Principles*, [ch. 7 f–g](.
 - Karl Marx, [*Critique of the Gotha Programme*, Part I](https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm) (1875); [extract in this repository](../Documents/Critique_of_the_Gotha_Programme-certificates.md)
 - Frederick Engels, [*Anti-Dühring*, Part II, ch. VI, "Simple and Compound Labour"](https://www.marxists.org/archive/marx/works/1877/anti-duhring/ch18.htm) (1878)
 - GIC, *Fundamental Principles*, [ch. 7](../Documents/fundamental_principles/07_The_Communist_Production.md) and [ch. 8](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md)
-- W. Paul Cockshott and Allin Cottrell, [*Towards a New Socialism*, ch. 2](../Documents/towards_a_new_socialism/02_Eliminating_Inequalities.md)
+- W. Paul Cockshott and Allin Cottrell, [*Towards a New Socialism*, ch. 2](../Documents/towards_a_new_socialism/02_Eliminating_Inequalities.md) (grades A, B and C; skilled labour as a "produced input")
 
 ## Prompt
 
