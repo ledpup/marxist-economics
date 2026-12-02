@@ -46,7 +46,13 @@ The standard is the hour of labour, the same for everyone. The cost of producing
 
 > But one man is superior to another physically, or mentally, and supplies more labor in the same time, or can labor for a longer time; and labor, to serve as a measure, must be defined by its duration or intensity, otherwise it ceases to be a standard of measurement. This *equal* right is an unequal right for unequal labor.
 
-He accepts this as one of the "defects … inevitable in the first phase", to be overcome in the higher phase ("to each according to his needs"). He does not say it calls for wage scales.
+Marx names intensity as well as duration, but certificates record only hours. Hours are what can be measured for each person; intensity can't be, short of piece rates or time-and-motion study. So under hours-only accounting the stronger worker's extra output goes into the social product and earns them nothing more (*my reading*). The GIC's scheme works this way: a unit is measured against the social average, but within a unit every hour counts the same ([Unskilled and skilled labour](fundamental-principles-economic-model.md#unskilled-and-skilled-labour)). What remains is that whoever can work longer gets more.
+
+The second defect runs the other way. Nobody gets extra for having dependants:
+
+> Further, one worker is married, another is not; one has more children than another, and so on and so forth. Thus, with an equal performance of labor, and hence an equal share in the social consumption fund, one will in fact receive more than another, one will be richer than another, and so on.
+
+Equal hours bring an equal share, so the parent of five lives on what the single worker gets alone. The GIC admits this is "unjust" and keeps equal hours anyway ([ch. 9 i](../Documents/fundamental_principles/09_Average_Working_Hour_as_Basis_of_Consumption.md#i-fair-distribution)). Marx accepts both defects as "inevitable in the first phase", to be overcome in the higher phase ("to each according to his needs"). He does not say they call for wage scales.
 
 | | *Value, Price and Profit* (1865) | *Critique of the Gotha Programme* (1875) |
 | --- | --- | --- |
@@ -55,7 +61,7 @@ He accepts this as one of the "defects … inevitable in the first phase", to be
 | What sets it | The cost of producing, training and replacing the worker | The quantity of labour given, measured by "an equal standard" |
 | Skill and training | Cost more, so must be paid more | Not a measure of entitlement |
 | Equal pay is | "an inane wish never to be fulfilled" on that basis | built in: an hour is an hour |
-| Remaining inequality | Wage scales by trade and skill | Stronger or longer working people, and people with more dependants, get more |
+| Remaining inequality | Wage scales by trade and skill | Whoever works longer gets more. Marx also names intensity, but only hours are recorded. Nobody gets extra for dependants, so a larger household is poorer on the same hours |
 
 ## Engels on who owns the training
 
