@@ -47,6 +47,7 @@ From the brief. A kind of work.
 | --- | --- |
 | id, nameKey | `role.cordwainer`. In Spanish, named by the trade or activity, not the person: see [Internationalisation](internationalisation.md#job-titles) |
 | kind | `productive`, `public`, `care` (child carer), `study` (student). Decides what policy applies to certificates |
+| work | `direct` (crews a function, so its minutes go on batches) or `support` (bookkeeper, clerk, storeperson, maintenance fitter, cleaner: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)) |
 
 ### Branch
 

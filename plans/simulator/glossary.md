@@ -84,6 +84,12 @@ The model holds no gender, so in Spanish a role is named by its trade or activit
 | Teacher | Docencia |
 | Doctor | Medicina |
 | Nurse | Enfermería |
+| Bookkeeper | Contabilidad |
+| Clerk | Administración |
+| Storeperson | Almacén |
+| Maintenance fitter | Mantenimiento |
+| Cleaner | Limpieza |
+| Receptionist (a clerk at the medical centre) | Recepción |
 
 ---
 

@@ -6,7 +6,7 @@
 
 The gaps in the brief that have been settled, with the decision and why. Gaps keep the numbers they had while [open](gaps-in-the-brief.md#open). The answers that settled them are in [ledpup's answers on the gaps](gaps-answers.md).
 
-**Decided: 53.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 51, 52, 53, 54.
+**Decided: 54.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 51, 52, 53, 54, 55.
 
 ## The economics
 
@@ -117,6 +117,7 @@ The gaps in the brief that have been settled, with the decision and why. Gaps ke
 
   → [Accounting](accounting.md#labour-certificates), [Data model](data-model.md#scenario-and-policies)
 - **54. Housework that isn't care.** Cooking, cleaning, laundry and the upkeep of a home stay off the books. Women do most of it: 76.2 % of unpaid care hours worldwide (ILO, 2018). TNS credit it only when it is collective, in a commune; in a family, never ([note](../../notes-opus5_5/the-outside-and-the-edges.md#domestic-labour)). **Decision:** record it beside the books, as hours *not credited*, so the largest outside is visible: a policy, off by default, drawn per household from the seed. A later version can add communal kitchens and laundries as units (TNS's commune, or a public or productive unit), and show the hours they save.
+- **55. Support work.** The scenario staffed each unit with its trade only: cordwainers and a designer, chemical workers, electricians. A workplace can't run on that. **Decision:** five support roles, in every unit that needs them: **bookkeeper** (the unit's books, its reports to the public accounting office, the stocktake), **clerk** (orders, rosters, vacancies, the council's minutes, reception, dispatch), **storeperson** (receiving, stores, loading), **maintenance fitter** (machines, buildings, lorries) and **cleaner**. None is a manager: the council decides who does what, and council business is worked time in a person's own role. A large unit has its own; small units share them, each support worker holding an employment with every unit they serve, and some support work is done by the unit's own trade. Their hours are the unit's l, pooled and spread over its output, since they go into no one batch. The shoe factory's are inside the book's 62,500 hours: about 31 of its 39 full-time equivalents work on the shoes and 8 on everything else. *Why:* ledpup's answer of 2026-12-02. The GIC's l is all the hours worked in a unit, and the book's figures already include this work; leaving it out would make every production time too low, and the books would have no one to keep them. → [Shoe scenario](shoe-scenario.md#support-work), [Data model](data-model.md#role), [Accounting](accounting.md#the-production-time-of-a-batch)
 
 ## The data
 

@@ -61,6 +61,8 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 - **Workers' democracy** (2026-11-14): each unit is run by its workers' council, which sets its own working week, shifts and part-time patterns and can dismiss as a last resort. Councils, not trade unions. A job for those who want one, not full employment. See [Workers' democracy](workers-democracy.md).
 - **The simulation** (2026-11-11): a tick is one simulated minute, and play starts at real time; certificates weekly, books closed monthly and yearly. Hours are integer seconds, with remainders carried so the books balance exactly. Goods move in batches. Runs can be saved and loaded, and the books exported as CSV. Dishonesty (theft, cooking the books, shirking) comes soon after the first builds, but from phase 1 the engine keeps what happened apart from what was reported, and the books are written only from reports.
 
+- **Support work** (2026-12-02): every unit has the support roles a workplace needs (bookkeeper, clerk, storeperson, maintenance fitter, cleaner), its own or shared with other units. Their hours are the unit's l; the shoe factory's are inside the book's 62,500. A public accounting office is proposed (gap 56).
+
 - **The data** (2026-11-23): Product (the kind) and Batch (a quantity, with its hours); functions carry recipes; every quantity is metric, with any US customary units a display layer only; the unit keeps the books and runs buildings, which hold functions and location on a grid; a person can work for several units; a household is a family, a sharehouse or a commune, and only some pool their certificates. The shoe town gains a medical centre in phase 1.
 
 ## Phases
