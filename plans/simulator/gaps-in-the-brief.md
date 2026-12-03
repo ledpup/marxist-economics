@@ -6,8 +6,8 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided.
 
-**Open: 1.** Each has a proposal that stands as the default until overruled.
-**Decided: 53.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 2.** Each has a proposal that stands as the default until overruled.
+**Decided: 54.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
@@ -22,6 +22,10 @@ ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps
   - **Those who refuse to work** get no certificates and keep the free services: child care, school, electricity and water at home.
 
   → [Workers' democracy](workers-democracy.md#dismissal-where-we-break-with-tns)
+
+- **56. The public accounting office.** From gap 55. Each unit's bookkeepers keep its books, but the GIC also has a central "giro office" that records every direct transfer and from whose summation comes the payout factor ([10 g](../../Documents/fundamental_principles/10_The_General_Social_Work.md#g-the-payout-factor), [11 f](../../Documents/fundamental_principles/11_Accounting_as_Summary_of_Production_and_Distribution.md#f-the-general-social-accounting)). It "is *nothing more* than bookkeeping": it has "<ins>not</ins> the leadership, <ins>not</ins> the administration, <ins>not</ins> the power of control over production and distribution". The GIC counts "the economic organizations for general social accounting" as general social work ([10 a](../../Documents/fundamental_principles/10_The_General_Social_Work.md#a-two-forms-of-distribution)). Until now the plans had no unit doing it. *Proposal:* a small **public** unit in the town, the public accounting office: two bookkeepers, in a room of the medical centre's building. It records the town's direct transfers, issues certificates weekly, and sends the town's N and D up to the region ([gap 7](gaps-decided.md#the-economics)). Its hours are public work, so they lower the payout factor. The regional and higher offices are outside the map, at the gate.
+
+  → [Shoe scenario](shoe-scenario.md#units-buildings-and-functions), [Accounting](accounting.md#direct-transfers)
 
 ---
 

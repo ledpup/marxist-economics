@@ -172,7 +172,7 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 > Trainees would not so much do a fifth day, but they could work on a different schedule. 2 days learning the mainline shoes production, 2 days doing botique to improve their skills, taking more time and care to do so. We would need some skilled people on that block as well. Those people would be those who aren't just doing it for the job. An optional route. Other people are just doing it as a job, to make ends meet.
 
-*Outcome:* the weekend proposal is dropped. Trainees split their 32-hour week between the mainline and the boutique block; skilled cordwainers who choose the boutique route work alongside them; everyone else works the mainline. Two consequences are added to the proposal: trainees' skill and pace rise with their hours, and the mainline needs more people to cover the trainees' boutique days. Gap 46 stays open.
+*Outcome:* the weekend proposal is dropped. Trainees split their 32-hour week between the mainline and the boutique block; skilled shoemakers who choose the boutique route work alongside them; everyone else works the mainline. Two consequences are added to the proposal: trainees' skill and pace rise with their hours, and the mainline needs more people to cover the trainees' boutique days. Gap 46 stays open.
 
 ## 2026-11-14: joint products (gap 13)
 
@@ -192,14 +192,14 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 ## 2026-11-14: boutique lines (gap 46)
 
-*Context:* Claude asked whether the designer also teaches on the boutique block, and whether skilled cordwainers split their week like the trainees or work the boutique block full-time.
+*Context:* Claude asked whether the designer also teaches on the boutique block, and whether skilled shoemakers split their week like the trainees or work the boutique block full-time.
 
 > A designer would teach and design.
 > Skilled corwainers' split like the trainees. A single cordwainer may do 0, 1 or two days of boutique.
 > All of this is kind of provisional. Just trying to think about what cordwainers do and would like to do.
 > I accept the proposal for 46.
 
-*Outcome:* gap 46 is decided, marked provisional. The designer designs and teaches on the boutique block; any cordwainer works 0, 1 or 2 boutique days a week, trainees 2.
+*Outcome:* gap 46 is decided, marked provisional. The designer designs and teaches on the boutique block; any shoemaker works 0, 1 or 2 boutique days a week, trainees 2.
 
 ## 2026-11-14: mixed units (gap 15)
 
@@ -318,6 +318,20 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 > Residents will be homes/houses. Workers for workplaces. They'll be separate buildings. But yes, we'll need storage for workplaces and distribution centres. That can probably be a volume or maybe we need shelf space and each item will take up some space. We want to keep it simple to begin with.
 
 *Outcome:* gap 27 is decided. A dwelling has a limit on residents, a workplace a limit on workers on shift, and workplaces and distribution buildings (store, warehouses, freight depot) a storage limit. Claude chose volume over shelf space, as the simpler of ledpup's two: a building holds so many m³, and each product has a volume per unit. A delivery that won't fit waits, and a function whose output won't fit stops; vehicles load by the same volume. Shelf space is left for later. Gap 48 is the only one still open.
+
+## 2026-12-02: support work (gap 55)
+
+*Context:* the shoe scenario staffed each unit with its trade only: the shoe factory had shoemakers and a designer.
+
+> Do we only have shoemakers and a designer? That's not enough. We need all the basic roles you need to run a workplace. Office staff (keep the books), cleaners, etc.
+
+*Outcome:* gap 55 is decided. Claude added five support roles: bookkeeper, clerk, storeperson, maintenance fitter and cleaner. A large unit has its own; small units share them, with one employment for each unit served. Their hours are the unit's l, pooled over its output. The shoe factory's support workers fit inside the book's 62,500 hours (31 full-time equivalents on the shoes, 8 on support), and the town gains about 13 full-time equivalents of support work elsewhere. Managers are left out, since the council decides who does what. The tannery's and the components works' l are to revise. One new open gap: 56, the public accounting office, which records direct transfers and issues certificates. The GIC counts it as general social work, and the plans had no unit doing it.
+
+## 2026-12-02: shoemaker, not cordwainer
+
+> Change cordwainer to shoemaker. Who even uses that arcane word anymore?
+
+*Outcome:* the role is now "shoemaker" (`role.shoemaker`) throughout the plans; the Spanish label stays *Zapatería*. Quotations of the brief and of earlier answers keep the word as ledpup wrote it.
 
 ---
 

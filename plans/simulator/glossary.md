@@ -71,7 +71,7 @@ The model holds no gender, so in Spanish a role is named by its trade or activit
 
 | English | Spanish label |
 | --- | --- |
-| Cordwainer | Zapatería |
+| Shoemaker | Zapatería |
 | Designer | Diseño |
 | Chemical worker | Trabajo químico |
 | Electrician | Electricidad |
@@ -84,6 +84,12 @@ The model holds no gender, so in Spanish a role is named by its trade or activit
 | Teacher | Docencia |
 | Doctor | Medicina |
 | Nurse | Enfermería |
+| Bookkeeper | Contabilidad |
+| Clerk | Administración |
+| Storeperson | Almacén |
+| Maintenance fitter | Mantenimiento |
+| Cleaner | Limpieza |
+| Receptionist (a clerk at the medical centre) | Recepción |
 
 ---
 

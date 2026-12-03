@@ -13,8 +13,8 @@ The abstract model the simulation runs over. It is independent of language and s
   - *The world*: what exists and changes (people, units, buildings, machines, batches, vehicles).
   - *The books*: an append-only record of what happened (work, transfers, certificates, purchases).
   - *Policies*: the rules a scenario chooses (payout factor timing, who is paid, joint-product method).
-- **Ids** are stable strings in scenario files (`role.cordwainer`, `bld.tannery`) and small integers at run time.
-- **Names are translation keys** for anything defined by the scenario (`role.cordwainer` → "Cordwainer" / "Zapatero"). People's names are plain text. See [Internationalisation](internationalisation.md).
+- **Ids** are stable strings in scenario files (`role.shoemaker`, `bld.tannery`) and small integers at run time.
+- **Names are translation keys** for anything defined by the scenario (`role.shoemaker` → "Shoemaker" / "Zapatero"). People's names are plain text. See [Internationalisation](internationalisation.md).
 - **Hours are integer seconds**, never floating point. See [Accounting](accounting.md#numbers).
 - **Quantities are metric** ([gap 23](gaps-decided.md#the-data)): m, m², m³, kg, kWh, and counts (pairs, boxes). The engine, the books and scenario files hold nothing else. US customary units, if they come, are a display layer in the interface only.
 - **Every quantity of hours keeps its split** into f, c and l, so the screen can always show where a product's hours came from.
@@ -45,8 +45,9 @@ From the brief. A kind of work.
 
 | Field | Notes |
 | --- | --- |
-| id, nameKey | `role.cordwainer`. In Spanish, named by the trade or activity, not the person: see [Internationalisation](internationalisation.md#job-titles) |
+| id, nameKey | `role.shoemaker`. In Spanish, named by the trade or activity, not the person: see [Internationalisation](internationalisation.md#job-titles) |
 | kind | `productive`, `public`, `care` (child carer), `study` (student). Decides what policy applies to certificates |
+| work | `direct` (crews a function, so its minutes go on batches) or `support` (bookkeeper, clerk, storeperson, maintenance fitter, cleaner: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)) |
 
 ### Branch
 

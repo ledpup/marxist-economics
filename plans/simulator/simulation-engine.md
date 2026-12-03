@@ -34,6 +34,7 @@
 
 - A function works in **batches** (a crate of 20 pairs), not single items.
 - A batch needs its crew (roles, minimum skill), its machines (not broken) and its inputs (taken from the building's stock at the start).
+- **Support work** ([gap 55](gaps-decided.md#the-economics)): a broken machine waits for a maintenance fitter to repair it; deliveries wait for a storeperson (or, in a small unit, whoever does the stores) to unload them; bookkeepers write the books from reports; cleaners clean each building daily. Their hours go to the unit's pooled time ([Accounting](accounting.md#the-production-time-of-a-batch)).
 - Time per batch is the recipe's machine time plus its hand time divided by the crew's pace. Each person's pace is set at the start from the seed, with a small daily variation, and can rise with experience. A fast crew shortens the hand work, but never the machine time ([gap 10](gaps-decided.md#the-economics)).
 - The minutes actually worked go to the work log. A slower crew therefore raises the batch's l, while each worker is still credited hour for hour.
 - Finished batches go to the building's stock, ready for the next function or for shipping. Moves inside a building are not transfers.

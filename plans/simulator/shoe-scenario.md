@@ -8,7 +8,9 @@ The first scenario: the shoe chain from [Following a shoe through the chain](../
 
 ## Scale
 
-The book's factory makes 40,000 pairs a year with 62,500 hours of work. Over 250 working days that is **160 pairs and 250 hours of work a day**. A full-time week is 32 hours, four days of 8 ([gap 44](gaps-decided.md#the-economics)), or about 1,600 hours a year, so the factory needs **about 39 people**, with about 31 at work every day. Small enough to simulate every person, and large enough to need a map.
+The book's factory makes 40,000 pairs a year with 62,500 hours of work. Over 250 working days that is **160 pairs and 250 hours of work a day**. A full-time week is 32 hours, four days of 8 ([gap 44](gaps-decided.md#the-economics)), or about 1,600 hours a year, so the factory needs **about 39 full-time equivalents**, with about 31 at work every day. Small enough to simulate every person, and large enough to need a map.
+
+The book's 62,500 hours are everyone's hours in the factory, not only the shoemakers'. The 39 include the people who keep the books, run the office and the stores, maintain the machines and clean ([gap 55](gaps-decided.md#the-economics)): about 31 work on the shoes and 8 on everything else.
 
 ## Units, buildings and functions
 
@@ -16,29 +18,64 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 
 | Operational unit | Type | Building | Functions | Roles (people) |
 | --- | --- | --- | --- | --- |
-| Shoe factory | productive | Shoe factory | cutting, closing, lasting, finishing | cordwainer (39, two of them part-time child carers), designer (1) |
-| Tannery | productive | Tannery | tanning, leather finishing | chemical worker (5) |
-| Components works | productive | Components works | sole moulding, flash grinding, thread works, braiding works | chemical worker (4), textile worker (1) |
-| Power station | mixed | Power station | generation | electrician (3) |
-| Waterworks | mixed | Waterworks | water treatment, pumping, sewage treatment | water worker (3) |
-| Freight unit | productive | Depot | freight (2 lorries) | driver (4) |
-| Consumer cooperative | productive | Cooperative store | retail | store worker (4) |
-| School | public | School | teaching | teacher (4); students aged 12 and over are paid for their hours ([gap 8](gaps-decided.md#the-economics)) |
-| Child care unit | public | Child care centre | child care | child carer (8): 4 at the centre, 4 at home ([gap 8](gaps-decided.md#the-economics)) |
-| Medical centre | public | Medical centre | primary care | doctor (1), nurse (1) |
+| Shoe factory | productive | Shoe factory | cutting, closing, lasting, finishing | shoemaker (32, two of them part-time child carers), designer (1); support (7): see [Support work](#support-work) |
+| Tannery | productive | Tannery | tanning, leather finishing | chemical worker (5); support |
+| Components works | productive | Components works | sole moulding, flash grinding, thread works, braiding works | chemical worker (4), textile worker (1); support |
+| Power station | mixed | Power station | generation | electrician (3); support |
+| Waterworks | mixed | Waterworks | water treatment, pumping, sewage treatment | water worker (3); support |
+| Freight unit | productive | Depot | freight (2 lorries) | driver (4); support, including a mechanic |
+| Consumer cooperative | productive | Cooperative store | retail | store worker (4); support |
+| School | public | School | teaching | teacher (4); students aged 12 and over are paid for their hours ([gap 8](gaps-decided.md#the-economics)); support |
+| Child care unit | public | Child care centre | child care | child carer (8): 4 at the centre, 4 at home ([gap 8](gaps-decided.md#the-economics)); support |
+| Medical centre | public | Medical centre | primary care | doctor (1), nurse (1); support, including a receptionist |
+| Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | bookkeeper (2) ([gap 56](gaps-in-the-brief.md#the-economics)) |
 | None: existing housing | out of scope ([gap 43](gaps-decided.md#the-economics)) | Homes (about 50 dwellings), there from the start | — | — |
 | None: existing roads | public, out of scope ([gap 49](gaps-decided.md#the-economics)) | Roads, there from the start | — | — |
 | Rest of the economy | boundary | Gate, at the map's edge | supply, receipt | — |
 
 The designer works in the factory ([gap 14](gaps-decided.md#the-economics)). The factory makes one mainline shoe, strong and durable, for everyday use. Its design is done before the run and passes its hours to the pairs as f, like a machine.
 
-About 70 workers and 8 child carers; about 125 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse) are *new*; the brief's home carer is renamed child carer.
+About 85 workers and 8 child carers; about 145 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: bookkeeper, clerk, storeperson, maintenance fitter, cleaner) are *new*; the brief's home carer is renamed child carer, and its cordwainer shoemaker.
 
 A child under 1 is looked after full-time by their primary carer, who is a child carer for that year; the centre takes the infant part-time only. From 1 to 5, children spend the working day at the centre, or at home with a child carer. Of the four carers at home, one has an infant, one cares at home only, and two also work part-time in the shoe factory, on a morning or an afternoon shift; their children are at the centre during those hours. From 6, children go to school. The numbers are *invented*.
 
 The power station and the waterworks meter every consumer: units are charged per kWh and per m³, and homes are supplied free ([Mixed units](accounting.md#mixed-units)). The tannery is the waterworks' biggest user among units, and is charged for treating its effluent ([gap 49](gaps-decided.md#the-economics)). There is no gas: homes are heated, and the tannery and components works get their process heat, by electricity.
 
 The school, the child care unit and the medical centre make the payout factor fall below 1 from the start, and so does the free supply of power and water to homes. Their budgets, in hours a year, are *to fill in*.
+
+## Support work
+
+Every workplace needs work that goes into no one batch ([gap 55](gaps-decided.md#the-economics)). Five support roles do it:
+
+| Role | What they do | In the simulation |
+| --- | --- | --- |
+| Bookkeeper | Keeps the unit's books: the work log, stock, direct transfers in and out, the close of each period, the reports to the public accounting office | Writes the books from reports ([gap 45](gaps-decided.md#the-simulation)); runs the stocktake |
+| Clerk | The office: orders, rosters and days off, vacancies, the council's minutes; at the medical centre, reception and records; at the freight unit, dispatch | Places the unit's orders; records the child carers' hours at home |
+| Storeperson | Receives deliveries, keeps the stores, makes up and loads outgoing shipments | Unloads and loads vehicles; a delivery waits until one is free |
+| Maintenance fitter | Services and repairs machines and the building; at the freight unit, the lorries | A broken machine stays broken until a fitter has repaired it |
+| Cleaner | Cleans the workplace | Cleans each building daily, by its floor area |
+
+None of them is a manager. The council decides who does what ([gap 47](gaps-decided.md#the-economics)); a delegate's or committee member's time on council business is worked time in their own role, not a role of its own.
+
+A large unit has its own support workers; a small one shares them. A cleaner or a bookkeeper who serves three small units holds three employments ([gap 25](gaps-decided.md#the-data)), sits in each unit's council, and each unit books their hours in its own l. In small units some support work is done by the unit's own trade: electricians and water workers maintain their plant, store workers keep the store's stock, drivers load their lorries. Full-time equivalents, *invented*:
+
+| Unit | Bookkeeping | Office | Stores | Maintenance | Cleaning | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Shoe factory | 1 | 1 | 2 | 2 | 1 | 7 |
+| Tannery | ¼ | — | ½ | ½ | ½ | 1¾ |
+| Components works | ¼ | — | ½ | ½ | ¼ | 1½ |
+| Power station | ¼ | — | — | electricians | ¼ | ½ |
+| Waterworks | ¼ | — | — | water workers | ¼ | ½ |
+| Freight unit | ¼ | ½ (dispatch) | drivers | 1 (lorries) | ¼ | 2 |
+| Consumer cooperative | ½ | — | store workers | — | ½ | 1 |
+| School | ¼ | ½ | — | ¼ | 1 | 2 |
+| Child care unit | ¼ | ½ | — | ¼ | 1 | 2 |
+| Medical centre | ¼ | 1 (reception) | — | — | ½ | 1¾ |
+| **Town** | **3½** | **3½** | **3** | **4½** | **5½** | **20** |
+
+Outside the shoe factory that is about 13 full-time equivalents, done by about 15 people, most of them working for two or three units. The public accounting office's two bookkeepers are not in the table: bookkeeping is the office's own work.
+
+The shoe factory's support hours are inside the book's 62,500. The tannery's and the components works' l (7,500 and 6,000 hours) were set before support work was counted, and are *to revise*. For the public units, support hours are part of their budgets, so they lower the payout factor like the rest of public work.
 
 ## The chain
 
@@ -128,13 +165,13 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 - Everyone has one pair of shoes, which lasts a year ([gap 18](gaps-decided.md#the-economics)). In the later version with three kinds of shoe, a leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months ([gap 51](gaps-decided.md#the-economics)). At the start, each pair has a random age, so pairs wear out on different days. When a pair is worn out, its owner goes to the store for a new one, paid from the household's certificates.
 - Most households are families; a few are sharehouses, and one is a commune ([gap 26](gaps-decided.md#the-data)). The mix is *invented*. Some people work for two units ([gap 25](gaps-decided.md#the-data)), like the child carers who also work in the shoe factory.
 - Each household draws its daily basket from the store.
-- Each person has a pace of their own, set at the start from the seed. In the shoe factory, cutting and closing are mostly hand work, so the cordwainers' pace shows in the factory's hours per pair. Sole moulding is mostly machine time, so it hardly shows there.
+- Each person has a pace of their own, set at the start from the seed. In the shoe factory, cutting and closing are mostly hand work, so the shoemakers' pace shows in the factory's hours per pair. Sole moulding is mostly machine time, so it hardly shows there.
 - Random: who is absent, each person's pace and its daily variation, machine breakdowns, when a household shops, the age of each pair of shoes at the start.
 
 ## Later versions
 
 - Three shoe factories, as in [8 d](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity): 40,000, 65,000 and 100,000 pairs, to show the social average.
-- Boutique lines ([gap 46](gaps-decided.md#the-economics)): small runs led by the designer, much more labour a pair, made on 0, 1 or 2 days of a cordwainer's week (trainees 2), with the designer designing and teaching, bought by people with an interest in shoes at their higher production time.
+- Boutique lines ([gap 46](gaps-decided.md#the-economics)): small runs led by the designer, much more labour a pair, made on 0, 1 or 2 days of a shoemaker's week (trainees 2), with the designer designing and teaching, bought by people with an interest in shoes at their higher production time.
 - Synthetic and textile mainline shoes beside the leather one ([gap 51](gaps-decided.md#the-economics)). Each has its own recipe and social average. The synthetic upper (polyurethane-coated fabric, from a coating works) and the textile upper (canvas or knit, from a weaving or knitting mill) come through the gate instead of from the tannery. By default about one person in six prefers leather, one in two synthetic and one in three textile. A leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months.
 - The slaughterhouse inside the map, applying the by-product method directly.
 - Waste collection, a mixed unit: free from homes, charged to units ([gap 49](gaps-decided.md#the-economics)).
