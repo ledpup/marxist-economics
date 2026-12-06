@@ -88,6 +88,20 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | water | m³ per batch. Tanning uses the most |
 | effluent | m³ per batch sent to the waterworks for treatment, by product (tannery effluent is its own) ([gap 49](gaps-decided.md#the-economics)) |
 
+**Technical coefficients are calculated, not stored.** A [technical coefficient](glossary.md#planning) is a recipe line divided by the quantity of the main output per batch: 2 m² of lining for a crate of 20 pairs is 0.1 m² a pair. Storing it would be a second copy of the recipe that could fall out of step with it. The [plan policy](planning.md) builds the matrix *A* and the labour vector *l* from the recipes when it needs them, once per run if speed matters.
+
+| Recipe field | Coefficient, per unit of main output |
+| --- | --- |
+| inputs | Each input's quantity ÷ main output |
+| energy, water, effluent | Each ÷ main output. Electricity, water and effluent treatment are products, so they are rows of *A* like any other input |
+| machines, machineMinutes | Machine wear: hours of use ÷ the machine type's lifeHours |
+| crew, machineMinutes, handMinutes | Direct labour *l*. Which minutes count as labour is open ([gap 57](gaps-in-the-brief.md#the-data)) |
+
+- **Divide by the main output only.** By-products get no column of their own: Leontief allows one product per process, and the [by-product method](accounting.md#joint-products-the-by-product-method) leaves their hours with the main product.
+- **Several recipes for one product** (three shoe factories, or two techniques) give several coefficients for one column. *A* takes their average weighted by output, as the social average does; each unit keeps its own.
+- **Overheads are not in the recipe.** Support work and setting-up are pooled per period ([Accounting](accounting.md#the-production-time-of-a-batch)), so *l* from the recipes is lower than *l* in the books. A check of labour values against the books must add the overheads or expect the difference.
+- **Reported coefficients would be stored.** If the plan takes its coefficients from what units report rather than from the recipes ([planning](planning.md), once [dishonesty](simulation-engine.md#dishonesty) is in), those are observations: what a unit used per unit of output in a period. They are kept as history beside the recipe, and the recipe's coefficient is the standard to compare them with.
+
 ### MachineType
 
 *New*, split from the brief's Machine.
@@ -226,7 +240,7 @@ From the brief.
 | place | The building where the work is done. Usually the unit's own; a child carer caring at home works in their own dwelling ([gap 8](gaps-decided.md#the-economics)) |
 | hoursPerWeek, shift | Full time is 32 hours ([gap 44](gaps-decided.md#the-economics)). Anyone of working age may choose part-time ([gap 9](gaps-decided.md#the-economics)). Shift: start time and days. A child carer who also works part-time in a productive unit has two employments |
 | from, to | Dates |
-| endReason | `left`, `retired`, `unitShrank`, `dismissed`. A dismissal is decided by the unit's council ([gap 47](gaps-decided.md#the-economics), [gap 48](gaps-in-the-brief.md#the-economics)) |
+| endReason | `left`, `retired`, `unitShrank`, `dismissed`. A dismissal is decided by the unit's council ([gap 47](gaps-decided.md#the-economics), [gap 48](gaps-decided.md#the-economics)) |
 
 ### Household
 

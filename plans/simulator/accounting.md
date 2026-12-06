@@ -39,7 +39,7 @@ Separately from f/c/l, a batch can keep its **sources**: its hours broken down b
 
 ## Direct transfers
 
-When a batch moves from one unit to another, a **direct transfer** is recorded: the sender's "transferred to the community", the receiver's "withdrawn from the community", at the same number of hours. Nothing circulates and nothing can be spent; it is a record, not a payment.
+When a batch moves from one unit to another, a **direct transfer** is recorded: the sender's "transferred to the community", the receiver's "withdrawn from the community", at the same number of hours. Nothing circulates and nothing can be spent; it is a record, not a payment. The town's **public accounting office** records every direct transfer, issues the weekly certificates, and sends the town's N and D up to the region ([gap 56](gaps-decided.md#the-economics)). It is bookkeeping only: it decides nothing about production or distribution.
 
 A freight leg is a second transfer: the transport unit passes on its service (its f, c and l for the leg) to the receiving unit, which adds it to c. Freight is never free ([10 i](../../Documents/fundamental_principles/10_The_General_Social_Work.md#i-mixed-operational-units)).
 

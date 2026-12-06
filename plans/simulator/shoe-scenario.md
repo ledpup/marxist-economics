@@ -28,7 +28,7 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 | School | public | School | teaching | teacher (4); students aged 12 and over are paid for their hours ([gap 8](gaps-decided.md#the-economics)); support |
 | Child care unit | public | Child care centre | child care | child carer (8): 4 at the centre, 4 at home ([gap 8](gaps-decided.md#the-economics)); support |
 | Medical centre | public | Medical centre | primary care | doctor (1), nurse (1); support, including a receptionist |
-| Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | bookkeeper (2) ([gap 56](gaps-in-the-brief.md#the-economics)) |
+| Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | bookkeeper (2) ([gap 56](gaps-decided.md#the-economics)) |
 | None: existing housing | out of scope ([gap 43](gaps-decided.md#the-economics)) | Homes (about 50 dwellings), there from the start | — | — |
 | None: existing roads | public, out of scope ([gap 49](gaps-decided.md#the-economics)) | Roads, there from the start | — | — |
 | Rest of the economy | boundary | Gate, at the map's edge | supply, receipt | — |

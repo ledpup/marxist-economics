@@ -333,6 +333,32 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 *Outcome:* the role is now "shoemaker" (`role.shoemaker`) throughout the plans; the Spanish label stays *Zapatería*. Quotations of the brief and of earlier answers keep the word as ledpup wrote it.
 
+## 2026-12-06: the public accounting office (gap 56)
+
+*Context:* gap 56 was open, with the proposal of a small public unit in the town: two bookkeepers in the medical centre's building, recording the town's direct transfers, issuing certificates weekly, and sending the town's N and D up to the region.
+
+> Accept gap 56
+
+*Outcome:* gap 56 is decided as proposed. Gap 48 is the only one still open.
+
+## 2026-12-06: leaving a unit, and finding another (gap 48)
+
+*Context:* gap 48 was open, with proposals: a dismissal decided by the unit's assembly by vote, with the reason in the books; an appeal to a body set up by the congress of councils; 8 weeks of credited hours while looking for another place; vacancies posted, with the new unit's assembly accepting or declining; no certificates, but the free services, for those who refuse to work. ledpup asked what Castoriadis's *Workers' Councils and the Economics of a Self-Managed Society* says. Claude found one passage, in 7 e: a primary group that can't work with someone can have them leave its shop, and the person must find another group that will accept them. Curtis's translation adds "or else to remain jobless", and elsewhere keeps "those who do not work do not eat" as the one economic constraint left. Neither translation has an appeal or support while looking.
+
+> Accept 48 as written.
+
+*Outcome:* gap 48 is decided as proposed, and no gap is open. Its *Why* notes Castoriadis's passage. While checking it, Claude corrected a transcription error in Curtis's text ("will How" for "will flow", vol. 2, p. 126).
+
+## 2026-12-06: technical coefficients
+
+*Context:* the glossary had just gained a Planning section, with the technical coefficient defined as a recipe line divided by the batch size. Claude said the coefficient can be calculated from the recipe, listed four things to settle (whose minutes count as labour, dividing by the main output only, several recipes for one product, and overheads missing from the recipe), and noted that coefficients reported by units would be stored as history.
+
+> So we can just calculate the technical coefficient for each line of the recipe? No need to store it as a new field?
+
+> Yes do that
+
+*Outcome:* the data model's Function entry says the coefficients are calculated, not stored, with how each recipe field converts and the three rules. One new open gap: 57, which recipe minutes are labour. The proposal is that minutes are elapsed time, the whole crew works the whole batch, and standard labour per batch is the crew's size times the batch's minutes.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

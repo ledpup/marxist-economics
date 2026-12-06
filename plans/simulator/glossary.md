@@ -52,7 +52,7 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Rest of the economy | resto de la economía | The aggregate unit at the map's edge |
 | Batch, crate | lote, caja | |
 | Function | función | |
-| Recipe | receta | What a function needs and makes for one batch: inputs, outputs (main or by-product), crew, machines, machine and hand time, power. The standard term in batch manufacturing |
+| Recipe | receta | What a function needs and makes for one batch: inputs, outputs (main or by-product), crew, machines, machine and hand time, power. The standard term in batch manufacturing. Divided by the batch size, its input lines give the [technical coefficients](#planning) |
 | Freight | transporte de mercancías | |
 | Household | hogar | The people who live together in a dwelling: a family, a sharehouse or a commune ([gap 26](gaps-decided.md#the-data)) |
 | Sharehouse | piso compartido | A household whose adults keep their own certificates |
@@ -64,6 +64,18 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Effluent | efluente | Waste water from a unit, treated by the waterworks and charged to the unit |
 | Pace | ritmo | How fast a person works by hand |
 | Seed | semilla | |
+
+## Planning
+
+Terms from input–output planning, for the [`plan-io` policy](planning.md). They come from *Towards a New Socialism* ([ch. 6](../../Documents/towards_a_new_socialism/06_Detailed_Planning.md)) and Castoriadis's *Workers' Councils and the Economics of a Self-Managed Society* ([7 b](../../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#b-the-plan-factory)). The simulation uses the standard names, which are also TNS's. Castoriadis's own names are given as other names. See [Planning and the supply chain](../../notes-opus5_5/workers-councils-political-model.md#planning-and-the-supply-chain) for how they fit together.
+
+| Simulation | Other names | Spanish | Note |
+| --- | --- | --- | --- |
+| Technical coefficient (*a*<sub>ij</sub>) | input coefficient; Castoriadis: current technical coefficient | coeficiente técnico | How much of product *i* is used directly to make one unit of product *j*. A recipe's input line divided by the batch size: 2 m² of lining a crate is 0.1 m² a pair. It describes how things are made, and changes only when the technique does. All of them together form the matrix *A* |
+| Final output (*f*) | final demand, net output; Castoriadis: ultimate targets | producción final, demanda final | What the plan aims at: the goods for consumption, public use and investment in the period. An input to the calculation |
+| Intermediate output (*Ag*) | intermediate consumption; Castoriadis: intermediate targets | producción intermedia, consumo intermedio | The part of each product used up in making others. An output of the calculation |
+| Gross output (*g*) | | producción bruta | All of a product made in the period, intermediate plus final: *g* = *Ag* + *f* |
+| Stocks and capacities | Castoriadis: initial conditions | existencias y capacidades | What the plan starts with: equipment, stocks, labour. Used to check whether the solved plan can be carried out. Not "initial conditions", which TNS uses for the starting guess of the iteration |
 
 ## Roles
 

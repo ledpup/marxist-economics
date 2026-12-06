@@ -6,7 +6,7 @@
 
 How people organise social work: who runs a workplace, who decides its hours, who may join it or be asked to leave it, and what society owes those who don't work. Most of this sits above the economic structure, the books and the payout factor, but it decides who sets the rules the simulation runs on.
 
-Two models are contrasted: the GIC's *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*, which this project follows, and Cockshott and Cottrell's *[Towards a New Socialism](../../Documents/towards_a_new_socialism/README.md)* (TNS). Pannekoek's *[Workers' Councils](../../Documents/workers_councils/README.md)* fills in what the GIC says only in outline. The positions marked *ledpup's position* are ledpup's ([gap 47](gaps-decided.md#the-economics)); the open questions are in [gap 48](gaps-in-the-brief.md#the-economics).
+Two models are contrasted: the GIC's *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*, which this project follows, and Cockshott and Cottrell's *[Towards a New Socialism](../../Documents/towards_a_new_socialism/README.md)* (TNS). Pannekoek's *[Workers' Councils](../../Documents/workers_councils/README.md)* fills in what the GIC says only in outline. The positions marked *ledpup's position* are ledpup's ([gap 47](gaps-decided.md#the-economics)); what happens after someone leaves a unit is [gap 48](gaps-decided.md#the-economics).
 
 ## Summary
 
@@ -45,7 +45,7 @@ TNS takes the opposite view of councils: "Soviets are transitory institutions, n
 | The unit's council | The congress of councils |
 | --- | --- |
 | The length of the working day and week ([gap 44](gaps-decided.md#the-economics)) | The production plan, and each unit's production budget within it |
-| Shifts, and which days the unit runs | The payout factor and how it is set ([gap 7](gaps-in-the-brief.md#the-economics)) |
+| Shifts, and which days the unit runs | The payout factor and how it is set ([gap 7](gaps-decided.md#the-economics)) |
 | Full-time and part-time patterns, days off ([gap 9](gaps-decided.md#the-economics)) | Who is paid as public work: child carers, students ([gap 8](gaps-decided.md#the-economics)) |
 | Artisan hours: boutique days and the trainee route ([gap 46](gaps-decided.md#the-economics)) | Credits for those who don't work: retirement, illness ([gap 9](gaps-decided.md#the-economics)) |
 | Who joins the unit, and dismissal | General standards: expansion limits, the budgets of public units |
@@ -74,7 +74,7 @@ What makes this different from capitalist firing:
 - **It is not a sentence to hunger.** Pannekoek wants "the praise or blame of the comrades" to replace "fear for hunger and perpetual risk of losing the job" ([I.3](../../Documents/workers_councils/13_Shop_Organization.md)), and the GIC objects when Leichter has a failed manager brought "to the subsistence level" as punishment ([9 d](../../Documents/fundamental_principles/09_Average_Working_Hour_as_Basis_of_Consumption.md#d-the-consumption-money-by-leichter)). Without unemployment as a system, dismissal from one unit doesn't carry that threat: the person keeps their household's certificates already earned and the free services everyone gets, and is free to join another unit.
 - **Not from above.** The GIC rejects closures decided "from above" that cause a workforce "to hit the pavement" ([9 g](../../Documents/fundamental_principles/09_Average_Working_Hour_as_Basis_of_Consumption.md#g-the-distribution-of-the-means-of-production)). No congress or authority dismisses individuals; only a unit's own workforce does.
 
-The weak point is the one TNS's guarantee protects against: a majority that dismisses a minority unfairly. Whether a dismissed worker can appeal, and to whom, is open ([gap 48](gaps-in-the-brief.md#the-economics)).
+The weak point is the one TNS's guarantee protects against: a majority that dismisses a minority unfairly. So a dismissal is decided by the unit's assembly, by vote, with the reason in the books, and the dismissed worker can appeal to a body the congress of councils sets up ([gap 48](gaps-decided.md#the-economics)).
 
 ## A job for those who want one, not full employment
 

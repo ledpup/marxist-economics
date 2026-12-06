@@ -34,6 +34,14 @@ Ten quotation marks were lost or garbled in transcription. Each was checked agai
 | Part Three, The Struggle over Output | … conflict through’ ‘rationalization,” … | … through “rationalization,” … |
 | Part Three, note 66 (Lukács) | … as mere sources of errors (G. Lukács … | … sources of errors” (G. Lukács … |
 
+## Words corrected from the printed edition
+
+| Passage | Online copies | Printed edition |
+| --- | --- | --- |
+| Part Two, Absolute Wage Equality (vol. 2, p. 126) | Labor discipline will How (as it already does, in part, today) | Labor discipline will flow (as it already does …) |
+
+A misreading of "flow" in the transcription, found while reading the passage on dismissal (2026-12-06) and checked against the page image.
+
 ## Not checked
 
 The rest of the text has not been proofread against the printed edition. The comparison above turned up small differences beyond the quotation marks: the online text has "organisation" and "idiosyncrasies" where the book has "organization" and "idiosyncracies", for example. The online copy is kept as it is, and only conversion errors and the items listed here were corrected.

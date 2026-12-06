@@ -32,7 +32,7 @@ Each approach is one **policy module**. The scenario names the policy to use (`p
 
 ## What the plan needs from the model
 
-- **A matrix of technical coefficients *A*** and a **labour vector *l***, both derived from the [recipes](shoe-scenario.md): input per unit of output, direct hours per unit. Wear on machines and buildings is a coefficient too (the book counts "numbers worn out" per year).
+- **A matrix of technical coefficients *A*** and a **labour vector *l***, both derived from the [recipes](shoe-scenario.md): input per unit of output, direct hours per unit. They are calculated, not stored ([data model](data-model.md#function); which minutes count as labour is [gap 57](gaps-in-the-brief.md#the-data)). Wear on machines and buildings is a coefficient too (the book counts "numbers worn out" per year).
 - **A target of final outputs *f*:** to begin with, the store's expected sales per period. Where targets come from in a real plan is open ([questions](../../notes-opus5_5/planning-and-computation.md#questions-to-keep)).
 - **A solver:** Jacobi iteration, *g* ← *Ag* + *f*, until the change is small. For the shoe chain, *A* is a few rows, so it can also be solved exactly; the exact answer is the test of the iteration.
 - **Constraints**, checked after the solve: machine capacity, and labour supply. If they are broken, cut the lowest-priority targets and solve again.
