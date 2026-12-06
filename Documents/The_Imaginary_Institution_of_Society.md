@@ -426,7 +426,7 @@ This transformation of Marxism into a finished theory[^1-83] contained within it
 
 [^1-7]: Cf. *In Defense of Marxism*, (London: New Park Publications, 1966).
 
-[^1-8]: 'What is orthodox Marxism?', in *History and Class-Consciousness*, translated by Rodney Livingstone (Cambridge, Mass.: MIT Press, 1 971) pp. 1–26. C. Wright Mills also appears to adopt this viewpoint. See *The Marxists* (Harmondsworth: Penguin, 1962) pp. 98 and 129.
+[^1-8]: 'What is orthodox Marxism?', in *History and Class-Consciousness*, translated by Rodney Livingstone (Cambridge, Mass.: MIT Press, 1971) pp. 1–26. C. Wright Mills also appears to adopt this viewpoint. See *The Marxists* (Harmondsworth: Penguin, 1962) pp. 98 and 129.
 
 [^1-9]: The classic example of this shift is obviously the passage from Kant to Hegel, by way of Fichte and Schelling. The problematic is the same, however, in the later works of Plato or in the neo-Kantians, from Rickert to Lask.
 
