@@ -1,6 +1,6 @@
 # Working in this repository
 
-This repository collects texts on the economics of the first phase of communism (labour time accounting, labour certificates) as Markdown. It also holds ledpup's notes on them. The files aren't written for any one viewer. **The target is portable Markdown: GitHub-flavoured Markdown (GFM), plus a few standard HTML tags where GFM has no syntax.** That means a file should read correctly in VS Code preview, on GitHub (github.com/ledpup/marxist-economics, a convenient bonus), and in any CommonMark renderer that passes HTML through. Don't use syntax that belongs to one tool.
+This repository collects texts on the economics of the first phase of communism. It also holds ledpup's notes on them. The files aren't written for any one viewer. **The target is portable Markdown: GitHub-flavoured Markdown (GFM), plus a few standard HTML tags where GFM has no syntax.** That means a file should read correctly in VS Code preview, on GitHub (github.com/ledpup/marxist-economics, a convenient bonus), and in any CommonMark renderer that passes HTML through. Don't use syntax that belongs to one tool.
 
 ## Layout
 
