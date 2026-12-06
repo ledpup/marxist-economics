@@ -227,9 +227,9 @@ TEXT_FIXES = [
     ("pp. 15&-60", "pp. 158-60"),
     ("Semillaire 195&-7", "Séminaire 1956-7"),
     ("from 165Q to", "from 1650 to"),
-    ("Lévi-Strauss's phrase (Ed.]", "Lévi-Strauss's phrase [Ed.]"),
     ("Levi-Strauss's phrase (Ed.]", "Levi-Strauss's phrase [Ed.]"),
     ("as far ' as this is possible", "as far as this is possible"),
+    ("Fragmente u\u01cbr", "Fragmente der"),
     ("Bedminster, 1968) pp. &-7", "Bedminster, 1968) pp. 6-7"),
     # chapter 5
     ("cyc-Iical.l", "cyclical.1"),
@@ -350,14 +350,14 @@ MISPRINTS = [
     ("itelf", "itself"),                           # p. 148
     ("onself", "oneself"),                         # p. 55
     ("arrrogant", "arrogant"),                     # p. 15
-    ("posisble", "possible"),                      # note 6-52, p. 391
+    ("posisble", "possible"),                      # note 3-52, p. 391
     ("indispensible", "indispensable"),            # pp. 128, 161
     ("insistance", "insistence"),                  # p. 136
     ("their activites as", "their activities as"),  # p. 58
     ("notably Reisman and", "notably Riesman and"),  # p. 158; "Riesman's" elsewhere
     ("Thus Malinowsky says", "Thus Malinowski says"),  # note 3-4; "Malinowski" elsewhere
-    ("Vorsocratiker", "Vorsokratiker"),            # note 3-36: Diels and Kranz's title
-    ("S. W. Ryzanskaya", "S. W. Ryazanskaya"),     # note 1-50: Marx's translator
+    ("Vorsocratiker", "Vorsokratiker"),            # notes 3-55, 5-19: Diels and Kranz's title
+    ("S. W. Ryzanskaya", "S. W. Ryazanskaya"),     # note 1-16: Marx's translator
     ("Le Movement", "Le Mouvement"),               # notes 1-13, 1-15
     ("révolutionaire", "révolutionnaire"),         # note 1-13
     ("(10/18, 1974;, p. 385ff.", "(10/18, 1974), p. 385ff."),  # note 1-56
