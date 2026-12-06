@@ -1,0 +1,38 @@
+// Figure 5. How a plan is made, adopted and kept up to date, with the consumer-goods loop.
+// Render: dot -Tsvg figure-5-the-plan-cycle.dot -o figure-5-the-plan-cycle.svg
+digraph the_plan_cycle {
+  rankdir=TB;
+  graph [fontname="Helvetica", bgcolor="white", pad=0.3, nodesep=0.4, ranksep=0.32, newrank=true, fontsize=10,
+         labelloc=b, fontcolor="#4b5563",
+         label="Blue: decided by the general assemblies. Green: computed by the plan factory, which decides nothing. Amber: done by the councils and enterprises. Violet: the Central Assembly."];
+  node  [fontname="Helvetica", shape=box, style="rounded,filled", fontsize=10, margin="0.14,0.06", width=3.6];
+  edge  [fontname="Helvetica", fontsize=9, color="#374151", fontcolor="#374151", arrowsize=0.7];
+
+  s1 [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>1. Discussion in the general assemblies</b>>];
+  s2 [fillcolor="#fef3c7", color="#92400e", label=<<b>2. Each workers' council proposes</b><br/><font point-size="9">its own enterprise's productive possibilities for the period</font>>];
+  s3 [fillcolor="#dcfce7", color="#166534", label=<<b>3. The plan factory regroups the proposals</b><br/><font point-size="9">points out which are incompatible or have unintended effects<br/>on other sectors; solves the equations for each set of targets</font>>];
+  s4 [fillcolor="#dcfce7", color="#166534", label=<<b>4. A few achievable plans, A, B, C …</b><br/><font point-size="9">each stating (a) what it means for each sector and enterprise,<br/>(b) the work required of everyone, (c) consumption now,<br/>(d) public consumption and investment, (e) the growth of consumption</font>>];
+  s5 [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>5. Discussion in all assemblies and councils</b><br/><font point-size="9">counter-proposals go back to step 3 and round again</font>>];
+  s6 [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>6. Simple majority vote in the general assemblies</b>>];
+  s7 [fillcolor="#fef3c7", color="#92400e", label=<<b>7. Each enterprise gets a target and the means for it</b><br/><font point-size="9">"so many fridges", with so much material, power and machinery;<br/>its workers decide how</font>>];
+  s8 [fillcolor="#dcfce7", color="#166534", label=<<b>8. The plan factory keeps the facts up to date</b><br/><font point-size="9">new stocks, new methods, new coefficients: tells the Central<br/>Assembly and the sectors which intermediate targets should change</font>>];
+  s9 [fillcolor="#ede9fe", color="#5b21b6", label=<<b>9. The Central Assembly proposes amendments</b><br/><font point-size="9">"the very decision to suggest that it should be<br/>amended would have to be initiated somewhere";<br/>amendments go back to step 5</font>>];
+
+  s1 -> s2 -> s3 -> s4 -> s5 -> s6 -> s7 -> s8 -> s9;
+
+  // Consumer goods loop
+  subgraph cluster_consumer {
+    label=<<b>Consumer goods: what the vote leaves to consumers</b><br/><font point-size="9">the vote sets only the share of private consumption</font>>;
+    style="rounded"; color="#9ca3af"; fontcolor="#374151";
+    node [width=2.6, fillcolor="#f3f4f6", color="#4b5563"];
+    c1 [label=<<b>Equal wages, spent freely</b><br/><font point-size="9">prices at labour value ("normal price")</font>>];
+    c2 [label=<<b>Stocks fall or rise</b>>];
+    c3 [label=<<b>Price rises or falls for a time</b><br/><font point-size="9">the reason "fully explained"</font>>];
+    c4 [label=<<b>Output is readjusted</b><br/><font point-size="9">until the price is back at labour value</font>>];
+    c1 -> c2 -> c3 -> c4;
+    c4:e -> c1:e [constraint=false];
+  }
+  s6 -> c1 [style=dotted, label="share for private\nconsumption"];
+  c4 -> s8 [style=dotted, label=" new demand", constraint=false];
+  { rank=same; s6; c1; }
+}

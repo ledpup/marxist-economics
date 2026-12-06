@@ -1,0 +1,40 @@
+// Figure 6. Who decides the plan: Castoriadis (1957) and Towards a New Socialism (1993) side by side.
+// Render: dot -Tsvg figure-6-castoriadis-and-tns.dot -o figure-6-castoriadis-and-tns.svg
+digraph castoriadis_and_tns {
+  rankdir=TB;
+  graph [fontname="Helvetica", bgcolor="white", pad=0.3, nodesep=0.35, ranksep=0.45, newrank=true, fontsize=11];
+  node  [fontname="Helvetica", shape=box, style="rounded,filled", fontsize=10, margin="0.12,0.06"];
+  edge  [fontname="Helvetica", fontsize=9, color="#374151", fontcolor="#374151", arrowsize=0.7];
+
+  subgraph cluster_c {
+    label=<<b>Castoriadis, 1957</b><br/><font point-size="9">the constituency is the workplace</font>>;
+    style="rounded"; color="#9ca3af"; fontcolor="#111827";
+    cw  [fillcolor="#f3f4f6", color="#4b5563", label=<<b>Workers, in their enterprise,<br/>commune or association</b>>];
+    cga [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>General assemblies</b><br/><font point-size="9">vote on whole plans by simple majority</font>>];
+    cfc [fillcolor="#fef3c7", color="#92400e", label=<<b>Workers' councils</b><br/><font point-size="9">propose; run the enterprise</font>>];
+    cca [fillcolor="#ede9fe", color="#5b21b6", label=<<b>Central Assembly of Delegates</b><br/><font point-size="9">elected, revocable, stay at work;<br/>prepares, coordinates, amends</font>>];
+    cpf [fillcolor="#dcfce7", color="#166534", label=<<b>Plan factory</b><br/><font point-size="9">computes variants and their<br/>implications; decides nothing</font>>];
+    cw -> cga [label=" all attend"];
+    cw -> cfc [label=" elect"];
+    cga -> cca [label=" elect"];
+    cfc -> cpf [label=" proposals"];
+    cpf -> cga [label=" plans A, B, C"];
+  }
+
+  subgraph cluster_t {
+    label=<<b>Towards a New Socialism, 1993</b><br/><font point-size="9">the constituency is the citizen</font>>;
+    style="rounded"; color="#9ca3af"; fontcolor="#111827";
+    tc  [fillcolor="#f3f4f6", color="#4b5563", label=<<b>Citizens</b>>];
+    tv  [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>Television vote</b><br/><font point-size="9">budget shares in hours a week,<br/>accumulation, the environment</font>>];
+    tj  [fillcolor="#fef3c7", color="#92400e", label=<<b>Juries chosen by lot</b><br/><font point-size="9">one per public body; a planning<br/>jury chooses between plans</font>>];
+    tec [fillcolor="#dcfce7", color="#166534", label=<<b>Professional economists</b><br/><font point-size="9">draw up alternative plans</font>>];
+    tp  [fillcolor="#ede9fe", color="#5b21b6", label=<<b>Planning</b><br/><font point-size="9">sole owner of the means of production;<br/>allocates them; opens and closes projects</font>>];
+    tpr [fillcolor="#f3f4f6", color="#4b5563", label=<<b>Projects</b><br/><font point-size="9">no property; workers have no<br/>organisation of their own</font>>];
+    tc -> tv [label=" all vote"];
+    tc -> tj [label=" drawn by lot"];
+    tec -> tj [label=" plans"];
+    tj -> tp [label=" supervises"];
+    tv -> tp [label=" sets the shares"];
+    tp -> tpr [label=" budgets in hours"];
+  }
+}

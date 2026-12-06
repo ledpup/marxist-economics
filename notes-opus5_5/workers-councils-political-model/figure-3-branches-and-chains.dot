@@ -1,0 +1,46 @@
+// Figure 3. Cooperation between enterprises: horizontal (by branch) and vertical (along a chain).
+// Render: dot -Tsvg figure-3-branches-and-chains.dot -o figure-3-branches-and-chains.svg
+digraph branches_and_chains {
+  rankdir=TB;
+  graph [fontname="Helvetica", bgcolor="white", pad=0.3, nodesep=0.35, ranksep=0.45, newrank=true, fontsize=10.5];
+  node  [fontname="Helvetica", shape=box, style="rounded,filled", fontsize=10, margin="0.12,0.06",
+         fillcolor="#fef3c7", color="#92400e"];
+  edge  [fontname="Helvetica", fontsize=9, color="#374151", fontcolor="#374151", arrowsize=0.7];
+
+  subgraph cluster_steel {
+    label=<<b>Horizontal cooperation: steel branch</b><br/><font point-size="9">committee of factory council representatives: choose, spread and rationalise the best methods</font>>;
+    style="rounded,filled"; fillcolor="#fdf2f8"; color="#9d174d"; fontcolor="#9d174d";
+    s1 [label="Steelworks council"]; s2 [label="Steelworks council"]; s3 [label="Steelworks council"];
+  }
+  subgraph cluster_tools {
+    label=<<b>Horizontal cooperation: machine-tool branch</b>>;
+    style="rounded,filled"; fillcolor="#fdf2f8"; color="#9d174d"; fontcolor="#9d174d";
+    m1 [label="Machine-tool factory council"]; m2 [label="Machine-tool factory council"]; m3 [label="Machine-tool factory council"];
+  }
+  subgraph cluster_eng {
+    label=<<b>Horizontal cooperation: engineering branch</b>>;
+    style="rounded,filled"; fillcolor="#fdf2f8"; color="#9d174d"; fontcolor="#9d174d";
+    e1 [label="Engineering works council"]; e2 [label="Engineering works council"]; e3 [label="Engineering works council"];
+  }
+
+  chain [shape=box, style="rounded,filled,dashed", fillcolor="#fce7f3", color="#9d174d",
+         label=<<b>Vertical cooperation</b><br/><font point-size="9">committee or conference of the stages<br/>of one process: steel, machine tools,<br/>engineering. Makers and users of<br/>equipment decide its design together</font>>];
+
+  pf [fillcolor="#dcfce7", color="#166534",
+      label=<<b>Plan factory</b><br/><font point-size="9">an enterprise with its own council;<br/>decides nothing but its own work</font>>];
+
+  { rank=same; s1; s2; s3; }
+  { rank=same; m1; m2; m3; chain; }
+  { rank=same; e1; e2; e3; }
+
+  s3 -> m3 [label=" steel"];
+  m3 -> e3 [label=" machine tools"];
+  m3 -> s3 [style=dashed, label=" users' needs", constraint=false];
+  e3 -> m3 [style=dashed, constraint=false];
+  chain -> s3 [style=dotted, arrowhead=none];
+  chain -> m3 [style=dotted, arrowhead=none];
+  chain -> e3 [style=dotted, arrowhead=none];
+
+  e1 -> pf [style=dotted, label=" technical coefficients,\n stocks (from each\n industry's councils)"];
+  pf -> e2 [style=dotted, label=" intermediate targets\n and their changes", constraint=false];
+}

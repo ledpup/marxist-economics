@@ -1,0 +1,53 @@
+// Figure 2. Inside one enterprise of 5,000-10,000 workers.
+// Render: dot -Tsvg figure-2-inside-an-enterprise.dot -o figure-2-inside-an-enterprise.svg
+digraph inside_an_enterprise {
+  rankdir=BT;
+  compound=true;
+  graph [fontname="Helvetica", bgcolor="white", pad=0.3, nodesep=0.25, ranksep=0.6, newrank=true, fontsize=11];
+  node  [fontname="Helvetica", shape=box, style="rounded,filled", fontsize=10.5, margin="0.12,0.06"];
+  edge  [fontname="Helvetica", fontsize=9, color="#374151", fontcolor="#374151", arrowsize=0.7];
+
+  subgraph cluster_plant {
+    label=<<b>The enterprise</b>  <font point-size="9">(numbers are Castoriadis's examples)</font><br/><font point-size="9">Shops settle routine matters by direct contact, bigger ones at meetings of delegates of two or more shops</font>>;
+    labelloc=t; style="rounded"; color="#9ca3af"; fontcolor="#374151";
+
+    subgraph cluster_a {
+      label="Production shop"; style="rounded,filled"; fillcolor="#f9fafb"; color="#9ca3af"; fontsize=10;
+      a1 [fillcolor="#f3f4f6", color="#4b5563", label="primary group"];
+      a2 [fillcolor="#f3f4f6", color="#4b5563", label="primary group"];
+    }
+    subgraph cluster_b {
+      label="Production shop"; style="rounded,filled"; fillcolor="#f9fafb"; color="#9ca3af"; fontsize=10;
+      b1 [fillcolor="#f3f4f6", color="#4b5563", label="primary group"];
+      b2 [fillcolor="#f3f4f6", color="#4b5563", label="primary group"];
+    }
+    subgraph cluster_o {
+      label=<Office<br/><font point-size="9">a "workshop" like any other</font>>; style="rounded,filled"; fillcolor="#f9fafb"; color="#9ca3af"; fontsize=10;
+      o1 [fillcolor="#f3f4f6", color="#4b5563", label="primary group"];
+    }
+    subgraph cluster_t {
+      label=<Technical department<br/><font point-size="9">advises; decides jointly with the shop</font>>; style="rounded,filled"; fillcolor="#f9fafb"; color="#9ca3af"; fontsize=10;
+      t1 [fillcolor="#f3f4f6", color="#4b5563", label="primary group"];
+    }
+
+    fc [fillcolor="#fef3c7", color="#92400e", label=<<b>Factory Council</b><br/><font point-size="9">30–50 delegates, 1 per 100–200 workers<br/>elected and revocable by their shop or office<br/>stay at their jobs; a rotating minority for continuity<br/>meets 1–2 half-days a week<br/>"a local headquarters", not a management</font>>];
+    ga [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>General Assembly</b><br/><font point-size="9">everyone: manual, office and technical workers<br/>meets 1–2 days a month, or when enough<br/>workers, shops or delegates ask<br/>settles differences between sectors<br/>votes on the plan by simple majority</font>>];
+  }
+
+  out [fillcolor="#fce7f3", color="#9d174d", label=<<b>The outside world</b><br/><font point-size="9">other enterprises in the same branch or chain,<br/>supply factories and stores, the plan factory</font>>];
+  ca  [fillcolor="#ede9fe", color="#5b21b6", label=<<b>Central Assembly of Delegates</b><br/><font point-size="9">an enterprise of 10,000 elects<br/>0.5–1 delegate at 1 per 10,000–20,000</font>>];
+
+  { rank=same; a1; a2; b1; b2; o1; t1; }
+  { rank=same; fc; ga; }
+  { rank=same; out; ca; }
+
+  a1 -> fc [ltail=cluster_a, label=" delegates"];
+  b2 -> fc [ltail=cluster_b];
+  o1 -> fc [ltail=cluster_o];
+  t1 -> fc [ltail=cluster_t];
+  t1 -> ga [ltail=cluster_t, label=" everyone\n attends", style=bold];
+  b2 -> ga [ltail=cluster_b, style=bold];
+  fc -> ga [dir=both, style=dashed, label="ratifies all but routine\ndecisions; can amend, reject,\nrefer back; sets questions", constraint=false];
+  fc -> out [dir=both, label=" liaison"];
+  ga -> ca  [label=" elects a delegate\n who stays at work", penwidth=1.6];
+}

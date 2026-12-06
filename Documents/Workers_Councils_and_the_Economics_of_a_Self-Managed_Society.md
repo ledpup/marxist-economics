@@ -6,6 +6,7 @@ first_published: "\"Sur le contenu du socialisme, II\", Socialisme ou Barbarie, 
 edition: "Solidarity pamphlet, London, 1972"
 source: "https://www.marxists.org/archive/castoriadis/1972/workers-councils.htm"
 pdf: "../PDFs/WORKERS' COUNCILS AND THE ECONOMICS OF A SELF-MANAGED SOCIETY.pdf"
+corrections: "In 5 b, the closing parenthesis and full stop after \"half-days a week\", lost in transcription, are restored from the PDF. See notes-opus5_5/workers-councils-political-model.md#corrections-and-slips."
 ---
 
 # Workers' Councils and the Economics of a Self-Managed Society
@@ -354,7 +355,7 @@ Some of these functions would disappear altogether in a planned economy, in part
 
 Under socialism "managerial" tasks at <ins>factory</ins> level could be carried out by two bodies:
 
-**a.** <ins>The Factory Council</ins>, composed of delegates from the various shops and offices, all of them elected and instantly revocable. In an enterprise of say 5,000 to 10,000 workers such a Council might number 30-50 people. The delegates would remain at their jobs. They would meet in full session as often as experience proved it necessary (probably on one or two half-days a week They would report back continuously to their workmates in shop or office – and would anyway probably have discussed all important matters with them previously. Rotating groups of delegates would ensure continuity. One of the main tasks of a Factory Council would be to ensure liaison and to act as a continuous regulating locus between the factory and the "outside world".
+**a.** <ins>The Factory Council</ins>, composed of delegates from the various shops and offices, all of them elected and instantly revocable. In an enterprise of say 5,000 to 10,000 workers such a Council might number 30-50 people. The delegates would remain at their jobs. They would meet in full session as often as experience proved it necessary (probably on one or two half-days a week). They would report back continuously to their workmates in shop or office – and would anyway probably have discussed all important matters with them previously. Rotating groups of delegates would ensure continuity. One of the main tasks of a Factory Council would be to ensure liaison and to act as a continuous regulating locus between the factory and the "outside world".
 
 **b.** <ins>The General Assembly</ins> of all those who work in the plant, whether manual workers, office workers or technicians. This would be the highest decision-making body for all problems concerning the factory as a whole. Differences between different sectors would be thrashed out at this level. This General Assembly would embody the restoration of direct democracy into what should, in modern society, be its basic unit: the place of work. The Assembly would have to ratify all but routine decisions of the Factory Council. It would be empowered to question, challenge, amend, reject or endorse any decision taken by the Council. The General Assembly will, itself, decide on all sorts of questions to be submitted to the Council. The Assembly would meet regularly – say, on one or two days each month. There would, in addition, exist procedures for calling such General Assemblies, if this was wanted by a given number of workers, or of shops, or of delegates.
 

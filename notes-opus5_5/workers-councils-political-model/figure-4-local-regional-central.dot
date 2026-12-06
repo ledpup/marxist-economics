@@ -1,0 +1,47 @@
+// Figure 4. What is left of the state: administration, justice and defence at three levels.
+// Render: dot -Tsvg figure-4-local-regional-central.dot -o figure-4-local-regional-central.svg
+digraph local_regional_central {
+  rankdir=BT;
+  graph [fontname="Helvetica", bgcolor="white", pad=0.3, nodesep=0.3, ranksep=0.55, newrank=true, fontsize=10,
+         labelloc=b, fontcolor="#4b5563",
+         label="Rows: central (violet), regional (pink), local (amber). The Central Assembly is elected by the general assemblies directly (figure 1), not by the regional federations."];
+  node  [fontname="Helvetica", shape=box, style="rounded,filled", fontsize=10, margin="0.12,0.06"];
+  edge  [fontname="Helvetica", fontsize=9, color="#374151", fontcolor="#374151", arrowsize=0.7];
+
+  // Column heads (as plain text at the top)
+  h1 [shape=plaintext, style="", label=<<b>Administration</b>>];
+  h2 [shape=plaintext, style="", label=<<b>Justice</b>>];
+  h3 [shape=plaintext, style="", label=<<b>Defence</b>>];
+  h4 [shape=plaintext, style="", label=<<b>Former government departments</b>>];
+
+  // Central level
+  ca [fillcolor="#ede9fe", color="#5b21b6", label=<<b>Central Assembly and its Council</b><br/><font point-size="9">coordination of everything the plan doesn't settle;<br/>prepares questions for popular decision;<br/>initiates changes to the plan</font>>];
+  cj [fillcolor="#ede9fe", color="#5b21b6", label=<<b>Central Assembly</b><br/><font point-size="9">sets the procedural rules that<br/>guarantee individual rights;<br/>hears appeals</font>>];
+  cd [fillcolor="#ede9fe", color="#5b21b6", label=<<b>Central units</b><br/><font point-size="9">"if it proved necessary":<br/>a contingent from each council,<br/>under the Central Assembly</font>>];
+  dep [fillcolor="#dcfce7", color="#166534", label=<<b>Public enterprises</b><br/><font point-size="9">health, transport, communications,<br/>education, the plan factory;<br/>each run by its own workers' council;<br/>carry out tasks set by the<br/>"representative institutions"</font>>];
+
+  // Regional level
+  ra [fillcolor="#fce7f3", color="#9d174d", label=<<b>Regional federation</b><br/><font point-size="9">of workers' councils or Rural Communes:<br/>coordinates them; runs what is<br/>best done regionally</font>>];
+  rj [fillcolor="#fce7f3", color="#9d174d", label=<<b>Regional Councils</b><br/><font point-size="9">a possible court of appeal</font>>];
+  rd [fillcolor="#fce7f3", color="#9d174d", label=<<b>Regional groupings</b><br/><font point-size="9">integrate local units;<br/>heavier armament</font>>];
+
+  // Local level
+  la [fillcolor="#fef3c7", color="#92400e", label=<<b>Workers' councils and Rural Communes</b><br/><font point-size="9">all "municipal" functions; local control of<br/>education; where home and work coincide</font>>];
+  lg [fillcolor="#fef3c7", color="#92400e", style="rounded,filled,dashed", label=<<b>Local (geographical) councils</b><br/><font point-size="9">where home and work are apart: represent<br/>the inhabitants and the enterprises of an area;<br/>"collateral"; no power over production</font>>];
+  lj [fillcolor="#fef3c7", color="#92400e", label=<<b>Each council</b><br/><font point-size="9">"lower court" for its area;<br/>no penal code, no prisons</font>>];
+  ld [fillcolor="#fef3c7", color="#92400e", label=<<b>Militia</b><br/><font point-size="9">non-permanent, territorial;<br/>workers of each workplace<br/>and commune; each council<br/>in charge of its area</font>>];
+
+  { rank=same; h1; h2; h3; h4; }
+  { rank=same; ca; cj; cd; dep; }
+  { rank=same; ra; rj; rd; }
+  { rank=same; la; lg; lj; ld; }
+
+  la -> ra; lg -> ra [style=dashed];
+  ra -> ca [style=dotted, arrowhead=none, label=" coordinate"];
+  lj -> rj [label=" appeal"]; rj -> cj [label=" appeal"];
+  ld -> rd; rd -> cd [label=" contingents"];
+  ca -> dep [label="allots tasks", constraint=false];
+  la -> lg [dir=both, style=dashed, label="collaborate", constraint=false];
+
+  ca -> h1 [style=invis]; cj -> h2 [style=invis]; cd -> h3 [style=invis]; dep -> h4 [style=invis];
+}

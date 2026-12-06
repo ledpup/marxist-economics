@@ -1,0 +1,47 @@
+// Figure 1. Who elects whom in Castoriadis's council system.
+// Render: dot -Tsvg figure-1-who-elects-whom.dot -o figure-1-who-elects-whom.svg
+digraph who_elects_whom {
+  rankdir=BT;
+  graph [fontname="Helvetica", bgcolor="white", pad=0.3, nodesep=0.3, ranksep=0.7, newrank=true,
+         label="Arrows point from those who choose to those chosen. Every delegate is revocable at any time by those who chose them.", labelloc=b, fontsize=10, fontcolor="#4b5563"];
+  node  [fontname="Helvetica", shape=box, style="rounded,filled", fontsize=11, margin="0.14,0.07"];
+  edge  [fontname="Helvetica", fontsize=9, color="#374151", fontcolor="#374151", arrowsize=0.7];
+
+  // Base units
+  ent   [fillcolor="#f3f4f6", color="#4b5563", label=<<b>Enterprise</b><br/><font point-size="9">factory, office, mine, railway yard, building site;<br/>also former government departments<br/>and the plan factory</font>>];
+  com   [fillcolor="#f3f4f6", color="#4b5563", label=<<b>Rural Commune</b><br/><font point-size="9">the peasants of a geographical or cultural unit;<br/>communes of about equal population;<br/>"the status of an enterprise"</font>>];
+  assoc [fillcolor="#f3f4f6", color="#4b5563", label=<<b>Association or cooperative</b><br/><font point-size="9">petty trades and professions: shopkeepers,<br/>cobblers, hairdressers, doctors, tailors</font>>];
+  small [fillcolor="#f3f4f6", color="#4b5563", label=<<b>Small enterprises</b><br/><font point-size="9">too small to elect<br/>a delegate alone</font>>];
+
+  // Workplace level
+  ga    [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>General Assembly</b><br/><font point-size="9">everyone who works there<br/>1–2 days a month, or on demand<br/>highest body for the enterprise</font>>];
+  fc    [fillcolor="#fef3c7", color="#92400e", label=<<b>Factory Council</b><br/><font point-size="9">1 delegate per 100–200 workers<br/>30–50 for 5,000–10,000 workers<br/>1–2 half-days a week; stay at their jobs</font>>];
+  gac   [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>General Assembly<br/>of peasants</b><br/><font point-size="9">the commune's "sovereign organism"</font>>];
+  pc    [fillcolor="#fef3c7", color="#92400e", label=<<b>Peasant Council</b><br/><font point-size="9">deals with the central<br/>administration on deliveries</font>>];
+  gaa   [fillcolor="#dbeafe", color="#1e3a8a", label=<<b>General Assembly<br/>of the association</b><br/><font point-size="9">(Solidarity's diagram)</font>>];
+  ac    [fillcolor="#fef3c7", color="#92400e", label=<<b>Council of<br/>the association</b><br/><font point-size="9">(Solidarity's diagram)</font>>];
+  grp   [fillcolor="#dbeafe", color="#1e3a8a", style="rounded,filled,dashed", label=<<b>Grouping</b><br/><font point-size="9">"compromise between geographical<br/>proximity and industrial integration"</font>>];
+
+  // Centre
+  ca    [fillcolor="#ede9fe", color="#5b21b6", label=<<b>Central Assembly of Delegates</b><br/><font point-size="9">1,000–2,000 for France: 1 per 10,000–20,000 workers<br/>meets twice a week or one week a month<br/>delegates stay at work and report back about monthly</font>>];
+  cc    [fillcolor="#ede9fe", color="#5b21b6", label=<<b>Central Council</b><br/><font point-size="9">"a few dozen"; "the government" in Curtis<br/>prepares the Assembly's work, acts<br/>between sessions, convenes it urgently</font>>];
+
+  { rank=same; ent; com; assoc; small; }
+  { rank=same; ga; fc; gac; pc; gaa; ac; grp; }
+  { rank=same; ca; cc; }
+
+  ent   -> ga   [label=" all sit in it"];
+  ent   -> fc   [label=" shops elect\n delegates"];
+  fc    -> ga   [dir=both, style=dashed, label="ratifies, amends,\nrejects, refers back", constraint=false];
+  com   -> gac  [label=" all sit in it"];
+  com   -> pc   [style=dashed, label=" how chosen:\n not said"];
+  assoc -> gaa;
+  assoc -> ac   [style=dashed];
+  small -> grp  [label=" assemblies\n vote jointly?"];
+
+  ga    -> ca   [label=" elect\n delegates", penwidth=1.6];
+  gac   -> ca   [penwidth=1.6];
+  gaa   -> ca   [penwidth=1.6];
+  grp   -> ca   [penwidth=1.6];
+  ca    -> cc   [label="elects from its ranks or\nappoints in rotation;\ncan rescind or dissolve", constraint=false];
+}
