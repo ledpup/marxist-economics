@@ -83,6 +83,9 @@ BOOKS = {
     "Documents/The_Imaginary_Institution_of_Society.md": {
         "cover": "PDFs/Castoriadis-The_Imaginary_Institution_of_Society.pdf",
         "cover_clip": (0, 0, 1, 0.6), "split": 2, "part": "Part I"},
+    # The text is from Knabb's website; the cover is PM Press's 2024 edition.
+    "Documents/The_Society_of_the_Spectacle.md": {
+        "cover": "covers/The_Society_of_the_Spectacle.jpg", "split": 1},
 }
 
 LANGUAGE = "en"
