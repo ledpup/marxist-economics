@@ -30,7 +30,9 @@ What the script relies on in the Markdown:
   chapter that first cites it. The note shows its label as the book numbers
   it (`[^21]` shows 21; a chapter-prefixed `[^3-2]` shows 2). Markers and
   notes use EPUB's noteref/footnote markup, which Kindles show as pop-ups,
-  and each note's number links back to the text.
+  and each note's number links back to the text. Kindles make a pop-up only
+  of a link whose text is a number, so a letter prefix (Solidarity's
+  `[^s14]` shows s14) is printed just before the link, not inside it.
 - Images are relative to the Markdown file and are copied into the book.
 
 Needs markdown-it-py and mdit-py-plugins. The cover is the first page of
@@ -229,6 +231,16 @@ def note_number(label):
     return label.rsplit("-", 1)[-1]
 
 
+def note_marker(label, link, sup=False):
+    """The note's number as `link(text)` makes it a link. A letter prefix (the
+    `s` of Solidarity's `[^s14]`) stays outside the link: Kindles show a note
+    as a pop-up only when the link's text is a number."""
+    m = re.fullmatch(r"(\D*)(\d+)", note_number(label))
+    prefix, digits = m.groups() if m else ("", note_number(label))
+    wrap = (lambda s: f"<sup>{esc(s)}</sup>") if sup else esc
+    return (wrap(prefix) if prefix else "") + link(wrap(digits))
+
+
 def make_renderer():
     md = MarkdownIt("commonmark", {"xhtmlOut": True, "html": True}).enable(
         ["table", "strikethrough"]).use(footnote_plugin)
@@ -238,8 +250,9 @@ def make_renderer():
         meta = tokens[idx].meta
         nid = note_id(meta["label"])
         ref_id = f"fnref-{nid}" + (f"-{meta['subId']}" if meta["subId"] else "")
-        return (f'<a class="noteref" epub:type="noteref" id="{ref_id}" href="#fn-{nid}">'
-                f'<sup>{esc(note_number(meta["label"]))}</sup></a>')
+        return note_marker(meta["label"], lambda text: (
+            f'<a class="noteref" epub:type="noteref" id="{ref_id}" href="#fn-{nid}">{text}</a>'),
+            sup=True)
 
     def footnote_block_open(self, tokens, idx, options, env):
         return '<section class="footnotes" epub:type="endnotes">\n<hr />\n'
@@ -250,7 +263,7 @@ def make_renderer():
     def footnote_open(self, tokens, idx, options, env):
         label = tokens[idx].meta["label"]
         nid = note_id(label)
-        back = f'<a href="#fnref-{nid}">{esc(note_number(label))}.</a>'
+        back = note_marker(label, lambda text: f'<a href="#fnref-{nid}">{text}</a>') + "."
         out = f'<aside class="footnote" epub:type="footnote" id="fn-{nid}">\n'
         if idx + 1 < len(tokens) and tokens[idx + 1].type == "paragraph_open":
             tokens[idx + 1].meta["note_back"] = back   # the number opens the note's first paragraph
