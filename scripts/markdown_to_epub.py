@@ -3,9 +3,10 @@
     python scripts/markdown_to_epub.py                       # the books in BOOKS
     python scripts/markdown_to_epub.py Documents/<slug>.md   # any single-file text
     python scripts/markdown_to_epub.py Documents/<slug>.md --split 2
+    python scripts/markdown_to_epub.py Documents/<slug>.md --split 2 --part "Part I"
     python scripts/markdown_to_epub.py --out-dir somewhere --no-cover
 
-Output goes to epub/<slug>.epub. For a Kindle, send the file with Send to
+Output goes to epub/<slug>.epub (epub/<slug>-Part_I.epub for one part). For a Kindle, send the file with Send to
 Kindle (the app, amazon.com/sendtokindle, or by email): Amazon converts the
 EPUB and delivers it to older Kindles too. Kindles can't open an EPUB copied
 over USB; convert it to AZW3 with Calibre for that.
@@ -56,7 +57,8 @@ from markdown_header import read_front_matter, split_front_matter
 ROOT = Path(__file__).resolve().parent.parent
 
 # The books built when no file is named: the PDF whose first page is the
-# cover, and the deepest heading level that starts a chapter.
+# cover, the deepest heading level that starts a chapter, and (for a book
+# wanted in part) the start of the `# ` heading of the one part to build.
 BOOKS = {
     "Documents/fundamental_principles_of_communist_production_and_distribution.md": {
         "cover": "PDFs/FUNDAMENTAL PRINCIPLES OF COMMUNIST PRODUCTION AND DISTRIBUTION.pdf",
@@ -74,6 +76,11 @@ BOOKS = {
     # edition of Sharkey's translation (chapters 1 and 2), from Open Library.
     "Documents/From_Wildcat_Strike_to_Total_Self-Management.md": {
         "cover": "covers/From_Wildcat_Strike_to_Total_Self-Management.jpg", "split": 1},
+    # Part I only ("Marxism and Revolutionary Theory"). The cover is the top of
+    # the scan's title page, above a library's barcode label.
+    "Documents/The_Imaginary_Institution_of_Society.md": {
+        "cover": "PDFs/Castoriadis-The_Imaginary_Institution_of_Society.pdf",
+        "cover_clip": (0, 0, 1, 0.6), "split": 2, "part": "Part I"},
 }
 
 LANGUAGE = "en"
@@ -142,10 +149,32 @@ def split_chapters(markdown, split=1):
     return ["\n".join(p).strip() + "\n" for p in parts]
 
 
-def read_markdown(md_path):
+def read_markdown(md_path, part=None):
     """The file's text without its YAML front matter, which is metadata for
-    readers of the Markdown, not part of the book."""
-    return split_front_matter(md_path.read_text(encoding="utf-8"))[1]
+    readers of the Markdown, not part of the book. With `part`, only the
+    title page and the `# ` section whose heading starts with it."""
+    text = split_front_matter(md_path.read_text(encoding="utf-8"))[1]
+    return select_part(text, part)[0] if part else text
+
+
+def select_part(markdown, part):
+    """(title page plus the `# ` section whose heading starts with `part`, that
+    heading). The title page is everything before the second `# ` heading; the
+    part's heading is added to it, so that it says what the book holds."""
+    sections, fenced = [[]], False
+    for line in markdown.splitlines():
+        if line.lstrip().startswith(("```", "~~~")):
+            fenced = not fenced
+        if not fenced and line.startswith("# ") and any(l.startswith("# ") for l in sections[-1]):
+            sections.append([])
+        sections[-1].append(line)
+    starts = re.compile(re.escape(part) + r"(?!\w)")   # "Part I" is not "Part II"
+    found = [s for s in sections[1:] if starts.match(s[0][2:].strip())]
+    if len(found) != 1:
+        sys.exit(f"--part {part!r} matches {len(found)} '# ' headings")
+    heading = found[0][0][2:].strip()
+    title_page = "\n".join(sections[0]).rstrip() + f"\n\n*{heading}*\n\n"
+    return title_page + "\n".join(found[0]) + "\n", heading
 
 
 DEF_START = re.compile(r"^\[\^([^\]\s]+)\]:")
@@ -258,8 +287,8 @@ class Chapter:
         return self.headings[0][1] if self.headings else self.filename
 
 
-def build_chapters(md_path, md, split):
-    text, defs = extract_definitions(read_markdown(md_path))
+def build_chapters(md_path, md, split, part=None):
+    text, defs = extract_definitions(read_markdown(md_path, part))
     parts = split_chapters(text, split)
     placed, images, chapters = set(), {}, []
     for n, part in enumerate(parts):
@@ -399,11 +428,17 @@ def ncx(items, title, book_id, depth):
 """
 
 
-def build_epub(md_path, out_dir, cover_file, split=1, cover_clip=None):
+def build_epub(md_path, out_dir, cover_file, split=1, cover_clip=None, part=None):
     md_path = Path(md_path).resolve()
     slug = md_path.stem
-    chapters, images = build_chapters(md_path, make_renderer(), split)
-    title, authors = title_and_authors(md_path, split_chapters(read_markdown(md_path), split)[0])
+    chapters, images = build_chapters(md_path, make_renderer(), split, part)
+    title, authors = title_and_authors(md_path, split_chapters(read_markdown(md_path, part), split)[0])
+    if part:
+        # "Marxism and Revolutionary Theory (The Imaginary Institution of Society, Part I)"
+        heading = select_part(read_markdown(md_path), part)[1]
+        label, _, name = heading.partition(": ")
+        title = f"{name} ({title}, {label})" if name else f"{title}: {heading}"
+        slug = f"{slug}-{re.sub(r'[^A-Za-z0-9]+', '_', label).strip('_')}"
     book_id = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'marxist-economics/' + slug)}"
     modified = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     cover = render_cover(cover_file, cover_clip) if cover_file else None
@@ -485,6 +520,9 @@ def main():
     ap.add_argument("--no-cover", action="store_true", help="don't add a cover image")
     ap.add_argument("--split", type=int, choices=range(1, 7), metavar="LEVEL",
                     help="deepest heading level that starts a chapter (default: 1, or the book's in BOOKS)")
+    ap.add_argument("--part", metavar="HEADING",
+                    help="only the title page and the '# ' part whose heading starts with HEADING "
+                         "(such as 'Part I'), written to epub/<slug>-<part>.epub")
     args = ap.parse_args()
 
     inputs = args.markdown or list(BOOKS)
@@ -496,7 +534,8 @@ def main():
         split = args.split or book.get("split", 1)
         print(f"{path.name}:")
         clip = None if args.cover_pdf else book.get("cover_clip")
-        out = build_epub(path, Path(args.out_dir), None if args.no_cover else cover, split, clip)
+        part = args.part or book.get("part")
+        out = build_epub(path, Path(args.out_dir), None if args.no_cover else cover, split, clip, part)
         print(f"  wrote {out}")
 
 
