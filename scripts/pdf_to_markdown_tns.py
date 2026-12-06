@@ -1,6 +1,8 @@
 """Convert Cockshott and Cottrell's "Towards a New Socialism" from PDF to
 Markdown. Shared code is in pdf_markdown_common.py. Figures are written as
-PNGs to <output dir>/<output name>/figures/.
+PNGs to <output dir>/<output name>/figures/. The YAML front matter (title,
+author, the PDF) is written by markdown_header.py, which keeps the output
+file's own if it has some.
 
 W. Paul Cockshott and Allin Cottrell, "Towards a New Socialism": a pdfTeX
 print (2020) of the text of the 2000 Swedish edition. Layout facts:
@@ -34,6 +36,7 @@ from collections import Counter, namedtuple
 
 import pymupdf
 
+from markdown_header import fields_from_body, relative_source, write_markdown
 from pdf_markdown_common import (Line, block_escape, build_vocab, escape, join_lines, raw_lines, render,
                                  smart_title, tokens_of)
 
@@ -616,6 +619,5 @@ def convert(doc, dst):
 if __name__ == "__main__":
     src, dst = sys.argv[1:3]
     md = convert(pymupdf.open(src), dst)
-    with open(dst, "w", encoding="utf-8", newline="\n") as f:
-        f.write(md)
+    write_markdown(dst, fields_from_body(md, relative_source(src, dst)), md)
     print(f"wrote {dst} ({len(md):,} chars)")

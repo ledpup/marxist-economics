@@ -1,5 +1,7 @@
 """Convert the GIC's "Fundamental Principles of Communist Production and
 Distribution" from PDF to Markdown. Shared code is in pdf_markdown_common.py.
+The YAML front matter (title, author, the PDF) is written by
+markdown_header.py, which keeps the output file's own if it has some.
 
 Layout facts the converter relies on (found by inspecting the PDF):
   body text    Garamond 12 (11 on the front-matter page), justified,
@@ -21,6 +23,7 @@ import sys
 
 import pymupdf
 
+from markdown_header import fields_from_body, relative_source, write_markdown
 from pdf_markdown_common import (block_escape, build_vocab, escape, is_bold, is_italic, join_lines,
                                  raw_lines, render, smart_title)
 
@@ -276,6 +279,5 @@ def convert(pdf_path):
 if __name__ == "__main__":
     src, dst = sys.argv[1:3]
     md = convert(src)
-    with open(dst, "w", encoding="utf-8", newline="\n") as f:
-        f.write(md)
+    write_markdown(dst, fields_from_body(md, relative_source(src, dst)), md)
     print(f"wrote {dst} ({len(md):,} chars)")

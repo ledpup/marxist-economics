@@ -1,3 +1,13 @@
+---
+title: "Workers' Councils and the Economics of a Self-Managed Society"
+author: "Cornelius Castoriadis"
+translator: "Maurice Brinton (Chris Pallis), for Solidarity"
+first_published: "\"Sur le contenu du socialisme, II\", Socialisme ou Barbarie, 22 (July 1957)"
+edition: "Solidarity pamphlet, London, 1972"
+source: "https://www.marxists.org/archive/castoriadis/1972/workers-councils.htm"
+pdf: "../PDFs/WORKERS' COUNCILS AND THE ECONOMICS OF A SELF-MANAGED SOCIETY.pdf"
+---
+
 # Workers' Councils and the Economics of a Self-Managed Society
 
 **Cornelius Castoriadis**
@@ -9,8 +19,6 @@
 **Transcription:** [Class Against Class](http://classagainstclass.com)  
 **HTML-markup:** [Jonas Holmgren](https://www.marxists.org/admin/volunteers/steering.htm)  
 **Proofed:** and corrected by <ins>Paul Germanotta</ins> in 2011.
-
-Source: <https://www.marxists.org/archive/castoriadis/1972/workers-councils.htm>
 
 # 0. Our Preface by Solidarity Group (London); March 1972
 

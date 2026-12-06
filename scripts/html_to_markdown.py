@@ -8,7 +8,8 @@ What it does with MIA markup:
   title block  the <h2> author, <h1> title and <h3> date before the first
                <hr> become the title, a bold byline and a plain line;
                <p class="information"> (Published, Transcriber ...) is kept
-               with its line breaks, followed by a link to the source page
+               with its line breaks.  Title, author and the page's URL go in
+               the YAML front matter (kept if the output file has some)
   contents     lists whose links all point inside the page (the MIA's own
                table of contents) and a "Contents" heading are dropped
   headings     levels are mapped by --levels (default h1/h2 -> #, h3 -> ##,
@@ -44,6 +45,8 @@ import sys
 import urllib.request
 from html.parser import HTMLParser
 from urllib.parse import urljoin
+
+from markdown_header import write_markdown
 
 DROP_CLASSES = {"skip", "updat", "footer", "toc", "link", "title"}
 SMALL_WORDS = {"a", "an", "and", "as", "at", "but", "by", "for", "from", "in",
@@ -316,9 +319,13 @@ class Converter(HTMLParser):
         for t in info:
             lines = t.split("\n")
             out.append("  \n".join(re.sub(r"^([^:]{1,30}):", r"**\1:**", l.strip()) for l in lines))
-        if self.base.startswith("http"):
-            out.append(f"Source: <{self.base}>")
         return "\n\n".join(out + self.without_note_headings()).strip() + "\n"
+
+    def fields(self):
+        """Front matter fields: title, author and the page's URL."""
+        head = dict((k, t) for k, t in reversed(self.head))
+        return [("title", head.get("h1")), ("author", head.get("h2")),
+                ("source", self.base if self.base.startswith("http") else None)]
 
     def without_note_headings(self):
         """Drop a heading ("Notes") with nothing under it but note
@@ -380,8 +387,7 @@ def main():
                           os.path.join(os.path.dirname(args.src), url)))
     md = conv.markdown()
     md = re.sub(r"\n{3,}", "\n\n", md)
-    with open(args.out, "w", encoding="utf-8", newline="\n") as f:
-        f.write(md)
+    write_markdown(args.out, conv.fields(), md)
 
 
 if __name__ == "__main__":

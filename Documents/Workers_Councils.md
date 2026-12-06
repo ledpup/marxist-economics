@@ -1,3 +1,10 @@
+---
+title: "Workers' Councils"
+author: "Anton Pannekoek"
+source: "https://www.marxists.org/archive/pannekoe/1947/workers-councils.htm"
+pdf: "../PDFs/WORKERS' COUNCILS.pdf"
+---
+
 # Workers' Councils
 
 **Anton Pannekoek**
@@ -8,8 +15,6 @@
 **Transcriber:** John Gray  
 **HTML:** [Jonas Holmgren](https://www.marxists.org/admin/volunteers/steering.htm)  
 **Proofed:** and corrected by Paul Germanotta for the MIA, April 2011.
-
-Source: <https://www.marxists.org/archive/pannekoe/1947/workers-councils.htm>
 
 # Preface to 1950 Edition
 

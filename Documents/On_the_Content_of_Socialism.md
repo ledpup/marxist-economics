@@ -2,12 +2,12 @@
 title: "On the Content of Socialism"
 subtitle: "From the Critique of Bureaucracy to the Idea of the Proletariat’s Autonomy"
 author: "Cornelius Castoriadis"
-date: "1955, 1957, 1958"
+translator: "David Ames Curtis"
+first_published: "Socialisme ou Barbarie, 17 (July 1955), 22 (July 1957) and 23 (January 1958)"
+edition: "Political and Social Writings, trans. and ed. David Ames Curtis (Minneapolis: University of Minnesota Press, 1988): Part One in vol. 1, pp. 290-309; Part Two in vol. 2, pp. 90-154; Part Three in vol. 2 from p. 155"
 source: "https://theanarchistlibrary.org/library/cornelius-castoriadis-on-the-content-of-socialism"
 retrieved: "Retrieved on 2020-08-20 from https://www.marxists.org/archive/castoriadis/1955/socialism-1.htm https://www.marxists.org/archive/castoriadis/1957/socialism-2.htm https://www.marxists.org/archive/castoriadis/1958/socialism-3.htm"
-translator: "David Ames Curtis"
-printed: "Political and Social Writings, trans. and ed. David Ames Curtis (Minneapolis: University of Minnesota Press, 1988): Part One in vol. 1, pp. 290-309; Part Two in vol. 2, pp. 90-154; Part Three in vol. 2 from p. 155"
-corrections: "Part One's notes 1-26 and its note a), and Part Two's note a), are missing from the Anarchist Library copy and from marxists.org. They are restored from Political and Social Writings, vol. 1, pp. 308-309, and vol. 2, p. 154. See notes/On_the_Content_of_Socialism.md."
+corrections: "Part One's notes 1-26 and its note a), and Part Two's note a), are missing from the Anarchist Library copy and from marxists.org. They are restored from Political and Social Writings, vol. 1, pp. 308-309, and vol. 2, p. 154, as are ten quotation marks lost in transcription. See notes/On_the_Content_of_Socialism.md."
 ---
 
 # On the Content of Socialism

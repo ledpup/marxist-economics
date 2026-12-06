@@ -3,6 +3,7 @@ Socialism" into one file per chapter, following Documents/fundamental_principles
 as the model (see AGENTS.md, "Books split into chapters").
 
 Input facts it relies on (as written by pdf_to_markdown_tns.py):
+  YAML front matter            skipped; the chapter files get their own
   "# Towards a New Socialism"  the title, then "**authors**" and "## About this
                                book"; these become the folder's README.md
   other "#" headings           one per file: the preface, the introduction,
@@ -25,7 +26,9 @@ import os
 import re
 import sys
 
-BOOK = "Towards a New Socialism"
+from markdown_header import split_front_matter
+
+BOOK ="Towards a New Socialism"
 AUTHOR = "W. Paul Cockshott and Allin Cottrell"
 SMALL_WORDS = {"a", "an", "and", "as", "at", "between", "by", "for", "in", "of",
                "on", "or", "the", "to", "with"}
@@ -240,7 +243,7 @@ def main():
     dst = sys.argv[2] if len(sys.argv) > 2 else os.path.splitext(src)[0]
     slug = os.path.basename(os.path.normpath(dst))
     with open(src, encoding="utf-8") as f:
-        files = build(f.read().replace("\r\n", "\n"), slug)
+        files = build(split_front_matter(f.read())[1], slug)
 
     os.makedirs(dst, exist_ok=True)
     for old in sorted(os.listdir(dst)):

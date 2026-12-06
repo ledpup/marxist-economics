@@ -1,16 +1,18 @@
 ---
 title: "Critique of the Gotha Programme (extract on labour certificates)"
-book: "Critique of the Gotha Programme"
-author: Karl Marx
+author: "Karl Marx"
 written: "April or early May, 1875"
 first_published: "Abridged in Die Neue Zeit, Bd. 1, No. 18, 1890-91"
-publisher: "Marx/Engels Selected Works, Volume Three, pp. 13-30, Progress Publishers, Moscow, 1970"
+book: "Critique of the Gotha Programme"
+edition: "Marx/Engels Selected Works, Volume Three, pp. 13-30, Progress Publishers, Moscow, 1970"
 source: "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm"
 extract: "Part I, from the middle of Marx's comment on point 3 (\"What we have to deal with here…\") to the end of Part I."
 corrections: "\"an equal share in the social consumption fund\": \"share\" is missing from the marxists.org transcription and restored from The Marx-Engels Reader (1972)."
 ---
 
 # Critique of the Gotha Programme (extract on labour certificates)
+
+**Karl Marx**
 
 What we have to deal with here is a communist society, not as it has *developed* on its own foundations, but, on the contrary, just as it *emerges* from capitalist society; which is thus in every respect, economically, morally, and intellectually, still stamped with the birthmarks of the old society from whose womb it emerges. Accordingly, the individual producer receives back from society – after the deductions have been made – exactly what he gives to it. What he has given to it is his individual quantum of labor. For example, the social working day consists of the sum of the individual hours of work; the individual labor time of the individual producer is the part of the social working day contributed by him, his share in it. He receives a certificate from society that he has furnished such-and-such an amount of labor (after deducting his labor for the common funds); and with this certificate, he draws from the social stock of means of consumption as much as the same amount of labor cost. The same amount of labor which he has given to society in one form, he receives back in another.
 

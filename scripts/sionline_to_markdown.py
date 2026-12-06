@@ -9,7 +9,9 @@ standard library.
 What it relies on in SI Online's markup:
   index page   after the content <h2> (the title) come <h3> (author), <h1>
                (original title and edition) and <h5> (translators); the
-               links after it, in order, are the chapter pages
+               links after it, in order, are the chapter pages.  Title,
+               author and the index page's URL go in the YAML front matter
+               (kept if the output file has some)
   chapters     everything before the content <h2> (logo, menu, breadcrumb
                <h1>) is navigation and dropped; the <h2> is the chapter
                title -> "#"; <h3> and <h1> after it (preface author, date)
@@ -32,6 +34,8 @@ import re
 import urllib.request
 from html.parser import HTMLParser
 from urllib.parse import urljoin
+
+from markdown_header import write_markdown
 
 
 def escape(text):
@@ -227,8 +231,8 @@ def main():
     if "h3" in meta:
         out.append(f"**{meta['h3']}**")
     out += [meta[k] for k in ("h1", "h5") if k in meta]
-    if re.match(r"https?://", args.src):
-        out.append(f"Source: <{args.src}>")
+    fields = [("title", index.title), ("author", meta.get("h3")),
+              ("source", args.src if re.match(r"https?://", args.src) else None)]
     chapters = [h for h in dict.fromkeys(index.links) if re.fullmatch(r"[\w-]+\.html?", h)]
     for href in chapters:
         url = urljoin(args.src, href)
@@ -237,9 +241,7 @@ def main():
         for tag, text in page.meta:
             out.append(f"*{text}*" if tag == "h5" else text)
         out += page.blocks
-    md = "\n\n".join(out).strip() + "\n"
-    with open(args.out, "w", encoding="utf-8", newline="\n") as f:
-        f.write(md)
+    write_markdown(args.out, fields, "\n\n".join(out).strip() + "\n")
 
 
 if __name__ == "__main__":

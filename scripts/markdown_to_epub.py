@@ -11,8 +11,9 @@ EPUB and delivers it to older Kindles too. Kindles can't open an EPUB copied
 over USB; convert it to AZW3 with Calibre for that.
 
 What the script relies on in the Markdown:
-- The first `# ` heading is the book's title, and the first line in bold
-  after it (`**…**`) is the author. Authors joined by " and " become
+- The book's title and author are the YAML front matter's `title` and
+  `author` (or `editor`); without them, the first `# ` heading and the first
+  line in bold after it (`**…**`). Authors joined by " and " become
   separate creators.
 - Every heading down to the book's split level starts a chapter: `# ` for
   most books, `# ` and `## ` for a book whose `# ` headings are parts with
@@ -21,7 +22,8 @@ What the script relies on in the Markdown:
   by its first chapter shares that chapter's page. Everything before the
   second such heading is the title page. The table of contents lists the
   same headings, nested by level.
-- YAML front matter at the top of the file (`---` … `---`) is skipped.
+- Apart from title and author, the YAML front matter is left out of the
+  book: it describes the Markdown file, not the text.
 - Footnotes are GFM `[^label]` markers with `[^label]: …` definitions, which
   may sit anywhere in the file. Each definition goes to the end of the
   chapter that first cites it. The note shows its label as the book numbers
@@ -48,6 +50,8 @@ from pathlib import Path
 
 from markdown_it import MarkdownIt
 from mdit_py_plugins.footnote import footnote_plugin
+
+from markdown_header import read_front_matter, split_front_matter
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -138,14 +142,10 @@ def split_chapters(markdown, split=1):
     return ["\n".join(p).strip() + "\n" for p in parts]
 
 
-FRONT_MATTER = re.compile(r"\A---\n.*?\n---\n", re.S)
-
-
 def read_markdown(md_path):
     """The file's text without its YAML front matter, which is metadata for
     readers of the Markdown, not part of the book."""
-    text = md_path.read_text(encoding="utf-8").replace("\r\n", "\n")
-    return FRONT_MATTER.sub("", text, count=1)
+    return split_front_matter(md_path.read_text(encoding="utf-8"))[1]
 
 
 DEF_START = re.compile(r"^\[\^([^\]\s]+)\]:")
@@ -321,10 +321,14 @@ def render_cover(path, clip=None):
         return pix.tobytes("jpeg", jpg_quality=85)
 
 
-def title_and_authors(titlepage_md):
-    title = re.search(r"^# (.+)$", titlepage_md, re.M).group(1).strip()
+def title_and_authors(md_path, titlepage_md):
+    """From the front matter's title and author (or editor), or else from the
+    title page's "# Title" and first "**Author**" line."""
+    meta = read_front_matter(md_path.read_text(encoding="utf-8"))
+    title = meta.get("title") or re.search(r"^# (.+)$", titlepage_md, re.M).group(1).strip()
     m = re.search(r"^\*\*(.+?)\*\*\s*$", titlepage_md, re.M)
-    authors = [a.strip() for a in m.group(1).split(" and ")] if m else []
+    author = meta.get("author") or meta.get("editor") or (m.group(1) if m else "")
+    authors = [a.strip() for a in author.split(" and ")] if author else []
     return title, authors
 
 
@@ -399,7 +403,7 @@ def build_epub(md_path, out_dir, cover_file, split=1, cover_clip=None):
     md_path = Path(md_path).resolve()
     slug = md_path.stem
     chapters, images = build_chapters(md_path, make_renderer(), split)
-    title, authors = title_and_authors(split_chapters(read_markdown(md_path), split)[0])
+    title, authors = title_and_authors(md_path, split_chapters(read_markdown(md_path), split)[0])
     book_id = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'marxist-economics/' + slug)}"
     modified = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     cover = render_cover(cover_file, cover_clip) if cover_file else None

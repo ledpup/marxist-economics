@@ -1,3 +1,11 @@
+---
+title: "Towards a New Socialism"
+author: "W. Paul Cockshott and Allin Cottrell"
+first_published: "Spokesman, Nottingham, 1993"
+edition: "The text of the 2000 Swedish edition, in a pdfTeX print of 2020"
+source: "../PDFs/TOWARDS A NEW SOCIALISM.pdf"
+---
+
 # Towards a New Socialism
 
 **W. Paul Cockshott and Allin Cottrell**

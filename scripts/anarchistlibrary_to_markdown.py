@@ -9,10 +9,11 @@ text: the page URL with ".muse" added.  Muse is Amusewiki's markup, and is
 cleaner to convert than the HTML page.  What it relies on:
   directives   "#title", "#subtitle", "#author", "#date", "#source" and
                "#notes" at the top, one per line, up to the first blank line.
-               They make the YAML front matter and the title block: "# Title",
-               the subtitle in italics, "**Author**", the date, then the notes
-               (the library's publication details), with each <br> a line
-               break
+               They make the YAML front matter ("#date" -> first_published,
+               "#source" -> retrieved; kept if the output file has some) and
+               the title block: "# Title", the subtitle in italics,
+               "**Author**", the date, then the notes (the library's
+               publication details), with each <br> a line break
   headings     "* " to "***** " at the start of a line -> "#" to "#####"
   comments     a line starting "; " is dropped
   inline       <em>/<i> and *..* -> *..*; <strong>/<b> and **..** -> **..**;
@@ -37,6 +38,8 @@ import argparse
 import re
 import sys
 import urllib.request
+
+from markdown_header import write_markdown
 
 INLINE_TAGS = {"em": "\x01", "/em": "\x02", "i": "\x01", "/i": "\x02",
                "strong": "\x03", "/strong": "\x04", "b": "\x03", "/b": "\x04"}
@@ -121,16 +124,12 @@ def directives(muse):
     return meta, body
 
 
-def yaml_str(value):
-    return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
-
-
-def front_matter(meta, cited):
-    fields = [("title", meta.get("title")), ("subtitle", meta.get("subtitle")),
-              ("author", meta.get("author")), ("date", meta.get("date")),
-              ("source", re.sub(r"\.muse$", "", cited)), ("retrieved", meta.get("source"))]
-    lines = [f"{k}: {yaml_str(v)}" for k, v in fields if v]
-    return "---\n" + "\n".join(lines) + "\n---\n"
+def fields(meta, cited):
+    """Front matter fields from the directives.  "#date" is usually the year
+    of first publication; "#source" says where the library took the text."""
+    return [("title", meta.get("title")), ("subtitle", meta.get("subtitle")),
+            ("author", meta.get("author")), ("first_published", meta.get("date")),
+            ("source", re.sub(r"[.]muse$", "", cited)), ("retrieved", meta.get("source"))]
 
 
 def title_block(meta):
@@ -196,10 +195,11 @@ def body_blocks(body):
 
 
 def convert(muse, cited):
+    """(front matter fields, Markdown body)."""
     meta, body = directives(muse.replace("\r\n", "\n"))
     DEFINED.update(re.findall(r"^\[(\d+)\] ", body, re.M))
     blocks = title_block(meta) + body_blocks(body)
-    return front_matter(meta, cited) + "\n" + "\n\n".join(blocks) + "\n"
+    return fields(meta, cited), "\n\n".join(blocks) + "\n"
 
 
 def main():
@@ -208,9 +208,7 @@ def main():
     ap.add_argument("output", help="Markdown file to write")
     ap.add_argument("--url", help="URL to cite when the source is a saved file")
     args = ap.parse_args()
-    md = convert(fetch(args.source), args.url or args.source)
-    with open(args.output, "w", encoding="utf-8", newline="\n") as f:
-        f.write(md)
+    write_markdown(args.output, *convert(fetch(args.source), args.url or args.source))
 
 
 if __name__ == "__main__":

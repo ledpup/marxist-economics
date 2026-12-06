@@ -1,9 +1,9 @@
 ---
 title: "Marx’s transformation problem and Pasinetti’s vertically integrated subsystems"
-author: Ian Wright
+author: "Ian Wright"
+first_published: "Advance Access publication 24 July 2018"
 journal: "Cambridge Journal of Economics, vol. 43, no. 1 (2019), pp. 169–186"
 doi: "10.1093/cje/bex068"
-first_published: "Advance Access publication 24 July 2018"
 copyright: "© The Author(s) 2018. Published by Oxford University Press on behalf of the Cambridge Political Economy Society. All rights reserved."
 source: "https://academic.oup.com/cje/article/43/1/169/5057684"
 pdf: "../PDFs/MARX'S TRANSFORMATION PROBLEM AND PASINETTI'S VERTICALLY INTEGRATED SUBSYSTEMS.pdf"
@@ -12,7 +12,7 @@ conversion: "Mathematics is written without LaTeX: vectors and matrices in bold,
 
 # Marx’s transformation problem and Pasinetti’s vertically integrated subsystems
 
-Ian Wright\*
+**Ian Wright**\*
 
 Pasinetti (1988) constructs a ‘complete generalization of Marx’s “transformation problem”’, in the context of a non-uniform growth model, by proving that production prices are not proportional to the physical quantities of labour supplied to ‘vertically hyper-integrated subsystems’. Pasinetti therefore restricts the labour theory of value to a pre-institutional stage of analysis. In this paper I demonstrate that the transformation problem dissolves once we consider the vertically integrated subsystems induced by the specific institutional setup of a capitalist economy. I prove that production prices, both in steady-state and non-uniform-growth models, are proportional to the physical quantities of labour supplied to ‘vertically super-integrated subsystems’. In consequence the labour theory of value, suitably generalized, also applies at the institutional stage of analysis.
 

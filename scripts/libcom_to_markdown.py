@@ -6,7 +6,9 @@ Watson's "Counter-Planning on the Shop Floor".  Uses only the standard
 library.
 
 What it relies on in libcom's markup (the Drupal site of 2021 on):
-  title        <title> is "<Title> - <Author> | libcom.org"
+  title        <title> is "<Title> - <Author> | libcom.org".  Title, author
+               and the article's URL go in the YAML front matter (kept if
+               the output file has some)
   introduction libcom's own summary is the <div> with class
                "field--name-field-introduction" -> an italic paragraph,
                marked as libcom's
@@ -31,6 +33,8 @@ import re
 import urllib.request
 from html.parser import HTMLParser
 from urllib.parse import urljoin
+
+from markdown_header import write_markdown
 
 BASE = "https://libcom.org/"
 
@@ -137,12 +141,17 @@ class Article(HTMLParser):
             self.buf.append(escape(data))
 
 
-def render(article, source):
+def title_and_author(article):
     title, _, author = article.title.split(" | ")[0].rpartition(" - ")
-    out = [f"# {title.strip() or author.strip()}", ""]
-    if title.strip():
-        out += [f"**{author.strip()}**", ""]
-    out += [f"Source: <{source}>", ""]
+    title, author = title.strip(), author.strip()
+    return (title, author) if title else (author, "")
+
+
+def render(article):
+    title, author = title_and_author(article)
+    out = [f"# {title}", ""]
+    if author:
+        out += [f"**{author}**", ""]
     for _, text in article.intro:
         out += [f"*libcom's introduction:* {text.strip('*')}", ""]
     for kind, text in article.body:
@@ -175,9 +184,9 @@ def main():
     args = ap.parse_args()
     article = Article()
     article.feed(fetch(args.source))
-    cited = args.url or args.source
-    with open(args.output, "w", encoding="utf-8", newline="\n") as f:
-        f.write(render(article, cited))
+    title, author = title_and_author(article)
+    fields = [("title", title), ("author", author), ("source", args.url or args.source)]
+    write_markdown(args.output, fields, render(article))
 
 
 if __name__ == "__main__":

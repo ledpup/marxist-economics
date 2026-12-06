@@ -21,6 +21,7 @@ This repository collects texts on the economics of the first phase of communism 
 | `scripts/pdf_to_markdown_gic.py` | Converter from the GIC's *Fundamental Principles* PDF to a single Markdown file. Its docstring lists the layout facts it relies on; hand-set formulas are in `MATH` |
 | `scripts/pdf_to_markdown_tns.py` | Converter from the *Towards a New Socialism* PDF to a single Markdown file, with its figures as PNGs. Its docstring lists the layout facts it relies on; hand fixes for tables, maths and garbled formulas are in `TABLES`, `MATH` and `TEXT_FIXES` |
 | `scripts/split_chapters_tns.py` | Splits `Documents/towards_a_new_socialism.md` into the chapter folder `Documents/towards_a_new_socialism/` (front matter, navigation, per-chapter footnotes, contents `README.md`). The folder is generated: correct the single file, then re-run |
+| `scripts/markdown_header.py` | Code every converter and the EPUB builder share for the YAML front matter of a single-file text (see "Header of a single-file text"): writing it, reading it, and keeping a file's own front matter when a converter overwrites it; standard library only |
 | `scripts/pdf_markdown_common.py` | Code the two PDF converters share: reading lines of styled characters, joining hyphenated words, rendering Markdown |
 | `scripts/html_to_markdown.py` | Converter from a marxists.org HTML page (URL or saved file) to a single Markdown file; standard library only. Prefer it to a scanned PDF: MIA transcriptions are proofread, while OCR text layers drop and misread words. `--figures DIR` downloads the page's images into a book's `figures/` folder |
 | `scripts/sionline_to_markdown.py` | Converter from a book on Situationist International Online (its index page, URL or saved file) to a single Markdown file, joining the chapter pages; standard library only. SI Online sets paragraphs in `<h4>` tags; its docstring lists the markup it relies on |
@@ -35,6 +36,44 @@ This repository collects texts on the economics of the first phase of communism 
 - Commentary, summaries, and opinions go in `notes-ledpup/`, never in a source file.
 - A book exists both as a single file and as a chapter folder. **A correction in one must be made in the other.**
 - An extract (such as `Critique_of_the_Gotha_Programme-certificates.md`) must say in `README.md` what it is extracted from, and link to the full text.
+
+## Header of a single-file text
+
+Every single-file text in `Documents/` begins the same way. What we know or did goes in the front matter; the body holds only what the source prints.
+
+1. **YAML front matter**, with the fields below. This is our description of the file: where it came from, which edition it reproduces, what was corrected.
+2. **`# Title`**, as the source gives it.
+3. **The author in bold**, on a line of its own: `**Anton Pannekoek**`. Several authors are joined by " and " (`**W. Paul Cockshott and Allin Cottrell**`). For an edited collection, the editor: `**Sam Dolgoff (ed.)**`.
+4. **Anything else the source prints above its text**, as it prints it: a subtitle, a date, a book's imprint, marxists.org's "Published:" and "Transcription:" lines, a translator's credit.
+
+Then the text. Don't put a `Source:` line, a link to a translation, or a note on corrections in the body: those go in the front matter. Research notes about the text go in `notes/` and are linked from `corrections`.
+
+Fields, in this order. Leave out any that don't apply. Write each value as a double-quoted string, and paths relative to the file (`../PDFs/….pdf`).
+
+| Field | Holds |
+| --- | --- |
+| `title` | The title, as in the `#` heading |
+| `subtitle` | The subtitle, if the source gives one |
+| `author` | The author or authors, as on the bold line |
+| `editor` | The editor of an edited collection (in place of `author`) or of this edition |
+| `translator` | Who translated it, and from what language if that isn't obvious |
+| `written` | When it was written, where that differs from first publication |
+| `first_published` | Where and when it first appeared |
+| `book` | For an extract or an article: the book it comes from or was reprinted in |
+| `edition` | The edition this copy reproduces: publisher, year, pages |
+| `journal`, `doi`, `copyright`, `version` | Further details where a source has them (an article, a revised translation) |
+| `source` | What the file was converted from: a URL, or the PDF's path |
+| `retrieved` | Where that copy says it took the text from (the Anarchist Library's "Retrieved on …") |
+| `pdf` | A local PDF of the text, when `source` is a URL |
+| `original` | For a translation: the original-language text in this repository |
+| `translation` | For an original: its translation in this repository |
+| `extract` | For an extract: exactly which part of the source it holds |
+| `corrections` | What was corrected or restored, and from what. Link the `notes/` file if there is one |
+| `conversion` | Conventions the conversion introduced, such as how mathematics is written |
+
+The converters write `title`, `author` and `source` for a new file through `scripts/markdown_header.py`, and keep the front matter of a file they overwrite, so fields added by hand survive a re-run. `scripts/markdown_to_epub.py` takes the book's title and author from the front matter and leaves the rest out of the book.
+
+Chapter files in a book's folder have their own front matter, described in the next section.
 
 ## Books split into chapters
 
@@ -106,6 +145,6 @@ When a document records a prompt (as the research notes in `notes-opus5_5/` do),
 ## Adding a new text
 
 1. Put the PDF (if there is one) in `PDFs/`.
-2. Convert it to `Documents/<slug>.md`. Each PDF converter is tuned to one book, so for a new PDF write a new `scripts/pdf_to_markdown_<abbrev>.py` on `scripts/pdf_markdown_common.py`, starting from whichever existing converter's layout is closer, or clean up by hand. Check the output against the PDF.
+2. Convert it to `Documents/<slug>.md`. Each PDF converter is tuned to one book, so for a new PDF write a new `scripts/pdf_to_markdown_<abbrev>.py` on `scripts/pdf_markdown_common.py`, starting from whichever existing converter's layout is closer, or clean up by hand. Check the output against the PDF. Then complete the front matter by hand, as "Header of a single-file text" describes.
 3. For a book, split it into `Documents/<slug>/` as described above.
 4. Add a row to the table in the root `README.md`: Author, linked Title, and a short plain-language Description that says what the text argues and links to the full text online if there is one. The table lists English texts only. A text in another language, such as the original of a translation, gets no row of its own: link to it from the end of the translation's row (for example `[French original](Documents/….md)`). If there is ever a text in another language with no English translation, start a separate table at the bottom of `README.md`.

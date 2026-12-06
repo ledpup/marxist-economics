@@ -1,12 +1,15 @@
+---
+title: "De la grève sauvage à l'autogestion généralisée"
+subtitle: "Contributions à la lutte des ouvriers révolutionnaires, destinées à être discutées, corrigées et principalement mises en pratique sans trop tarder"
+author: "Ratgeb [Raoul Vaneigem]"
+first_published: "Union générale d'éditions, coll. 10/18, 1974"
+source: "https://libcom.org/article/de-la-greve-sauvage-lautogestion-generalisee-raoul-vaneigem"
+translation: "From_Wildcat_Strike_to_Total_Self-Management.md"
+---
+
 # De la grève sauvage à l'autogestion généralisée
 
 **Ratgeb [Raoul Vaneigem]**
-
-Union générale d'éditions, coll. 10/18, 1974
-
-English translation: [From Wildcat Strike to Total Self Management](From_Wildcat_Strike_to_Total_Self-Management.md)
-
-Source: <https://libcom.org/article/de-la-greve-sauvage-lautogestion-generalisee-raoul-vaneigem>
 
 *Contributions à la lutte des ouvriers révolutionnaires, destinées à être discutées, corrigées et principalement mises en pratique sans trop tarder*
 

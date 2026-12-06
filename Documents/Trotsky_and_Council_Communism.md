@@ -1,14 +1,16 @@
 ---
 title: "Trotsky and Council Communism"
-author: Group of International Communists
-first_published: "Radencommunisme, Marxistisch maandschrift voor zelfstandige klassebeweging, vol. 1, no. 1 (August 1938) and no. 2 (September 1938)"
+author: "Group of International Communists"
 translator: "Hermann Lueer, from Dutch; revision by H. Cinnamon, October 2021"
+first_published: "Radencommunisme, Marxistisch maandschrift voor zelfstandige klassebeweging, vol. 1, no. 1 (August 1938) and no. 2 (September 1938)"
 book: "Put the whole state machinery into the museum of antiquities, next to the spinning wheel and the bronze ax! (ed. Hermann Lueer, 2021)"
-source: "https://leftdis.wordpress.com/2021/10/18/gic-trotsky-and-the-council-communism%ef%bf%bc/"
 version: "Second version, corrections by HC, 2-11-2021"
+source: "https://leftdis.wordpress.com/2021/10/18/gic-trotsky-and-the-council-communism%ef%bf%bc/"
 ---
 
 # Trotsky and Council Communism
+
+**Group of International Communists**
 
 ### The Question
 

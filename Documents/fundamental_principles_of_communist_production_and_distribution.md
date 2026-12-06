@@ -1,3 +1,13 @@
+---
+title: "Fundamental Principles of Communist Production and Distribution"
+author: "Group of International Communists"
+editor: "Hermann Lueer"
+translator: "Hermann Lueer"
+first_published: "Grundprinzipien kommunistischer Produktion und Verteilung (Berlin: Neuer Arbeiter-Verlag, 1930). This is the second edition, Grondbeginselen der communistische productie en distributie (Amsterdam: GIC, 1935)"
+edition: "Hermann Lueer, 2020, ISBN 9798615430794"
+source: "../PDFs/FUNDAMENTAL PRINCIPLES OF COMMUNIST PRODUCTION AND DISTRIBUTION.pdf"
+---
+
 # Fundamental Principles of Communist Production and Distribution
 
 **Group of International Communists**
