@@ -38,9 +38,10 @@ Ten quotation marks were lost or garbled in transcription. Each was checked agai
 
 | Passage | Online copies | Printed edition |
 | --- | --- | --- |
+| Part One (vol. 1, p. 300) | Consequently, it longer is a problem of individual output. | Consequently, it no longer is a problem of individual output. |
 | Part Two, Absolute Wage Equality (vol. 2, p. 126) | Labor discipline will How (as it already does, in part, today) | Labor discipline will flow (as it already does …) |
 
-A misreading of "flow" in the transcription, found while reading the passage on dismissal (2026-12-06) and checked against the page image.
+A misreading of "flow" in the transcription, found while reading the passage on dismissal (2026-12-06) and checked against the page image. The "no" dropped from Part One was found on 2026-12-07 and checked against the printed page.
 
 ## Not checked
 
