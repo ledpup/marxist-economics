@@ -6,6 +6,8 @@ Each book has its own converter, which knows that PDF's layout:
   pdf_to_markdown_tns.py  Cockshott and Cottrell's "Towards a New Socialism"
   pdf_to_markdown_iis.py  Castoriadis's "The Imaginary Institution of
                           Society" (a scan with an OCR text layer)
+  pdf_to_markdown_wsc.py  Dalla Costa and James's "Women and the Subversion
+                          of the Community" (Pétroleuse Press reprint)
 
 This module holds what they share: reading a page into visual lines of
 styled characters, turning lines into tokens, joining words hyphenated
