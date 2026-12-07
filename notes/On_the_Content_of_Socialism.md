@@ -9,6 +9,7 @@ Notes on the copies used for [On the Content of Socialism](../Documents/On_the_C
 | [The Anarchist Library](https://theanarchistlibrary.org/library/cornelius-castoriadis-on-the-content-of-socialism) | The three parts joined into one text, "retrieved on 2020-08-20" from marxists.org, with curly quotation marks. Notes are numbered straight through (Part One 1–26, Part Two 27–55, Part Three 56–104). | The repository copy, converted from its Muse source with [scripts/anarchistlibrary_to_markdown.py](../scripts/anarchistlibrary_to_markdown.py) |
 | marxists.org: [Part One](https://www.marxists.org/archive/castoriadis/1955/socialism-1.htm), [Part Two](https://www.marxists.org/archive/castoriadis/1957/socialism-2.htm), [Part Three](https://www.marxists.org/archive/castoriadis/1958/socialism-3.htm) | The source of the Anarchist Library copy. Compared word for word, the two are the same text: the only differences are the library's part headings and marxists.org's page furniture. | Checking the conversion |
 | Castoriadis, *Political and Social Writings*, trans. and ed. David Ames Curtis (University of Minnesota Press, 1988): [vol. 1](../PDFs/Castoriadis-political_and_social_writings-v1.pdf), pp. 290–309 (Part One); [vol. 2](../PDFs/Castoriadis-political_and_social_writings-v2.pdf), pp. 90–154 (Part Two) and from p. 155 (Part Three) | The printed translation the online copies were transcribed from. A scan with an OCR text layer. Each part numbers its notes from 1, and Castoriadis's later notes (added for the 1970s reprints) are lettered "a)". | Restoring what the online copies lost |
+| The French original, "Sur le contenu du socialisme", signed Pierre Chaulieu, in *Socialisme ou Barbarie*: [no. 17](../PDFs/SOCIALISME%20OU%20BARBARIE%2017.pdf) (July 1955), pp. 1–22 (Part One); [no. 22](../PDFs/SOCIALISME%20OU%20BARBARIE%2022.pdf) (July 1957), pp. 1–75 (Part Two); [no. 23](../PDFs/SOCIALISME%20OU%20BARBARIE%2023.pdf) (January 1958), pp. 81–124 (Part Three) | Scans of the whole issues, two journal pages to each PDF page, from [Archives Autonomies](https://archivesautonomies.org/spip.php?article758) (downloaded 2026-12-07). The OCR text layer is rough ("trœvœil", "G~uvernement"): good enough to search, not to quote without looking at the page image. | Checking the translations against the French (see below) |
 
 ## Notes restored from the printed edition
 
@@ -311,6 +312,23 @@ The notes were reset from the page images (pp. 188–192). Besides the italics, 
 | Note 66 (p. 189) | the human qualities and idiosyncracies | … idiosyncrasies, a misspelling in a quotation from Lukács; the online copies already had "idiosyncrasies" |
 
 "De-Stalization" in note 57 is left as printed: it may be the title of the section it cites, which is not checked here.
+
+## Checked against the French
+
+Part Two was searched in *S. ou B.* 22 (2026-12-07) for the passages where Brinton's and Curtis's translations differ (see [the reception note](../notes-opus5_5/castoriadis-workers-councils-reception.md#the-spgb-adam-buick-solidarity-the-market-and-marx-c-1973) and [the political model](../notes-opus5_5/workers-councils-political-model.md#the-text-and-its-two-translations)). Each reference gives the two journal pages on one page of the scan:
+
+| Curtis | French |
+| --- | --- |
+| The Market for Consumer Goods (heading) | « Le marché des biens de consommation » (pp. 40–41) |
+| "the existence of a real market for consumer goods" | « l'existence d'un marché réel pour les biens de consommation » (pp. 40–41) |
+| "the foundation for calculating profitability in the sphere of socialist production" | « le fondement du calcul de rentabilité de la production socialiste » (pp. 42–43) |
+| "an 'accounting-book' interest rate" | « un taux d'intérêt “comptable” » (pp. 46–47) |
+| "or else to remain jobless" | « ou de rester sans travail » (pp. 44–45) |
+| "a working-class socialist party" | « un parti ouvrier socialiste » (pp. 66–69) |
+| "the government" | « le Gouvernement » (pp. 60–61), « Gouvernement des Conseils » (throughout) |
+| "these views closely coincide with Marx's and Lenin's ideas" | « Cette position, dans son fond, coïncide absolument avec la substance des idées de Marx et de Lénine » (pp. 70–71) |
+
+Curtis follows the French at every point. The one place he is looser is the last: *coïncide absolument* is "coincides absolutely", as Buick translated it.
 
 ## Not checked
 
