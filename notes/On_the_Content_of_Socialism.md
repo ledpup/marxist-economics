@@ -117,8 +117,121 @@ Two misprints in the book, both repeated by the online copies, are corrected by 
 | p. 300 | this will have to done between various shops | this will have to be done between various shops |
 | p. 307 | this separation on an larger scale | this separation on a larger scale |
 
+## Part Two proofread against the printed edition
+
+On 2026-12-07 the whole of Part Two (vol. 2, pp. 90–154, notes included) was compared word by word with the book's OCR text layer, and every difference was checked against the page image. Part Two had more lost than Part One: whole sentences, Brinton's bracketed sub-headings, almost all the italics, and the accents in the notes.
+
+### Words and sentences
+
+| Page (vol. 2) | Online copies | Printed edition |
+| --- | --- | --- |
+| p. 92 | at enabling then freedom | at enabling their freedom |
+| p. 93 | Its is nonsensical | It is nonsensical |
+| p. 93 | compelled lot only to structure itself | compelled not only to structure itself |
+| p. 93 | perpetual Conflict | perpetual conflict |
+| p. 96 | in the Belief that | in the belief that |
+| p. 97 | the Bibliotheque nationale | the Bibliothèque nationale |
+| p. 99 | It has Income the primary unit | It has become the primary unit |
+| p. 103 | removed form the executant's control | removed from the executant's control |
+| p. 107 | the Realm of freedom begins | the realm of freedom begins |
+| p. 109 | to see which of them; retain meaning | to see which of them retain meaning |
+| p. 109 | they will do little else — important changes | they will do little else. Important changes |
+| p. 109 | "offices [bureaux]." / Among them (a new paragraph) | "offices [*bureaux*]." Among them (one paragraph) |
+| p. 110 | Bin while pointing this out | But while pointing this out |
+| p. 110 | related to production. I Once | related to production. Once |
+| p. 111 | hereby posing new technical problems | thereby posing new technical problems |
+| p. 112 | [fonctionnarise] | [*fonctionnarisé*] |
+| p. 116 | intermediate products, o "means of production" | … of "means of production" |
+| p. 116 | these two aspects o human activity | these two aspects of human activity |
+| p. 116 | Daniel Mothe's dialogue | Daniel Mothé's dialogue |
+| pp. 116–117 | consumers of what they have to instaurate — regular forms | consumers of what they are producing. In its early phases, however, socialist society will undoubtedly have to instaurate regular forms (a line lost) |
+| pp. 117–118 | toward socialism, Such a bureaucracy … exploitation, not direct the economy in the desired direction. | toward socialism. Such a bureaucracy … exploitation. It is also wrong to think that "automatic" objective mechanisms could be established that, like the automatic pilot of a modern jet airplane, could at each moment direct the economy in the desired direction. (a sentence lost) |
+| p. 118 | depends: (1) on technical progress … and (2) on | depends: [1] on technical progress … and [2] on |
+| p. 119 | does not pertain In human decisions | does not pertain to human decisions |
+| p. 119 | The content of such it discussion | The content of such a discussion |
+| p. 119 | we will be bided by the general principles | we will be guided by the general principles |
+| p. 119 | around W Leontief | around W. Leontief |
+| p. 120 | the Basses-Pyrenees | the Basses-Pyrénées |
+| p. 120 | Leontief s matrices | Leontief's matrices |
+| p. 121 | the tasks to be fulfiled | the tasks to be fulfilled |
+| p. 121 | This enterprise is the plan factory (a new paragraph) | (the same paragraph as "Solving these problems") |
+| p. 124 | (quantities x prices) | (quantities × prices) |
+| pp. 124–125 | At that moment, the sale demand and the amount of production scheduled | At that moment, the sale price would again become equal to the "normal price" of the product. / Given the principle of consumer sovereignty, any differences between actual demand and the amount of production scheduled (a line and a paragraph break lost) |
+| p. 125 | Joan Robinson's *An Essay on Marxian Economics*, 2<sup>nd</sup> ed. (and *The Accumulation of Capital*, 3<sup>rd</sup> ed., p. 105) | 2nd ed., 3rd ed. |
+| p. 125 | an average social capacity also would be helpful if the hourly wage | an average social capacity). / It would both simplify and clarify things if the monetary unit was considered the "net product of an hour of labor" and if this were made the unit of value. It also would be helpful if the hourly wage (a sentence and a paragraph break lost) |
+| p. 126 | the ratio private consumption total net production If these steps | the ratio, set as a fraction (written here as "private consumption / total net production"), then a new paragraph |
+| p. 128 | predictable behaviour | predictable behavior |
+| p. 130 | the economy as a whole also implied that | the economy *as a whole* also implies that |
+| p. 133 | not very important, or even if there are many | not very important, for even if there are *many* |
+| p. 135 | (from. commercial, banking | (from commercial, banking |
+| p. 141 | how to organize It in such a manner | how to organize it in such a manner |
+| p. 145 | compared with l hose of yesterday | compared with those of yesterday |
+| p. 145 | (*S. ou B.*,2 [March 1957] | (*S. ou B.*, 21 [March 1957] |
+| p. 146 | they will III theirs to make | they will be theirs to make |
+| p. 146 | different views about, such problems | different views about such problems |
+| p. 146 | geographically or occupationally, These people | … occupationally. These people |
+| p. 146 | whether such arties will be allowed | whether such parties will be allowed |
+| p. 146 | taking place outside, the councils … according to decision already made | outside the councils … according to decisions already made |
+| p. 146 | by a stroke of the pen or by a "statutory" decree | … or by any "statutory" decree |
+| p. 146 | will depend of the ability | will depend on the ability |
+| p. 147 | a Party "holding power" The very words | a Party "holding power." The very words |
+| p. 147 | communes, etc more often | communes, etc., more often |
+| p. 147 | advance its goals, But if | advance its goals. But if |
+| p. 147 | to re-establish an exploiting regime, In other words | to reestablish an exploiting regime. In other words |
+| p. 148 | political management an does not see them | political management and does not see them |
+| p. 149 | as we have described it (end of paragraph) | as we have described it here. |
+| p. 149 | only possible ii exploitation | only possible if exploitation |
+| p. 150 | a separate stair apparatus | a separate state apparatus |
+| p. 151 | an isolated workers' power must lie heroically | … must die heroically |
+| p. 151 | degeneration us already set in | degeneration has already set in |
+| p. 151 | between the Stalinists Hid the Left Opposition | … the Stalinists and the Left Opposition |
+| p. 151 | the general orientation They will have to adopt | … they will have to adopt |
+| p. 151 | But if Tomorrow in France | But if tomorrow in France |
+| p. 151 | Federate into a central and declare | Federate into a central assembly and declare |
+
+Spelling follows the book's American usage where the online copy had changed it: "fulfill", "fulfills", "fulfillment" and "centers" (for "fulfil", "fulfils", "fulfilment", "centres"), "utopian" and "soviets" in lower case, and "counterreaction", "reemergence", "reexamined", "reexamine", "reestablish", "reeducating", "nonpermanent", "noneconomic", "nonprofitable" and "makeup" closed up, as the book prints them mid-line. Compounds the book breaks at the end of a line ("self-organization", "de-Stalinized", "over-staffing", "decision-making", "Three-quarters", "self-administration", "bourgeois-democratic", "present-day", "A-bomb") are left as the online copies have them, because the page doesn't show whether the hyphen belongs to the word.
+
+### Headings, italics and section breaks
+
+- **Brinton's sub-headings**, which Curtis prints in brackets, were missing from the online copies and are restored as `###` headings: [Institutions That People Can Understand and Control], [Direct Democracy and Centralization], [The Flow of Information and Decisions], [Functions], [Institutions], [Immediate Content], [Subsequent Possibilities], [Simplification and Rationalization of Data] and [The "Plan Factory"]. [The Content of Workers' Management at Factory Level] is set like a section heading in the book and is restored as `##`. The four numbered paragraphs under [Functions] get back their bold italic run-in heads ("1. [Coercive functions.]", and so on), which the online copies had replaced with bare numbers.
+- **Heading levels:** the book sets its sections in two styles, bold and centred ("The Management of the Economy") and italic at the left ("The Market for Consumer Goods"). The italic ones are now `###` under the bold ones, as the book nests them. Their text is unchanged, so links to them still work.
+- **Italics:** the online copy of Part Two had none, in the text or the notes. They are restored from the page images, over 300 in all: emphasis, book and journal titles, French words in brackets, and *x*, *y* and *r* in the examples.
+- **Section breaks:** the book leaves a blank line between some paragraphs inside a section (pp. 94, 95, 99, 105, 121, 129, 138, 141, 142). These are marked with `---`.
+- **The Marx passage** from *Capital*, vol. 3 (p. 106) is set as a block quotation, without quotation marks, as the book sets it.
+- **The "a)" and "b)" paragraphs** on pp. 112–113 (the factory council and the general assembly) are separate paragraphs, with *The factory council* and *The general assembly* in italics.
+
+### Notes 27–55
+
+The notes were compared with the page images (pp. 152–154) and reset from them. Besides the italics, the corrections are:
+
+| Note | Online copies | Printed edition |
+| --- | --- | --- |
+| 27 | This following part will be published in the next issue of S. ou B. | … of *S. ou B.* [T/E: See the next chapter in this volume.] |
+| 28 | The present "Supreme Soviet," of course. | The *present* "Supreme Soviet," of course. |
+| 32, 33 | "L'Ouvrier amerieain", "Une Experience d'organisation ouvriere", "in 5. ou B., 20", "Machinisme et proletariat", "in *The American Worker*)" | "L'Ouvrier américain", "Une Expérience d'organisation ouvrière", "in *S. ou B.*, 20", "Machinisme et prolétariat", "in *The American Worker*]" |
+| 35, 38, 40 | Daniel Mothe | Daniel Mothé |
+| 36 | completely Utopian | completely utopian |
+| 39 | 30% of the employees already arc redundant | 30% of the employees already are redundant |
+| 42 | the wrong decisions being Blade … Lor further details | … being made … For further details |
+| 45 | anti-hierarchical | antihierarchical |
+| 47 | "La Greve aux A.G.-Vie", "Les Artistes du theatre et du cinema pendant la revolution hongroise" | "La Grève …", "Les Artistes du théâtre et du cinéma pendant la révolution hongroise" |
+| 50 | to grasp a hold of it | to grasp ahold of it |
+| 51 | See C. Wright Mills White Collar, pp. 347–48, … etc.) | See C. Wright Mills (*White Collar*, pp. 347–48, … etc.) |
+| 52 | neo-technic instruments … The possibilitie for good and evil … [New York-Hil court, Brace, 1934] | neotechnic … The possibilities … [New York: Harcourt, Brace, 1934] |
+| 53 | 7905, trans. Anya Bostock | *1905*, trans. Anya Bostock |
+| 54 | the Party can not be … "La Révolution prolétarienne contre la bureaucratic" in S. on B (the rest of the note lost) | the Party cannot be … "… contre la bureaucratie," in *S. ou B.*, 20 [December 1956], p. 167 [T/E: …], and "La Voie polonaise de la bureaucratisation," … [now in *SB 2*, pp. 327–29 and 348–52]) |
+
+### Misprints in the printed edition
+
+Two misprints in the book are not followed; the online copies already had the right reading:
+
+| Page (vol. 2) | Printed | Text |
+| --- | --- | --- |
+| p. 143 | We discusss this sophism | We discuss this sophism |
+| p. 145 | mystifications currectly surrounding it | mystifications currently surrounding it |
+
 ## Not checked
 
-Parts Two and Three have not been proofread against the printed edition. The comparison above turned up small differences beyond the quotation marks: the online text has "organisation" and "idiosyncrasies" where the book has "organization" and "idiosyncracies", for example. The online copy is kept as it is, and only conversion errors and the items listed here were corrected.
+Part Three has not been proofread against the printed edition. The comparison above turned up small differences beyond the quotation marks: the online text has "organisation" and "idiosyncrasies" where the book has "organization" and "idiosyncracies", for example. Part Three's online copy is kept as it is, and only conversion errors and the items listed here were corrected.
 
 The Anarchist Library's title block gives each part's publication details as marxists.org had them; Part One's still says "Translation: David Curtis". Part Two is the text Maurice Brinton translated for *Solidarity* in 1972, which is in the repository as [Workers' Councils and the Economics of a Self-Managed Society](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md). Curtis's translation keeps Brinton's sub-headings.
