@@ -138,7 +138,7 @@ To fill in: the split for thread and laces, the power station, the waterworks, t
 
 ### Recipes
 
-To fill in, per function: inputs and outputs per batch, crew, machines, minutes, kWh, m³ of water, m³ of effluent. A batch is a crate of 20 pairs (8 a day).
+To fill in, per function: inputs and outputs per batch; its [steps](data-model.md#step), each with its kind, minutes, crew, machines and the steps it waits for ([gap 57](gaps-decided.md#the-data)); kWh, m³ of water, m³ of effluent. A batch is a crate of 20 pairs (8 a day).
 
 ## Starting from money
 

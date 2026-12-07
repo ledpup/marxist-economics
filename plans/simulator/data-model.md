@@ -29,7 +29,7 @@ Branch ◄──── Product ◄─────────────── 
                │  └── Recipe in/out ─┐  │ made / used by                       │ entries
 MachineType    │                     │  │                                      │
    ▲           │     Function ◄──────┴── Building ──── OperationalUnit ────── Transfer (unit → unit)
-   └── Machine ┼──── (needs roles,         │  (grid cell,     │ (productive/    WorkLog (person, hours)
+   └── Machine ┼──── (steps: roles,        │  (grid cell,     │ (productive/    WorkLog (person, hours)
        (hours, │      machine types)       │   footprint)     │  public/mixed)  CertificateIssue
         life)  │                           │                  │                 Purchase (household → store)
 Role ◄─────────┼──── Skill ◄── Person ─────┼── Employment ────┘
@@ -81,9 +81,7 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | id, nameKey | `fn.cutting` |
 | inputs | List of (product, quantity per batch) |
 | outputs | List of (product, quantity per batch, `main` or `byProduct`). See [the by-product method](accounting.md#joint-products-the-by-product-method) |
-| crew | List of (role, people, minimum skill level) |
-| machines | List of (machine type, count) |
-| machineMinutes, handMinutes | Time per batch. Machine time runs at the machine's pace, whoever tends it. Hand time runs at the crew's [pace](#skill): a fast worker can halve it, but no one makes the machine go faster |
+| steps | List of [steps](#step): the work on one batch, which may run in parallel ([gap 57](gaps-decided.md#the-data)) |
 | energy | kWh per batch |
 | water | m³ per batch. Tanning uses the most |
 | effluent | m³ per batch sent to the waterworks for treatment, by product (tannery effluent is its own) ([gap 49](gaps-decided.md#the-economics)) |
@@ -94,13 +92,31 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | --- | --- |
 | inputs | Each input's quantity ÷ main output |
 | energy, water, effluent | Each ÷ main output. Electricity, water and effluent treatment are products, so they are rows of *A* like any other input |
-| machines, machineMinutes | Machine wear: hours of use ÷ the machine type's lifeHours |
-| crew, machineMinutes, handMinutes | Direct labour *l*. Which minutes count as labour is open ([gap 57](gaps-in-the-brief.md#the-data)) |
+| steps (machine) | Machine wear: each machine step's minutes × its machines, ÷ the machine type's lifeHours |
+| steps | Direct labour *l*: standard labour per batch (Σ people × minutes over the steps) ÷ main output ([gap 57](gaps-decided.md#the-data)) |
 
 - **Divide by the main output only.** By-products get no column of their own: Leontief allows one product per process, and the [by-product method](accounting.md#joint-products-the-by-product-method) leaves their hours with the main product.
 - **Several recipes for one product** (three shoe factories, or two techniques) give several coefficients for one column. *A* takes their average weighted by output, as the social average does; each unit keeps its own.
 - **Overheads are not in the recipe.** Support work and setting-up are pooled per period ([Accounting](accounting.md#the-production-time-of-a-batch)), so *l* from the recipes is lower than *l* in the books. A check of labour values against the books must add the overheads or expect the difference.
 - **Reported coefficients would be stored.** If the plan takes its coefficients from what units report rather than from the recipes ([planning](planning.md), once [dishonesty](simulation-engine.md#dishonesty) is in), those are observations: what a unit used per unit of output in a period. They are kept as history beside the recipe, and the recipe's coefficient is the standard to compare them with.
+
+### Step
+
+*New* ([gap 57](gaps-decided.md#the-data)). One piece of the work on a batch. Steps that don't wait for each other run in parallel; a sequence is the case where each waits for the one before. See [Work study](work-study.md#steps-and-their-kind).
+
+| Field | Notes |
+| --- | --- |
+| id | Unique within the function. Also breaks ties when steps compete for a person or machine |
+| kind | `hand` or `machine`. A hand step runs at its crew's [pace](#skill), a machine step at the machine's pace, whoever is on it ([gap 10](gaps-decided.md#the-economics)) |
+| minutes | At standard pace (1) |
+| crew | List of (role, people, minimum skill level). Empty for a machine left running unattended |
+| machines | List of (machine type, count), for a machine step |
+| after | The steps it waits for. Empty: it can start as soon as the batch does |
+
+Two figures follow from the steps, and neither is stored:
+
+- **Standard labour per batch** = Σ over the steps of people × minutes. Parallel steps don't change it.
+- **Elapsed time per batch** = the longest chain of steps through after. It sets the function's capacity in batches a day.
 
 ### MachineType
 

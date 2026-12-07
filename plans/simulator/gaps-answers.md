@@ -359,6 +359,14 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 *Outcome:* the data model's Function entry says the coefficients are calculated, not stored, with how each recipe field converts and the three rules. One new open gap: 57, which recipe minutes are labour. The proposal is that minutes are elapsed time, the whole crew works the whole batch, and standard labour per batch is the crew's size times the batch's minutes.
 
+## 2026-12-07: recipe steps (gap 57)
+
+*Context:* gap 57's first proposal, the whole crew working the whole batch, was revised before it was accepted: nobody needs three people to watch a machine run. The revised proposal replaces machine minutes, hand minutes and one crew with a set of steps, each hand or machine, with its own minutes, crew and machines and the steps it waits for. Steps run in parallel unless one waits for another, batches overlap as on a line, a fixed rule decides who works where, and waiting and breaks go to pooled time, so the standard carries no allowances. A new plan, [Work study](work-study.md), compares this with industrial work study.
+
+> Accept 57
+
+*Outcome:* gap 57 is decided as proposed, and no gap is open. The data model gains a Step entity in place of the Function's crew, machines and minutes; the engine's production section, the glossary (Recipe, and a new Step), the shoe scenario's recipe list and the planning plan follow it.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
