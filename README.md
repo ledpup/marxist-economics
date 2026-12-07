@@ -50,6 +50,14 @@ These are documents found along the way. They may be of interest. We have either
 
 ## Notes and research
 
+### On the *Critique of the Gotha Programme*
+
+Marx's 1875 account of the two phases of communist society.
+
+| Area | What it holds | Research date | Author |
+| --- | --- | --- | --- |
+| [Bourgeois right](notes-opus5_5/bourgeois-right.md) | What Marx means by "bourgeois right": the exchange of equivalents, which survives into the first phase of communism as labour certificates, an hour's goods for an hour's work. Why it is "bourgeois" (the principle of commodity exchange, though principle and practice now match), why an equal standard applied to unequal people is "a right of inequality", why it can't be abolished at once, and the four conditions under which the higher phase crosses its "narrow horizon". Notes that *Recht* means both right and law, and why Marx raises it: against the Lassallean "equal right" and "fair distribution". Ends with how Lenin, the GIC and Castoriadis read it, and the different sense *Towards a New Socialism* gives the term. | 2026-12-07 | Claude (Opus 5.5) |
+
 ### On the *Fundamental Principles*
 
 The book itself: what it says, where its arguments come from, and how it was received.
