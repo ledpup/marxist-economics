@@ -230,8 +230,90 @@ Two misprints in the book are not followed; the online copies already had the ri
 | p. 143 | We discusss this sophism | We discuss this sophism |
 | p. 145 | mystifications currectly surrounding it | mystifications currently surrounding it |
 
+## Part Three proofread against the printed edition
+
+On 2026-12-07 the whole of Part Three (vol. 2, pp. 155–192, notes included) was compared word by word with the book's OCR text layer, and every difference was checked against the page image. Part Three's transcription had been put into British spelling, and had lost one heading, all its italics and all its section breaks.
+
+### Words
+
+| Page (vol. 2) | Online copies | Printed edition |
+| --- | --- | --- |
+| p. 156 | the Breguet factories | the Bréguet factories |
+| pp. 156–157 | such a critique could not be based / Upon nothing at all (a new paragraph) | … could not be based upon nothing at all (one paragraph) |
+| p. 157 | completely Utopian. / The positive content (a new paragraph) | completely utopian. The positive content (one paragraph) |
+| p. 157 | would be simply/the conclusion | would be simply the conclusion |
+| p. 158 | minimum of means. / For is this not (a new paragraph) | (one paragraph) |
+| p. 159 | the waste-fullness of the capitalist market | the wastefulness … |
+| p. 159 | Marx asked, what is a workday? | Marx asked, What is a workday? |
+| p. 161 | (no heading) | **The Theoretical Critique of Taylorism**, restored as a `##` heading before "First of all there is an insurmountable gap" |
+| p. 162 | the engineer responsible for the measurement of the practical calculations | … the measurement or the practical calculations |
+| p. 162 | not simply inhuman' in actuality | not simply inhuman; in actuality |
+| p. 162 | The worker tends to resolve … (a new paragraph) | (the same paragraph as "But work is not only a physiological function") |
+| p. 163 | industrial sociologists[^67] lies | industrial sociologists,[^67] lies |
+| p. 163 | only a half truth | only a half-truth |
+| p. 163 | dispersed all over the world | dispersed all around the world |
+| p. 163 | capitalist organization that is to say | capitalist organization, that is to say |
+| p. 163 | the heads of the Ideologues | the heads of the ideologues |
+| p. 163 | The astonishing thing is that the sphere of production, capitalism | … is that in the sphere of production, capitalism |
+| p. 164 | the exploiters' first counter response (and four more) | counterresponse |
+| p. 166 | a total rhythm that pre-exists them | … that preexists them |
+| p. 167 | capitalism claims to be Concerned | … to be concerned |
+| p. 168 | spontaneously lend to organize themselves | spontaneously tend to organize themselves |
+| p. 169 | (those that Mayo[^79]) encapsulates … "molecular hypothesis"[^80] that | (those that Mayo[^79] encapsulates … "molecular hypothesis"[^80]) that |
+| p. 169 | their laborious naiveté | their laborious naïveté |
+| p. 171 | the subject matter and a the same time | … and at the same time |
+| p. 174 | which is in constant upheaval is continually obliged | which is in constant upheaval, is continually obliged |
+| p. 175 | struggling [against the factory's "inspectors") | struggling against the factory's "inspectors") |
+| p. 175 | will be put to work. These are the reasons (one paragraph) | will be put to work. / These are the reasons (a new paragraph) |
+| p. 177 | since they too live to obtain original information | since they too have to obtain … |
+| p. 177 | The conspiracy surrounding, the obtainment | The conspiracy surrounding the obtainment |
+| p. 184 | (4 x 2 + 4 x 1), (4 x 1.5 + 4 x 1) | (4 × 2 + 4 × 1), (4 × 1.5 + 4 × 1) |
+| p. 185 | carried out in 5'/3 hours and the second in 2% hours | carried out in 5⅓ hours and the second in 2⅔ hours |
+| p. 185 | three options. / He can (a) (a new paragraph) | (one paragraph) |
+| p. 186 | stock-chasers | stockchasers |
+| p. 187 | The triplicate forms ire filled out | … are filled out |
+
+**Spelling.** The online copy of Part Three is in British spelling, where the book has American. It is restored throughout: "labor" (30 times), "behavior", "endeavor", "favor", "neighborhood", "defense", "center", "centered", "analyze", "analyzed", "organization", "rationalization", "systematization", "dehumanization", "collectivization", "collectivized", "atomization", "leveled" and "fulfill". Compounds the book breaks at the end of a line ("self-direction", "re-established", "working-class", "tool-crib") are left as the online copies have them.
+
+**Headings and layout.** The book prints no heading before the first paragraph, so the online copy's "[Introduction]" is removed. The blank-line breaks inside sections (pp. 156, 167, 170, 176, 178, 179, 180, 182, 186) are marked with `---`. The quotations from an industrial-relations author (p. 164), from a factory report (p. 165) and from Donald Roy (pp. 187–188) are set as block quotations, as the book sets them; in the online copies they ran on as ordinary paragraphs. The online copy's "a\." and "b\." become "*a*)" and "*b*)".
+
+**Italics:** the online copy of Part Three had none. They are restored from the page images, in the text and the notes.
+
+### Notes 56–104
+
+The notes were reset from the page images (pp. 188–192). Besides the italics, the corrections are:
+
+| Note | Online copies | Printed edition |
+| --- | --- | --- |
+| 58 | the second section of *CS I*, "Marxism and the Idea of the Autonomy of the Proletariat" | … "The Idea of the Autonomy of the Proletariat and Marxism" (the book's reading, though the section of Part One is headed "Marxism and the Idea of the Proletariat's Autonomy"; left as printed) |
+| 66 | measurability of labor-time | measurability of labor time |
+| 68 | (cited by J. A. C. Brown, 'The Social Psychology of Industry | (cited by J. A. C. Brown, *The Social Psychology of Industry* |
+| 68 | Daniel Mothe; "L'Ouvrier americain"; [partially reproduced in *Journal d'un ouvrier* (Paris: Minuit, 1959]; "Efficiency and 'The Fix,"' | Daniel Mothé; "L'Ouvrier américain"; … (Paris: Minuit, 1959)]; "Efficiency and 'The Fix,'" |
+| 69 | revisions in the hotted times | revisions in the allotted times |
+| 70 | "La Destakhanovisation en Pologne" | "La Déstakhanovisation en Pologne" |
+| 73 | [New York: Van Nosirand, 1946]; pre-established | [New York: Van Nostrand, 1946]; preestablished |
+| 74 | "in 5. ou B., 22" | "in *S. ou B.*, 22" |
+| 82 | such "recognition" [reconnoitre] | such "recognition" [*reconnaître*] |
+| 84, 86, 88, 91, 98, 102 | Mothe | Mothé |
+| 90 | *The American Civilization*, monotyped text | … roneotyped text |
+| 94 | (Touraine, *L'Evolution*, pp 164–65) | … pp. 164–65) |
+| 95 | has the following shortcomings:[^1] It mixes … and[^2] it does not | has the following shortcomings: (1) It mixes … and (2) it does not. The online copy had turned "(1)" and "(2)" into links to notes 1 and 2 of Part One |
+| 95 | "Une Experience d'organisation ouvriere," in 5. ou B., 20 | "Une Expérience d'organisation ouvrière," in *S. ou B.*, 20 |
+| 96 | in 5. ou B., 19; [now in Elements | in *S. ou B.*, 19; [now in *Eléments* |
+| 98 | (L'Evolulion, p. 121) | (*L'Evolution*, p. 121) |
+
+### Misprints in the printed edition
+
+| Place | Printed | Text |
+| --- | --- | --- |
+| Note 68 (p. 189) | "L'Usine et la gestion ouvière" | "… ouvrière", as the same title is printed everywhere else |
+| Note 94 (p. 191) | 20.2 in Janaury 1954 | 20.2 in January 1954 (the online copies already had "January") |
+| Note 66 (p. 189) | the human qualities and idiosyncracies | … idiosyncrasies, a misspelling in a quotation from Lukács; the online copies already had "idiosyncrasies" |
+
+"De-Stalization" in note 57 is left as printed: it may be the title of the section it cites, which is not checked here.
+
 ## Not checked
 
-Part Three has not been proofread against the printed edition. The comparison above turned up small differences beyond the quotation marks: the online text has "organisation" and "idiosyncrasies" where the book has "organization" and "idiosyncracies", for example. Part Three's online copy is kept as it is, and only conversion errors and the items listed here were corrected.
+All three parts have now been proofread against the printed edition. The online copies' "organisation", noted here before, was in Part Three and is corrected with the rest; the book's "idiosyncracies" is a misprint, listed above.
 
 The Anarchist Library's title block gives each part's publication details as marxists.org had them; Part One's still says "Translation: David Curtis". Part Two is the text Maurice Brinton translated for *Solidarity* in 1972, which is in the repository as [Workers' Councils and the Economics of a Self-Managed Society](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md). Curtis's translation keeps Brinton's sub-headings.
