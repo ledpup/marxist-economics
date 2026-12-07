@@ -1,13 +1,13 @@
 """Shared code for converting a book PDF to Markdown with PyMuPDF.
 
 Each book has its own converter, which knows that PDF's layout:
-  pdf_to_markdown_gic.py  the GIC's "Fundamental Principles of Communist
-                          Production and Distribution"
-  pdf_to_markdown_tns.py  Cockshott and Cottrell's "Towards a New Socialism"
-  pdf_to_markdown_iis.py  Castoriadis's "The Imaginary Institution of
-                          Society" (a scan with an OCR text layer)
   pdf_to_markdown_wsc.py  Dalla Costa and James's "Women and the Subversion
                           of the Community" (Pétroleuse Press reprint)
+
+The converters for the GIC's "Fundamental Principles" (gic), "Towards a New
+Socialism" (tns) and "The Imaginary Institution of Society" (iis) were
+removed once their texts were corrected by hand; they are in the git
+history, and raw_lines() and join_lines() were written for them.
 
 This module holds what they share: reading a page into visual lines of
 styled characters, turning lines into tokens, joining words hyphenated

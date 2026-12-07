@@ -2,7 +2,8 @@
 Socialism" into one file per chapter, following Documents/fundamental_principles/
 as the model (see AGENTS.md, "Books split into chapters").
 
-Input facts it relies on (as written by pdf_to_markdown_tns.py):
+Input facts it relies on (as written by the converter since removed,
+pdf_to_markdown_tns.py, which is in the git history):
   YAML front matter            skipped; the chapter files get their own
   "# Towards a New Socialism"  the title, then "**authors**" and "## About this
                                book"; these become the folder's README.md
@@ -16,8 +17,8 @@ Input facts it relies on (as written by pdf_to_markdown_tns.py):
                                figures/figure-4-1.png"); rewritten to be
                                relative to the chapter folder
 
-The chapter folder is generated: make corrections in the single file (or the
-converter) and re-run this script. Old numbered .md files in the folder that
+The chapter folder is generated: make corrections in the single file and
+re-run this script. Old numbered .md files in the folder that
 this run did not write are deleted; figures/ is left alone.
 
 Usage: python scripts/split_chapters_tns.py [Documents/towards_a_new_socialism.md [Documents/towards_a_new_socialism]]

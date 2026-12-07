@@ -2,7 +2,8 @@
 of Society" into one file per chapter, following Documents/workers_councils/
 as the model for a book in parts (see AGENTS.md, "Books split into chapters").
 
-Input facts it relies on (as written by pdf_to_markdown_iis.py):
+Input facts it relies on (as written by the converter since removed,
+pdf_to_markdown_iis.py, which is in the git history):
   YAML front matter              skipped; the chapter files get their own
   "# The Imaginary Institution   the title, then "**author**" and the
   of Society"                    translator and publisher; these go in the
@@ -18,8 +19,8 @@ Input facts it relies on (as written by pdf_to_markdown_iis.py):
                                  defined at the end of their chapter. In a
                                  chapter file the prefix is dropped ("[^2]")
 
-The chapter folder is generated: make corrections in the single file (or the
-converter) and re-run this script. Old numbered .md files in the folder that
+The chapter folder is generated: make corrections in the single file and
+re-run this script. Old numbered .md files in the folder that
 this run did not write are deleted.
 
 Usage: python scripts/split_chapters_iis.py [Documents/The_Imaginary_Institution_of_Society.md [Documents/The_Imaginary_Institution_of_Society]]
