@@ -4,7 +4,7 @@
 
 # Work study
 
-How the simulation's recipes compare with work study, the standard method in industry for finding how long work should take. [Gap 57](gaps-in-the-brief.md#the-data) proposes recipes made of steps. Work study breaks a job down in much the same way, so this plan sets out what the simulation takes from it, what it leaves out, and why.
+How the simulation's recipes compare with work study, the standard method in industry for finding how long work should take. [Gap 57](gaps-in-the-brief.md#the-data) proposes recipes made of steps, which can run in parallel. Work study breaks a job down in much the same way, so this plan sets out what the simulation takes from it, what it leaves out, and why.
 
 ## What work study is
 
@@ -31,18 +31,35 @@ Work measurement sets a standard time in five stages:
 | Rating | Each person's [pace](data-model.md#skill) | Covered, the other way round |
 | Worker idle while the machine runs | The unit's pooled time | Covered |
 | Allowances | None | Not needed |
-| Work that overlaps the machine run | None | Left for later |
+| Work that overlaps the machine run | Parallel steps, and batches in progress together | Covered |
 | One person minding several machines, machine interference | None | Left for later |
 | Timing work | None | Not needed |
 | Method study | None | Out of scope |
 
 ### Steps and their kind
 
-A recipe is a list of steps, done in order. Each step has a kind, its minutes at standard pace, its crew (role, people, minimum skill level) and, for a machine step, its machines. Cutting, for example, could be *lay out and mark* (a hand step of 5 minutes for 3 cutters) followed by *press-cut* (a machine step of 10 minutes for 1 cutter on 1 press).
+A recipe is a set of steps. Each step has a kind, its minutes at standard pace, its crew (role, people, minimum skill level), for a machine step its machines, and the steps it waits for. Cutting a crate of 20 pairs, for example, could be (the steps and minutes are invented, to show the form):
+
+| Step | Kind | Minutes | Crew | Machines | After |
+| --- | --- | --- | --- | --- | --- |
+| 1. press-cut uppers | machine | 10 | 1 cutter | 1 press | |
+| 2. cut linings | hand | 8 | 1 cutter | | |
+| 3. skive edges | machine | 6 | 1 cutter | 1 skiving machine | 1 |
+| 4. mark and bundle | hand | 4 | 2 cutters | | 2, 3 |
 
 The kind decides whose pace counts, as [gap 10](gaps-decided.md#the-economics) has it: a fast crew shortens hand work but never the machine's run. This is work study's division between manual and machine-controlled elements.
 
-The labour the recipe implies is the **standard labour per batch**: the sum over the steps of each step's people × its minutes. In the example that is 3 × 5 + 1 × 10 = 25 person-minutes. Divided by the main output of the batch, it gives the direct labour *l* the [plan](planning.md) needs before anything is made.
+The labour the recipe implies is the **standard labour per batch**: the sum over the steps of each step's people × its minutes. In the example that is 10 + 8 + 6 + 2 × 4 = 32 person-minutes. Divided by the main output of the batch, it gives the direct labour *l* the [plan](planning.md) needs before anything is made.
+
+### Parallel steps
+
+Steps that don't wait for each other run at the same time: in the example, steps 1 and 2 start together, and step 4 waits for both. A plain sequence is the special case where each step waits for the one before. Shoemaking, like most manufacture, is full of work that can go on side by side, so the recipes allow it from the start.
+
+Running steps in parallel changes how long a batch takes, not how much labour it holds. The **elapsed time** is the longest chain of steps: max(10 + 6, 8) + 4 = 20 minutes at standard pace. It sets the function's capacity in batches a day. The labour stays 32 person-minutes, however the steps are arranged.
+
+Batches overlap too. A new batch starts when its inputs are in stock and the crew and machines of its starting steps are free, so a function can have several batches in progress, each at a different step, as on a production line. In the example, the cutter on step 2 is free from minute 8 to minute 16, and can cut the linings of the next batch. This is the overlap worker–machine charts are drawn to find: hand work done while a machine runs.
+
+A person works one step at a time. When steps compete for a person or a machine, a fixed rule decides (the oldest batch first, then the lower step id, and of the free people with the role and skill, the lowest id), so a run repeats exactly ([gap 35](gaps-decided.md#the-simulation)).
 
 ### Pace in place of rating
 
@@ -52,7 +69,7 @@ The simulation never needs to measure anyone. Its recipes are given in the scena
 
 ### Waiting goes to pooled time
 
-When a machine step runs, only its crew works it, and the rest of the batch's crew is free. They take up a step of another batch if there is one, and otherwise wait. Work study covers this waiting with its allowance for unoccupied time, added to the job's standard. In the simulation the minutes are worked time like any other: each person is credited for them, and they go to the unit's **pooled time**, beside setting-up and the hours of the support workers ([Accounting](accounting.md#the-production-time-of-a-batch)). Pooled time is spread over the period's output.
+Only a step's crew works it, so while a machine step runs, the rest of the function's crew is free. They take up a step of this batch or another if there is one, and otherwise wait. Work study covers this waiting with its allowance for unoccupied time, added to the job's standard. In the simulation the minutes are worked time like any other: each person is credited for them, and they go to the unit's **pooled time**, beside setting-up and the hours of the support workers ([Accounting](accounting.md#the-production-time-of-a-batch)). Pooled time is spread over the period's output.
 
 So direct labour on a batch is exactly the labour of its steps, and the plan's standard agrees with the books at standard pace. Waiting shows up as a cost of the unit, where a better arrangement of the work could reduce it.
 
@@ -66,13 +83,9 @@ The simulation needs none. The whole working day is worked time, lunch and break
 
 Nor does a standard time set anyone's pay. Certificates are one for each hour worked, whatever the pace ([gap 10](gaps-decided.md#the-economics)). The standard time is used only by the plan, to say in advance how much labour a product will take. The GIC's production time is always the hours actually worked, from the books.
 
-### Work that overlaps the machine run
-
-Steps follow one another, so the simulation can't show a worker doing hand work while the machine runs, such as marking the next hide during the press cycle. This overlap is the main thing worker–machine charts are used to find. Modelling it needs steps that run at the same time, and a rule for which batch the overlapping work belongs to. The shoe chain can do without it, so it is left for later. Until then, time a crew could have spent on overlapping work appears as waiting in pooled time.
-
 ### Several machines for one person, and machine interference
 
-A machine step has its own crew and machines, so one person can't mind two machines on different steps, and no machine waits because its minder is busy at another. Work study treats this as the question of how many machines to assign to one worker, a balance of worker idle time against machine idle time. The [planning](planning.md) comparison already records idle crew and machine hours, so the effect would be visible if it were modelled. It is left for later, with overlapping work, because it needs the same steps running at the same time.
+A person works one step at a time, so one minder can't watch two machine steps at once, and no machine waits because its minder is busy at another. Work study treats this as the question of how many machines to assign to one worker, a balance of worker idle time against machine idle time. Modelling it needs a share of a person's attention on each step they mind, and a rule for which machine waits when two need them together. The [planning](planning.md) comparison already records idle crew and machine hours, so the effect would be visible if it were modelled. It is left for later: the shoe chain's machines each need someone at them while they run.
 
 ### Method study
 
