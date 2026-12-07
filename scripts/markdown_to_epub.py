@@ -86,6 +86,10 @@ BOOKS = {
     # The text is from Knabb's website; the cover is PM Press's 2024 edition.
     "Documents/The_Society_of_the_Spectacle.md": {
         "cover": "covers/The_Society_of_the_Spectacle.jpg", "split": 1},
+    # The text is from the Anarchist Library; it was never published as a
+    # book of its own (Curtis printed its parts in Political and Social
+    # Writings, vols. 1 and 2), so it has no cover. `# ` headings are parts.
+    "Documents/On_the_Content_of_Socialism.md": {"split": 2},
 }
 
 LANGUAGE = "en"
