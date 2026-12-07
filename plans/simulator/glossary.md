@@ -52,7 +52,8 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Rest of the economy | resto de la economía | The aggregate unit at the map's edge |
 | Batch, crate | lote, caja | |
 | Function | función | |
-| Recipe | receta | What a function needs and makes for one batch: inputs, outputs (main or by-product), crew, machines, machine and hand time, power. The standard term in batch manufacturing. Divided by the batch size, its input lines give the [technical coefficients](#planning) |
+| Recipe | receta | What a function needs and makes for one batch: inputs, outputs (main or by-product), the steps of the work, power. The standard term in batch manufacturing. Divided by the batch size, its input lines give the [technical coefficients](#planning) |
+| Step | paso | One piece of the work on a batch: hand or machine, its minutes at standard pace, its crew and machines, and the steps it waits for. Steps that don't wait for each other run in parallel ([gap 57](gaps-decided.md#the-data)) |
 | Freight | transporte de mercancías | |
 | Household | hogar | The people who live together in a dwelling: a family, a sharehouse or a commune ([gap 26](gaps-decided.md#the-data)) |
 | Sharehouse | piso compartido | A household whose adults keep their own certificates |

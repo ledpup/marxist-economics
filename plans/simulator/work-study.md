@@ -4,7 +4,7 @@
 
 # Work study
 
-How the simulation's recipes compare with work study, the standard method in industry for finding how long work should take. [Gap 57](gaps-in-the-brief.md#the-data) proposes recipes made of steps, which can run in parallel. Work study breaks a job down in much the same way, so this plan sets out what the simulation takes from it, what it leaves out, and why.
+How the simulation's recipes compare with work study, the standard method in industry for finding how long work should take. [Gap 57](gaps-decided.md#the-data) makes recipes sets of steps, which can run in parallel. Work study breaks a job down in much the same way, so this plan sets out what the simulation takes from it, what it leaves out, and why.
 
 ## What work study is
 

@@ -33,10 +33,14 @@
 ## Production
 
 - A function works in **batches** (a crate of 20 pairs), not single items.
-- A batch needs its crew (roles, minimum skill), its machines (not broken) and its inputs (taken from the building's stock at the start).
+- A recipe is a set of [steps](data-model.md#step) ([gap 57](gaps-decided.md#the-data)). A batch starts when its inputs are in stock and the crew and machines (not broken) of its starting steps are free. Its inputs are taken from the building's stock when it starts.
+- Each step starts when the steps in its after are done and its own crew and machines are free. Only a step's crew works it, and a person works one step at a time; whoever isn't on a step is free for other work.
+- **Batches overlap, as on a line:** a function can have several batches in progress, each at a different step.
+- **Who goes where is a fixed rule**, so runs repeat ([gap 35](gaps-decided.md#the-simulation)): when steps compete for a person or a machine, the oldest batch goes first, then the lower step id; of the free people with the role and skill, the one with the lowest id is chosen.
+- Time a freed person can only wait is worked time, credited like any other; it goes to the unit's pooled time, with breaks, setting-up and support work.
 - **Support work** ([gap 55](gaps-decided.md#the-economics)): a broken machine waits for a maintenance fitter to repair it; deliveries wait for a storeperson (or, in a small unit, whoever does the stores) to unload them; bookkeepers write the books from reports; cleaners clean each building daily. Their hours go to the unit's pooled time ([Accounting](accounting.md#the-production-time-of-a-batch)).
-- Time per batch is the recipe's machine time plus its hand time divided by the crew's pace. Each person's pace is set at the start from the seed, with a small daily variation, and can rise with experience. A fast crew shortens the hand work, but never the machine time ([gap 10](gaps-decided.md#the-economics)).
-- The minutes actually worked go to the work log. A slower crew therefore raises the batch's l, while each worker is still credited hour for hour.
+- A hand step takes its minutes divided by its crew's pace; a machine step takes its minutes, whoever is on it. Each person's pace is set at the start from the seed, with a small daily variation, and can rise with experience. A fast crew shortens the hand work, but never the machine time ([gap 10](gaps-decided.md#the-economics)).
+- The minutes each person actually works on each step go to the work log. A slower crew therefore raises the batch's l, while each worker is still credited hour for hour.
 - Finished batches go to the building's stock, ready for the next function or for shipping. Moves inside a building are not transfers.
 - Stock can't exceed the building's storage, in m³ by each product's volume ([gap 27](gaps-decided.md#the-data)). A function whose finished batch won't fit doesn't start it, and a delivery that won't fit waits on its vehicle or in the freight queue until there is room.
 - Joint outputs are marked main or by-product ([Accounting](accounting.md#joint-products-the-by-product-method)).
