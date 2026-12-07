@@ -24,6 +24,7 @@ The view is aerial, 2D and on a grid, a bit like SimCity. Goods are animated as 
 | [Glossary](glossary.md) | The terms the simulation uses, the GIC's term behind each, and the Spanish | Draft |
 | [Data model](data-model.md) | The abstract model: definitions, the world, the books, policies | Draft |
 | [The key number](key-number.md) | Day one: the GIC's one-off conversion of money to hours, a first estimate of the number, and the opening dollar figures for the shoe scenario | Draft |
+| [Work study](work-study.md) | How the recipes compare with work study (time and motion study): steps, standard pace, waiting and allowances; what is covered, what is left out and why | Draft |
 | [Shoe scenario](shoe-scenario.md) | The first scenario: units, buildings, functions, recipes and figures | Draft |
 | [Workers' democracy](workers-democracy.md) | Who runs a workplace and sets its rules: workers' councils, not trade unions; dismissal; a job for those who want one. Contrasts the GIC with *Towards a New Socialism* | Draft |
 | [Accounting](accounting.md) | The books: direct transfers, social average, labour certificates, payout factor, by-product method, invariants | Draft |
