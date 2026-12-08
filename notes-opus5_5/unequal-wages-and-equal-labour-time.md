@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)
 
 ---
 
@@ -129,4 +129,4 @@ The GIC makes the same argument in the *Fundamental Principles*, [ch. 7 f–g](.
 
 ---
 
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)

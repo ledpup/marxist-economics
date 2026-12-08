@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)
 
 ---
 
@@ -205,4 +205,4 @@ What the GIC treated as a separate question was the equivalent of Marx's *latent
 
 ---
 
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)

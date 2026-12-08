@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-workers-councils-and-the-economics-of-a-self-managed-society)
+[↑ Notes and research](README.md#on-workers-councils-and-the-economics-of-a-self-managed-society)
 
 ---
 
@@ -210,4 +210,4 @@ libcom posted the Brinton text in 2013 with the note: "We have significant disag
 
 ---
 
-[↑ Notes and research](../README.md#on-workers-councils-and-the-economics-of-a-self-managed-society)
+[↑ Notes and research](README.md#on-workers-councils-and-the-economics-of-a-self-managed-society)

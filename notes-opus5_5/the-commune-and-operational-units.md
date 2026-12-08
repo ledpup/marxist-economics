@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)
 
 ---
 

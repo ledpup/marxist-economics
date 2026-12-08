@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-the-fundamental-principles)
+[↑ Notes and research](README.md#on-the-fundamental-principles)
 
 ---
 
@@ -596,4 +596,4 @@ The GIC says outright that some things fall outside its "fundamental principles"
 
 ---
 
-[↑ Notes and research](../README.md#on-the-fundamental-principles)
+[↑ Notes and research](README.md#on-the-fundamental-principles)

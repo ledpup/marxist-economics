@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-the-fundamental-principles)
+[↑ Notes and research](README.md#on-the-fundamental-principles)
 
 ---
 
@@ -166,4 +166,4 @@ Two cautions (*my reading*):
 
 ---
 
-[↑ Notes and research](../README.md#on-the-fundamental-principles)
+[↑ Notes and research](README.md#on-the-fundamental-principles)
