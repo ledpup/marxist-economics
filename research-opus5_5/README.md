@@ -39,7 +39,7 @@ Castoriadis's 1957 programme for a society run by workers' councils.
 
 | Area | What it holds | Research date | Author |
 | --- | --- | --- | --- |
-| [Reception of *Workers' Councils and the Economics of a Self-Managed Society*](castoriadis-workers-councils-reception.md) | How the text was answered (largely as "market socialism"), and how Castoriadis himself returned to it from 1964 to 1995. Points marked *unverified* or *not read* still need checking. | 2026-12-06 | Claude (Opus 5.5) |
+| [Reception of *Workers' Councils and the Economics of a Self-Managed Society*](castoriadis-workers-councils-reception.md) | How the text was answered (largely as "market socialism", a label its mechanism doesn't bear out), and how Castoriadis himself returned to it from 1964 to 1995. Points marked *unverified* or *not read* still need checking. | 2026-12-06 | Claude (Opus 5.5) |
 | [The political model of *Workers' Councils and the Economics of a Self-Managed Society*](workers-councils-political-model.md) | A guide to the proposal without the polemic: every assembly and council, who can overturn whom, drawn in six diagrams, and the planning chapters. Lists where Solidarity's translation softens Curtis's. | 2026-12-06 | Claude (Opus 5.5) |
 
 ## Comparisons and extensions
