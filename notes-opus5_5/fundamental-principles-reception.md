@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-the-fundamental-principles)
+[↑ Notes and research](README.md#on-the-fundamental-principles)
 
 ---
 
@@ -88,4 +88,4 @@ Pannekoek, the GIC's closest theoretical ally, was at first sceptical. According
 
 ---
 
-[↑ Notes and research](../README.md#on-the-fundamental-principles)
+[↑ Notes and research](README.md#on-the-fundamental-principles)
