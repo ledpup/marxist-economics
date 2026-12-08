@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)
 
 ---
 
@@ -155,4 +155,4 @@ With these conditions, the idea is an addition to the GIC's model, not something
 
 ---
 
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)

@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-the-fundamental-principles)
+[↑ Notes and research](README.md#on-the-fundamental-principles)
 
 ---
 
@@ -125,4 +125,4 @@ How the 1930 chapters map onto the 1935 ones. "Words" are rough counts (see the 
 
 ---
 
-[↑ Notes and research](../README.md#on-the-fundamental-principles)
+[↑ Notes and research](README.md#on-the-fundamental-principles)

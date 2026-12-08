@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-towards-a-new-socialism)
+[↑ Notes and research](README.md#on-towards-a-new-socialism)
 
 ---
 
