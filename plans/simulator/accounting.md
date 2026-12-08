@@ -90,11 +90,15 @@ The power station and the waterworks are mixed units ([gap 15](gaps-decided.md#t
 
 ## Wear and tear (f)
 
-- **Machines:** productionHours ÷ lifeHours per hour of use, charged to the batch the machine was used on.
-- **Buildings:** productionHours ÷ (lifeYears × working days a year) per day, charged to the unit's pooled time for the period.
-- **Vehicles:** per hour driven, charged to the freight leg.
-- **Designs:** a mainline design is made in the shoe factory before its run ([gap 14](gaps-decided.md#the-economics)). While it is being made, the designer's hours are posted to the design, not to the period's output; they are still hours worked, credited and in L. Once the run starts, productionHours ÷ lifeUnits per pair, charged to each batch. If the line stops before lifeUnits, what is left is written off against the unit. On a boutique run the designer's hours are l on the run instead.
-- When a machine reaches its life, it is worn out and must be replaced. In phase 1 a replacement arrives from the rest of the economy.
+One rule for every [asset](data-model.md#asset) ([gap 68](gaps-decided.md#the-data)): f per unit of use = productionHours ÷ life, in the asset's own measure. Each use is an **AssetUse** record in the books: the asset's past labour passing into a product. No new hours are worked.
+
+- **Equipment:** per hour of use, charged to the run the machine or tool was used on. Equipment with a life in years (a workbench, a table) per day, to the unit's pooled time.
+- **Tooling** (lasts, moulds, cutting dies): per unit made, charged to each run.
+- **Buildings and networks:** productionHours ÷ (life in years × working days a year) per day, charged to the unit's pooled time for the period. A network's share goes into the production time of a kWh or a m³.
+- **Vehicles:** per hour driven, charged to the freight leg. **Containers:** per trip, charged to the leg they travel on.
+- **Designs:** a mainline design is made in the shoe factory before its run ([gap 14](gaps-decided.md#the-economics)). While it is being made, the designer's hours are posted to the design, not to the period's output; they are still hours worked, credited and in L. Once the run starts, productionHours ÷ life (the planned pairs) per pair, charged to each run. If the line stops early, what is left is written off against the unit. On a boutique run the designer's hours are l on the run instead.
+- **Fixed or circulating:** what lasts less than one accounting period (a needle, a blade) is not an asset but c, a consumable in the recipe ([policies.fixedCutOff](data-model.md#scenario-and-policies)).
+- When an asset reaches its life, it is worn out and must be replaced. In phase 1 a replacement arrives from the rest of the economy.
 
 ## Joint products: the by-product method
 
@@ -119,6 +123,7 @@ Checked after every tick in tests, and on demand in the app ([Testing](testing.m
 4. Over a closed period, a branch's overs and unders sum to zero.
 5. Certificates issued in a period ≤ hours of consumer goods available to households in that period.
 6. No certificate is ever transferred between units.
+7. Over its life, an asset's AssetUse hours plus any write-off add up to its productionHours.
 
 ## Reports
 

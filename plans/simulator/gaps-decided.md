@@ -6,7 +6,7 @@
 
 The gaps in the brief that have been settled, with the decision and why. Gaps keep the numbers they had while [open](gaps-in-the-brief.md#open). The answers that settled them are in [ledpup's answers on the gaps](gaps-answers.md).
 
-**Decided: 57.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57.
+**Decided: 58.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 68.
 
 ## The economics
 
@@ -45,7 +45,7 @@ The gaps in the brief that have been settled, with the decision and why. Gaps ke
   - The designer is credited each week for their hours like anyone else ([gap 10](#the-economics)). Their hours on a mainline design are in L when worked, and reach the pairs later, as the design wears. In a steady year a new design replaces the old one, so the two even out, as with machines.
   - *Why:* a design is not used up in one pair, and it is made before the shoes it is for. Pooling the designer's hours with setting-up and cleaning would hide that.
 
-  → [Accounting](accounting.md#wear-and-tear-f), [Data model](data-model.md#design), [Shoe scenario](shoe-scenario.md#units-buildings-and-functions)
+  → [Accounting](accounting.md#wear-and-tear-f), [Data model](data-model.md#asset), [Shoe scenario](shoe-scenario.md#units-buildings-and-functions)
 - **15. Mixed units: power and water.** The brief's power station charges units and supplies homes free ([E8](../../notes-opus5_5/fundamental-principles-economic-model.md#e8-the-payout-factor-with-mixed-units)). **Decision:** two mixed units, the power station and a **waterworks**, added. Each meters every consumer and splits its books by them:
   - **To units**, productive and public: a direct transfer at production time per kWh or per m³.
   - **To households**: free. The f + c of that share counts as public, in F<sub>p</sub> + C<sub>p</sub> less F'<sub>p</sub> + C'<sub>p</sub>, and lowers the payout factor.
@@ -162,11 +162,43 @@ The gaps in the brief that have been settled, with the decision and why. Gaps ke
   - **A fixed rule decides who goes where**, so runs repeat ([gap 35](#the-simulation)): when steps compete for a person or a machine, the oldest batch goes first, then the lower step id; of the free people with the role and skill, the one with the lowest id is chosen.
   - **Waiting goes to pooled time.** Time a freed person can only wait is worked time, credited like any other, and goes to the unit's pooled time with setting-up and support work ([Accounting](accounting.md#the-production-time-of-a-batch)). So do breaks: the whole working day is worked time, lunch included ([gap 44](#the-economics)). The standard therefore carries no allowances, as work study's would ([Work study](work-study.md#allowances)).
   - **Cases this covers without extra fields:** a machine left running unattended (a drum left turning, a kiln overnight) is a machine step with no crew; a fitter who only sets up is a short hand step of their own; a step can run several machines.
-  - **Machine wear** = the minutes of the machine steps × their machines, ÷ each machine type's lifeHours.
+  - **Machine wear** = the minutes of the machine steps × their machines, ÷ each machine's life in hours of use ([gap 68](#the-data)).
   - **Not covered yet: one person minding several machines at once.** A person works one step at a time, so a minder can't be on two machine steps together. That needs a share of a person's attention per step; it can come later ([Work study](work-study.md#several-machines-for-one-person-and-machine-interference)).
   - **Direct labour *l*** = standard labour per batch ÷ main output per batch. The pooled overheads are added separately ([data model](data-model.md#function)).
 
   → [Data model](data-model.md#function), [Simulation engine](simulation-engine.md#production), [Planning](planning.md), [Work study](work-study.md)
+- **68. One Asset for fixed means of production.** MachineType, VehicleType, a building's wear and a Design all charge f the same way: hours embodied, divided by a life measured in something (hours of use, hours driven, days, pairs made). WearEntry already treats them as one. A design is the odd one: it is not a thing, nothing about it wears out, and its "life" is a decision (the planned run), not use. But its hours are charged to f by the same rule. **Decision:** one **Asset** for all four, and for the other kinds of fixed means of production below.
+  - **For every asset:** `productionHours`, `life` (a quantity and its measure: `hoursUsed`, `hoursDriven`, `trips`, `unitsMade`, `days` or `years`), `used`, `state`. f charged so far = used × productionHours ÷ life.
+  - **For physical assets only:** `place`, `breakdownRate`, repair by a fitter. Null for a design. A design's states are `in design`, `in use` and `written off`; `broken` and `worn out` don't apply.
+  - A machine type becomes a Product with category `fixed` and asset fields, so when machine-building comes in, a function's output is a batch of machines, and installing one makes it an asset. A vehicle is an asset that moves and carries.
+  - **AssetUse** replaces WearEntry in the books. It records an asset's past labour passing into a product as f: no new hours are worked. Fields: asset, unit, tick, use (in the asset's own measure: 45 machine minutes, 12 km, 20 pairs, 1 day), hours (use × productionHours ÷ life, in seconds, the remainder carried), and what it is charged to (a run, or the unit's pooled time for the period, as a building's daily share). The asset's `used` is the sum of its uses, so it is a cache (as [gap 70](gaps-in-the-brief.md#the-data) proposes for running totals). In the product all of it is f, whatever the asset's own f/c/l split; for the view of a product's chain it can carry the asset's source branch.
+  - **A new invariant:** over its life, an asset's uses plus any write-off add up to its productionHours.
+  - **Kinds of asset**, by how they behave, not by what they are called:
+
+    | Kind | Examples | Life measured in | Physical | Moves | Breaks down | Phase |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | `equipment` | Sewing machine, press, hammer, workbench, table | Hours used, or years | Yes | No | Machines yes, hand tools no | 1 |
+    | `vehicle` | Lorry | Hours driven or km | Yes | Yes | Yes | 1 |
+    | `building` | Shoe factory, tannery | Years | Yes | No | No | 1 |
+    | `tooling` | Lasts, sole moulds, cutting dies, patterns | Units made (pairs) | Yes | No | Rarely | 1 |
+    | `container` | Reusable crates, pallets | Trips | Yes | Yes, with the batch | No | 1, if crates are reused |
+    | `network` | Power lines, water mains, sewers; roads later | Years | Yes, over many cells | No | Yes | 1 (roads later, [gap 49](#the-economics)) |
+    | `design` | A mainline design; later software and drawings | Units made | No | No | No | 1 |
+    | `land` | Cleared, drained, fenced or terraced fields | Years | Yes, over many cells | No | No | With agriculture |
+    | `living` | Draught and breeding animals, dairy herds, orchards, vines | Years | Yes | Animals yes | Illness | With agriculture |
+    | `resource` | Mine, quarry, forest, well | Years, with depletion recorded beside the hours | Yes | No | No | With mining or forestry |
+
+  - **No tool and machine split.** Marx's test (*Capital* I, ch. 15, section 1) is what moves the working part: the hand (a tool) or a mechanism (a machine), however it is powered. By that test a sewing machine is a machine, yet its operator sets the pace by guiding the cloth. What the simulation needs from the distinction is who sets the pace, and that is on the [step](data-model.md#step) already: `hand` or `machine` ([gap 10](#the-economics), [gap 57](#the-data)). So tools and machines are both `equipment`. An asset is tracked one by one (a sewing machine) or as a count with an average age (30 hammers).
+  - **Fixed or circulating** is the distinction that matters for the books (Marx, *Capital* II): whether something passes its hours on over many periods or within one. A needle or a blade used up within a period is c, a consumable in the recipe, not an asset. A policy sets the cut-off: by default, anything that lasts less than one accounting period is circulating.
+  - **Land** works like a building, over a set of map cells. Unimproved land and natural resources carry no hours: they are not products of labour. Only improvements (clearing, draining, fencing, terracing) and development (shafts, access roads) do. Improvements used up in a season (fertility, tillage) are c in the crop's recipe, not part of the asset. A resource's depletion is a physical quantity recorded beside the hours, as greenhouse gases are ([gap 50](#the-economics)).
+  - **Containers** go with the batch between units. Default: the freight unit owns them as a pool, and each trip is one use.
+  - **Networks** carry the power station's and the waterworks' f into the production time of a kWh and a m³.
+  - **Living assets** need c every day (feed) to stay in use, reproduce, and take years before they yield (an orchard).
+  - *To decide later* (phase 5, three shoe factories): if one design is used by several factories, whether its hours are spread over all their pairs, or each factory makes or takes its own copy ([gap 14](#the-economics) has the unit that made it use it).
+
+  - *Why:* ledpup's answers of 2026-12-07 and 2026-12-08. The books need one rule for f, whatever passes it on; a separate entity for each kind would repeat it. A design isn't a thing and doesn't wear out, but its hours reach the pairs by the same rule, so it is an asset with the physical fields empty. "Wear" names something that happens to an asset, not a kind of thing, so the record is AssetUse. The tool and machine split is left to the step, where the pace is decided.
+
+  → [Data model](data-model.md#asset), [Accounting](accounting.md#wear-and-tear-f)
 
 ## The simulation
 

@@ -9,9 +9,9 @@ The abstract model the simulation runs over. It is independent of language and s
 ## Principles
 
 - **Four layers.**
-  - *Definitions*: the catalogue, fixed for a scenario (roles, products, functions, machine types, branches).
-  - *The world*: what exists and changes (people, units, buildings, machines, batches, vehicles).
-  - *The books*: an append-only record of what happened (work, transfers, certificates, purchases).
+  - *Definitions*: the catalogue, fixed for a scenario (roles, products, functions, branches). Machine and vehicle types are products ([gap 68](gaps-decided.md#the-data)).
+  - *The world*: what exists and changes (people, units, buildings, assets, batches, vehicles).
+  - *The books*: an append-only record of what happened (work, transfers, asset use, certificates, purchases).
   - *Policies*: the rules a scenario chooses (payout factor timing, who is paid, joint-product method).
 - **Ids** are stable strings in scenario files (`role.shoemaker`, `bld.tannery`) and small integers at run time.
 - **Names are translation keys** for anything defined by the scenario (`role.shoemaker` → "Shoemaker" / "Zapatero"). People's names are plain text. See [Internationalisation](internationalisation.md).
@@ -23,20 +23,22 @@ The abstract model the simulation runs over. It is independent of language and s
 
 ```
 DEFINITIONS                         THE WORLD                               THE BOOKS
-                                    
-Branch ◄──── Product ◄─────────────── Batch (qty, f/c/l hours, place)        Account (per unit, per household)
-               ▲  ▲                     ▲                                      ▲
-               │  └── Recipe in/out ─┐  │ made / used by                       │ entries
-MachineType    │                     │  │                                      │
-   ▲           │     Function ◄──────┴── Building ──── OperationalUnit ────── Transfer (unit → unit)
-   └── Machine ┼──── (steps: roles,        │  (grid cell,     │ (productive/    WorkLog (person, hours)
-       (hours, │      machine types)       │   footprint)     │  public/mixed)  CertificateIssue
-        life)  │                           │                  │                 Purchase (household → store)
-Role ◄─────────┼──── Skill ◄── Person ─────┼── Employment ────┘
-               │               │  └── Household ── lives in ── Building (dwelling)
-VehicleType ◄──┴── Vehicle ── owned by the freight unit, driven by a Person; carries Shipment (Batch, from → to)
-```
 
+Branch ◄──── Product ◄─────────────── Batch (qty, f/c/l hours, place)        Account (per unit, per household)
+             (fixed: an asset type) ▲   ▲                                      ▲
+               ▲  └── Recipe in/out ─┐  │ made / used by                       │ entries
+               │                     │  │                                      │
+               │     Function ◄──────┴── Building ──── OperationalUnit ────── Transfer (unit → unit)
+               │     (steps: roles,        │  (grid cell,     │ (productive/    WorkLog (person, hours)
+               ├──── equipment)            │   footprint)     │  public/mixed)  AssetUse (asset → run or pool)
+               │                           │                  │                 CertificateIssue
+               └──── Asset ────────────────┴── held by ───────┘                 Purchase (household → store)
+                     (equipment, vehicle, building, tooling, container, network, design;
+                      productionHours, life, used)
+Role ◄─────────────── Skill ◄── Person ──── Employment ──── OperationalUnit
+                                 └── Household ── lives in ── Building (dwelling)
+Vehicle (an asset) ── owned by the freight unit, driven by a Person; carries Shipment (Batch, from → to)
+```
 ## Definitions
 
 ### Role
@@ -66,7 +68,8 @@ The brief's "Consumable", widened. A *kind* of thing; quantities of it are [batc
 | --- | --- |
 | id, nameKey | `prod.upper-leather` |
 | unit | `pair`, `m2`, `kg`, `m`, `kWh`, `m3`, `box`, `basket` |
-| category | `circulating` (raw material, consumable: c), `fixed` (machine, building: f), `consumer` (for households), `service` (freight, electricity, water, which are used as they are made) |
+| category | `circulating` (raw material, consumable: c), `fixed` (an asset type: a sewing machine, a lorry, a last: f), `consumer` (for households), `service` (freight, electricity, water, which are used as they are made). Whether something is fixed or circulating is set by how long it lasts: see [policies.fixedCutOff](#scenario-and-policies) |
+| asset | Fixed products only: the [asset type](#asset-types) |
 | branch | Which branch's social average applies |
 | initialHoursPerUnit | Production time on day one, before the books have any history. Split into f/c/l where known. Given as a money price (*estimate*) and converted by the key number, or in hours directly |
 | volume | m³ per unit, packed. What it takes up in a building's storage or a vehicle ([gap 27](gaps-decided.md#the-data)) |
@@ -92,7 +95,7 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | --- | --- |
 | inputs | Each input's quantity ÷ main output |
 | energy, water, effluent | Each ÷ main output. Electricity, water and effluent treatment are products, so they are rows of *A* like any other input |
-| steps (machine) | Machine wear: each machine step's minutes × its machines, ÷ the machine type's lifeHours |
+| steps (machine) | Machine wear: each machine step's minutes × its machines, ÷ the machine's life in hours of use ([asset type](#asset-types)). Tooling (lasts, moulds) per unit made, as for designs |
 | steps | Direct labour *l*: standard labour per batch (Σ people × minutes over the steps) ÷ main output ([gap 57](gaps-decided.md#the-data)) |
 
 - **Divide by the main output only.** By-products get no column of their own: Leontief allows one product per process, and the [by-product method](accounting.md#joint-products-the-by-product-method) leaves their hours with the main product.
@@ -110,7 +113,7 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | kind | `hand` or `machine`. A hand step runs at its crew's [pace](#skill), a machine step at the machine's pace, whoever is on it ([gap 10](gaps-decided.md#the-economics)) |
 | minutes | At standard pace (1) |
 | crew | List of (role, people, minimum skill level). Empty for a machine left running unattended |
-| machines | List of (machine type, count), for a machine step |
+| machines | List of (equipment product, count), for a machine step. A hand step can list hand tools and tooling the same way (a last, a hammer), so their use is charged |
 | after | The steps it waits for. Empty: it can start as soon as the batch does |
 
 Two figures follow from the steps, and neither is stored:
@@ -118,27 +121,36 @@ Two figures follow from the steps, and neither is stored:
 - **Standard labour per batch** = Σ over the steps of people × minutes. Parallel steps don't change it.
 - **Elapsed time per batch** = the longest chain of steps through after. It sets the function's capacity in batches a day.
 
-### MachineType
+### Asset types
 
-*New*, split from the brief's Machine.
-
-| Field | Notes |
-| --- | --- |
-| id, nameKey | `mt.sewing-machine` |
-| productionHours | Hours embodied in one machine |
-| lifeHours | Hours of use before it is worn out. f per hour of use = productionHours ÷ lifeHours |
-| breakdownRate | Chance per hour of use, drawn from the seed |
-
-### VehicleType
-
-*New.* Like MachineType, plus speed and capacity.
+*New* ([gap 68](gaps-decided.md#the-data)), in place of the brief's Machine and of MachineType and VehicleType. An asset type is a [product](#product) with category `fixed`, so machines and lorries are made and passed on like anything else: when machine-building comes in, a function's output is a batch of sewing machines, and installing one makes it an [asset](#asset). Its fields:
 
 | Field | Notes |
 | --- | --- |
-| id, nameKey, productionHours, lifeHours | As for MachineType (life in hours of driving) |
-| speed | Cells per simulated minute |
-| capacity | m³, loaded by the products' [volume](#product) ([gap 27](gaps-decided.md#the-data)) |
-| energy | kWh or fuel per cell travelled |
+| kind | One of the kinds below |
+| life | A quantity and its measure: `hoursUsed`, `hoursDriven`, `trips`, `unitsMade`, `days` or `years`. f per unit of use = productionHours ÷ life |
+| tracking | `each` (a sewing machine, a lorry) or `count` (30 hammers, with their average use) |
+| breakdownRate | Chance per unit of use, drawn from the seed. None for what doesn't break |
+| speed, capacity, energy | Vehicles only: cells per simulated minute; m³, loaded by the products' [volume](#product) ([gap 27](gaps-decided.md#the-data)); kWh or fuel per cell travelled |
+
+The kinds go by how an asset behaves, not by what it is called:
+
+| Kind | Examples | Life measured in | Physical | Moves | Breaks down | Phase |
+| --- | --- | --- | --- | --- | --- | --- |
+| `equipment` | Sewing machine, press, hammer, workbench, table | Hours used, or years | Yes | No | Machines yes, hand tools no | 1 |
+| `vehicle` | Lorry | Hours driven or km | Yes | Yes | Yes | 1 |
+| `building` | Shoe factory, tannery | Years | Yes | No | No | 1 |
+| `tooling` | Lasts, sole moulds, cutting dies, patterns | Units made (pairs) | Yes | No | Rarely | 1 |
+| `container` | Reusable crates, pallets | Trips | Yes | Yes, with the batch | No | 1, if crates are reused |
+| `network` | Power lines, water mains, sewers; roads later | Years | Yes, over many cells | No | Yes | 1 (roads later, [gap 49](gaps-decided.md#the-economics)) |
+| `design` | A mainline design; later software and drawings | Units made | No | No | No | 1 |
+| `land` | Cleared, drained, fenced or terraced fields | Years | Yes, over many cells | No | No | With agriculture |
+| `living` | Draught and breeding animals, dairy herds, orchards, vines | Years | Yes | Animals yes | Illness | With agriculture |
+| `resource` | Mine, quarry, forest, well | Years, with depletion recorded beside the hours | Yes | No | No | With mining or forestry |
+
+- **Tools and machines are one kind**, `equipment`. Marx's test (*Capital* I, ch. 15, section 1) is whether the hand or a mechanism moves the working part; what the simulation needs from it is who sets the pace, and that is on the [step](#step): `hand` or `machine`.
+- A building, a network, a design and land are one of a kind, with no product of their own: their asset carries the fields above itself.
+- **Land** and natural resources carry no hours: only improvements (clearing, draining, fencing, terracing) and development (shafts, access roads) do. Improvements used up in a season (fertility, tillage) are c in the crop's recipe.
 
 ## The world
 
@@ -178,33 +190,30 @@ From the brief.
 | location, footprint | Grid cell of the top-left corner; width × height in cells |
 | kind | For drawing only: `dwelling`, `works`, `store`, `warehouse`, `depot`, `public`, `power`, `gate` (the edge of the map). What a building does follows from its functions ([gap 28](gaps-decided.md#the-data)) |
 | functions | Functions it hosts, each with a number of workstations |
-| machines | Machine instances in it |
+| assets | The equipment and tooling in it ([assets](#asset)) |
 | stock | Batches held. Their total [volume](#product) can't exceed the storage limit |
 | capacity | Only the limits that fit the building ([gap 27](gaps-decided.md#the-data)). Homes and workplaces are separate buildings. `residents` for a dwelling; `workersOnShift` for a workplace; `storage` in m³ for a workplace or a building that distributes goods (store, warehouse, depot). A delivery that won't fit waits; a function whose output won't fit stops |
-| productionHours, lifeYears | Buildings wear too: part of f |
+| asset | Its [asset](#asset), of kind `building`, with its life in years: part of f |
 
-### Machine
+### Asset
 
-From the brief.
-
-| Field | Notes |
-| --- | --- |
-| id, type | |
-| building, function | Where it stands and what it is used for |
-| hoursUsed | Running total. Wear charged so far = hoursUsed × productionHours ÷ lifeHours |
-| state | `idle`, `working`, `broken`, `worn out` |
-
-### Design
-
-*New* ([gap 14](gaps-decided.md#the-economics)). A mainline design: fixed means of production made by the unit that uses it, and worn by the pair, not by the hour. Boutique designs are not recorded this way: their designer's hours are l on the run.
+*New* ([gap 68](gaps-decided.md#the-data)), in place of the brief's Machine and of Design. One fixed means of production: a sewing machine, a lorry, a building, a set of lasts, a crate, a power line, a design. The fields that don't fit a kind are empty: a design has no place and doesn't break.
 
 | Field | Notes |
 | --- | --- |
-| id, product, unit | The mainline product it is for, and the unit that made it and uses it |
-| productionHours | The designer's hours on it, split into f, c and l like any product's |
-| lifeUnits | The run's planned number of pairs |
-| unitsMade | Running total. Wear charged so far = unitsMade × productionHours ÷ lifeUnits |
-| state | `in design`, `in use`, `worn out`, `written off` |
+| id, kind | The [kind](#asset-types) |
+| type | The fixed product it is one of (`prod.sewing-machine`). Empty for a building, network, design or land, which are one of a kind |
+| unit | The unit that holds it. Containers: the freight unit's pool |
+| productionHours | The hours embodied in it, split into f, c and l like any product's: from the batch it came from, or at the start from the scenario |
+| life | A quantity and its measure, from its type or its own |
+| used | Running total, in the life's measure. A cache: the sum of its [AssetUse](#the-books) records. f passed on so far = used × productionHours ÷ life |
+| count | For an asset tracked as a count: how many (30 hammers); used is then their average |
+| place | A building (equipment, tooling), a footprint of cells (building, network, land), or with a vehicle or batch (vehicle, container). Empty for a design |
+| function | For equipment and tooling: the function it is used for |
+| for | Tooling and designs: the product it is for |
+| state | `idle`, `working`, `broken`, `worn out`, `written off`. A design: `in design`, `in use`, `written off` |
+
+**A design** ([gap 14](gaps-decided.md#the-economics)) is the mainline's: made by the unit that uses it, with the designer's hours as its productionHours, and its life the run's planned number of pairs. If the line stops before then, what is left is written off against the unit. Boutique designs are not assets: their designer's hours are l on the run.
 
 ### Batch
 
@@ -275,16 +284,15 @@ From the brief.
 
 ### Vehicle
 
-The brief's Transport, split into type and instance.
+The brief's Transport. A vehicle is an [asset](#asset) that moves and carries; this adds what moving needs.
 
 | Field | Notes |
 | --- | --- |
-| id, type | |
+| id, asset | Its [asset](#asset), of kind `vehicle`: type (speed, capacity), hours and life |
 | unit | The freight unit that owns it ([gap 16](gaps-decided.md#the-economics)) |
 | location, route | Current cell, and the cells ahead. Routes are straight lines or simple grid paths, not traffic |
 | cargo | Shipments |
 | driver | A person, employed by the freight unit (the brief's "operator") |
-| hoursUsed | For wear, as for machines |
 
 ### Shipment and Order
 
@@ -304,7 +312,7 @@ Append-only. See [Accounting](accounting.md) for what each one means.
 | Account | Owner (unit or household), balances: withdrawn from the community, transferred to the community, certificates held |
 | WorkLog | Person, unit, function, start, minutes worked |
 | Transfer | Direct transfer between units: date, from, to, batch, quantity, hours (f/c/l) |
-| WearEntry | Machine, building or design, unit, date, hours of f charged |
+| AssetUse | An asset's past labour passing into a product as f: no new hours are worked ([gap 68](gaps-decided.md#the-data)). Asset, unit, tick, use (in the asset's own measure: 45 machine minutes, 12 km, 20 pairs, 1 day), hours (use × productionHours ÷ life, in seconds, the remainder carried), charged to (a run, or the unit's pooled time for the period, as a building's daily share). In the product all of it is f, whatever the asset's own split; it can carry the asset's source branch for the view of a product's chain |
 | CertificateIssue | Person, household, period, hours worked, hours credited without work and why (retired, ill), payout factor, certificates issued |
 | Purchase | Household, store, product, quantity, hours |
 | PeriodClose | Period, branch social averages, each unit's over or under, payout factor |
@@ -324,6 +332,7 @@ A scenario is one file (JSON or YAML) holding the definitions, the starting worl
 | policies.workingWeek | Full-time hours a week (default 32: four days of 8), the days units run (default Monday to Friday), the full-time pattern (default four days, with the day off spread evenly over the week, and a five-day option) and part-time shift lengths (default 4 hours, morning or afternoon) |
 | policies.nonWorkers | Default ([gap 9](gaps-decided.md#the-economics)): children through child care, school and their household; retirement a choice from age 65, credited 20 hours a week on top of any hours worked, up to a full week (32) in all; the ill and injured credited their usual hours; anyone permanently unable to work, a full week. Nothing extra per child. Each can be switched off |
 | policies.childCare | Under 1: the primary carer is a full-time child carer, credited a full working week; the centre takes the child part-time only, up to the hours a week set here. From 1: the centre full-time, or a carer at home. From 6: school ([gap 8](gaps-decided.md#the-economics)) |
+| policies.fixedCutOff | What lasts less than this is circulating (c, a consumable in the recipe), not an asset: a needle, a blade. Default: one accounting period ([gap 68](gaps-decided.md#the-data)) |
 | policies.commuting | `notCosted` in phase 1 |
 | policies.dishonesty | *Later* ([gap 45](gaps-decided.md#the-simulation)). Per kind (theft, false reports, feigned illness, shirking): on or off, and a rate. Off by default |
 | keyNumber | Hours per unit of money, with the money unit (default 0.01667 a dollar, that is $60 an hour). Converts the scenario's opening money figures once, at tick 0; the conversion is entered in the books and the number is never used again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md)). With no money figures, not needed |
