@@ -47,7 +47,7 @@ The whole book is also available as a single file: [The_Imaginary_Institution_of
     - [v. Time and Creation](04_The_Social_Historical.md#v-time-and-creation)
     - [vi. The Social Institution of Time](04_The_Social_Historical.md#vi-the-social-institution-of-time)
     - [vii. Identitary Time and Imaginary Time](04_The_Social_Historical.md#vii-identitary-time-and-imaginary-time)
-    - [viii. Lack of Distinction between the Social and the Historical](04_The_Social_Historical.md#viii-lack-of-distinction-between-the-social-and-the-historical)
+    - [viii. Lack of Distinction between the Social and the Historical: Abstractions of Synchrony and of Diachrony](04_The_Social_Historical.md#viii-lack-of-distinction-between-the-social-and-the-historical-abstractions-of-synchrony-and-of-diachrony)
   - [5. The Social-Historical Institution: Legein and Teukhein](05_The_Social_Historical_Institution_Legein_and_Teukhein.md)
     - [i. Identitary Logic and Sets](05_The_Social_Historical_Institution_Legein_and_Teukhein.md#i-identitary-logic-and-sets)
     - [ii. The Social Institution of Ensembles](05_The_Social_Historical_Institution_Legein_and_Teukhein.md#ii-the-social-institution-of-ensembles)
