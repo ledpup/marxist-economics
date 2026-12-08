@@ -6,8 +6,8 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided.
 
-**Open: 16** (58–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
-**Decided: 57.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 15** (58–67 and 69–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
+**Decided: 58.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
@@ -54,36 +54,6 @@ What a city-building simulation needs in order to make the economy visible (work
 - **67. The map.** The model has a Location (a grid cell) but no grid: its size, what is in each cell, the roads people and lorries follow. Roads aren't costed (gap 49), but paths, placing buildings and drawing all need them. **Proposal:** a **Map**: width and height in cells; each cell's ground (`open`, `road`, `water`) and what occupies it (a building, or nothing). Paths run along roads, by a fixed rule so runs repeat. Drop Location's optional latitude and longitude until a real map is wanted.
 
   → [Data model](data-model.md#location), [User interface](user-interface.md#the-map)
-- **68. One Asset for fixed means of production.** MachineType, VehicleType, a building's wear and a Design all charge f the same way: hours embodied, divided by a life measured in something (hours of use, hours driven, days, pairs made). WearEntry already treats them as one. A design is the odd one: it is not a thing, nothing about it wears out, and its "life" is a decision (the planned run), not use. But its hours are charged to f by the same rule. **Proposal:** one **Asset** for all four.
-  - **For every asset:** `productionHours`, `life` (a quantity and its measure: `hoursUsed`, `hoursDriven`, `days`, `unitsMade`), `used`, `state`. f charged so far = used × productionHours ÷ life.
-  - **For physical assets only:** `place`, `breakdownRate`, repair by a fitter. Null for a design. A design's states are `in design`, `in use` and `written off`; `broken` and `worn out` don't apply.
-  - A machine type becomes a Product with category `fixed` and asset fields, so when machine-building comes in, a function's output is a batch of machines, and installing one makes it an asset. A vehicle is an asset that moves and carries.
-  - **AssetUse** replaces WearEntry in the books. It records an asset's past labour passing into a product as f: no new hours are worked. Fields: asset, unit, tick, use (in the asset's own measure: 45 machine minutes, 12 km, 20 pairs, 1 day), hours (use × productionHours ÷ life, in seconds, the remainder carried), and what it is charged to (a run, or the unit's pooled time for the period, as a building's daily share). The asset's `used` is the sum of its uses, so it is a cache (gap 70). In the product all of it is f, whatever the asset's own f/c/l split; for the view of a product's chain it can carry the asset's source branch.
-  - **A new invariant:** over its life, an asset's uses plus any write-off add up to its productionHours.
-  - **Kinds of asset**, by how they behave, not by what they are called:
-
-    | Kind | Examples | Life measured in | Physical | Moves | Breaks down | Phase |
-    | --- | --- | --- | --- | --- | --- | --- |
-    | `equipment` | Sewing machine, press, hammer, workbench, table | Hours used, or years | Yes | No | Machines yes, hand tools no | 1 |
-    | `vehicle` | Lorry | Hours driven or km | Yes | Yes | Yes | 1 |
-    | `building` | Shoe factory, tannery | Years | Yes | No | No | 1 |
-    | `tooling` | Lasts, sole moulds, cutting dies, patterns | Units made (pairs) | Yes | No | Rarely | 1 |
-    | `container` | Reusable crates, pallets | Trips | Yes | Yes, with the batch | No | 1, if crates are reused |
-    | `network` | Power lines, water mains, sewers; roads later | Years | Yes, over many cells | No | Yes | 1 (roads later, gap 49) |
-    | `design` | A mainline design; later software and drawings | Units made | No | No | No | 1 |
-    | `land` | Cleared, drained, fenced or terraced fields | Years | Yes, over many cells | No | No | With agriculture |
-    | `living` | Draught and breeding animals, dairy herds, orchards, vines | Years | Yes | Animals yes | Illness | With agriculture |
-    | `resource` | Mine, quarry, forest, well | Years, with depletion recorded beside the hours | Yes | No | No | With mining or forestry |
-
-  - **No tool and machine split.** Marx's test (*Capital* I, ch. 15, section 1) is what moves the working part: the hand (a tool) or a mechanism (a machine), however it is powered. By that test a sewing machine is a machine, yet its operator sets the pace by guiding the cloth. What the simulation needs from the distinction is who sets the pace, and that is on the [step](data-model.md#step) already: `hand` or `machine` (gaps 10 and 57). So tools and machines are both `equipment`. An asset is tracked one by one (a sewing machine) or as a count with an average age (30 hammers).
-  - **Fixed or circulating** is the distinction that matters for the books (Marx, *Capital* II): whether something passes its hours on over many periods or within one. A needle or a blade used up within a period is c, a consumable in the recipe, not an asset. A policy sets the cut-off: by default, anything that lasts less than one accounting period is circulating.
-  - **Land** works like a building, over a set of map cells. Unimproved land and natural resources carry no hours: they are not products of labour. Only improvements (clearing, draining, fencing, terracing) and development (shafts, access roads) do. Improvements used up in a season (fertility, tillage) are c in the crop's recipe, not part of the asset. A resource's depletion is a physical quantity recorded beside the hours, as greenhouse gases are (gap 50).
-  - **Containers** go with the batch between units. Default: the freight unit owns them as a pool, and each trip is one use.
-  - **Networks** carry the power station's and the waterworks' f into the production time of a kWh and a m³.
-  - **Living assets** need c every day (feed) to stay in use, reproduce, and take years before they yield (an orchard).
-  - *To decide later* (phase 5, three shoe factories): if one design is used by several factories, whether its hours are spread over all their pairs, or each factory makes or takes its own copy (gap 14 has the unit that made it use it).
-
-  → [Data model](data-model.md#machinetype), [Data model](data-model.md#design), [Accounting](accounting.md#wear-and-tear-f)
 - **69. Other shapes that repeat.** **Proposal:** one shape for each, used wherever it occurs.
   - **Storage:** batches in a place, up to a limit in m³. A building's stock, a vehicle's cargo and a household's holdings are all storage, and `Batch.place` already points to any of them.
   - **Absence:** person, kind (`retired`, `ill`, `injured`, `lookingForWork` after a dismissal (gap 48), `primaryCarer`), from, to, hours credited a week. It replaces `Person.retired` and `Person.illness`, and CertificateIssue's "credited without work and why" reads it.

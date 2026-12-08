@@ -367,6 +367,50 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 *Outcome:* gap 57 is decided as proposed, and no gap is open. The data model gains a Step entity in place of the Function's crew, machines and minutes; the engine's production section, the glossary (Recipe, and a new Step), the shoe scenario's recipe list and the planning plan follow it.
 
+## 2026-12-07: a review of the data model (gaps 58 to 73)
+
+*Context:* no gap was open. ledpup asked for a review of the data model.
+
+> Marxist-economics, data-model: review. Can it be simplified or generalised anywhere? Is this the first thing to create for the simulation? This sim will be similar to world/city building games. Like SimCity, Foundation, Banished, etc. Are there obvious gaps we're missing? I'm not intending to build an actual game. The idea is a simulation only, where people and buildings can be clicked to see what's happening, for the economics to be visible and show how it works.
+
+Claude found entity types that repeat one idea (machines, vehicles, buildings and designs; storage; absences; rules), fields that can be derived, and gaps a city-building simulation needs filled: work in progress, a status with its reason, stock targets, reports, the map, vacancies and council decisions, population, training. It suggested filling in the shoe recipes and building a thin slice in code before more work on the model.
+
+> Add to the gaps document
+
+*Outcome:* sixteen open gaps, 58 to 73, each with a proposal.
+
+## 2026-12-08: assets (gap 68)
+
+*Context:* gap 68 proposed one shape for machines, vehicles, buildings and designs, since all four pass their hours on as f by the same rule.
+
+> 68: design seems the odd one out. It's a concept, not a physical thing. But that could just be my feeling about it. If it fits conceptually…
+
+Claude agreed that a design shares the accounting but not the physical side, and proposed splitting the shape in two: Wear (the accounting) and Physical.
+
+> I think Wear as a category is no good. Wear is a process. Something wears out. A design never does.
+>
+> Asset for all 4 is probably better. Design could have nulls in the places it doesn't fit.
+
+> What would AssetCharge track? The labour time?
+
+Claude answered that it tracks past labour, the asset's productionHours, passing into a product as f, with no new hours worked; and proposed AssetUse as the name, since "charge" sounds like money.
+
+> AssetUse
+
+> We're missing tools and land as types of assets. Land isn't strictly required until we have agriculture. When I think about it, it can operate much like a building. Most land has been "improved": cleared of trees, fertilised, tilled, etc. All that is fixed time.
+>
+> Marx distinguishes tools from machines in who controls the pace. Is that the only distinction? A hammer and a table are tools. A spinning mule is a machine. A sewing machine seems like a tool to me. So the name and distinction don't fit.
+>
+> Any other type of asset?
+
+Claude answered that Marx's test is whether the hand or a mechanism moves the working part, however it is powered, so by his test a sewing machine is a machine; that what the simulation needs from the distinction, who sets the pace, is already on the step; and that the distinction the books need is fixed or circulating. It proposed kinds of asset by how they behave: equipment (tools and machines together), vehicle, building, tooling (lasts, moulds), container, network, design, and later land, living assets and natural resources.
+
+> Yes
+
+> Move gap 68 to decided and update the data model
+
+*Outcome:* gap 68 is decided. The data model replaces MachineType, VehicleType, Machine and Design with asset types (fixed products) and Asset, gives Vehicle and Building an asset each, replaces WearEntry with AssetUse, and adds the fixed or circulating cut-off as a policy. Accounting's wear and tear section gives the one rule for each kind and a seventh invariant; the glossary gains Asset and Asset use. Gaps 58 to 67 and 69 to 73 are open.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
