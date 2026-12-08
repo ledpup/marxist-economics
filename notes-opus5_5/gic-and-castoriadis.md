@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)
 
 ---
 
@@ -121,4 +121,4 @@ Not read: Castoriadis, "Value, Equality, Justice, Politics", in *Crossroads in t
 
 ---
 
-[↑ Notes and research](../README.md#comparisons-and-extensions)
+[↑ Notes and research](README.md#comparisons-and-extensions)

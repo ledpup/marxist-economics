@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-towards-a-new-socialism)
+[↑ Notes and research](README.md#on-towards-a-new-socialism)
 
 ---
 
@@ -165,4 +165,4 @@ Read in full: the repository's chapter 6 and the existing model notes. Cited fro
 
 ---
 
-[↑ Notes and research](../README.md#on-towards-a-new-socialism)
+[↑ Notes and research](README.md#on-towards-a-new-socialism)

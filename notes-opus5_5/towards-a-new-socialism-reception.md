@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-towards-a-new-socialism)
+[↑ Notes and research](README.md#on-towards-a-new-socialism)
 
 ---
 
@@ -203,4 +203,4 @@ The repository's own [note on market-clearing prices and the GIC](market-clearin
 
 ---
 
-[↑ Notes and research](../README.md#on-towards-a-new-socialism)
+[↑ Notes and research](README.md#on-towards-a-new-socialism)

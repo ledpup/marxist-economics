@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-the-critique-of-the-gotha-programme)
+[↑ Notes and research](README.md#on-the-critique-of-the-gotha-programme)
 
 ---
 
@@ -157,4 +157,4 @@ The polemic that makes up most of the text: Lassalle's phrases ("undiminished pr
 
 ---
 
-[↑ Notes and research](../README.md#on-the-critique-of-the-gotha-programme)
+[↑ Notes and research](README.md#on-the-critique-of-the-gotha-programme)

@@ -1,4 +1,4 @@
-[↑ Notes and research](../README.md#on-the-critique-of-the-gotha-programme)
+[↑ Notes and research](README.md#on-the-critique-of-the-gotha-programme)
 
 ---
 
