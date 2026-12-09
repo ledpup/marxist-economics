@@ -523,6 +523,24 @@ Claude revised the proposal: a skill level from 0 to 1,000, rising with hours wo
 
 *Outcome:* gap 67 moves to [Out of scope](out-of-scope.md), with the Map proposal kept for when it comes in. The data model's Location is x and y only; a building's footprint becomes a location, with a width and length later. Gap 30 is revised to match. The user interface's map section and phases 2 and 3 are marked out of scope for now. Gaps 70 to 73 are open.
 
+## 2026-12-10: no grid (gap 67)
+
+*Context:* gap 67's outcome left x and y counted in cells, since a vehicle's speed and fuel were set per cell.
+
+> x and y: don't count in cells. We won't have a grid. Grids can form if there is grid town plan. Socialism will not want boring gridded cities ultimately, but work with the natural environment to create beautiful and functional cities.
+
+*Outcome:* there is no grid. x and y are in metres; a vehicle's speed is in metres a minute and its fuel per km; networks and land run along a route or over an area, not over cells; people and vehicles move in straight lines between buildings. The grid proposal for the map is dropped: when the map comes in, it follows the town's plan and the land. Gap 30, the out-of-scope entry for gap 67, the data model, the engine, the interface, the shoe scenario and the README follow. The brief's "A grid is fine" and earlier answers that mention the grid are left as they were recorded.
+
+## 2026-12-10: fields that can be derived, and what a scenario gives (gaps 70 and 71)
+
+*Context:* gap 70 proposed dropping `Branch.products` and the `productive` and `public` values of `Role.kind`, and marking running totals as caches. Gap 71 proposed marking each field `scenario` or `run`.
+
+> Yes, do 70. Reread the current data-model to see if any more can be derived
+
+> You may want to do 71 at the same time
+
+*Outcome:* gaps 70 and 71 are decided. On a reread, Claude found more of gap 70's kind: lists that repeat a link held on the other side (a unit's buildings, a building's workstations, a person's employments, a household's members, a vehicle's cargo, a storage's batches), and values that follow from others (a unit's branches, a storage's limit, an absence's hours credited, a shipment's status, the order of runs). The data model gains a principle, "each fact is stored once", and drops or computes each of them. For gap 71, every world field is given by the scenario unless marked *Run*, and the few the engine alone sets are marked. Gaps 72 and 73 are open.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

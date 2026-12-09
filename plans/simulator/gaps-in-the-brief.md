@@ -6,23 +6,14 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
-**Open: 4** (70–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
-**Decided: 63.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 2** (72 and 73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
+**Decided: 65.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 **Out of scope: 6.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
 
-What a city-building simulation needs in order to make the economy visible (a history for the inspector), and places where the data model repeats one idea under several names.
-
-### The data
-
-- **70. Fields that can be derived.** **Proposal:** drop `Branch.products` (it repeats `Product.branch`), and the `productive` and `public` values of `Role.kind` (they follow from the unit of the employment; keep `care` and `study`, which policies need). Mark running totals (`hoursUsed`, `unitsMade`, account balances) as caches that can be rebuilt from the books, so the books stay the one source of truth.
-
-  → [Data model](data-model.md#principles)
-- **71. What a scenario gives, and what a run derives.** The model mixes what a scenario author writes (recipes, units, people, policies) with state the engine sets as it runs (`status`, `position`, `hoursUsed`, a run's steps). **Proposal:** mark each field `scenario` or `run`. The scenario file's schema is the first set only; a saved run holds both, with the books.
-
-  → [Data model](data-model.md#scenario-and-rules)
+What a city-building simulation needs in order to make the economy visible (a history for the inspector), and where to start building.
 
 ### The simulation
 

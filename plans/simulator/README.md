@@ -12,7 +12,7 @@ These are drafts. Most plans are stubs: they name the parts and the open questio
 
 To **see hours accumulate and move**. Workers' hours and the wear on machines enter a product. The product is passed on at its production time and becomes part of the next unit's means of production. The finished shoe reaches the consumer cooperative's store. A worker buys it with labour certificates and comes back to work the next day.
 
-The view is aerial, 2D and on a grid, a bit like SimCity. Goods are animated as they move, but this is not a transport simulation. Buildings and vehicles can be clicked to show who is there, what they are doing, and what the hours add up to.
+The view is aerial and 2D, a bit like SimCity, but on no grid: buildings stand where the town plan puts them. The view is out of scope for now ([gap 67](out-of-scope.md#the-data)). Goods are animated as they move, but this is not a transport simulation. Buildings and vehicles can be clicked to show who is there, what they are doing, and what the hours add up to.
 
 ## The plans
 
@@ -65,7 +65,8 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 - **Population** (2026-12-09): fixed in phase 1, with no births, deaths or moves, and runs kept to a year or two; replacement comes later (gap 59).
 - **Certificates are kept** (2026-12-09): unspent certificates don't lapse, so households can save (gap 62).
 - **Apprenticeships** (2026-12-09): later, a trainee serves an apprenticeship of one to three years, set by the role, credited as anyone; phase 1 starts everyone qualified (gap 60).
-- **No map for now** (2026-12-09): the map and the graphical layer, 2D or 3D, are out of scope; a building has x and y only, and gets a width and length later (gap 67).
+- **No map for now** (2026-12-09): the map and the graphical layer, 2D or 3D, are out of scope; there is no grid, and a building has x and y only, in metres, and gets a width and length later (gap 67).
+- **Each fact stored once** (2026-12-10): no lists that repeat a link held on the other side, no stored values that can be computed, and running totals are caches rebuilt from the books. Every field in the world comes from the scenario unless marked *Run*, set by the engine only (gaps 70 and 71).
 - **Buildings wear out** (2026-12-09): a building that reaches the end of its life without being renewed or refitted falls down; phase 1 runs are far shorter than that, and renewal comes with construction (gap 61).
 - **Recipe steps** (2026-12-07): a recipe is a set of steps, hand or machine, each with its minutes at standard pace, its crew and machines, and the steps it waits for. Steps run in parallel unless one waits for another, and batches overlap as on a line. Labour per batch is the sum of each step's people × minutes; elapsed time is the longest chain of steps. Waiting and breaks go to pooled time, so the standard carries no allowances (gap 57; see [Work study](work-study.md)).
 - **Assets** (2026-12-08): one Asset for every fixed means of production: equipment (tools and machines together, since the step says who sets the pace), vehicles, buildings, tooling, containers, networks and designs; land, living assets and natural resources later. A design has no place and doesn't break. Machine and vehicle types are products. One rule passes an asset's hours on as f, recorded as AssetUse; what lasts less than an accounting period is circulating (gap 68).
@@ -73,12 +74,12 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 
 - **Support work** (2026-12-02): every unit has the support roles a workplace needs (bookkeeper, clerk, storeperson, maintenance fitter, cleaner), its own or shared with other units. Their hours are the unit's l; the shoe factory's are inside the book's 62,500. A public accounting office records the town's direct transfers and issues certificates (gap 56, decided 2026-12-06).
 
-- **The data** (2026-11-23): Product (the kind) and Batch (a quantity, with its hours); functions carry recipes; every quantity is metric, with any US customary units a display layer only; the unit keeps the books and runs buildings, which hold functions and location on a grid; a person can work for several units; a household is a family, a sharehouse or a commune, and only some pool their certificates. The shoe town gains a medical centre in phase 1.
+- **The data** (2026-11-23): Product (the kind) and Batch (a quantity, with its hours); functions carry recipes; every quantity is metric, with any US customary units a display layer only; the unit keeps the books and runs buildings, which hold functions and a location; a person can work for several units; a household is a family, a sharehouse or a commune, and only some pool their certificates. The shoe town gains a medical centre in phase 1.
 
 ## Phases
 
 1. **Headless core.** Data model, books and a daily cycle for the shoe chain, time controls, run without graphics. Its yearly totals are checked against the book's 125,000 hours for 40,000 pairs.
-2. **Map.** Grid, buildings, zoom and pan, a selection panel for buildings. *Out of scope for now*, with the rest of the graphical layer ([gap 67](out-of-scope.md#the-data)).
+2. **Map.** Buildings, zoom and pan, a selection panel for buildings. *Out of scope for now*, with the rest of the graphical layer ([gap 67](out-of-scope.md#the-data)).
 3. **People and goods in motion.** People go to work and home again; shipments animate between buildings; vehicles can be clicked. *Out of scope for now*, as phase 2.
 4. **Views of the hours.** A product's hours broken down into f, c and l, the flow of hours along the chain, the books of each unit. Spanish.
 5. **Wider model.** Three shoe factories for a real social average; expansion. Then scale.

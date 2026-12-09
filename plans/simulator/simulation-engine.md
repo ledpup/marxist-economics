@@ -58,7 +58,7 @@ Each system sets the [status](data-model.md#status) of what it decides about, wi
 
 - Transport is a service any unit can call on, on demand ([gap 16](gaps-decided.md#the-economics)). When a batch is ready to go, the sending unit puts a shipment in a single queue shared by all units. The freight unit owns the vehicles and serves the queue first come, first served, as vehicles come free. The shipment waits at the sender until then.
 - Kept very simple: no priorities, no grouping of loads, no route planning.
-- Vehicles move in straight lines or along simple grid paths at their speed. No traffic, no road network in phase 1.
+- Vehicles move in straight lines between buildings at their speed. No traffic, no road network in phase 1.
 - On arrival, the goods and the freight leg are two direct transfers ([Accounting](accounting.md#direct-transfers)).
 
 ## Random numbers and determinism
