@@ -8,6 +8,8 @@
 
 ## The map
 
+*Out of scope for now* ([gap 67](out-of-scope.md#the-data)), with the rest of the graphical layer, 2D or 3D. What follows is kept for when it comes in.
+
 - Aerial, 2D, on a grid. Buildings are blocks with an icon for their kind; dwellings are smaller and clustered.
 - **Links** between units: a line for each regular supply route, its width by hours carried in the last day or week.
 - **Moving things:** vehicles carrying crates along the links; people as dots moving to and from work, however they travel (shown only when zoomed in).

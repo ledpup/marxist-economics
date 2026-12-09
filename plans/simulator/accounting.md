@@ -64,6 +64,7 @@ With one shoe factory, the average is that factory's figure. The phase 5 scenari
 - **Child carers and students** from age 12 are paid as public work ([gap 8](gaps-decided.md#the-economics)). Their hours are part of L<sub>p</sub>. Carers' hours, at the centre or at home, are recorded by the child care unit, within its budget; students' hours by the school. Child care uses few means of production (the centre's building and supplies; almost none at home), so it adds to the bottom line of the payout factor and hardly at all to the top. Both are [simulation rules](data-model.md#scenario-and-rules) and can be switched off to compare.
 - **People who don't work** are credited hours without working ([gap 9](gaps-decided.md#the-economics)): a retired person 20 hours a week (retirement is a choice from 65), as a top-up to their hours worked of at most 32 in all, the ill and injured their usual hours until they are fit. Certificates issued = hours credited × payout factor, as for hours worked. Credited hours (H) are not labour, so they are in neither L nor L<sub>p</sub>, but they claim a share of the product, so they go in the bottom line of the payout factor. Each group is a [simulation rule](data-model.md#scenario-and-rules) and can be switched off to compare. Children are provided for by child care and school, and consume out of their household's certificates, with nothing extra per child (the GIC's "great injustice", accepted).
 - Certificates are spent at the consumer cooperative's store on goods at their production time, including the store's own share ([Downstream](../../notes-opus5_5/fundamental-principles-economic-model.md#downstream-from-the-factory-to-the-worker)). Spent certificates are cancelled: they do not circulate (Marx's "theatre ticket").
+- **Unspent certificates are kept** ([gap 62](gaps-decided.md#the-economics)): they stay in the account from one period to the next and don't lapse, so a household can save. The balance is shown ([simulationRules.certificates](data-model.md#scenario-and-rules)).
 - A purchase takes the goods' hours out of the books as **individual consumption**. They are not added to the next product the worker makes: l is hours worked, not hours consumed ([gap 3](gaps-decided.md#the-economics)). The screen shows the loop from shoe to worker to work; the books show the shoe's hours ending at the store.
 
 ## The payout factor
@@ -102,6 +103,7 @@ One rule for every [asset](data-model.md#asset) ([gap 68](gaps-decided.md#the-da
 - **Designs:** a mainline design is made in the shoe factory before its run ([gap 14](gaps-decided.md#the-economics)). While it is being made, the designer's hours are posted to the design, not to the period's output; they are still hours worked, credited and in L. Once the run starts, productionHours ÷ life (the planned pairs) per pair, charged to each run. If the line stops early, what is left is written off against the unit. On a boutique run the designer's hours are l on the run instead.
 - **Fixed or circulating:** what lasts less than one accounting period (a needle, a blade) is not an asset but c, a consumable in the recipe ([simulationRules.fixedCutOff](data-model.md#scenario-and-rules)).
 - When an asset reaches its life, it is worn out and must be replaced. In phase 1 a replacement arrives from the rest of the economy.
+- **A building** can't arrive through the gate. Phase 1 runs are far shorter than a building's life; if a run does reach it without the building being renewed or refitted, the building falls down and its functions stop ([gap 61](gaps-decided.md#the-economics)). Renewal comes with construction ([gap 19](out-of-scope.md#the-economics)).
 
 ## Joint products: the by-product method
 
@@ -125,7 +127,7 @@ Checked after every tick in tests, and on demand in the app ([Testing](testing.m
 2. Hours are conserved: hours in all stocks + consumed + scrapped = hours entered (labour + wear + arrivals from the rest of the economy).
 3. For each unit in each period: transferred to the community = (f + c + l) + over/under.
 4. Over a closed period, a branch's overs and unders sum to zero.
-5. Certificates issued in a period ≤ hours of consumer goods available to households in that period.
+5. Certificates spent in a period ≤ hours of consumer goods available to households in that period. Spent, not issued: certificates saved in one period can be spent in a later one ([gap 62](gaps-decided.md#the-economics)).
 6. No certificate is ever transferred between units.
 7. Over its life, an asset's AssetUse hours plus any write-off add up to its productionHours.
 

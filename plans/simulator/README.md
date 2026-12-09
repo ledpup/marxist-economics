@@ -63,6 +63,10 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 - **Workers' democracy** (2026-11-14): each unit is run by its workers' council, which sets its own working week, shifts and part-time patterns and can dismiss as a last resort. Councils, not trade unions. A job for those who want one, not full employment. See [Workers' democracy](workers-democracy.md).
 - **Leaving a unit** (2026-12-06; out of scope for now, 2026-12-09, with the vacancies and council decisions of gap 58): a dismissal is voted by the unit's assembly, with the reason in its books, and can be appealed to a body set up by the congress of councils. Someone dismissed, or whose unit shrinks or closes, is credited their usual hours for 8 weeks while they look; units post vacancies and their assemblies accept or decline applicants (gap 48).
 - **Population** (2026-12-09): fixed in phase 1, with no births, deaths or moves, and runs kept to a year or two; replacement comes later (gap 59).
+- **Certificates are kept** (2026-12-09): unspent certificates don't lapse, so households can save (gap 62).
+- **Apprenticeships** (2026-12-09): later, a trainee serves an apprenticeship of one to three years, set by the role, credited as anyone; phase 1 starts everyone qualified (gap 60).
+- **No map for now** (2026-12-09): the map and the graphical layer, 2D or 3D, are out of scope; a building has x and y only, and gets a width and length later (gap 67).
+- **Buildings wear out** (2026-12-09): a building that reaches the end of its life without being renewed or refitted falls down; phase 1 runs are far shorter than that, and renewal comes with construction (gap 61).
 - **Recipe steps** (2026-12-07): a recipe is a set of steps, hand or machine, each with its minutes at standard pace, its crew and machines, and the steps it waits for. Steps run in parallel unless one waits for another, and batches overlap as on a line. Labour per batch is the sum of each step's people × minutes; elapsed time is the longest chain of steps. Waiting and breaks go to pooled time, so the standard carries no allowances (gap 57; see [Work study](work-study.md)).
 - **Assets** (2026-12-08): one Asset for every fixed means of production: equipment (tools and machines together, since the step says who sets the pace), vehicles, buildings, tooling, containers, networks and designs; land, living assets and natural resources later. A design has no place and doesn't break. Machine and vehicle types are products. One rule passes an asset's hours on as f, recorded as AssetUse; what lasts less than an accounting period is circulating (gap 68).
 - **The simulation** (2026-11-11): a tick is one simulated minute, and play starts at real time; certificates weekly, books closed monthly and yearly. Hours are integer seconds, with remainders carried so the books balance exactly. Goods move in batches. Runs can be saved and loaded, and the books exported as CSV. Dishonesty (theft, cooking the books, shirking) comes soon after the first builds, but from phase 1 the engine keeps what happened apart from what was reported, and the books are written only from reports.
@@ -73,9 +77,9 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 
 ## Phases
 
-1. **Headless core.** Data model, books and a daily cycle for the shoe chain, run without graphics. Its yearly totals are checked against the book's 125,000 hours for 40,000 pairs.
-2. **Map.** Grid, buildings, zoom and pan, time controls, a selection panel for buildings.
-3. **People and goods in motion.** People go to work and home again; shipments animate between buildings; vehicles can be clicked.
+1. **Headless core.** Data model, books and a daily cycle for the shoe chain, time controls, run without graphics. Its yearly totals are checked against the book's 125,000 hours for 40,000 pairs.
+2. **Map.** Grid, buildings, zoom and pan, a selection panel for buildings. *Out of scope for now*, with the rest of the graphical layer ([gap 67](out-of-scope.md#the-data)).
+3. **People and goods in motion.** People go to work and home again; shipments animate between buildings; vehicles can be clicked. *Out of scope for now*, as phase 2.
 4. **Views of the hours.** A product's hours broken down into f, c and l, the flow of hours along the chain, the books of each unit. Spanish.
 5. **Wider model.** Three shoe factories for a real social average; expansion. Then scale.
 

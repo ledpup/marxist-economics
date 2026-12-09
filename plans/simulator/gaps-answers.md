@@ -487,6 +487,42 @@ Claude said yes, exactly in phase 1, with two cautions: losses in the lines and 
 
 *Outcome:* a new page, [Out of scope](out-of-scope.md). Gaps 48 and 58 go there, with gap 48's decision and gap 58's proposal kept for when they come in, and so do the decided gaps that were already out of scope: 19 (expansion, large projects, the disaster fund), 43 (housing) and 50 (greenhouse gases). The page also lists what other decisions leave out: luxury goods, new technology, roads, commuting, repairs and the choice of materials. Gap 59 is decided as proposed: `simulationRules.population` is `fixed` in phase 1, and `replacement` is developed later. The data model gains the rule, and marks `lookingForWork` and dismissal as out of scope for now. Gaps 60 to 62, 67 and 70 to 73 are open.
 
+## 2026-12-09: certificates are kept (gap 62)
+
+*Context:* gap 62 asked what happens to certificates left unspent at the end of a period, which the GIC doesn't say. It proposed a simulation rule `simulationRules.certificates`: `keep` (they don't lapse, and the balance is shown) or `lapse` after a set number of periods, with invariant 5 checked against what is spent, not what is held.
+
+> 62: yes, go with certificates = keep. This permits saving
+
+*Outcome:* gap 62 is decided and moved to the decided gaps. The data model gains `simulationRules.certificates`, set to `keep`; `lapse` can be added later to compare. The accounting plan says that unspent certificates stay in the account, and its invariant 5 now compares certificates spent in a period, not issued, with the consumer goods available. Gaps 60, 61, 67 and 70 to 73 are open.
+
+## 2026-12-09: trainees serve an apprenticeship (gap 60)
+
+*Context:* gap 60 proposed that a trainee be an employment with `trainee: true`, whose pace starts low and rises.
+
+> 60. Training: why not use a number for skill level and have it slowly up? Above threshold they're not a trainee anymore
+
+Claude revised the proposal: a skill level from 0 to 1,000, rising with hours worked in the role, and a qualified level per role below which a person is a trainee.
+
+> Actually, undo that. That makes this too computer game like. trainee is better. An aprenticeship for 1-3 years or something like that is how it works in the real world.
+
+*Outcome:* the revision is undone, and the proposal keeps `trainee: true` on the employment, now for an apprenticeship of a set length by role, one to three years, after which the trainee is qualified. Gap 60 stays open.
+
+## 2026-12-09: apprenticeships, and buildings that fall down (gaps 60 and 61)
+
+*Context:* gap 60 proposed a trainee as an employment with `trainee: true`, for an apprenticeship of one to three years set by the role. Gap 61 proposed that, since phase 1 runs are far shorter than a building's life, nothing be done about a worn-out building until construction comes in (gap 19).
+
+> yes, mark 60 decided. 61 also. If we run the simulation to the extent of the buildings life without it being renewed/refitted, then it can just stop working as a building - fall down or something.
+
+*Outcome:* gaps 60 and 61 are decided and moved to the decided gaps. The data model's Role gains `apprenticeship` and Employment gains `trainee` (false for everyone in phase 1). For gap 61, a building that reaches the end of its life without being renewed or refitted falls down: its asset's status is `fallen down` and its functions stop. The accounting plan's wear and tear section says so. Gaps 67 and 70 to 73 are open.
+
+## 2026-12-09: no map for now (gap 67)
+
+*Context:* gap 67 proposed a Map: width and height in cells, each cell's ground and what occupies it, with paths along roads; and dropping Location's optional latitude and longitude.
+
+> 67: map, and 2d/3d graphically layer out of scope for now. Drop latitude and longitude. Buildings can have a location in x and y, and later we'll give it dimensions (width and length).
+
+*Outcome:* gap 67 moves to [Out of scope](out-of-scope.md), with the Map proposal kept for when it comes in. The data model's Location is x and y only; a building's footprint becomes a location, with a width and length later. Gap 30 is revised to match. The user interface's map section and phases 2 and 3 are marked out of scope for now. Gaps 70 to 73 are open.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

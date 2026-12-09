@@ -6,7 +6,7 @@
 
 What the simulation leaves out for now. Gaps keep the numbers they had while [open](gaps-in-the-brief.md#open) or [decided](gaps-decided.md). Each keeps what was decided or proposed for it, so the design is ready when it comes in, and says why it is left out. The answers that put them here are in [ledpup's answers on the gaps](gaps-answers.md).
 
-**Out of scope: 5.** 19, 43, 48, 50, 58.
+**Out of scope: 6.** 19, 43, 48, 50, 58, 67.
 
 ## The economics
 
@@ -34,6 +34,7 @@ What the simulation leaves out for now. Gaps keep the numbers they had while [op
   → [Data model](data-model.md#employment), [Workers' democracy](workers-democracy.md#what-the-simulation-takes-from-this)
 
   **Out of scope for now** (2026-12-09), with gap 48, which it would record. The proposal is kept for when it comes in. Until then a council's decisions are inputs to a run, not records in its books.
+- **67. The map, and the graphics.** The model had a Location (a grid cell) but no map: its size, what is in each cell, the roads people and lorries follow. Roads aren't costed ([gap 49](gaps-decided.md#the-economics)), but paths, placing buildings and drawing all need them. **Decision** (2026-12-09): the map and the graphical layer, 2D or 3D, are out of scope for now. A Location is x and y only: latitude and longitude are dropped. A building has a location; later it gets dimensions, a width and a length. **Proposal**, kept for when the map comes in: a **Map**, with a width and height in cells, and for each cell its ground (`open`, `road`, `water`) and what occupies it (a building, or nothing). Paths run along roads, by a fixed rule so runs repeat. *Why:* ledpup's answer of 2026-12-09. The headless core (phase 1) follows the hours without drawing them, and a building's x and y are enough for the distances freight and people travel. → [Data model](data-model.md#location), [User interface](user-interface.md#the-map)
 
 ## Left out within other decisions
 

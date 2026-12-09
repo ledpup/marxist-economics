@@ -29,8 +29,8 @@ Branch ◄──── Product ◄─────────────── 
                ▲  └── Recipe in/out ─┐  │ made / used by                       │ entries
                │                     │  │                                      │
                │     Function ◄──────┴── Building ──── OperationalUnit ────── Transfer (unit → unit)
-               │     (steps: roles,        │  (grid cell,     │ (productive/    WorkLog (person, hours)
-               ├──── equipment)            │   footprint)     │  public/mixed)  AssetUse (asset → run or pool)
+               │     (steps: roles,        │  (x, y)          │ (productive/    WorkLog (person, hours)
+               ├──── equipment)            │                  │  public/mixed)  AssetUse (asset → run or pool)
                │                           │                  │                 CertificateIssue
                └──── Asset ────────────────┴── held by ───────┘                 Purchase (household → store)
                      (equipment, vehicle, building, tooling, container, network, design;
@@ -51,6 +51,7 @@ From the brief. A kind of work.
 | id, nameKey | `role.shoemaker`. In Spanish, named by the trade or activity, not the person: see [Internationalisation](internationalisation.md#job-titles) |
 | kind | `productive`, `public`, `care` (child carer), `study` (student). Decides what policy applies to certificates |
 | work | `direct` (crews a function, so its minutes go on batches) or `support` (bookkeeper, clerk, storeperson, maintenance fitter, cleaner: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)) |
+| apprenticeship | How long a trainee in the role trains before they are qualified, one to three years. Empty for a role learnt on the job ([gap 60](gaps-decided.md#the-economics)) |
 
 ### Branch
 
@@ -155,12 +156,11 @@ The kinds go by how an asset behaves, not by what it is called:
 
 ### Location
 
-From the brief, changed from latitude and longitude to the grid.
+From the brief, changed from latitude and longitude to x and y ([gap 67](out-of-scope.md#the-data)). The map and the graphics are out of scope for now.
 
 | Field | Notes |
 | --- | --- |
-| x, y | Grid cell |
-| lat, long | Optional. For placing the grid on a real map later |
+| x, y | Position, in cells. Distances between buildings (freight, people going to work) are measured from it |
 
 ### OperationalUnit
 
@@ -186,7 +186,7 @@ From the brief.
 | --- | --- |
 | id, name | |
 | unit | The operational unit that runs it. Dwellings have none: they are existing housing, outside the books for now, with no hours and no wear ([gap 43](out-of-scope.md#the-economics)) |
-| location, footprint | Grid cell of the top-left corner; width × height in cells |
+| location | Its [x and y](#location). *Later*, with the map: its dimensions, a width and a length ([gap 67](out-of-scope.md#the-data)) |
 | kind | For drawing only: `dwelling`, `works`, `store`, `warehouse`, `depot`, `public`, `power`, `gate` (the edge of the map). What a building does follows from its functions ([gap 28](gaps-decided.md#the-data)) |
 | workstations | Its [workstations](#workstation): one for each function it hosts |
 | assets | The equipment and tooling in it ([assets](#asset)) |
@@ -235,7 +235,7 @@ When the last step is done, the run becomes a [batch](#batch) in the building's 
 | life | A quantity and its measure, from its type or its own |
 | used | Running total, in the life's measure. A cache: the sum of its [AssetUse](#the-books) records. f passed on so far = used × productionHours ÷ life |
 | count | For an asset tracked as a count: how many (30 hammers); used is then their average |
-| place | A building (equipment, tooling), a footprint of cells (building, network, land), or with a vehicle or batch (vehicle, container). Empty for a design |
+| place | A building (equipment, tooling), a location (building, network, land), or with a vehicle or batch (vehicle, container). Empty for a design |
 | workstation | For equipment and tooling: the [workstation](#workstation) it is assigned to |
 | for | Tooling and designs: the product it is for |
 | status | Its [status](#status). States: `idle`, `working`, `broken`, `worn out`, `written off`; a vehicle also `loading`, `travelling`, `unloading`. A design: `in design`, `in use`, `written off` |
@@ -314,6 +314,7 @@ From the brief.
 | place | The building where the work is done. Usually the unit's own; a child carer caring at home works in their own dwelling ([gap 8](gaps-decided.md#the-economics)) |
 | hoursPerWeek, shift | Full time is 32 hours ([gap 44](gaps-decided.md#the-economics)). Anyone of working age may choose part-time ([gap 9](gaps-decided.md#the-economics)). Shift: start time and days. A child carer who also works part-time in a productive unit has two employments |
 | from, to | Dates |
+| trainee | *Later* ([gap 60](gaps-decided.md#the-economics)). True for an apprentice, for the role's apprenticeship from `from`; then they are qualified. Their hours are credited as anyone's; their pace starts low and rises. False for everyone in phase 1 |
 | endReason | `left`, `retired`, `unitShrank`, `dismissed`. A dismissal is decided by the unit's council ([gap 47](gaps-decided.md#the-economics)). How, and what follows, is [gap 48](out-of-scope.md#the-economics), out of scope for now |
 
 ### Absence
@@ -402,6 +403,7 @@ A scenario is one file (JSON or YAML) holding the definitions, the starting worl
 | simulationRules.fixedCutOff | What lasts less than this is circulating (c, a consumable in the recipe), not an asset: a needle, a blade. Default: one accounting period ([gap 68](gaps-decided.md#the-data)) |
 | simulationRules.networkLosses | Per metered product: the share lost between the plant and its users (lines, leaks). It goes into the production time per kWh or m³, shared by every user, and is taken off before homes' use is found by subtraction. Default 0 in phase 1 ([gap 69](gaps-decided.md#the-data)) |
 | simulationRules.population | `fixed` in phase 1: no births, deaths or moves, and runs kept to a year or two. Later, `replacement`: births, deaths and moves at rates from the seed, so the age structure stays steady ([gap 59](gaps-decided.md#the-economics)) |
+| simulationRules.certificates | `keep`: unspent certificates don't lapse, so a household can save, and its balance is shown ([gap 62](gaps-decided.md#the-economics)). Later, perhaps `lapse` after a set number of periods, to compare |
 | simulationRules.commuting | `notCosted` in phase 1 |
 | simulationRules.dishonesty | *Later* ([gap 45](gaps-decided.md#the-simulation)). Per kind (theft, false reports, feigned illness, shirking): on or off, and a rate. Off by default |
 | keyNumber | Hours per unit of money, with the money unit (default 0.01667 a dollar, that is $60 an hour). Converts the scenario's opening money figures once, at tick 0; the conversion is entered in the books and the number is never used again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md)). With no money figures, not needed |
