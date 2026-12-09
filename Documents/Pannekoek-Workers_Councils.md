@@ -2,7 +2,7 @@
 title: "Workers' Councils"
 author: "Anton Pannekoek"
 source: "https://www.marxists.org/archive/pannekoe/1947/workers-councils.htm"
-pdf: "../PDFs/WORKERS' COUNCILS.pdf"
+pdf: "../PDFs/Pannekoek-WORKERS' COUNCILS.pdf"
 ---
 
 # Workers' Councils

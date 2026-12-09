@@ -11,7 +11,7 @@
 
 Source: <https://www.marxists.org/archive/pannekoe/1947/workers-councils.htm>
 
-The whole book is also available as a single file: [Workers_Councils.md](../Workers_Councils.md).
+The whole book is also available as a single file: [Pannekoek-Workers_Councils.md](../Pannekoek-Workers_Councils.md).
 
 ---
 

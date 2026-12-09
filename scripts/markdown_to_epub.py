@@ -67,8 +67,8 @@ BOOKS = {
         "split": 1},
     "Documents/towards_a_new_socialism.md": {
         "cover": "PDFs/TOWARDS A NEW SOCIALISM.pdf", "split": 1},
-    "Documents/Workers_Councils.md": {
-        "cover": "PDFs/WORKERS' COUNCILS.pdf", "split": 2},
+    "Documents/Pannekoek-Workers_Councils.md": {
+        "cover": "PDFs/Pannekoek-WORKERS' COUNCILS.pdf", "split": 2},
     # The text is from marxists.org; the cover is the front (right) half of
     # the first page of a scan of the 1972 pamphlet, which shows both covers.
     "Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md": {
