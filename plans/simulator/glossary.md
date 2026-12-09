@@ -52,7 +52,7 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Rest of the economy | resto de la economía | The aggregate unit at the map's edge |
 | Batch, crate | lote, caja | |
 | Function | función | |
-| Recipe | receta | What a function needs and makes for one batch: inputs, outputs (main or by-product), the steps of the work, power. The standard term in batch manufacturing. Divided by the batch size, its input lines give the [technical coefficients](#planning) |
+| Recipe | receta | What a function needs and makes for one batch: inputs (power and water among them), outputs (main, by-product or waste), the steps of the work. The standard term in batch manufacturing. Divided by the batch size, its input lines give the [technical coefficients](#planning) |
 | Asset | activo | A fixed means of production: equipment (tools and machines), a vehicle, a building, tooling, a container, a network, a design; later land, living assets and natural resources. Its hours pass into products as f by one rule ([gap 68](gaps-decided.md#the-data)) |
 | Asset use | uso del activo | The record of an asset's past labour passing into a product as f. No new hours are worked |
 | Step | paso | One piece of the work on a batch: hand or machine, its minutes at standard pace, its crew and machines, and the steps it waits for. Steps that don't wait for each other run in parallel ([gap 57](gaps-decided.md#the-data)) |
@@ -63,10 +63,13 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Medical centre | centro médico | A public unit, free to use |
 | Child care unit | unidad de cuidado infantil | The public unit that runs the child care centre and records child carers' hours |
 | Child care centre | centro de cuidado infantil | |
+| Free supply | suministro gratuito | What a mixed unit gives homes free in a period: what it supplied, less the units' metered use and losses ([Accounting](accounting.md#mixed-units)) |
 | Waterworks | planta de agua | The mixed unit that supplies water and treats sewage: charged to units, free to homes |
-| Effluent | efluente | Waste water from a unit, treated by the waterworks and charged to the unit |
+| Effluent | efluente | Waste water from a unit: a waste output of its recipe, treated by the waterworks and charged to the unit |
 | Pace | ritmo | How fast a person works by hand |
 | Seed | semilla | |
+| Simulation rules | reglas de la simulación | The settings a scenario gives a run (SimulationRules). They stand for decisions of the congress of councils ([data model](data-model.md#scenario-and-rules)) |
+| Council policies | políticas del consejo | A council's own settings (CouncilPolicies), in the same shape as the simulation rules, which they override for its unit: the working week, shifts, boutique days ([gap 47](gaps-decided.md#the-economics)) |
 
 ## Planning
 

@@ -6,8 +6,8 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided.
 
-**Open: 15** (58–67 and 69–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
-**Decided: 58.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 14** (58–67 and 70–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
+**Decided: 59.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
@@ -19,19 +19,19 @@ What a city-building simulation needs in order to make the economy visible (work
 - **58. Vacancies, applications and council decisions.** Gap 48 decided that units post vacancies and their assemblies accept or decline applicants, and that a dismissal is voted, recorded and can be appealed. None of these is in the [data model](data-model.md), and the council's other decisions (its working rules, gap 47) have no record either. **Proposal:**
   - **Vacancy:** unit, role, hours a week, posted, filled or withdrawn.
   - **Application:** person, vacancy, date, accepted or declined.
-  - **Decision:** unit, date, kind (`rules`, `admit`, `dismiss`, `appeal`), what was decided, the reason. Kept in the books, so a click on a unit shows its council's record. This makes [workers' democracy](workers-democracy.md) visible, as the hours are.
+  - **Decision:** unit, date, kind (`policies`, `admit`, `dismiss`, `appeal`), what was decided, the reason. Kept in the books, so a click on a unit shows its council's record. This makes [workers' democracy](workers-democracy.md) visible, as the hours are.
 
   → [Data model](data-model.md#employment), [Workers' democracy](workers-democracy.md#what-the-simulation-takes-from-this)
-- **59. Population over time.** People age (children turn 12 and are paid to study; adults reach 65 and may retire), but nobody is born, dies, or moves in or out. A run of several years ages the town and leaves posts empty. **Proposal:** a policy `policies.population`: `fixed` (the default for phase 1: no births, deaths or moves, and runs kept to a year or two) or `replacement` (later: births, deaths and moves at rates from the seed, so the age structure stays steady, as simple reproduction needs).
+- **59. Population over time.** People age (children turn 12 and are paid to study; adults reach 65 and may retire), but nobody is born, dies, or moves in or out. A run of several years ages the town and leaves posts empty. **Proposal:** a simulation rule `simulationRules.population`: `fixed` (the default for phase 1: no births, deaths or moves, and runs kept to a year or two) or `replacement` (later: births, deaths and moves at rates from the seed, so the age structure stays steady, as simple reproduction needs).
 
-  → [Data model](data-model.md#scenario-and-policies)
+  → [Data model](data-model.md#scenario-and-rules)
 - **60. Training: how someone gets a role.** A Skill has a level and a pace that rises with experience, but nothing says how a person gets a skill in the first place. It will matter once people retire or are dismissed and a post has to be filled, and boutique lines (gap 46) have trainees. **Proposal:** phase 1 gives everyone their skills at the start. Later, a trainee is an employment in the role with `trainee: true`: their hours are worked and credited as anyone's, their pace starts low and rises, and the slower work raises the unit's production time, as gap 10 already allows for. Training at the school (students from 12) can come later still.
 
   → [Data model](data-model.md#skill)
 - **61. The end of a building's life.** Worn-out machines are replaced through the gate (phase 1), but buildings wear too (`lifeYears`) and nothing says what happens when one is worn out. **Proposal:** in phase 1, runs are far shorter than a building's life, so say so and do nothing. When construction comes in (with expansion, gap 19), a building is replaced or renewed by a construction unit, like any fixed means of production.
 
   → [Accounting](accounting.md#wear-and-tear-f)
-- **62. Certificates between periods.** The books have certificates issued and spent, but not what happens to those left unspent: whether they can be saved up without limit, or lapse after a time. The GIC doesn't say; Marx's "theatre ticket" suggests they are only a claim for the period. **Proposal:** a policy `policies.certificates`: `keep` (the default: they don't lapse, and the balance is shown) or `lapse` after a set number of periods, with the lapsed hours shown. Invariant 5 ([Accounting](accounting.md#invariants)) is checked against what is spent, not what is held.
+- **62. Certificates between periods.** The books have certificates issued and spent, but not what happens to those left unspent: whether they can be saved up without limit, or lapse after a time. The GIC doesn't say; Marx's "theatre ticket" suggests they are only a claim for the period. **Proposal:** a simulation rule `simulationRules.certificates`: `keep` (the default: they don't lapse, and the balance is shown) or `lapse` after a set number of periods, with the lapsed hours shown. Invariant 5 ([Accounting](accounting.md#invariants)) is checked against what is spent, not what is held.
 
   → [Accounting](accounting.md#labour-certificates)
 
@@ -54,20 +54,12 @@ What a city-building simulation needs in order to make the economy visible (work
 - **67. The map.** The model has a Location (a grid cell) but no grid: its size, what is in each cell, the roads people and lorries follow. Roads aren't costed (gap 49), but paths, placing buildings and drawing all need them. **Proposal:** a **Map**: width and height in cells; each cell's ground (`open`, `road`, `water`) and what occupies it (a building, or nothing). Paths run along roads, by a fixed rule so runs repeat. Drop Location's optional latitude and longitude until a real map is wanted.
 
   → [Data model](data-model.md#location), [User interface](user-interface.md#the-map)
-- **69. Other shapes that repeat.** **Proposal:** one shape for each, used wherever it occurs.
-  - **Storage:** batches in a place, up to a limit in m³. A building's stock, a vehicle's cargo and a household's holdings are all storage, and `Batch.place` already points to any of them.
-  - **Absence:** person, kind (`retired`, `ill`, `injured`, `lookingForWork` after a dismissal (gap 48), `primaryCarer`), from, to, hours credited a week. It replaces `Person.retired` and `Person.illness`, and CertificateIssue's "credited without work and why" reads it.
-  - **Rules:** the scenario's policies and a unit's council rules are the same settings at two levels. One shape, given by the scenario and overridden by a council (gap 47).
-  - **Recipe lines for energy, water and effluent:** these are products already (rows of *A*), so drop Function's and VehicleType's `energy`, `water` and `effluent` fields and list them as inputs and outputs. Product gains `delivery`: `shipped` or `metered` (by wire or pipe).
-  - **Distribution** in place of Purchase: household, product, quantity, hours, and how it was got: `certificates` (the store) or `free` (power and water to homes). Free supply to homes lowers the payout factor but has no record in the books at present.
-
-  → [Data model](data-model.md)
 - **70. Fields that can be derived.** **Proposal:** drop `Branch.products` (it repeats `Product.branch`), and the `productive` and `public` values of `Role.kind` (they follow from the unit of the employment; keep `care` and `study`, which policies need). Mark running totals (`hoursUsed`, `unitsMade`, account balances) as caches that can be rebuilt from the books, so the books stay the one source of truth.
 
   → [Data model](data-model.md#principles)
 - **71. What a scenario gives, and what a run derives.** The model mixes what a scenario author writes (recipes, units, people, policies) with state the engine sets as it runs (`activity`, `position`, `hoursUsed`, status). **Proposal:** mark each field `scenario` or `run`. The scenario file's schema is the first set only; a saved run holds both, with the books.
 
-  → [Data model](data-model.md#scenario-and-policies)
+  → [Data model](data-model.md#scenario-and-rules)
 
 ### The simulation
 

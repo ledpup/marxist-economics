@@ -39,7 +39,7 @@ About 85 workers and 8 child carers; about 145 people in all, with children, stu
 
 A child under 1 is looked after full-time by their primary carer, who is a child carer for that year; the centre takes the infant part-time only. From 1 to 5, children spend the working day at the centre, or at home with a child carer. Of the four carers at home, one has an infant, one cares at home only, and two also work part-time in the shoe factory, on a morning or an afternoon shift; their children are at the centre during those hours. From 6, children go to school. The numbers are *invented*.
 
-The power station and the waterworks meter every consumer: units are charged per kWh and per m³, and homes are supplied free ([Mixed units](accounting.md#mixed-units)). The tannery is the waterworks' biggest user among units, and is charged for treating its effluent ([gap 49](gaps-decided.md#the-economics)). There is no gas: homes are heated, and the tannery and components works get their process heat, by electricity.
+The power station and the waterworks meter every unit: units are charged per kWh and per m³, and homes are supplied free, their use found by subtraction ([Mixed units](accounting.md#mixed-units)). The tannery is the waterworks' biggest user among units, and is charged for treating its effluent ([gap 49](gaps-decided.md#the-economics)). There is no gas: homes are heated, and the tannery and components works get their process heat, by electricity.
 
 The school, the child care unit and the medical centre make the payout factor fall below 1 from the start, and so does the free supply of power and water to homes. Their budgets, in hours a year, are *to fill in*.
 
@@ -138,7 +138,7 @@ To fill in: the split for thread and laces, the power station, the waterworks, t
 
 ### Recipes
 
-To fill in, per function: inputs and outputs per batch; its [steps](data-model.md#step), each with its kind, minutes, crew, machines and the steps it waits for ([gap 57](gaps-decided.md#the-data)); kWh, m³ of water, m³ of effluent. A batch is a crate of 20 pairs (8 a day).
+To fill in, per function: inputs and outputs per batch; its [steps](data-model.md#step), each with its kind, minutes, crew, machines and the steps it waits for ([gap 57](gaps-decided.md#the-data)); electricity (kWh) and water (m³) among the inputs, and effluent (m³) among the outputs, as waste. A batch is a crate of 20 pairs (8 a day).
 
 ## Starting from money
 

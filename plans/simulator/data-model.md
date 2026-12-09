@@ -11,8 +11,8 @@ The abstract model the simulation runs over. It is independent of language and s
 - **Four layers.**
   - *Definitions*: the catalogue, fixed for a scenario (roles, products, functions, branches). Machine and vehicle types are products ([gap 68](gaps-decided.md#the-data)).
   - *The world*: what exists and changes (people, units, buildings, assets, batches, vehicles).
-  - *The books*: an append-only record of what happened (work, transfers, asset use, certificates, purchases).
-  - *Policies*: the rules a scenario chooses (payout factor timing, who is paid, joint-product method).
+  - *The books*: an append-only record of what happened (work, transfers, asset use, certificates, purchases, free supply).
+  - *Rules*: the settings a run follows (payout factor timing, who is paid, joint-product method, the working week). The scenario gives the **SimulationRules**; each council's **CouncilPolicies** have the same shape and override them for its unit ([Scenario and rules](#scenario-and-rules)).
 - **Ids** are stable strings in scenario files (`role.shoemaker`, `bld.tannery`) and small integers at run time.
 - **Names are translation keys** for anything defined by the scenario (`role.shoemaker` → "Shoemaker" / "Zapatero"). People's names are plain text. See [Internationalisation](internationalisation.md).
 - **Hours are integer seconds**, never floating point. See [Accounting](accounting.md#numbers).
@@ -68,8 +68,9 @@ The brief's "Consumable", widened. A *kind* of thing; quantities of it are [batc
 | --- | --- |
 | id, nameKey | `prod.upper-leather` |
 | unit | `pair`, `m2`, `kg`, `m`, `kWh`, `m3`, `box`, `basket` |
-| category | `circulating` (raw material, consumable: c), `fixed` (an asset type: a sewing machine, a lorry, a last: f), `consumer` (for households), `service` (freight, electricity, water, which are used as they are made). Whether something is fixed or circulating is set by how long it lasts: see [policies.fixedCutOff](#scenario-and-policies) |
+| category | `circulating` (raw material, consumable: c), `fixed` (an asset type: a sewing machine, a lorry, a last: f), `consumer` (for households), `service` (freight, electricity, water, which are used as they are made). Whether something is fixed or circulating is set by how long it lasts: see [simulationRules.fixedCutOff](#scenario-and-rules) |
 | asset | Fixed products only: the [asset type](#asset-types) |
+| delivery | `shipped` (in batches, by vehicle) or `metered` (by wire or pipe, measured as it flows, with no batches or vehicles: electricity, water, effluent) ([gap 69](gaps-decided.md#the-data)) |
 | branch | Which branch's social average applies |
 | initialHoursPerUnit | Production time on day one, before the books have any history. Split into f/c/l where known. Given as a money price (*estimate*) and converted by the key number, or in hours directly |
 | volume | m³ per unit, packed. What it takes up in a building's storage or a vehicle ([gap 27](gaps-decided.md#the-data)) |
@@ -82,19 +83,16 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | Field | Notes |
 | --- | --- |
 | id, nameKey | `fn.cutting` |
-| inputs | List of (product, quantity per batch) |
-| outputs | List of (product, quantity per batch, `main` or `byProduct`). See [the by-product method](accounting.md#joint-products-the-by-product-method) |
+| inputs | List of (product, quantity per batch). Electricity and water are inputs like any other, in kWh and m³ ([gap 69](gaps-decided.md#the-data)) |
+| outputs | List of (product, quantity per batch, `main`, `byProduct` or `waste`). See [the by-product method](accounting.md#joint-products-the-by-product-method). Effluent is a `waste` output in m³, by product (tannery effluent is its own, [gap 49](gaps-decided.md#the-economics)): it carries no hours, goes by pipe to the waterworks, and its treatment is charged back to the unit as c |
 | steps | List of [steps](#step): the work on one batch, which may run in parallel ([gap 57](gaps-decided.md#the-data)) |
-| energy | kWh per batch |
-| water | m³ per batch. Tanning uses the most |
-| effluent | m³ per batch sent to the waterworks for treatment, by product (tannery effluent is its own) ([gap 49](gaps-decided.md#the-economics)) |
 
 **Technical coefficients are calculated, not stored.** A [technical coefficient](glossary.md#planning) is a recipe line divided by the quantity of the main output per batch: 2 m² of lining for a crate of 20 pairs is 0.1 m² a pair. Storing it would be a second copy of the recipe that could fall out of step with it. The [plan policy](planning.md) builds the matrix *A* and the labour vector *l* from the recipes when it needs them, once per run if speed matters.
 
 | Recipe field | Coefficient, per unit of main output |
 | --- | --- |
-| inputs | Each input's quantity ÷ main output |
-| energy, water, effluent | Each ÷ main output. Electricity, water and effluent treatment are products, so they are rows of *A* like any other input |
+| inputs | Each input's quantity ÷ main output, electricity and water included: they are rows of *A* like any other input |
+| waste outputs | Each ÷ main output: the coefficient of its treatment. Effluent treatment is a row of *A* |
 | steps (machine) | Machine wear: each machine step's minutes × its machines, ÷ the machine's life in hours of use ([asset type](#asset-types)). Tooling (lasts, moulds) per unit made, as for designs |
 | steps | Direct labour *l*: standard labour per batch (Σ people × minutes over the steps) ÷ main output ([gap 57](gaps-decided.md#the-data)) |
 
@@ -131,7 +129,7 @@ Two figures follow from the steps, and neither is stored:
 | life | A quantity and its measure: `hoursUsed`, `hoursDriven`, `trips`, `unitsMade`, `days` or `years`. f per unit of use = productionHours ÷ life |
 | tracking | `each` (a sewing machine, a lorry) or `count` (30 hammers, with their average use) |
 | breakdownRate | Chance per unit of use, drawn from the seed. None for what doesn't break |
-| speed, capacity, energy | Vehicles only: cells per simulated minute; m³, loaded by the products' [volume](#product) ([gap 27](gaps-decided.md#the-data)); kWh or fuel per cell travelled |
+| speed, capacity, fuel | Vehicles only: cells per simulated minute; m³, loaded by the products' [volume](#product) ([gap 27](gaps-decided.md#the-data)); fuel as (product, quantity per cell travelled), electricity or diesel, a consumable charged as c to the freight like any input ([gap 69](gaps-decided.md#the-data)) |
 
 The kinds go by how an asset behaves, not by what it is called:
 
@@ -175,7 +173,7 @@ From the brief. The body that keeps the books and holds the right of disposal.
 | buildings | One or more. The unit's location is that of its buildings |
 | account | Its books |
 | publicBudget | Public units: hours a period, set by the scenario (GSW budget) |
-| councilRules | The unit's own working rules, decided by its workers' council ([gap 47](gaps-decided.md#the-economics)): working day and week, the days it runs, shifts, full-time and part-time patterns, boutique days. Each defaults to the scenario's [policies](#scenario-and-policies) |
+| councilPolicies | The unit's CouncilPolicies: its own working rules, decided by its workers' council ([gap 47](gaps-decided.md#the-economics)): working day and week, the days it runs, shifts, full-time and part-time patterns, boutique days. The same shape as the scenario's [SimulationRules](#scenario-and-rules); what the council doesn't set comes from them |
 
 Its employees come from [Employment](#employment), not a list on the unit.
 
@@ -191,7 +189,7 @@ From the brief.
 | kind | For drawing only: `dwelling`, `works`, `store`, `warehouse`, `depot`, `public`, `power`, `gate` (the edge of the map). What a building does follows from its functions ([gap 28](gaps-decided.md#the-data)) |
 | functions | Functions it hosts, each with a number of workstations |
 | assets | The equipment and tooling in it ([assets](#asset)) |
-| stock | Batches held. Their total [volume](#product) can't exceed the storage limit |
+| stock | Its [storage](#storage): the batches it holds, up to `capacity.storage` |
 | capacity | Only the limits that fit the building ([gap 27](gaps-decided.md#the-data)). Homes and workplaces are separate buildings. `residents` for a dwelling; `workersOnShift` for a workplace; `storage` in m³ for a workplace or a building that distributes goods (store, warehouse, depot). A delivery that won't fit waits; a function whose output won't fit stops |
 | asset | Its [asset](#asset), of kind `building`, with its life in years: part of f |
 
@@ -224,9 +222,19 @@ From the brief.
 | product, quantity | |
 | hours | Production time per unit, split into f, c and l |
 | hoursBasis | `own` (this unit's figure) or `social` (the branch average it was passed on at) |
-| place | A building's stock, a vehicle, or a household |
+| place | A [storage](#storage): a building's stock, a vehicle's cargo, or a household's holdings |
 | madeBy, madeOn | Unit and date, for the panel |
 | sources | Optional: hours by source branch, for showing a product's chain. Kept per batch, not per item |
+
+### Storage
+
+*New* ([gap 69](gaps-decided.md#the-data)). Batches in a place, up to a limit. One shape for a building's stock, a vehicle's cargo and a household's holdings.
+
+| Field | Notes |
+| --- | --- |
+| owner | A building, a vehicle or a household |
+| limit | m³: a building's `capacity.storage`, a vehicle type's capacity ([gap 27](gaps-decided.md#the-data)). None for a household |
+| batches | The [batches](#batch) in it. Their total [volume](#product) can't exceed the limit: a delivery that won't fit waits, and a function whose output won't fit stops |
 
 ### Person
 
@@ -236,8 +244,7 @@ From the brief.
 | --- | --- |
 | id, name | Plain text, not translated |
 | birthDate | Age is derived from the simulation's date |
-| retired | From 65, by choice ([gap 9](gaps-decided.md#the-economics)); at the start, drawn from the seed |
-| illness | Current illness or injury, if any: start, expected end. Drawn from the seed |
+| absences | List of [Absence](#absence): retirement, illness and the rest |
 | household | Replaces "residence": the household lives in a dwelling |
 | skills | List of [Skill](#skill) |
 | employments | List of [Employment](#employment). Replaces "employer(s)": a person can work for several units at once ([gap 25](gaps-decided.md#the-data)) |
@@ -267,6 +274,17 @@ From the brief.
 | from, to | Dates |
 | endReason | `left`, `retired`, `unitShrank`, `dismissed`. A dismissal is decided by the unit's council ([gap 47](gaps-decided.md#the-economics), [gap 48](gaps-decided.md#the-economics)) |
 
+### Absence
+
+*New* ([gap 69](gaps-decided.md#the-data)). A time when a person is away from work, and what they are credited for it. It replaces Person's `retired` and `illness`.
+
+| Field | Notes |
+| --- | --- |
+| person | |
+| kind | `retired` (from 65, by choice; at the start, drawn from the seed), `ill`, `injured` (drawn from the seed), `unableToWork` (permanently), `lookingForWork` (after a dismissal or a unit shrinking: [gap 48](gaps-decided.md#the-economics)), `primaryCarer` (of a child under 1) |
+| from, to | Dates. `to` is the expected end for an illness or injury, the end of the search period for `lookingForWork`, and empty for a retirement |
+| hoursCredited | A week, without work (H), as `simulationRules.nonWorkers` sets them ([gap 9](gaps-decided.md#the-economics)): retired 20, as a top-up to any hours worked, up to 32 in all; ill and injured their usual hours; unable to work a full week; looking for work their usual hours. A primary carer: none, since they are paid as a child carer, as public work ([gap 8](gaps-decided.md#the-economics)) |
+
 ### Household
 
 *New* ([gap 26](gaps-decided.md#the-data)). The people who live together in a dwelling.
@@ -278,9 +296,10 @@ From the brief.
 | members | People. Children depend on the adults they live with |
 | pooled | Whether members' certificates go into one account. Default by kind: a family and a commune pool; a sharehouse doesn't |
 | account | Labour certificates. Pooled: one account for the household. Not pooled: one per adult, and a child draws on their parent's |
-| holdings | Consumer goods in use: one pair of shoes per member, each with its owner and the day it came into use ([gap 18](gaps-decided.md#the-economics)). At the start, each pair's age is random, from the seed |
-| basket | Daily needs from the rest of the economy: food and the like, as a product in hours. Heat is electric, so it is metered, not in the basket |
-| metered | Electricity (kWh, heating included) and water (m³) used each day. Free to the household; the meter is how the power station and the waterworks split their books ([gap 15](gaps-decided.md#the-economics)) |
+| holdings | Its [storage](#storage), with no limit. Consumer goods in use: one pair of shoes per member, each with its owner and the day it came into use ([gap 18](gaps-decided.md#the-economics)). At the start, each pair's age is random, from the seed |
+| basket | Daily needs from the rest of the economy: food and the like, as a product in hours. Heat is electric, so it comes free with the power, not in the basket |
+
+Homes have no meters. What they use of power and water is found in total, by subtraction ([FreeSupply](#the-books)).
 
 ### Vehicle
 
@@ -291,7 +310,7 @@ The brief's Transport. A vehicle is an [asset](#asset) that moves and carries; t
 | id, asset | Its [asset](#asset), of kind `vehicle`: type (speed, capacity), hours and life |
 | unit | The freight unit that owns it ([gap 16](gaps-decided.md#the-economics)) |
 | location, route | Current cell, and the cells ahead. Routes are straight lines or simple grid paths, not traffic |
-| cargo | Shipments |
+| cargo | Shipments. Their batches are in the vehicle's [storage](#storage), up to its type's capacity |
 | driver | A person, employed by the freight unit (the brief's "operator") |
 
 ### Shipment and Order
@@ -311,30 +330,32 @@ Append-only. See [Accounting](accounting.md) for what each one means.
 | --- | --- |
 | Account | Owner (unit or household), balances: withdrawn from the community, transferred to the community, certificates held |
 | WorkLog | Person, unit, function, start, minutes worked |
-| Transfer | Direct transfer between units: date, from, to, batch, quantity, hours (f/c/l) |
+| Transfer | Direct transfer between units: date, from, to, batch (none for a [metered](#product) product), quantity, hours (f/c/l) |
 | AssetUse | An asset's past labour passing into a product as f: no new hours are worked ([gap 68](gaps-decided.md#the-data)). Asset, unit, tick, use (in the asset's own measure: 45 machine minutes, 12 km, 20 pairs, 1 day), hours (use × productionHours ÷ life, in seconds, the remainder carried), charged to (a run, or the unit's pooled time for the period, as a building's daily share). In the product all of it is f, whatever the asset's own split; it can carry the asset's source branch for the view of a product's chain |
-| CertificateIssue | Person, household, period, hours worked, hours credited without work and why (retired, ill), payout factor, certificates issued |
+| CertificateIssue | Person, household, period, hours worked, hours credited without work and why (from the person's [absences](#absence)), payout factor, certificates issued |
 | Purchase | Household, store, product, quantity, hours |
+| FreeSupply | What a mixed unit gives homes free in a period ([gap 69](gaps-decided.md#the-data)): unit, period, product (electricity, water, sewage treatment), supplied in all, used by units (their transfers), losses, to homes (the remainder), hours (f/c/l). Its f + c counts as public ([Accounting](accounting.md#mixed-units)). Nothing is recorded house by house |
 | PeriodClose | Period, branch social averages, each unit's over or under, payout factor |
 
-## Scenario and policies
+## Scenario and rules
 
-A scenario is one file (JSON or YAML) holding the definitions, the starting world and the policies. The policies stand for decisions of the congress of councils. The working week is a default: each unit's council can set its own ([gap 47](gaps-decided.md#the-economics)).
+A scenario is one file (JSON or YAML) holding the definitions, the starting world and the **SimulationRules**, which stand for decisions of the congress of councils. Each council has its own **CouncilPolicies**, in the same shape ([gap 69](gaps-decided.md#the-data)): a council sets only what it changes, such as its working week ([gap 47](gaps-decided.md#the-economics)), and the rest comes from the simulation rules. A unit's are its [`councilPolicies`](#operationalunit).
 
 | Field | Notes |
 | --- | --- |
 | seed | For the engine's one random generator ([Simulation engine](simulation-engine.md#random-numbers-and-determinism)) |
 | startDate, clock | Tick length, working day, week, accounting period |
 | definitions, world | As above |
-| policies.payoutFactor | `fixed` (a value), or `previousPeriod` (computed and reconciled) |
-| policies.jointProducts | `byProduct` (the brief's choice); others possible later |
-| policies.roles | Per role kind: `paid` or `unpaid`, and from what age. Default ([gap 8](gaps-decided.md#the-economics)): child carers paid as public work for hours recorded by the child care unit, at the centre or at home, within its budget; students paid from age 12 |
-| policies.workingWeek | Full-time hours a week (default 32: four days of 8), the days units run (default Monday to Friday), the full-time pattern (default four days, with the day off spread evenly over the week, and a five-day option) and part-time shift lengths (default 4 hours, morning or afternoon) |
-| policies.nonWorkers | Default ([gap 9](gaps-decided.md#the-economics)): children through child care, school and their household; retirement a choice from age 65, credited 20 hours a week on top of any hours worked, up to a full week (32) in all; the ill and injured credited their usual hours; anyone permanently unable to work, a full week. Nothing extra per child. Each can be switched off |
-| policies.childCare | Under 1: the primary carer is a full-time child carer, credited a full working week; the centre takes the child part-time only, up to the hours a week set here. From 1: the centre full-time, or a carer at home. From 6: school ([gap 8](gaps-decided.md#the-economics)) |
-| policies.fixedCutOff | What lasts less than this is circulating (c, a consumable in the recipe), not an asset: a needle, a blade. Default: one accounting period ([gap 68](gaps-decided.md#the-data)) |
-| policies.commuting | `notCosted` in phase 1 |
-| policies.dishonesty | *Later* ([gap 45](gaps-decided.md#the-simulation)). Per kind (theft, false reports, feigned illness, shirking): on or off, and a rate. Off by default |
+| simulationRules.payoutFactor | `fixed` (a value), or `previousPeriod` (computed and reconciled) |
+| simulationRules.jointProducts | `byProduct` (the brief's choice); others possible later |
+| simulationRules.roles | Per role kind: `paid` or `unpaid`, and from what age. Default ([gap 8](gaps-decided.md#the-economics)): child carers paid as public work for hours recorded by the child care unit, at the centre or at home, within its budget; students paid from age 12 |
+| simulationRules.workingWeek | Full-time hours a week (default 32: four days of 8), the days units run (default Monday to Friday), the full-time pattern (default four days, with the day off spread evenly over the week, and a five-day option) and part-time shift lengths (default 4 hours, morning or afternoon) |
+| simulationRules.nonWorkers | Default ([gap 9](gaps-decided.md#the-economics)): children through child care, school and their household; retirement a choice from age 65, credited 20 hours a week on top of any hours worked, up to a full week (32) in all; the ill and injured credited their usual hours; anyone permanently unable to work, a full week. Nothing extra per child. Each can be switched off |
+| simulationRules.childCare | Under 1: the primary carer is a full-time child carer, credited a full working week; the centre takes the child part-time only, up to the hours a week set here. From 1: the centre full-time, or a carer at home. From 6: school ([gap 8](gaps-decided.md#the-economics)) |
+| simulationRules.fixedCutOff | What lasts less than this is circulating (c, a consumable in the recipe), not an asset: a needle, a blade. Default: one accounting period ([gap 68](gaps-decided.md#the-data)) |
+| simulationRules.networkLosses | Per metered product: the share lost between the plant and its users (lines, leaks). It goes into the production time per kWh or m³, shared by every user, and is taken off before homes' use is found by subtraction. Default 0 in phase 1 ([gap 69](gaps-decided.md#the-data)) |
+| simulationRules.commuting | `notCosted` in phase 1 |
+| simulationRules.dishonesty | *Later* ([gap 45](gaps-decided.md#the-simulation)). Per kind (theft, false reports, feigned illness, shirking): on or off, and a rate. Off by default |
 | keyNumber | Hours per unit of money, with the money unit (default 0.01667 a dollar, that is $60 an hour). Converts the scenario's opening money figures once, at tick 0; the conversion is entered in the books and the number is never used again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md)). With no money figures, not needed |
 
 Runs can be saved (scenario plus current state plus books) and the books exported as CSV.

@@ -411,6 +411,54 @@ Claude answered that Marx's test is whether the hand or a mechanism moves the wo
 
 *Outcome:* gap 68 is decided. The data model replaces MachineType, VehicleType, Machine and Design with asset types (fixed products) and Asset, gives Vehicle and Building an asset each, replaces WearEntry with AssetUse, and adds the fixed or circulating cut-off as a policy. Accounting's wear and tear section gives the one rule for each kind and a seventh invariant; the glossary gains Asset and Asset use. Gaps 58 to 67 and 69 to 73 are open.
 
+## 2026-12-09: simulation rules and council policies (gap 69)
+
+*Context:* gap 69 proposed one shape for each of five things the data model repeats: storage, absences, rules, recipe lines for energy, water and effluent, and distribution. For rules, the scenario's policies and a unit's council rules were the same settings at two levels: one shape, given by the scenario and overridden by a council (gap 47).
+
+> 69. Rules: call them SimulationRules and CouncilPolicies. There will be more than one council eventually. Yes, one shape.
+
+*Outcome:* the rules part of gap 69 is settled. The scenario gives the **SimulationRules** (`simulationRules.payoutFactor` and so on, in place of `policies.…`); each council has its own **CouncilPolicies**, in the same shape, setting only what it changes, with the rest taken from the simulation rules. The data model's OperationalUnit has `councilPolicies` in place of `councilRules`, and its section "Scenario and policies" is now "Scenario and rules"; the glossary, the accounting plan and the workers' democracy plan follow. Open proposals that named `policies.…` now name `simulationRules.…`, and a council decision about its rules has the kind `policies` (gap 58). The rest of gap 69 (storage, absences, recipe lines, distribution) is still open.
+
+## 2026-12-09: power and water to homes (gap 69)
+
+*Context:* gap 69 proposed a Distribution record in place of Purchase: household, product, quantity, hours, and how it was got, `certificates` (the store) or `free` (power and water to homes).
+
+> 69. What do you mean by distribution? The shoes will be "purchased" from the distribution store. We don't need to record water and power to houses, only productive units (public too?) How can we bundle this?
+
+Claude explained that the name came from the GIC's two forms of distribution (10 a), individual against certificates and social, free, and agreed that a record per home per day was wrong for something nobody pays for. Public units are charged like productive ones (gap 15), by direct transfer. But the books need the homes' total, since its f + c counts as public and lowers the payout factor. Claude proposed one record per mixed unit per period, and dropping Household.metered.
+
+> Power and water to homes: if we know how much total water/energy has been produced (the water/power plant would know this), then how much the productive units have used, can you find how much homes use by subtraction?
+
+Claude said yes, exactly in phase 1, with two cautions: losses in the lines and pipes (about 5–8 % of electricity, often 10–30 % of water) would be booked as free supply to homes, so they should be a rate taken off first and spread over every user; and once dishonesty is on, a unit's false meter report would hide in the subtraction, so a bulk meter on the homes' feed would show what is unaccounted for, as a water board's water balance does.
+
+> Yes, that's done
+
+*Outcome:* the distribution part of gap 69 is settled: Purchase stays for the store; supply to units is a direct transfer; free supply to homes is one FreeSupply record per mixed unit per period, found by subtraction; Household.metered goes. The data model gains FreeSupply and `simulationRules.networkLosses` (default 0); the accounting plan's mixed units, the shoe scenario, the glossary and gap 15 (homes no longer metered one by one) follow. Storage, absences and recipe lines are still open in gap 69.
+
+## 2026-12-09: energy, water and effluent in the recipe (gap 69)
+
+*Context:* gap 69 proposed that electricity, water and effluent, which are products already (rows of *A*), stop being separate fields of a function and of a vehicle type, and be listed as inputs and outputs; and that Product gain `delivery`, `shipped` or `metered`.
+
+> energy, water and effluent should be inputs and outputs, yes, like other consumables and products
+
+*Outcome:* the recipe-lines part of gap 69 is settled. In the data model, Function loses `energy`, `water` and `effluent`: electricity and water are inputs, and effluent is an output marked `waste` (a third kind beside `main` and `byProduct`), which carries no hours and whose treatment is charged back to the unit as c. A vehicle's `energy` becomes `fuel`, a consumable product and a quantity per cell travelled. Product gains `delivery`, and a Transfer of a metered product has no batch. The accounting plan's joint-products section, the glossary and the shoe scenario's recipe list follow. Storage and absences are still open in gap 69.
+
+## 2026-12-09: storage and absences, and gap 69 decided
+
+*Context:* the two parts of gap 69 still open proposed one Storage shape for a building's stock, a vehicle's cargo and a household's holdings, and one Absence record (person, kind, from, to, hours credited a week) in place of Person's `retired` and `illness`.
+
+> The other parts of 69 look good as proposed.
+
+*Outcome:* gap 69 is decided and moved to the decided gaps. The data model gains Storage and Absence. Absence has one kind the proposal's list left out, `unableToWork`, which gap 9 already credits a full week. A primary carer's absence credits nothing, since gap 8 pays them as a child carer. Gaps 58 to 67 and 70 to 73 are open.
+
+## 2026-12-09: no bulk meter (gap 69)
+
+*Context:* gap 69's distribution decision had a later step: with dishonesty on, a bulk meter on the homes' feed would show what the subtraction couldn't account for (leaks and false meter reports), as a water board's water balance does.
+
+> I don't think we'll ever need the bulk meter with dishonesty. If there are natural water and energy losses, an OU stealing, or home use, I'm not sure that adding more meters would help. I'm sure businesses and homes steal power all over the place, it's difficult to police.
+
+*Outcome:* the bulk meter is dropped from gap 69 and from the accounting plan. Whatever the subtraction can't see (losses beyond the rate, a unit taking power or water unmetered or under-reporting) falls in the homes' share of free supply. The engine still knows what really happened, as it does for any dishonesty; the books don't.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
