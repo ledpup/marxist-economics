@@ -4,7 +4,7 @@
 
 # Plans: a simulation of production in labour time
 
-Plans for a simulation of production under the GIC's model in the *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*. The economics is summarised in [The economic model of the *Fundamental Principles*](../../notes-opus5_5/fundamental-principles-economic-model.md). The simulation starts with the shoe chain worked out in that note.
+Plans for a simulation of production under the GIC's model in the *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*. The economics is summarised in [The economic model of the *Fundamental Principles*](../../research-opus5_5/fundamental-principles-economic-model.md). The simulation starts with the shoe chain worked out in that note.
 
 These are drafts. Most plans are stubs: they name the parts and the open questions, and get filled in as work starts.
 
@@ -52,7 +52,7 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 - **The shoe's hours end at the store** as individual consumption; the loop back to the worker is shown but not booked as an input.
 - **The rest of the economy** sits at the map's edge as one aggregate unit, the explicit outside. The simulation starts from money books converted to hours once, on day one, by the GIC's key number (2026-11-19, revising the 2026-11-18 decision).
 - **Branches** exist from the start, for the social average.
-- **Child carers are paid** as public work, through a child care unit with a budget, at its centre or at home (renamed from home carers 2026-11-10). A child's primary carer is a full-time child carer for the child's first year; school starts at 6. Care is paid following the [assessment of the 2026 debate](../../notes-opus5_5/general-social-work.md#assessment-my-reading). **Students are paid from age 12.** Both lower the payout factor.
+- **Child carers are paid** as public work, through a child care unit with a budget, at its centre or at home (renamed from home carers 2026-11-10). A child's primary carer is a full-time child carer for the child's first year; school starts at 6. Care is paid following the [assessment of the 2026 debate](../../research-opus5_5/general-social-work.md#assessment-my-reading). **Students are paid from age 12.** Both lower the payout factor.
 - **Pay never depends on skill or speed**, but each person has their own pace, and a slow crew raises the unit's production time. Machines set the pace of machine work.
 - **Machines and buildings** both carry hours and wear, and exist at the start. Machine-building is a later chain (2026-11-10). New technology is out of scope.
 - **No gender** in the model (2026-11-10). In Spanish, roles are named by trade or activity.
@@ -84,7 +84,7 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 Revised 2026-12-10. The engine is finished before any graphics. Until then the simulation is a **console app**: it logs what happens as it runs, in colour, and writes the books and reports as Markdown files ([User interface](user-interface.md#the-console)). Whether a graphical view follows is decided once the engine works.
 
 1. **Headless core, one shoe factory.** The data model, the books and the daily cycle for the shoe chain, run from the console. It logs the day in colour and writes each period's books as Markdown. Its yearly totals are checked against the book's 125,000 hours for 40,000 pairs. It starts with [gap 73](gaps-in-the-brief.md#the-simulation)'s thin slice.
-2. **Wider model.** The book's three shoe factories, so that goods pass on at a real social average: 205,000 pairs in 652,500 hours, 3.18 a pair, with each factory over or under and the overs and unders summing to zero ([E3](../../notes-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time); [Shoe scenario](shoe-scenario.md#three-shoe-factories)). With one factory, the social average is just that factory's figure. Then scale, to about 10,000 people ([gap 36](gaps-decided.md#the-simulation)).
+2. **Wider model.** The book's three shoe factories, so that goods pass on at a real social average: 205,000 pairs in 652,500 hours, 3.18 a pair, with each factory over or under and the overs and unders summing to zero ([E3](../../research-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time); [Shoe scenario](shoe-scenario.md#three-shoe-factories)). With one factory, the social average is just that factory's figure. Then scale, to about 10,000 people ([gap 36](gaps-decided.md#the-simulation)).
 3. **Views of the hours, in Markdown.** Reports written for each run: a product's hours broken down into f, c and l; the flow of hours along the chain; each unit's books; the branch table; the payout factor with its numbers; the loop from shoe to worker. In English and Spanish.
 4. **A graphical view.** *Later, if the console builds show it is worth it.* The map (buildings, zoom and pan, a selection panel); then people and goods in motion; then the views of the hours on screen. Out of scope for now, with the rest of the graphical layer ([gap 67](out-of-scope.md#the-data)).
 

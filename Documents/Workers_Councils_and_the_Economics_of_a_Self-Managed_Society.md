@@ -6,7 +6,7 @@ first_published: "\"Sur le contenu du socialisme, II\", Socialisme ou Barbarie, 
 edition: "Solidarity pamphlet, London, 1972"
 source: "https://www.marxists.org/archive/castoriadis/1972/workers-councils.htm"
 pdf: "../PDFs/WORKERS' COUNCILS AND THE ECONOMICS OF A SELF-MANAGED SOCIETY.pdf"
-corrections: "In 5 b, the closing parenthesis and full stop after \"half-days a week\", lost in transcription, are restored from the PDF. See notes-opus5_5/workers-councils-political-model.md#corrections-and-slips."
+corrections: "In 5 b, the closing parenthesis and full stop after \"half-days a week\", lost in transcription, are restored from the PDF. See research-opus5_5/workers-councils-political-model.md#corrections-and-slips."
 ---
 
 # Workers' Councils and the Economics of a Self-Managed Society

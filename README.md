@@ -42,7 +42,7 @@ Research notes written with Claude on the texts in this collection: guides to ea
 ## To read list
 
 - https://jacobin.com/store/product/the-blueprint
-- Cornelius Castoriadis, "Value, Equality, Justice, Politics: From Marx to Aristotle and from Aristotle to Ourselves" (1975), in *Crossroads in the Labyrinth* (1984), pp. 260–339: his critique of Marx's value theory. A copy of the book is at https://www.notbored.org/cornelius-castoriadis-crossroads-1.pdf (blocked from the cloud sessions; save it to `PDFs/`). See [The GIC and Castoriadis](notes-opus5_5/gic-and-castoriadis.md#the-1975-essay).
+- Cornelius Castoriadis, "Value, Equality, Justice, Politics: From Marx to Aristotle and from Aristotle to Ourselves" (1975), in *Crossroads in the Labyrinth* (1984), pp. 260–339: his critique of Marx's value theory. A copy of the book is at https://www.notbored.org/cornelius-castoriadis-crossroads-1.pdf (blocked from the cloud sessions; save it to `PDFs/`). See [The GIC and Castoriadis](research-opus5_5/gic-and-castoriadis.md#the-1975-essay).
 
 ## Plans
 

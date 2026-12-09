@@ -62,7 +62,7 @@ TNS describes how capitalism keeps people working: an employment contract "backe
 - **Grades of pay.** Workers are graded A, B or C by productivity, and paid more or less than one token an hour. The GIC would reject this as a wage differential; so do we ([gap 10](gaps-decided.md#the-economics)).
 - **Projects close, people don't.** Planning may close a project; its workers are "assigned elsewhere", and "do not have the right to permanent employment in any particular enterprise or industry (although they do have the right to employment as such)" ([9](../../Documents/towards_a_new_socialism/09_Planning_and_Information.md#rewards-and-sanctions)). They find a new project through a state employment agency ([14](../../Documents/towards_a_new_socialism/14_Property_Relations.md#rights-of-planning-and-economic-projects)).
 
-So TNS does move people out of workplaces, but only through Planning, judging a project's performance, never through colleagues judging one person. The book leaves open whether a project can remove a single worker at all ([TNS note](../../notes-opus5_5/towards-a-new-socialism-economic-model.md#firing-and-redeployment)).
+So TNS does move people out of workplaces, but only through Planning, judging a project's performance, never through colleagues judging one person. The book leaves open whether a project can remove a single worker at all ([TNS note](../../research-opus5_5/towards-a-new-socialism-economic-model.md#firing-and-redeployment)).
 
 ### The council can dismiss
 
@@ -88,7 +88,7 @@ TNS has two halves. The guarantee: "Work is guaranteed for all", limited to "suc
 
 - **Those unable to work** are supported regardless: credited hours through the payout factor, as decided in [gap 9](gaps-decided.md#the-economics). This is Marx's "funds for those unable to work".
 - **Those who refuse** are left to their choice. They get no certificates, since certificates are issued for hours worked or credited, but nobody compels them to work, and they keep what is free to all: child care, school, electricity and water at home. They may soon find such an existence impractical.
-- **Those who want work** should find it. "A job for those that want one" is the aim, not a guarantee written into the plan. Units take people on within their planned labour budgets, so whether there is a place depends on the plan, which the councils draw up ([unemployment note](../../notes-opus5_5/unemployment-and-inability-to-work.md#finding-another-place-no-direction-of-labour)).
+- **Those who want work** should find it. "A job for those that want one" is the aim, not a guarantee written into the plan. Units take people on within their planned labour budgets, so whether there is a place depends on the plan, which the councils draw up ([unemployment note](../../research-opus5_5/unemployment-and-inability-to-work.md#finding-another-place-no-direction-of-labour)).
 
 This is close to the GIC's "those who do not work will not eat" ([16](../../Documents/fundamental_principles/16_The_Economic_Dictatorship_of_the_Proletariat.md)), which was aimed at the propertied classes, but without the compulsion: no certificates, and no direction of labour either. Under direction of labour, the GIC says, "all *individual* freedom has ceased", and it calls the result "enslavement of the working class" ([12 b](../../Documents/fundamental_principles/12_The_Abolition_of_the_Market.md#b-the-supreme-economic-council-distributes-the-labor-power)).
 

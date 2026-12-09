@@ -233,7 +233,7 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 > I accept all those proposals. Good points on the sewage and waste treatment as costed as the price of production. I have a whole area for carbon emissions (and other GHG like N2O and ozone). Those are currently out of scope. I don't see how they could be added as production costs as there are currently no ways of treating those wastes. I had them down as more bookkeeping.
 
-*Outcome:* gap 49 is decided as proposed. Gap 50 records greenhouse gases as out of scope and, when added, as a record beside the hours, as in the [carbon note](../../notes-opus5_5/carbon-and-labour-time.md). Claude added that work which removes carbon from the air would be labour, and costed.
+*Outcome:* gap 49 is decided as proposed. Gap 50 records greenhouse gases as out of scope and, when added, as a record beside the hours, as in the [carbon note](../../research-opus5_5/carbon-and-labour-time.md). Claude added that work which removes carbon from the air would be labour, and costed.
 
 ## 2026-11-18: where the chain starts, and leather or synthetic (gaps 5 and 51)
 
@@ -281,7 +281,7 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 > Number 7: payout factor. Is it accurate to say this equation is the most involved? You said it is done every year. What made you decide that? The book shows two forms, one with productive units and then one with mixed units added. And there is the new variable H. How does this function work in a large economy? We need all the hours for all the operational units, productive, public, mixed? Does it get calculated for a region? Wouldn't that be fraught as some regions have more technology and resources? Does it then need to be done for the whole world? Can that work? There are 8 billion people on the planet. How many are working? 4 billion? Estimate how many operational units we'd have at that scale. Can the equation be calculated at the regional level and then be combined between regions? Does that work mathematically or have we made it nonsense by losing information?
 
-*Outcome:* a new note, [The payout factor at the scale of a world](../../notes-opus5_5/payout-factor-at-scale.md). Claude's answers: the equation is not the most involved, only the most far-reaching; the year was not the book's decision (it is the thought experiment's), so the period is ours; the book has three forms (with expansion), not two; regions combine exactly if they report N and D and not factors. About 3.5 billion work; operational units number tens of millions. Open in the book: how far the pool reaches (a single accounting system), and resources (out of scope). Gap 7 is still open, with its proposal reworded.
+*Outcome:* a new note, [The payout factor at the scale of a world](../../research-opus5_5/payout-factor-at-scale.md). Claude's answers: the equation is not the most involved, only the most far-reaching; the year was not the book's decision (it is the thought experiment's), so the period is ours; the book has three forms (with expansion), not two; regions combine exactly if they report N and D and not factors. About 3.5 billion work; operational units number tens of millions. Open in the book: how far the pool reaches (a single accounting system), and resources (out of scope). Gap 7 is still open, with its proposal reworded.
 
 > Are these three new open questions? The dotpoints you have above? How wide is the social average? Does it not *have* to be calculated across the industry? Oh, if it's for the payout factor, maybe it's done geographically (district) not across the industry (the vertical). It seems like there should only be one correct answer for this.
 
@@ -293,7 +293,7 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 ## 2026-11-20: housework and the care of disabled people (gaps 53 and 54)
 
-*Context:* the note [The outside and the edges](../../notes-opus5_5/the-outside-and-the-edges.md) said domestic labour stays off the books.
+*Context:* the note [The outside and the edges](../../research-opus5_5/the-outside-and-the-edges.md) said domestic labour stays off the books.
 
 > TNS credit housework don't they? Not off the books? When I split home from child care, that was an attempt to class that as a distinct category of labour. But there is a lot of other housework, still predominantly done by women (70% I believe) and generally unpaid. Women caring for disabled children for one thing. And I made allowances for children, yes, but a profoundly disabled child is nothing like child care and school.
 

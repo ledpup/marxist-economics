@@ -315,7 +315,7 @@ The notes were reset from the page images (pp. 188–192). Besides the italics, 
 
 ## Checked against the French
 
-Part Two was searched in *S. ou B.* 22 (2026-12-07) for the passages where Brinton's and Curtis's translations differ (see [the reception note](../notes-opus5_5/castoriadis-workers-councils-reception.md#the-spgb-adam-buick-solidarity-the-market-and-marx-c-1973) and [the political model](../notes-opus5_5/workers-councils-political-model.md#the-text-and-its-two-translations)). Each reference gives the two journal pages on one page of the scan:
+Part Two was searched in *S. ou B.* 22 (2026-12-07) for the passages where Brinton's and Curtis's translations differ (see [the reception note](../research-opus5_5/castoriadis-workers-councils-reception.md#the-spgb-adam-buick-solidarity-the-market-and-marx-c-1973) and [the political model](../research-opus5_5/workers-councils-political-model.md#the-text-and-its-two-translations)). Each reference gives the two journal pages on one page of the scan:
 
 | Curtis | French |
 | --- | --- |

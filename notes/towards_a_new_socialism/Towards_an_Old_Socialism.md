@@ -6,7 +6,7 @@ Dated by the IDA 28 August 2023. Published in German as "[Arbeitszeitrechnung vo
 
 Source: <https://leftdis.wordpress.com/2023/09/15/ida-towards-an-old-socialism/>, saved by ledpup on 29 November 2026. The picture of the two books' covers at the head of the post is left out. Obvious errors in leftdis's copy are corrected. Everything else, including American and British spellings, is as leftdis has it.
 
-Kept as evidence for [Reception of *Towards a New Socialism*](../../notes-opus5_5/towards-a-new-socialism-reception.md#council-communists-the-initiative-demokratische-arbeitszeitrechnung-2023). It reviews the third German edition of [*Towards a New Socialism*](../../Documents/towards_a_new_socialism/README.md) (*Alternativen aus dem Rechner*, 2022) together with Cockshott, Cottrell and Dapprich's *Economic Planning in an Age of Climate Crisis* (2022).
+Kept as evidence for [Reception of *Towards a New Socialism*](../../research-opus5_5/towards-a-new-socialism-reception.md#council-communists-the-initiative-demokratische-arbeitszeitrechnung-2023). It reviews the third German edition of [*Towards a New Socialism*](../../Documents/towards_a_new_socialism/README.md) (*Alternativen aus dem Rechner*, 2022) together with Cockshott, Cottrell and Dapprich's *Economic Planning in an Age of Climate Crisis* (2022).
 
 ---
 

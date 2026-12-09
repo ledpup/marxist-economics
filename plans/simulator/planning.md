@@ -4,7 +4,7 @@
 
 # Planning
 
-*Stub.* How a plan for final outputs could sit beside the simulation's [pull system](simulation-engine.md#demand-and-orders), so the two can be compared. The mathematics, the names (Leontief, von Neumann, Jacobi, Gauss–Seidel) and what modern machines can do are in [Planning for final outputs](../../notes-opus5_5/planning-and-computation.md). The source is chapter 6 of *[Towards a New Socialism](../../Documents/towards_a_new_socialism/06_Detailed_Planning.md)*. The *Fundamental Principles* does not deal with planning.
+*Stub.* How a plan for final outputs could sit beside the simulation's [pull system](simulation-engine.md#demand-and-orders), so the two can be compared. The mathematics, the names (Leontief, von Neumann, Jacobi, Gauss–Seidel) and what modern machines can do are in [Planning for final outputs](../../research-opus5_5/planning-and-computation.md). The source is chapter 6 of *[Towards a New Socialism](../../Documents/towards_a_new_socialism/06_Detailed_Planning.md)*. The *Fundamental Principles* does not deal with planning.
 
 ## Why keep it
 
@@ -33,7 +33,7 @@ Each approach is one **policy module**. The scenario names the policy to use (`p
 ## What the plan needs from the model
 
 - **A matrix of technical coefficients *A*** and a **labour vector *l***, both derived from the [recipes](shoe-scenario.md): input per unit of output, direct hours per unit. They are calculated, not stored ([data model](data-model.md#function); labour per batch is the sum of each step's people × minutes, [gap 57](gaps-decided.md#the-data)). Wear on machines and buildings is a coefficient too (the book counts "numbers worn out" per year).
-- **A target of final outputs *f*:** to begin with, the store's expected sales per period. Where targets come from in a real plan is open ([questions](../../notes-opus5_5/planning-and-computation.md#questions-to-keep)).
+- **A target of final outputs *f*:** to begin with, the store's expected sales per period. Where targets come from in a real plan is open ([questions](../../research-opus5_5/planning-and-computation.md#questions-to-keep)).
 - **A solver:** Jacobi iteration, *g* ← *Ag* + *f*, until the change is small. For the shoe chain, *A* is a few rows, so it can also be solved exactly; the exact answer is the test of the iteration.
 - **Constraints**, checked after the solve: machine capacity, and labour supply. If they are broken, cut the lowest-priority targets and solve again.
 - **Production orders** issued per period from the gross outputs, in place of the reorder rule.
@@ -58,7 +58,7 @@ Each approach is one **policy module**. The scenario names the policy to use (`p
 
 ## To fetch when back at a PC
 
-The cloud session can't reach some sites (arxiv.org, Cockshott's Glasgow page, bactra.org). These are the sources the [note](../../notes-opus5_5/planning-and-computation.md) marks *not read*. Saving them as PDFs in `PDFs/` and reading them would settle the points in brackets.
+The cloud session can't reach some sites (arxiv.org, Cockshott's Glasgow page, bactra.org). These are the sources the [note](../../research-opus5_5/planning-and-computation.md) marks *not read*. Saving them as PDFs in `PDFs/` and reading them would settle the points in brackets.
 
 Fetched on 26 November 2026, except where noted. Saved but not yet read.
 

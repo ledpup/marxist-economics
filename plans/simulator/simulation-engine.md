@@ -51,7 +51,7 @@ Each system sets the [status](data-model.md#status) of what it decides about, wi
 
 - **Pull** ([gap 17](gaps-decided.md#the-economics)). The store keeps a [stock target](data-model.md#stock-targets-orders-and-shipments) for each product: a reorder point, an order quantity and a lead time ([gap 65](gaps-decided.md#the-data)). When its stock, counting what is on order, falls to the reorder point, it orders the order quantity from the unit that makes it. Each unit does the same for its inputs. The targets are buffers, a reorder-point rule, so this is not strict just-in-time: it holds stock at every stage, and the targets are scenario variables.
 - Orders to the rest of the economy are always filled, after a lead time.
-- When the store runs out, households queue, first come first served. The book does not say how shortages are handled ([What the book leaves open](../../notes-opus5_5/fundamental-principles-economic-model.md#what-the-book-leaves-open)).
+- When the store runs out, households queue, first come first served. The book does not say how shortages are handled ([What the book leaves open](../../research-opus5_5/fundamental-principles-economic-model.md#what-the-book-leaves-open)).
 - *Later:* a production plan from the congress of workers' councils, as an alternative policy, which issues [production orders](data-model.md#stock-targets-orders-and-shipments) per unit and period. See [Planning](planning.md).
 
 ## Logistics

@@ -1,6 +1,6 @@
 # Sources and checks: *Towards a New Socialism*
 
-Extra material about [Towards a New Socialism](../Documents/towards_a_new_socialism/README.md), kept for checking what is said about it. The account of how the book was received is in [Reception of *Towards a New Socialism*](../notes-opus5_5/towards-a-new-socialism-reception.md).
+Extra material about [Towards a New Socialism](../Documents/towards_a_new_socialism/README.md), kept for checking what is said about it. The account of how the book was received is in [Reception of *Towards a New Socialism*](../research-opus5_5/towards-a-new-socialism-reception.md).
 
 ## Copies kept as evidence
 

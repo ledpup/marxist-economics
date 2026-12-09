@@ -4,19 +4,19 @@
 
 # Accounting
 
-The books are the point of the simulation: they are where the hours accumulate. This plan turns the book's equations ([The equations](../../notes-opus5_5/fundamental-principles-economic-model.md#the-equations)) into rules the [simulation engine](simulation-engine.md) applies. Records are defined in the [data model](data-model.md#the-books).
+The books are the point of the simulation: they are where the hours accumulate. This plan turns the book's equations ([The equations](../../research-opus5_5/fundamental-principles-economic-model.md#the-equations)) into rules the [simulation engine](simulation-engine.md) applies. Records are defined in the [data model](data-model.md#the-books).
 
 ## Numbers
 
 - Hours are held as **integer seconds**. Work is logged by the minute (one tick) and machine time by the second, so recording never rounds. A decimal unit such as the micro-hour would not do this: a minute is 16,666⅔ micro-hours.
-- In JavaScript, integers are exact up to about 9 × 10<sup>15</sup>. The book's whole economy (1,408 million hours, [E2](../../notes-opus5_5/fundamental-principles-economic-model.md#e2-the-whole-economy)) is about 5 × 10<sup>12</sup> seconds, so there is room to spare. Past that, 64-bit integers.
+- In JavaScript, integers are exact up to about 9 × 10<sup>15</sup>. The book's whole economy (1,408 million hours, [E2](../../research-opus5_5/fundamental-principles-economic-model.md#e2-the-whole-economy)) is about 5 × 10<sup>12</sup> seconds, so there is room to spare. Past that, 64-bit integers.
 - Divisions (a social average, wear per hour, a payout factor) round to the nearest second. The remainder is carried to the next entry, so totals balance exactly.
 - A rate per item is kept as a fraction, seconds over quantity (a crate of 20 pairs: 228,960 seconds), not as seconds per item. Cheap goods made in bulk take less than a second each: 10 million nails in 1,000 hours is 0.36 seconds a nail, which would round to nothing. Entries post whole batches or whole issues, so only their totals have to be whole seconds.
 - The screen shows hours to two decimals: 3.18 hours.
 
 ## A unit's books
 
-Every unit, productive or public, keeps (f + c) + l ([E1](../../notes-opus5_5/fundamental-principles-economic-model.md#e1-the-production-equation-one-unit)), in the book's own words:
+Every unit, productive or public, keeps (f + c) + l ([E1](../../research-opus5_5/fundamental-principles-economic-model.md#e1-the-production-equation-one-unit)), in the book's own words:
 
 | Entry | What goes in |
 | --- | --- |
@@ -35,7 +35,7 @@ When a function finishes a batch, the new batch's hours are, from the point of v
 
 The hours build up on the batch's [run](data-model.md#run) as it is made ([gap 63](gaps-decided.md#the-data)): c when its inputs are taken, f and l as each step is worked. The screen shows them climbing.
 
-Time not spent on any one batch (setting up, idle time, and all the hours of the unit's support workers: bookkeeping, the office, the stores, maintenance, cleaning, [gap 55](gaps-decided.md#the-economics)) is pooled for the period and spread over the period's output in proportion to labour minutes. This is the "shared overheads" problem in the [shoe chain note](../../notes-opus5_5/fundamental-principles-economic-model.md#what-the-fuller-chain-brings-out); the rule used should be shown in the unit's books.
+Time not spent on any one batch (setting up, idle time, and all the hours of the unit's support workers: bookkeeping, the office, the stores, maintenance, cleaning, [gap 55](gaps-decided.md#the-economics)) is pooled for the period and spread over the period's output in proportion to labour minutes. This is the "shared overheads" problem in the [shoe chain note](../../research-opus5_5/fundamental-principles-economic-model.md#what-the-fuller-chain-brings-out); the rule used should be shown in the unit's books.
 
 Separately from f/c/l, a batch can keep its **sources**: its hours broken down by the branch they originated in (leather, rubber, electricity, water …). This is for display only. The GIC's point is that no unit *needs* this history ([8 c](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#c-the-progress)).
 
@@ -49,7 +49,7 @@ Moving goods inside one building, between its functions, is not a transfer.
 
 ## The social average
 
-For each branch and period: Σ (f + c + l) over its units ÷ Σ units of product ([E3](../../notes-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time)).
+For each branch and period: Σ (f + c + l) over its units ÷ Σ units of product ([E3](../../research-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time)).
 
 - During a period, goods pass on at a **provisional** average: the last period's, or the product's initial figure on day one, converted from its money price by the [key number](key-number.md).
 - At the period's close, the actual average is computed, with each unit's over or under. Across the branch they sum to zero.
@@ -63,13 +63,13 @@ With one shoe factory, the average is that factory's figure. The phase 2 scenari
 - The skill level never changes this ([gap 10](gaps-decided.md#the-economics)).
 - **Child carers and students** from age 12 are paid as public work ([gap 8](gaps-decided.md#the-economics)). Their hours are part of L<sub>p</sub>. Carers' hours, at the centre or at home, are recorded by the child care unit, within its budget; students' hours by the school. Child care uses few means of production (the centre's building and supplies; almost none at home), so it adds to the bottom line of the payout factor and hardly at all to the top. Both are [simulation rules](data-model.md#scenario-and-rules) and can be switched off to compare.
 - **People who don't work** are credited hours without working ([gap 9](gaps-decided.md#the-economics)): a retired person 20 hours a week (retirement is a choice from 65), as a top-up to their hours worked of at most 32 in all, the ill and injured their usual hours until they are fit. Certificates issued = hours credited × payout factor, as for hours worked. Credited hours (H) are not labour, so they are in neither L nor L<sub>p</sub>, but they claim a share of the product, so they go in the bottom line of the payout factor. Each group is a [simulation rule](data-model.md#scenario-and-rules) and can be switched off to compare. Children are provided for by child care and school, and consume out of their household's certificates, with nothing extra per child (the GIC's "great injustice", accepted).
-- Certificates are spent at the consumer cooperative's store on goods at their production time, including the store's own share ([Downstream](../../notes-opus5_5/fundamental-principles-economic-model.md#downstream-from-the-factory-to-the-worker)). Spent certificates are cancelled: they do not circulate (Marx's "theatre ticket").
+- Certificates are spent at the consumer cooperative's store on goods at their production time, including the store's own share ([Downstream](../../research-opus5_5/fundamental-principles-economic-model.md#downstream-from-the-factory-to-the-worker)). Spent certificates are cancelled: they do not circulate (Marx's "theatre ticket").
 - **Unspent certificates are kept** ([gap 62](gaps-decided.md#the-economics)): they stay in the account from one period to the next and don't lapse, so a household can save. The balance is shown ([simulationRules.certificates](data-model.md#scenario-and-rules)).
 - A purchase takes the goods' hours out of the books as **individual consumption**. They are not added to the next product the worker makes: l is hours worked, not hours consumed ([gap 3](gaps-decided.md#the-economics)). The screen shows the loop from shoe to worker to work; the books show the shoe's hours ending at the store.
 
 ## The payout factor
 
-The general form, combining [E7](../../notes-opus5_5/fundamental-principles-economic-model.md#e7-the-payout-factor-fic), [E8](../../notes-opus5_5/fundamental-principles-economic-model.md#e8-the-payout-factor-with-mixed-units) and [E10](../../notes-opus5_5/fundamental-principles-economic-model.md#e10-the-payout-factor-with-expansion):
+The general form, combining [E7](../../research-opus5_5/fundamental-principles-economic-model.md#e7-the-payout-factor-fic), [E8](../../research-opus5_5/fundamental-principles-economic-model.md#e8-the-payout-factor-with-mixed-units) and [E10](../../research-opus5_5/fundamental-principles-economic-model.md#e10-the-payout-factor-with-expansion):
 
 FIC = (L − {(F<sub>p</sub> + C<sub>p</sub>) − (F'<sub>p</sub> + C'<sub>p</sub>)} − a(F<sub>t</sub> + C<sub>t</sub>)) / (L + L<sub>p</sub> + H)
 
@@ -77,12 +77,12 @@ H is the hours credited to people who don't work ([gap 9](gaps-decided.md#the-ec
 
 - Phase 1: the school, the child care unit and the medical centre are public units ([gap 29](gaps-decided.md#the-data)), and the retired and the ill are credited hours, so the factor is below 1 from the start. There is no expansion (a = 0).
 - The factor in use during a period is the last period's (policy `previousPeriod`), or a fixed value. At the close, the actual factor is computed and the difference shown. The book does not say how this is done; its one-year warehouse is a thought experiment, so the period is our choice ([gap 7](gaps-decided.md#the-economics)).
-- **N and D.** Compute the top line N = L − S and the bottom line D = L + L<sub>p</sub> + H as separate totals, with S the public units' net means of production and any expansion. FIC = N ÷ D. Any group of units reports N and D, and groups combine by adding both, exactly. Never average factors ([note](../../notes-opus5_5/payout-factor-at-scale.md#combining-regions)).
+- **N and D.** Compute the top line N = L − S and the bottom line D = L + L<sub>p</sub> + H as separate totals, with S the public units' net means of production and any expansion. FIC = N ÷ D. Any group of units reports N and D, and groups combine by adding both, exactly. Never average factors ([note](../../research-opus5_5/payout-factor-at-scale.md#combining-regions)).
 - Expansion (a), special accumulation and the disaster fund keep their place in the formula but are zero until a later phase ([gap 19](out-of-scope.md#the-economics)).
 
 ## Mixed units
 
-The power station and the waterworks are mixed units ([gap 15](gaps-decided.md#the-economics)). Each meters every unit it supplies, and splits its books between units and homes ([E8](../../notes-opus5_5/fundamental-principles-economic-model.md#e8-the-payout-factor-with-mixed-units)):
+The power station and the waterworks are mixed units ([gap 15](gaps-decided.md#the-economics)). Each meters every unit it supplies, and splits its books between units and homes ([E8](../../research-opus5_5/fundamental-principles-economic-model.md#e8-the-payout-factor-with-mixed-units)):
 
 - To units, productive and public: a direct transfer at production time per kWh or per m³.
 - To households: free, and not metered house by house. Each period, homes' use is found by subtraction: what the plant supplied, less what the units' meters recorded, less losses ([gap 69](gaps-decided.md#the-data)). It is one record, a FreeSupply, per unit per period. The f + c of that share counts as public, in F<sub>p</sub> + C<sub>p</sub> less F'<sub>p</sub> + C'<sub>p</sub>, and lowers the payout factor.
@@ -107,7 +107,7 @@ One rule for every [asset](data-model.md#asset) ([gap 68](gaps-decided.md#the-da
 
 ## Joint products: the by-product method
 
-The brief chooses the by-product method ([Joint products](../../notes-opus5_5/fundamental-principles-economic-model.md#joint-products-meat-milk-and-hides)).
+The brief chooses the by-product method ([Joint products](../../research-opus5_5/fundamental-principles-economic-model.md#joint-products-meat-milk-and-hides)).
 
 - A function's outputs are marked `main` or `byProduct`.
 - **All** the function's hours (inputs, wear, labour) go to the main product.
@@ -135,8 +135,8 @@ Checked after every tick in tests, and on demand in the app ([Testing](testing.m
 
 - A unit's books for a period, laid out as in the book: `1,250 + 61,250 + 62,500 = 125,000 working hours`.
 - A batch's hours: f, c, l and its sources.
-- A branch table, as in [E3](../../notes-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time).
-- The payout factor worked out with the period's figures, as in [E7](../../notes-opus5_5/fundamental-principles-economic-model.md#e7-the-payout-factor-fic).
+- A branch table, as in [E3](../../research-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time).
+- The payout factor worked out with the period's figures, as in [E7](../../research-opus5_5/fundamental-principles-economic-model.md#e7-the-payout-factor-fic).
 - The flow of hours along the chain, for the [user interface](user-interface.md#views-of-the-hours).
 
 ---

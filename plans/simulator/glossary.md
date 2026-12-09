@@ -4,7 +4,7 @@
 
 # Glossary
 
-The terms the simulation uses on screen and in code, the term in the English translation of the *Fundamental Principles* where it differs, and the Spanish. Definitions are in [The economic model of the *Fundamental Principles*](../../notes-opus5_5/fundamental-principles-economic-model.md).
+The terms the simulation uses on screen and in code, the term in the English translation of the *Fundamental Principles* where it differs, and the Spanish. Definitions are in [The economic model of the *Fundamental Principles*](../../research-opus5_5/fundamental-principles-economic-model.md).
 
 **The Spanish is provisional.** Check it against a Spanish edition of the *Fundamental Principles* and the usual Spanish translations of Marx's *Critique of the Gotha Programme* before it is fixed. Also decide on Spain's Spanish or a Latin American one ([Internationalisation](internationalisation.md)).
 
@@ -15,7 +15,7 @@ The brief replaces three terms ([Plans](README.md#decisions-taken-from-the-brief
 | Simulation | Book (translation) | Spanish | Why |
 | --- | --- | --- | --- |
 | **Labour certificate** | consumption money | certificado de trabajo (Spanish translations of Marx may use *bono de trabajo*: to check) | Marx's term; avoids "money" |
-| **Direct transfer** | giro settlement, giro transaction | transferencia directa | "Giro" is unfamiliar outside Continental Europe ([note](../../notes-opus5_5/fundamental-principles-economic-model.md#old-words-given-new-content)) |
+| **Direct transfer** | giro settlement, giro transaction | transferencia directa | "Giro" is unfamiliar outside Continental Europe ([note](../../research-opus5_5/fundamental-principles-economic-model.md#old-words-given-new-content)) |
 | **By-product method** | (not in the book) | método del subproducto | The method chosen for joint products |
 
 The giro office becomes the **public accounting office**, from the book's own "general social accounting" (contabilidad social general).
@@ -79,7 +79,7 @@ The giro office becomes the **public accounting office**, from the book's own "g
 
 ## Planning
 
-Terms from input–output planning, for the [`plan-io` policy](planning.md). They come from *Towards a New Socialism* ([ch. 6](../../Documents/towards_a_new_socialism/06_Detailed_Planning.md)) and Castoriadis's *Workers' Councils and the Economics of a Self-Managed Society* ([7 b](../../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#b-the-plan-factory)). The simulation uses the standard names, which are also TNS's. Castoriadis's own names are given as other names. See [Planning and the supply chain](../../notes-opus5_5/workers-councils-political-model.md#planning-and-the-supply-chain) for how they fit together.
+Terms from input–output planning, for the [`plan-io` policy](planning.md). They come from *Towards a New Socialism* ([ch. 6](../../Documents/towards_a_new_socialism/06_Detailed_Planning.md)) and Castoriadis's *Workers' Councils and the Economics of a Self-Managed Society* ([7 b](../../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#b-the-plan-factory)). The simulation uses the standard names, which are also TNS's. Castoriadis's own names are given as other names. See [Planning and the supply chain](../../research-opus5_5/workers-councils-political-model.md#planning-and-the-supply-chain) for how they fit together.
 
 | Simulation | Other names | Spanish | Note |
 | --- | --- | --- | --- |

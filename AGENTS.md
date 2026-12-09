@@ -142,7 +142,7 @@ Notes are separate from the source texts and loosely follow Zettelkasten practic
 
 ## Recorded prompts
 
-When a document records a prompt (as the research notes in `notes-opus5_5/` do), you can correct its spelling and grammar. Keep ledpup's British spelling, and don't change what they asked.
+When a document records a prompt (as the research notes in `research-opus5_5/` do), you can correct its spelling and grammar. Keep ledpup's British spelling, and don't change what they asked.
 
 ## Adding a new text
 

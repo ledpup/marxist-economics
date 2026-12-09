@@ -10,10 +10,10 @@
 
 | Test | Expected |
 | --- | --- |
-| Production equation ([E1](../../notes-opus5_5/fundamental-principles-economic-model.md#e1-the-production-equation-one-unit)) | 1,250 + 61,250 + 62,500 = 125,000 hours; 3.125 a pair |
-| Social average ([E3](../../notes-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time)) | 652,500 ÷ 205,000 = 3.18 a pair; overs and unders sum to zero |
-| Payout factor ([E7](../../notes-opus5_5/fundamental-principles-economic-model.md#e7-the-payout-factor-fic)) | (600 − 58) ÷ (600 + 50) = 0.83 |
-| Payout factor with expansion ([E10](../../notes-opus5_5/fundamental-principles-economic-model.md#e10-the-payout-factor-with-expansion)) | (600 − 58 − 75.8) ÷ 650 = 0.717 |
+| Production equation ([E1](../../research-opus5_5/fundamental-principles-economic-model.md#e1-the-production-equation-one-unit)) | 1,250 + 61,250 + 62,500 = 125,000 hours; 3.125 a pair |
+| Social average ([E3](../../research-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time)) | 652,500 ÷ 205,000 = 3.18 a pair; overs and unders sum to zero |
+| Payout factor ([E7](../../research-opus5_5/fundamental-principles-economic-model.md#e7-the-payout-factor-fic)) | (600 − 58) ÷ (600 + 50) = 0.83 |
+| Payout factor with expansion ([E10](../../research-opus5_5/fundamental-principles-economic-model.md#e10-the-payout-factor-with-expansion)) | (600 − 58 − 75.8) ÷ 650 = 0.717 |
 | By-product method | Hides at 2,000 instead of 14,000: leather 18,000; shoes 113,000 hours for 40,000 pairs |
 
 ## The scenario

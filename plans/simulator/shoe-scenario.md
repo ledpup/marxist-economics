@@ -4,7 +4,7 @@
 
 # Shoe scenario
 
-The first scenario: the shoe chain from [Following a shoe through the chain](../../notes-opus5_5/fundamental-principles-economic-model.md#following-a-shoe-through-the-chain), cut down to what one small town can show. The shoe factory's yearly totals are the book's ([7 d](../../Documents/fundamental_principles/07_The_Communist_Production.md#d-communist-reproduction)); the tannery's are from the note's illustration; everything else is invented and marked so.
+The first scenario: the shoe chain from [Following a shoe through the chain](../../research-opus5_5/fundamental-principles-economic-model.md#following-a-shoe-through-the-chain), cut down to what one small town can show. The shoe factory's yearly totals are the book's ([7 d](../../Documents/fundamental_principles/07_The_Communist_Production.md#d-communist-reproduction)); the tannery's are from the note's illustration; everything else is invented and marked so.
 
 ## Scale
 
@@ -134,7 +134,7 @@ The "energy and water" line comes from the power station and the waterworks, and
 | Thread | — | — | — | 1,250 |
 | Laces | — | — | — | 1,500 |
 
-To fill in: the split for thread and laces, the power station, the waterworks, the freight unit, the store. The downstream figures in [the note](../../notes-opus5_5/fundamental-principles-economic-model.md#downstream-from-the-factory-to-the-worker) give the store's share (0.20 hours a pair) and the freight.
+To fill in: the split for thread and laces, the power station, the waterworks, the freight unit, the store. The downstream figures in [the note](../../research-opus5_5/fundamental-principles-economic-model.md#downstream-from-the-factory-to-the-worker) give the store's share (0.20 hours a pair) and the freight.
 
 ### Recipes
 
@@ -153,7 +153,7 @@ The figures above are in hours, as the book gives them. The scenario starts from
 
 ## Three shoe factories
 
-Phase 2 ([Phases](README.md#phases)). The book's three plants, from [8 d](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity) and [E3](../../notes-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time), so that the branch has a real social average:
+Phase 2 ([Phases](README.md#phases)). The book's three plants, from [8 d](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity) and [E3](../../research-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time), so that the branch has a real social average:
 
 | Factory | Pairs a year | Hours a pair (its own figure) | Hours a year |
 | --- | --- | --- | --- |
@@ -193,7 +193,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 - Waste collection, a mixed unit: free from homes, charged to units ([gap 49](gaps-decided.md#the-economics)).
 - Decommissioning a gas network, with the power station expanded to take its load ([gap 49](gaps-decided.md#the-economics)).
 - Greenhouse gases, recorded beside the hours, not costed ([gap 50](out-of-scope.md#the-economics)).
-- 10 % expansion ([E9](../../notes-opus5_5/fundamental-principles-economic-model.md#e9-expansion-of-production)).
+- 10 % expansion ([E9](../../research-opus5_5/fundamental-principles-economic-model.md#e9-expansion-of-production)).
 
 ---
 
