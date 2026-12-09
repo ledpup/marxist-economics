@@ -4,9 +4,32 @@
 
 # Technology
 
-Options for running the simulation in a browser, judged on what the brief asks: animate many simple objects, zoom, click anything, stay efficient at scale, and fit ledpup's languages (C#, Blazor, Vue, React, JavaScript).
+The engine and the console app come first ([Phases](README.md#phases), revised 2026-12-10), and a graphical view later, if at all. The decision below was made for a web map first, so the language is under review.
 
-## What any choice must allow
+## The language for the engine and console app
+
+*Under review* (2026-12-10). The engine has to keep integer books exactly, run about 10,000 people through a year of one-minute ticks in reasonable time, be read and checked by ledpup, and drive a console app with a coloured log and Markdown reports. Whether it can later run in a browser matters less now that the graphics may never come.
+
+| Language | For | Against |
+| --- | --- | --- |
+| **C# (.NET 10, LTS)** | ledpup's main language. Real integer types (`long` seconds, `checked` arithmetic that fails on overflow) suit books that must balance exactly. Fast: structs and arrays for 10,000 people. Spectre.Console gives a coloured log and tables, and honours `NO_COLOR`. xUnit for tests. The same engine library can later run in the browser through Blazor WebAssembly (option B below) | A web view later means two languages (C# engine, JavaScript map) and a few MB of runtime to download |
+| **TypeScript (Node)** | One language with a later web map. Node runs TypeScript directly by stripping types; `util.styleText` colours the log with nothing to install | Every number is a float: integer seconds are exact up to 2<sup>53</sup>, but a stray division silently gives a fraction, so every one needs `Math.trunc` and a test. Slower than C# for the engine |
+| **Rust** | Fastest, deterministic, compiles to WebAssembly well | A new language for ledpup; slow to write and to change while the model is still moving |
+| **Python** | Quick to write and read | Too slow for 10,000 people at one-minute ticks without rewriting the core in something else |
+
+**Proposal:** C#. With the graphics last, TypeScript's main advantage, one language for engine and map, counts for little, and C#'s integers and ledpup's knowledge of it count for a lot. If a web view comes, option B below keeps the C# engine. *To decide by ledpup.*
+
+## The console app
+
+- A .NET console project in `simulator/`, beside the engine library and its tests (if C# is chosen).
+- Options, the coloured log and the Markdown reports are in [User interface](user-interface.md#the-console).
+- Text comes from the same translation files as any later view ([Internationalisation](internationalisation.md)), so the log and reports can be in Spanish.
+
+## A later web view
+
+The rest of this plan is for phase 4, written when the web map came first. It is kept for when a graphical view is decided on.
+
+### What any choice must allow
 
 - The [simulation engine](simulation-engine.md) runs **apart from the drawing**: in a Web Worker in the browser, and on its own for tests and batch runs.
 - The map draws thousands of sprites at 60 frames a second with zoom, pan and picking (knowing what was clicked).
@@ -14,7 +37,7 @@ Options for running the simulation in a browser, judged on what the brief asks: 
 - Text comes from translation files ([Internationalisation](internationalisation.md)).
 - It can be hosted as a static site.
 
-## Options
+### Options
 
 | Option | Simulation | Map | Panels | For | Against |
 | --- | --- | --- | --- | --- | --- |
@@ -26,7 +49,7 @@ Options for running the simulation in a browser, judged on what the brief asks: 
 | **F. Unity WebGL** | C# | Unity 2D | Unity UI | C#; mature engine | Large download and slow start in the browser; poor on mobile; licensing; overkill for 2D |
 | **G. deck.gl** | Any, in a worker | deck.gl layers (WebGL) | Vue or React | Built for drawing and picking millions of points and lines on a zoomable map; strong if the town becomes a region | A data-visualisation library, not a game one: animation and sprites take more work |
 
-## Decision
+### Decision
 
 **Option A**: TypeScript, Vite, PixiJS for the map, the engine in a Web Worker, React for panels, FormatJS (`react-intl`) for translations, Vitest for tests.
 
@@ -39,7 +62,7 @@ Options for running the simulation in a browser, judged on what the brief asks: 
 - **Option B** would be the choice if a C# core mattered more than a single language. It would keep the same split: core in C#, map in PixiJS.
 - **Option G** is worth revisiting if the map grows to a region with hundreds of thousands of people.
 
-## Notes
+### Notes
 
 - **Code:** the app lives in this repository, in a `simulator/` folder at the root.
 - **Hosting:** GitHub Pages, at `ledpup.github.io/marxist-economics/`. A GitHub Actions workflow builds the app with Vite and publishes it on each push to `main`. Vite's `base` is set to `/marxist-economics/`, and the Pages source to "GitHub Actions".

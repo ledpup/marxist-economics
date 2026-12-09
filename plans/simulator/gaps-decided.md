@@ -197,7 +197,7 @@ The gaps in the brief that have been settled, with the decision and why. Gaps ke
   - **Containers** go with the batch between units. Default: the freight unit owns them as a pool, and each trip is one use.
   - **Networks** carry the power station's and the waterworks' f into the production time of a kWh and a m³.
   - **Living assets** need c every day (feed) to stay in use, reproduce, and take years before they yield (an orchard).
-  - *To decide later* (phase 5, three shoe factories): if one design is used by several factories, whether its hours are spread over all their pairs, or each factory makes or takes its own copy ([gap 14](#the-economics) has the unit that made it use it).
+  - *To decide later* (phase 2, three shoe factories): if one design is used by several factories, whether its hours are spread over all their pairs, or each factory makes or takes its own copy ([gap 14](#the-economics) has the unit that made it use it).
 
   - *Why:* ledpup's answers of 2026-12-07 and 2026-12-08. The books need one rule for f, whatever passes it on; a separate entity for each kind would repeat it. A design isn't a thing and doesn't wear out, but its hours reach the pairs by the same rule, so it is an asset with the physical fields empty. "Wear" names something that happens to an asset, not a kind of thing, so the record is AssetUse. The tool and machine split is left to the step, where the pace is decided.
 

@@ -4,15 +4,17 @@
 
 # Plans: a simulation of production in labour time
 
-Plans for a web-based simulation of production under the GIC's model in the *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*. The economics is summarised in [The economic model of the *Fundamental Principles*](../../notes-opus5_5/fundamental-principles-economic-model.md). The simulation starts with the shoe chain worked out in that note.
+Plans for a simulation of production under the GIC's model in the *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*. The economics is summarised in [The economic model of the *Fundamental Principles*](../../notes-opus5_5/fundamental-principles-economic-model.md). The simulation starts with the shoe chain worked out in that note.
 
 These are drafts. Most plans are stubs: they name the parts and the open questions, and get filled in as work starts.
 
 ## What the simulation is for
 
-To **see hours accumulate and move**. Workers' hours and the wear on machines enter a product. The product is passed on at its production time and becomes part of the next unit's means of production. The finished shoe reaches the consumer cooperative's store. A worker buys it with labour certificates and comes back to work the next day.
+To show how the GIC's economic model, together with Castoriadis's political model of a society run by workers' councils ([*Workers' Councils and the Economics of a Self-Managed Society*](../../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md); [Workers' democracy](workers-democracy.md)), would work.
 
-The view is aerial and 2D, a bit like SimCity, but on no grid: buildings stand where the town plan puts them. The view is out of scope for now ([gap 67](out-of-scope.md#the-data)). Goods are animated as they move, but this is not a transport simulation. Buildings and vehicles can be clicked to show who is there, what they are doing, and what the hours add up to.
+Above all, to **see hours accumulate and move**. Workers' hours and the wear on machines enter a product. The product is passed on at its branch's social average and becomes part of the next unit's means of production. The finished shoe reaches the consumer cooperative's store. A worker buys it with labour certificates and comes back to work the next day.
+
+The first builds are a console app that logs the run and writes its books as Markdown ([Phases](#phases)). A graphical view may come later: aerial and 2D, a bit like SimCity, but on no grid, with buildings where the town plan puts them ([gap 67](out-of-scope.md#the-data)). Goods would be animated as they move, but it would not be a transport simulation, and buildings and vehicles could be clicked to show who is there, what they are doing, and what the hours add up to.
 
 ## The plans
 
@@ -31,8 +33,8 @@ The view is aerial and 2D, a bit like SimCity, but on no grid: buildings stand w
 | [Accounting](accounting.md) | The books: direct transfers, social average, labour certificates, payout factor, by-product method, invariants | Draft |
 | [Simulation engine](simulation-engine.md) | The clock, the daily cycle, the systems that run each tick, random numbers and determinism, dishonesty | Stub |
 | [Planning](planning.md) | A plan for final outputs (Leontief, Jacobi) as a later alternative to the pull system, and how to compare the two | Stub |
-| [User interface](user-interface.md) | The map, zoom, selection panels, time controls, views of the hours | Stub |
-| [Technology](technology.md) | Options for the web stack and a recommendation | Draft |
+| [User interface](user-interface.md) | The console app's log and Markdown reports; later the map, zoom, selection panels, time controls and views of the hours | Stub |
+| [Technology](technology.md) | The language for the engine and console app (under review), and options for a later web view | Draft |
 | [Internationalisation](internationalisation.md) | English and Spanish from the start; translatable data | Stub |
 | [Testing](testing.md) | Checks against the book's figures, invariants, determinism | Stub |
 
@@ -66,6 +68,7 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 - **Certificates are kept** (2026-12-09): unspent certificates don't lapse, so households can save (gap 62).
 - **Apprenticeships** (2026-12-09): later, a trainee serves an apprenticeship of one to three years, set by the role, credited as anyone; phase 1 starts everyone qualified (gap 60).
 - **No map for now** (2026-12-09): the map and the graphical layer, 2D or 3D, are out of scope; there is no grid, and a building has x and y only, in metres, and gets a width and length later (gap 67).
+- **Phases** (2026-12-10): the engine is finished before any graphics. Phases 1 to 3 are a console app that logs the run in colour and writes Markdown: one shoe factory, then the book's three for a real social average, then reports on the hours. The map and graphics come last, if at all. See [Phases](#phases).
 - **Each fact stored once** (2026-12-10): no lists that repeat a link held on the other side, no stored values that can be computed, and running totals are caches rebuilt from the books. Every field in the world comes from the scenario unless marked *Run*, set by the engine only (gaps 70 and 71).
 - **Buildings wear out** (2026-12-09): a building that reaches the end of its life without being renewed or refitted falls down; phase 1 runs are far shorter than that, and renewal comes with construction (gap 61).
 - **Recipe steps** (2026-12-07): a recipe is a set of steps, hand or machine, each with its minutes at standard pace, its crew and machines, and the steps it waits for. Steps run in parallel unless one waits for another, and batches overlap as on a line. Labour per batch is the sum of each step's people × minutes; elapsed time is the longest chain of steps. Waiting and breaks go to pooled time, so the standard carries no allowances (gap 57; see [Work study](work-study.md)).
@@ -78,11 +81,12 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 
 ## Phases
 
-1. **Headless core.** Data model, books and a daily cycle for the shoe chain, time controls, run without graphics. Its yearly totals are checked against the book's 125,000 hours for 40,000 pairs.
-2. **Map.** Buildings, zoom and pan, a selection panel for buildings. *Out of scope for now*, with the rest of the graphical layer ([gap 67](out-of-scope.md#the-data)).
-3. **People and goods in motion.** People go to work and home again; shipments animate between buildings; vehicles can be clicked. *Out of scope for now*, as phase 2.
-4. **Views of the hours.** A product's hours broken down into f, c and l, the flow of hours along the chain, the books of each unit. Spanish.
-5. **Wider model.** Three shoe factories for a real social average; expansion. Then scale.
+Revised 2026-12-10. The engine is finished before any graphics. Until then the simulation is a **console app**: it logs what happens as it runs, in colour, and writes the books and reports as Markdown files ([User interface](user-interface.md#the-console)). Whether a graphical view follows is decided once the engine works.
+
+1. **Headless core, one shoe factory.** The data model, the books and the daily cycle for the shoe chain, run from the console. It logs the day in colour and writes each period's books as Markdown. Its yearly totals are checked against the book's 125,000 hours for 40,000 pairs. It starts with [gap 73](gaps-in-the-brief.md#the-simulation)'s thin slice.
+2. **Wider model.** The book's three shoe factories, so that goods pass on at a real social average: 205,000 pairs in 652,500 hours, 3.18 a pair, with each factory over or under and the overs and unders summing to zero ([E3](../../notes-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time); [Shoe scenario](shoe-scenario.md#three-shoe-factories)). With one factory, the social average is just that factory's figure. Then scale, to about 10,000 people ([gap 36](gaps-decided.md#the-simulation)).
+3. **Views of the hours, in Markdown.** Reports written for each run: a product's hours broken down into f, c and l; the flow of hours along the chain; each unit's books; the branch table; the payout factor with its numbers; the loop from shoe to worker. In English and Spanish.
+4. **A graphical view.** *Later, if the console builds show it is worth it.* The map (buildings, zoom and pan, a selection panel); then people and goods in motion; then the views of the hours on screen. Out of scope for now, with the rest of the graphical layer ([gap 67](out-of-scope.md#the-data)).
 
 ## ledpup's brief
 

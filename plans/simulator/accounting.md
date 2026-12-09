@@ -55,7 +55,7 @@ For each branch and period: Σ (f + c + l) over its units ÷ Σ units of product
 - At the period's close, the actual average is computed, with each unit's over or under. Across the branch they sum to zero.
 - The difference between provisional and actual, over the goods already passed on, is recorded as a branch adjustment and shown. *To decide:* whether it is carried into the next period's provisional figure or charged back to the receivers.
 
-With one shoe factory, the average is that factory's figure. The phase 5 scenario has three, as in the book.
+With one shoe factory, the average is that factory's figure. The phase 2 scenario has three, as in the book ([Shoe scenario](shoe-scenario.md#three-shoe-factories)).
 
 ## Labour certificates
 

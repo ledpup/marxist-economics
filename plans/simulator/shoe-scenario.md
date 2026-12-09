@@ -151,6 +151,23 @@ The figures above are in hours, as the book gives them. The scenario starts from
 | **Book check** | 14,000 hours | 1,250 + 61,250 + 62,500 = 125,000; 3.125 a pair | Reproduces the book's figures. A test, not the default |
 | **By-product method** (default) | 2,000 hours: the slaughterhouse's post-split-off hours only | 1,250 + 49,250 + 62,500 = 113,000; 2.825 a pair | The brief's choice of method. Shows how much an accounting convention moves the figure |
 
+## Three shoe factories
+
+Phase 2 ([Phases](README.md#phases)). The book's three plants, from [8 d](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity) and [E3](../../notes-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time), so that the branch has a real social average:
+
+| Factory | Pairs a year | Hours a pair (its own figure) | Hours a year |
+| --- | --- | --- | --- |
+| 1 (the factory above) | 40,000 | 3.125 | 125,000 |
+| 2 | 65,000 | 3.5 | 227,500 |
+| 3 | 100,000 | 3 | 300,000 |
+| **Branch** | **205,000** | **3.18** (social average) | **652,500** |
+
+Every pair passes on at 3.18 hours, whichever factory made it. Factories 1 and 3 are over and factory 2 is under, and across the branch they cancel.
+
+- The book gives only each factory's total. Their f, c and l, crews and machines are *to fill in*, by scaling factory 1's recipe and giving factory 2 a slower crew or older machines, so that its higher figure has a cause the run can show.
+- *To decide:* whether the tannery and the components works grow to supply all three, or factories 2 and 3 take their inputs through the gate; and whether factories 2 and 3 are in the town or outside it, with their own people.
+- Nearly all the pairs leave through the gate, as now.
+
 ## The rest of the economy
 
 One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the-economics)).
@@ -170,7 +187,6 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 
 ## Later versions
 
-- Three shoe factories, as in [8 d](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity): 40,000, 65,000 and 100,000 pairs, to show the social average.
 - Boutique lines ([gap 46](gaps-decided.md#the-economics)): small runs led by the designer, much more labour a pair, made on 0, 1 or 2 days of a shoemaker's week (trainees 2), with the designer designing and teaching, bought by people with an interest in shoes at their higher production time.
 - Synthetic and textile mainline shoes beside the leather one ([gap 51](gaps-decided.md#the-economics)). Each has its own recipe and social average. The synthetic upper (polyurethane-coated fabric, from a coating works) and the textile upper (canvas or knit, from a weaving or knitting mill) come through the gate instead of from the tannery. By default about one person in six prefers leather, one in two synthetic and one in three textile. A leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months.
 - The slaughterhouse inside the map, applying the by-product method directly.

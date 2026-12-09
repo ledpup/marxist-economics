@@ -8,7 +8,7 @@
 
 ## Shape
 
-- **Headless.** No drawing, no browser APIs. It runs in a Web Worker in the app, and in Node for tests and batch runs.
+- **Headless.** No drawing, no browser APIs. It runs on its own, for the console app of phases 1 to 3 ([User interface](user-interface.md#the-console)), tests and batch runs; later, if a graphical view comes, beside it in the browser.
 - **One entry point:** `step(state, ticks) → events`. The user interface sends commands (pause, speed, select) and receives events and snapshots. It never changes the state directly.
 - **Systems** run in a fixed order each tick (see below). Each reads and writes its own part of the state.
 
@@ -16,7 +16,7 @@
 
 - One tick is one simulated minute.
 - The day, week, and accounting period (month, year) are set in the scenario.
-- The tick sets the resolution of simulated time, not the speed of play. Speed is a multiple of real time, set in the user interface ([Time](user-interface.md#time)): from paused and 1× (real time, the default) up to as fast as the engine can run. At 1× a tick passes every real minute, and the map interpolates movement between ticks so people and vehicles still move smoothly. At high speed nothing is animated; only totals update.
+- The tick sets the resolution of simulated time, not the speed of play. The console app runs as fast as it can. In a graphical view, speed is a multiple of real time, set in the user interface ([Time](user-interface.md#time)): from paused and 1× (real time, the default) up to as fast as the engine can run. At 1× a tick passes every real minute, and the map interpolates movement between ticks so people and vehicles still move smoothly. At high speed nothing is animated; only totals update.
 - Step controls: one hour, one day, to the end of the period.
 
 ## Systems, in order each tick

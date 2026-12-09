@@ -541,6 +541,22 @@ Claude revised the proposal: a skill level from 0 to 1,000, rising with hours wo
 
 *Outcome:* gaps 70 and 71 are decided. On a reread, Claude found more of gap 70's kind: lists that repeat a link held on the other side (a unit's buildings, a building's workstations, a person's employments, a household's members, a vehicle's cargo, a storage's batches), and values that follow from others (a unit's branches, a storage's limit, an absence's hours credited, a shipment's status, the order of runs). The data model gains a principle, "each fact is stored once", and drops or computes each of them. For gap 71, every world field is given by the scenario unless marked *Run*, and the few the engine alone sets are marked. Gaps 72 and 73 are open.
 
+## 2026-12-10: the phases, and the language (gap 73)
+
+*Context:* the README's phases ran: 1, a headless core; 2, the map; 3, people and goods in motion; 4, views of the hours; 5, the wider model, with three shoe factories for a real social average. Phases 2 and 3 had been marked out of scope with the map (gap 67). Gap 73 proposed what to build first: the recipes, then a thin slice in code.
+
+> The Phases need work. The map can come last. Even wider model should come before it. The whole point of the software is to show how the economic model of GIC + Castoriadis' political model would function. The wider model is needed to calculate the social average for shoes.
+>
+> This can be achieved with a console app that generates markdown files and logs to the console (using a nice colour mode) as things are running.
+>
+> If that all looks good and interested, I may move on to a nicer way to visualise. But the whole engine should be working well before then.
+
+While Claude was revising the plans:
+
+> How will that work with typescript? Maybe it's not the best language?
+
+*Outcome:* the phases are now: 1, the headless core with one shoe factory; 2, the wider model, with the book's three factories and then scale; 3, views of the hours as Markdown reports, in English and Spanish; 4, a graphical view, later and only if the console builds show it is worth it. Phases 1 to 3 are a console app that logs the run in colour and writes its books as Markdown. The README's statement of what the simulation is for now names Castoriadis's political model beside the GIC's economics. The shoe scenario gains a section on the three factories, the user interface plan a section on the console, and the testing plan checks for both. On the language, the technology plan puts it under review and proposes C# over TypeScript: with the graphics last, one language for engine and map counts for little, and C#'s integer types and ledpup's knowledge of it count for a lot. It is ledpup's to decide. Gap 73's thin slice now runs from the console app, and stays open.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
