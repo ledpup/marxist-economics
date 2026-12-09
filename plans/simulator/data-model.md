@@ -10,8 +10,8 @@ The abstract model the simulation runs over. It is independent of language and s
 
 - **Four layers.**
   - *Definitions*: the catalogue, fixed for a scenario (roles, products, functions, branches). Machine and vehicle types are products ([gap 68](gaps-decided.md#the-data)).
-  - *The world*: what exists and changes (people, units, buildings, assets, batches, vehicles).
-  - *The books*: an append-only record of what happened (work, transfers, asset use, certificates, purchases, free supply).
+  - *The world*: what exists and changes (people, units, buildings, workstations and the runs on them, assets, batches, vehicles), each with its status and why.
+  - *The books*: an append-only record of what happened, as reported (reports, and the work, transfers, asset use, certificates, purchases and free supply entered from them). The world holds what is so; the books hold what units report ([gap 66](gaps-decided.md#the-data)).
   - *Rules*: the settings a run follows (payout factor timing, who is paid, joint-product method, the working week). The scenario gives the **SimulationRules**; each council's **CouncilPolicies** have the same shape and override them for its unit ([Scenario and rules](#scenario-and-rules)).
 - **Ids** are stable strings in scenario files (`role.shoemaker`, `bld.tannery`) and small integers at run time.
 - **Names are translation keys** for anything defined by the scenario (`role.shoemaker` → "Shoemaker" / "Zapatero"). People's names are plain text. See [Internationalisation](internationalisation.md).
@@ -38,6 +38,7 @@ Branch ◄──── Product ◄─────────────── 
 Role ◄─────────────── Skill ◄── Person ──── Employment ──── OperationalUnit
                                  └── Household ── lives in ── Building (dwelling)
 Vehicle (an asset) ── owned by the freight unit, driven by a Person; carries Shipment (Batch, from → to)
+Workstation (a function in a building) ── Run (a batch being made: inputs taken, steps, f/c/l so far) ──► Batch
 ```
 ## Definitions
 
@@ -187,11 +188,39 @@ From the brief.
 | unit | The operational unit that runs it. Dwellings have none: they are existing housing, outside the books for now, with no hours and no wear ([gap 43](gaps-decided.md#the-economics)) |
 | location, footprint | Grid cell of the top-left corner; width × height in cells |
 | kind | For drawing only: `dwelling`, `works`, `store`, `warehouse`, `depot`, `public`, `power`, `gate` (the edge of the map). What a building does follows from its functions ([gap 28](gaps-decided.md#the-data)) |
-| functions | Functions it hosts, each with a number of workstations |
+| workstations | Its [workstations](#workstation): one for each function it hosts |
 | assets | The equipment and tooling in it ([assets](#asset)) |
 | stock | Its [storage](#storage): the batches it holds, up to `capacity.storage` |
 | capacity | Only the limits that fit the building ([gap 27](gaps-decided.md#the-data)). Homes and workplaces are separate buildings. `residents` for a dwelling; `workersOnShift` for a workplace; `storage` in m³ for a workplace or a building that distributes goods (store, warehouse, depot). A delivery that won't fit waits; a function whose output won't fit stops |
 | asset | Its [asset](#asset), of kind `building`, with its life in years: part of f |
+
+### Workstation
+
+*New* ([gap 63](gaps-decided.md#the-data)). A function in a building: where its batches are made.
+
+| Field | Notes |
+| --- | --- |
+| id, building, function | |
+| count | How many workstations of the function the building has (cutting tables, sewing places) |
+| assets | The equipment and tooling assigned to it: those whose [`workstation`](#asset) is this one |
+| runs | Its [runs](#run) in progress, oldest first |
+| status | Its [status](#status): `working`, or `idle` with the reason (no upper leather, no crew, output store full, machine broken, off shift) |
+
+### Run
+
+*New* ([gap 63](gaps-decided.md#the-data)). A batch being made: work in progress. The engine has batches overlapping on a line, each at a different step ([gap 57](gaps-decided.md#the-data)); a run is where each is held while it is made, and where its hours visibly build up. Not to be confused with a run of the simulation.
+
+| Field | Notes |
+| --- | --- |
+| id, workstation | |
+| number | Its order at the workstation. The oldest run goes first when steps compete for a person or a machine ([gap 57](gaps-decided.md#the-data)) |
+| started | Tick |
+| inputs | The batches taken from stock when it started, with their hours: its c |
+| steps | The state of each [step](#step): `waiting`, `running` (its crew, its machines, the tick it started), or `done` |
+| hours | The f, c and l built up so far: c from the inputs, f from the [AssetUse](#the-books) charged to it, l from the minutes worked on its steps |
+| status | Its [status](#status): `running`, or `waiting` with the reason (waiting for a crew, for a machine, for a step before it) |
+
+When the last step is done, the run becomes a [batch](#batch) in the building's stock, with the hours it built up. A click on a workstation shows its runs, and the hours climbing on each.
 
 ### Asset
 
@@ -207,9 +236,9 @@ From the brief.
 | used | Running total, in the life's measure. A cache: the sum of its [AssetUse](#the-books) records. f passed on so far = used × productionHours ÷ life |
 | count | For an asset tracked as a count: how many (30 hammers); used is then their average |
 | place | A building (equipment, tooling), a footprint of cells (building, network, land), or with a vehicle or batch (vehicle, container). Empty for a design |
-| function | For equipment and tooling: the function it is used for |
+| workstation | For equipment and tooling: the [workstation](#workstation) it is assigned to |
 | for | Tooling and designs: the product it is for |
-| state | `idle`, `working`, `broken`, `worn out`, `written off`. A design: `in design`, `in use`, `written off` |
+| status | Its [status](#status). States: `idle`, `working`, `broken`, `worn out`, `written off`; a vehicle also `loading`, `travelling`, `unloading`. A design: `in design`, `in use`, `written off` |
 
 **A design** ([gap 14](gaps-decided.md#the-economics)) is the mainline's: made by the unit that uses it, with the designer's hours as its productionHours, and its life the run's planned number of pairs. If the line stops before then, what is left is written off against the unit. Boutique designs are not assets: their designer's hours are l on the run.
 
@@ -236,6 +265,19 @@ From the brief.
 | limit | m³: a building's `capacity.storage`, a vehicle type's capacity ([gap 27](gaps-decided.md#the-data)). None for a household |
 | batches | The [batches](#batch) in it. Their total [volume](#product) can't exceed the limit: a delivery that won't fit waits, and a function whose output won't fit stops |
 
+### Status
+
+*New* ([gap 64](gaps-decided.md#the-data)). What a thing is doing, and why. One shape for every workstation, run, asset (a vehicle's is its asset's) and person. City-building games make an economy readable this way: a click shows the cause, not only the numbers.
+
+| Field | Notes |
+| --- | --- |
+| state | What it is doing, from its own list: a workstation's, a run's, an asset's, or a person's activity |
+| reason | Why, as a code that is a translation key (`status.noInput`, `status.waitingForCrew`, `status.outputFull`, `status.waitingForFitter`, `status.waitingForDriver`). Empty when nothing holds it up |
+| about | Optional: what the reason names, filled into its message: a product (upper leather), an asset (sewing machine 3), a role (a fitter) |
+| since | The tick it started |
+
+The engine sets a status where it decides, and the interface shows it ("idle: no upper leather", "broken, waiting for a fitter since 10:14", "loaded, waiting for a driver") and colours the map by it. A status is the world's present state: it is not in the books.
+
 ### Person
 
 From the brief.
@@ -248,7 +290,7 @@ From the brief.
 | household | Replaces "residence": the household lives in a dwelling |
 | skills | List of [Skill](#skill) |
 | employments | List of [Employment](#employment). Replaces "employer(s)": a person can work for several units at once ([gap 25](gaps-decided.md#the-data)) |
-| activity | What they are doing now: `home`, `travelling`, `working` (with function), `shopping`, `studying`, `atChildCare` (a child under 6 at the centre), `atMedicalCentre` (as a patient), `caring`, `absent`. For the selection panel ([gap 32](gaps-decided.md#the-data)) |
+| status | What they are doing now, and why: a [status](#status) whose state is their activity, `home`, `travelling`, `working` (with function), `shopping`, `studying`, `atChildCare` (a child under 6 at the centre), `atMedicalCentre` (as a patient), `caring`, `absent`. For the selection panel ([gap 32](gaps-decided.md#the-data)) |
 | position | Building, or a grid position while travelling |
 | opportunism | *Later* ([gap 45](gaps-decided.md#the-simulation)). How readily they take a dishonest chance; drawn from the seed |
 
@@ -313,25 +355,30 @@ The brief's Transport. A vehicle is an [asset](#asset) that moves and carries; t
 | cargo | Shipments. Their batches are in the vehicle's [storage](#storage), up to its type's capacity |
 | driver | A person, employed by the freight unit (the brief's "operator") |
 
-### Shipment and Order
+### Stock targets, orders and shipments
 
-*New.*
+*New.* What a unit aims to hold, what it is told to make, and what it asks other units for. A [plan policy](planning.md#the-shape-of-a-module) returns production orders and stock targets ([gap 65](gaps-decided.md#the-data)).
 
 | Entity | Fields |
 | --- | --- |
-| Order | From unit, to unit, product, quantity, date wanted, status |
+| StockTarget | Building, product, reorder point, order quantity, lead time. Given in the scenario, and changeable by a plan policy. Under `pull`, when the building's stock of the product, counting what is already on order, falls to the reorder point, it orders the order quantity from the unit that makes it ([gap 17](gaps-decided.md#the-economics)). The lead time is how long the order is expected to take |
+| ProductionOrder | Unit, function, batches, period. Issued by a plan policy: how many batches of the function the unit is to make in the period |
+| Order | Between units: from unit, to unit, product, quantity, date wanted, status |
 | Shipment | Order, batch, from building, to building, requested, vehicle, departed, arrived. Status: `queued` (waiting in the freight queue), `loaded`, `delivered` |
 
 ## The books
 
 Append-only. See [Accounting](accounting.md) for what each one means.
 
+**The books are written from reports only** ([gap 66](gaps-decided.md#the-data), [gap 45](gaps-decided.md#the-simulation)). The world holds what is so: the goods in each place, the minutes each person actually worked. The books hold what units report, and every other record below is entered from a Report and names it. With dishonesty off the two agree, and a test checks it ([Testing](testing.md#determinism)).
+
 | Record | Fields |
 | --- | --- |
+| Report | What a unit states, written by its bookkeeper: unit, by, tick, period or event, kind (`work` logged, `input` used, `output` made, `stockCount` at a stocktake), and what it states (person and minutes; product and quantity; batches counted). A meter reading is an `input` or `output` of a [metered](#product) product: a unit's electricity and water are inputs it used, its effluent a waste output, and a plant's supply in all its output ([FreeSupply](#the-books) is found from them) |
 | Account | Owner (unit or household), balances: withdrawn from the community, transferred to the community, certificates held |
-| WorkLog | Person, unit, function, start, minutes worked |
+| WorkLog | Person, unit, run and step (empty for pooled time: waiting, setting up, support work), start, minutes worked |
 | Transfer | Direct transfer between units: date, from, to, batch (none for a [metered](#product) product), quantity, hours (f/c/l) |
-| AssetUse | An asset's past labour passing into a product as f: no new hours are worked ([gap 68](gaps-decided.md#the-data)). Asset, unit, tick, use (in the asset's own measure: 45 machine minutes, 12 km, 20 pairs, 1 day), hours (use × productionHours ÷ life, in seconds, the remainder carried), charged to (a run, or the unit's pooled time for the period, as a building's daily share). In the product all of it is f, whatever the asset's own split; it can carry the asset's source branch for the view of a product's chain |
+| AssetUse | An asset's past labour passing into a product as f: no new hours are worked ([gap 68](gaps-decided.md#the-data)). Asset, unit, tick, use (in the asset's own measure: 45 machine minutes, 12 km, 20 pairs, 1 day), hours (use × productionHours ÷ life, in seconds, the remainder carried), charged to (a [run](#run), or the unit's pooled time for the period, as a building's daily share). In the product all of it is f, whatever the asset's own split; it can carry the asset's source branch for the view of a product's chain |
 | CertificateIssue | Person, household, period, hours worked, hours credited without work and why (from the person's [absences](#absence)), payout factor, certificates issued |
 | Purchase | Household, store, product, quantity, hours |
 | FreeSupply | What a mixed unit gives homes free in a period ([gap 69](gaps-decided.md#the-data)): unit, period, product (electricity, water, sewage treatment), supplied in all, used by units (their transfers), losses, to homes (the remainder), hours (f/c/l). Its f + c counts as public ([Accounting](accounting.md#mixed-units)). Nothing is recorded house by house |

@@ -13,6 +13,7 @@
 - **Moving things:** vehicles carrying crates along the links; people as dots moving to and from work, however they travel (shown only when zoomed in).
 - **Zoom and pan** with the wheel, pinch and drag. Detail appears with zoom: whole town → buildings and links → people and crates.
 - The rest of the economy is a gate at the edge of the map.
+- **Colour by status:** a map mode colours buildings (by their workstations), vehicles and people by their [status](data-model.md#status) (working, waiting, idle, broken), so where the chain is held up can be seen at a glance and clicked ([gap 64](gaps-decided.md#the-data)).
 
 ## Selection
 
@@ -20,10 +21,10 @@ Click a building, vehicle, crate or person. A side panel shows:
 
 | Selected | Panel |
 | --- | --- |
-| Building | Its unit and functions; the people there now and what each is doing; machines and their wear; stock, with hours per unit; the unit's books for today and the period |
-| Vehicle | Its cargo, where from and to, the hours the leg is adding |
+| Building | Its unit; its workstations, each with its status and its runs, the hours climbing on each as it is made ([gap 63](gaps-decided.md#the-data)); the people there now, what each is doing and why; machines, their status and wear; stock, with hours per unit; the unit's books for today and the period |
+| Vehicle | Its status ("loaded, waiting for a driver"), its cargo, where from and to, the hours the leg is adding |
 | Crate (batch) | Product, quantity, hours per unit split into f, c and l, where they came from |
-| Person | Household, roles, skills and pace, today's activity, hours worked this week, certificates |
+| Person | Household, roles, skills and pace, what they are doing now and why, hours worked this week, certificates |
 | Gate | What has come in and gone out, and the balance |
 
 ## Time

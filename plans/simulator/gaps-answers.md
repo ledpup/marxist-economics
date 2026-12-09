@@ -459,6 +459,22 @@ Claude said yes, exactly in phase 1, with two cautions: losses in the lines and 
 
 *Outcome:* the bulk meter is dropped from gap 69 and from the accounting plan. Whatever the subtraction can't see (losses beyond the rate, a unit taking power or water unmetered or under-reporting) falls in the homes' share of free supply. The engine still knows what really happened, as it does for any dishonesty; the books don't.
 
+## 2026-12-09: work in progress, status, stock targets and reports (gaps 63 to 66)
+
+*Context:* four data gaps from the review of the data model, each with a proposal: a Workstation and a Run, to hold batches in progress (63); a status with a reason on every workstation, run, machine, vehicle and person (64); a StockTarget and a ProductionOrder, which pull and the plan policies already assumed (65); and a Report record, from which the books are written (66).
+
+> Accept and add 63, 64, 65, 66
+
+*Outcome:* gaps 63 to 66 are decided as proposed and moved to the decided gaps. The data model gains Workstation, Run, Status, StockTarget, ProductionOrder and Report. A building lists its workstations; an asset names its workstation; an asset's `state` and a person's `activity` become the state of their status; the work log records minutes against a run and step. Report has a `meter` kind beside the proposal's three, since free supply to homes is found from meter readings (gap 69). The engine, planning, interface, accounting and glossary follow. Gaps 58 to 62, 67 and 70 to 73 are open.
+
+## 2026-12-09: meter readings as inputs and outputs (gap 66)
+
+*Context:* when gap 66 was added to the data model, Report was given a fourth kind, `meter`, beside work logged, output and stock counted, because free supply to homes is found from meter readings (gap 69).
+
+> Can a `meter` reading be an output or input instead?
+
+*Outcome:* yes. A meter reading is a quantity of a metered product: what a unit used of electricity and water is an input, its effluent is a waste output, and what a plant supplied in all is its output. Report's kinds are now `work`, `input`, `output` and `stockCount`; `input` also covers the batches a run takes from stock.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

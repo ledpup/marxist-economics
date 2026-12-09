@@ -23,19 +23,21 @@
 
 1. **Schedule.** Starts and ends shifts; decides absences at the start of a day. Illness and injury start at random and last a random time; the person is credited their usual hours while off and goes back to work when fit ([gap 9](gaps-decided.md#the-economics)).
 2. **People.** Moves each person along their day: home → work, school or child care centre → store → home. A child under 1 stays with their primary carer, with some part-time hours at the centre. From 1 to 5, a child goes to the centre while the adults who care for them work, or stays at home with a child carer; from 6, children go to school. Child carers work their shifts at the centre or at home. Commuting is shown but not costed.
-3. **Production.** Each function with its crew present, its machines working and its inputs in stock advances its current batch.
+3. **Production.** Each workstation starts a run when it can, and advances the runs it has in progress.
 4. **Demand and orders.** Units and the store reorder.
 5. **Logistics.** Assigns shipments to vehicles; moves vehicles; unloads.
 6. **Consumption.** Households wear their goods, draw their basket, shop.
 7. **Accounting.** Records work, wear and transfers as they happen; issues certificates weekly; closes periods.
 8. **Events.** Collects what changed for the user interface.
 
+Each system sets the [status](data-model.md#status) of what it decides about, with the reason, at the moment it decides ([gap 64](gaps-decided.md#the-data)): production for workstations, runs and machines, logistics for vehicles, the schedule and people for people. A machine that breaks is `broken`, waiting for a fitter, from that tick; a workstation that can't start a run says what it lacks.
+
 ## Production
 
 - A function works in **batches** (a crate of 20 pairs), not single items.
 - A recipe is a set of [steps](data-model.md#step) ([gap 57](gaps-decided.md#the-data)). A batch starts when its inputs are in stock and the crew and machines (not broken) of its starting steps are free. Its inputs are taken from the building's stock when it starts.
 - Each step starts when the steps in its after are done and its own crew and machines are free. Only a step's crew works it, and a person works one step at a time; whoever isn't on a step is free for other work.
-- **Batches overlap, as on a line:** a function can have several batches in progress, each at a different step.
+- **Batches overlap, as on a line:** a workstation can have several batches in progress, each at a different step. Each is a [run](data-model.md#run) ([gap 63](gaps-decided.md#the-data)), which holds the inputs it took and the hours built up on it, step by step. When its last step is done, the run becomes a batch in the building's stock.
 - **Who goes where is a fixed rule**, so runs repeat ([gap 35](gaps-decided.md#the-simulation)): when steps compete for a person or a machine, the oldest batch goes first, then the lower step id; of the free people with the role and skill, the one with the lowest id is chosen.
 - Time a freed person can only wait is worked time, credited like any other; it goes to the unit's pooled time, with breaks, setting-up and support work.
 - **Support work** ([gap 55](gaps-decided.md#the-economics)): a broken machine waits for a maintenance fitter to repair it; deliveries wait for a storeperson (or, in a small unit, whoever does the stores) to unload them; bookkeepers write the books from reports; cleaners clean each building daily. Their hours go to the unit's pooled time ([Accounting](accounting.md#the-production-time-of-a-batch)).
@@ -47,10 +49,10 @@
 
 ## Demand and orders
 
-- **Pull** ([gap 17](gaps-decided.md#the-economics)). The store keeps a target stock of each product; when it falls below, it orders from the unit that makes it. Each unit does the same for its inputs. The targets are buffers, a reorder-point rule, so this is not strict just-in-time: it holds stock at every stage, and the targets are scenario variables.
+- **Pull** ([gap 17](gaps-decided.md#the-economics)). The store keeps a [stock target](data-model.md#stock-targets-orders-and-shipments) for each product: a reorder point, an order quantity and a lead time ([gap 65](gaps-decided.md#the-data)). When its stock, counting what is on order, falls to the reorder point, it orders the order quantity from the unit that makes it. Each unit does the same for its inputs. The targets are buffers, a reorder-point rule, so this is not strict just-in-time: it holds stock at every stage, and the targets are scenario variables.
 - Orders to the rest of the economy are always filled, after a lead time.
 - When the store runs out, households queue, first come first served. The book does not say how shortages are handled ([What the book leaves open](../../notes-opus5_5/fundamental-principles-economic-model.md#what-the-book-leaves-open)).
-- *Later:* a production plan from the congress of workers' councils, as an alternative policy See [Planning](planning.md).
+- *Later:* a production plan from the congress of workers' councils, as an alternative policy, which issues [production orders](data-model.md#stock-targets-orders-and-shipments) per unit and period. See [Planning](planning.md).
 
 ## Logistics
 
@@ -73,7 +75,7 @@ The same build, scenario and seed give the same run. Runs from different builds 
 
 *Later, soon after the first builds* ([gap 45](gaps-decided.md#the-simulation)). Theft, cooking the books and shirking, each a policy, off by default.
 
-- **From phase 1**, the engine keeps what happened (goods in each place, minutes actually worked) apart from what is reported, and the books are written only from reports. With dishonesty off, the two always agree; a test checks it.
+- **From phase 1**, the engine keeps what happened (goods in each place, minutes actually worked) apart from what is reported, and the books are written only from [reports](data-model.md#the-books) ([gap 66](gaps-decided.md#the-data)). With dishonesty off, the two always agree; a test checks it.
 - A person's opportunism, drawn from the seed, and the chance of being seen decide whether they take an opportunity.
 - Detection: a stocktake at the end of each period, each unit's production time against its branch's average, and each public unit against its budget ([14 b](../../Documents/fundamental_principles/14b_The_Control_of_Operational_Life_II.md#b-control-under-communism)).
 

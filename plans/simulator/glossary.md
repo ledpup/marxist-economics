@@ -56,6 +56,12 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Asset | activo | A fixed means of production: equipment (tools and machines), a vehicle, a building, tooling, a container, a network, a design; later land, living assets and natural resources. Its hours pass into products as f by one rule ([gap 68](gaps-decided.md#the-data)) |
 | Asset use | uso del activo | The record of an asset's past labour passing into a product as f. No new hours are worked |
 | Step | paso | One piece of the work on a batch: hand or machine, its minutes at standard pace, its crew and machines, and the steps it waits for. Steps that don't wait for each other run in parallel ([gap 57](gaps-decided.md#the-data)) |
+| Workstation | puesto de trabajo | A function in a building, with its machines and the runs on it ([gap 63](gaps-decided.md#the-data)) |
+| Run | lote en curso | A batch being made: work in progress, with the inputs it took and the hours built up on it so far. Not a run of the simulation ([gap 63](gaps-decided.md#the-data)) |
+| Status | estado | What a workstation, run, asset or person is doing, why, and since when: "idle: no upper leather" ([gap 64](gaps-decided.md#the-data)) |
+| Stock target | existencias objetivo | A building's reorder point, order quantity and lead time for one product: what pull reorders by ([gap 65](gaps-decided.md#the-data)) |
+| Production order | orden de producción | How many batches of a function a unit is to make in a period, issued by a plan policy ([gap 65](gaps-decided.md#the-data)) |
+| Report | parte | What a unit states (work logged, inputs used, output, a stock count), written by its bookkeeper. The books are written from reports only ([gap 66](gaps-decided.md#the-data)) |
 | Freight | transporte de mercancías | |
 | Household | hogar | The people who live together in a dwelling: a family, a sharehouse or a commune ([gap 26](gaps-decided.md#the-data)) |
 | Sharehouse | piso compartido | A household whose adults keep their own certificates |

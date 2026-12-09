@@ -6,13 +6,13 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided.
 
-**Open: 14** (58–67 and 70–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
-**Decided: 59.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 10** (58–62, 67 and 70–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
+**Decided: 63.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
 
-What a city-building simulation needs in order to make the economy visible (work in progress, the reasons things stop, the map), and places where the data model repeats one idea under several names.
+What a city-building simulation needs in order to make the economy visible (the map, a history for the inspector), and places where the data model repeats one idea under several names.
 
 ### The economics
 
@@ -37,27 +37,13 @@ What a city-building simulation needs in order to make the economy visible (work
 
 ### The data
 
-- **63. Work in progress.** The model has finished batches only. The engine has batches overlapping on a line, each at a different step, with crews and machines assigned to them ([engine](simulation-engine.md#production)), but the model has nowhere to hold that. This is where hours visibly build up, which is the point of the simulation. **Proposal:** two entities.
-  - **Workstation** (a function in a building): building, function, number of workstations, machines assigned. `Building.functions` and `Machine.function` point to it.
-  - **Run** (a batch being made): workstation, batch number, inputs taken, the state of each step (waiting, running with its crew and machines, done), and the f, c and l built up so far. When the last step is done, the run becomes a batch in stock. A click on a workstation shows its runs, and the hours climbing on each.
-
-  → [Data model](data-model.md#function), [Simulation engine](simulation-engine.md#production)
-- **64. Status and why.** A click shows numbers but not causes. City-building games (Banished, Factorio) make an economy readable by saying why each thing is doing what it is doing. **Proposal:** every workstation, run, machine, vehicle and person has a `status` with a reason code and the tick it started: "idle: no upper leather", "waiting for a crew", "output store full", "broken, waiting for a fitter since 10:14", "loaded, waiting for a driver". The reason codes are translation keys. The engine sets them where it decides; the interface shows them, and colours the map by them.
-
-  → [Data model](data-model.md#the-world), [User interface](user-interface.md#selection)
-- **65. Stock targets and production orders.** Pull runs on a target stock of each product at each building, and the [plan policies](planning.md#the-shape-of-a-module) return production orders and stock targets, but neither is in the model. **Proposal:** a **StockTarget** (building, product, reorder point, order quantity, lead time), given in the scenario and changeable by a policy; and a **ProductionOrder** (unit, function, batches, period), issued by a plan policy. The Order entity stays for orders between units.
-
-  → [Data model](data-model.md#shipment-and-order), [Planning](planning.md)
-- **66. Reports beside what happened.** The engine keeps what happened apart from what is reported, from phase 1, and writes the books only from reports ([engine](simulation-engine.md#dishonesty)), but the model has no reports. **Proposal:** a **Report** record (unit, period or event, what it states: work logged, stock counted, output), written by the unit's bookkeeper. The world holds what is so; the books are built from reports only. With dishonesty off the two agree, and the test checks it.
-
-  → [Data model](data-model.md#the-books), [Simulation engine](simulation-engine.md#dishonesty)
 - **67. The map.** The model has a Location (a grid cell) but no grid: its size, what is in each cell, the roads people and lorries follow. Roads aren't costed (gap 49), but paths, placing buildings and drawing all need them. **Proposal:** a **Map**: width and height in cells; each cell's ground (`open`, `road`, `water`) and what occupies it (a building, or nothing). Paths run along roads, by a fixed rule so runs repeat. Drop Location's optional latitude and longitude until a real map is wanted.
 
   → [Data model](data-model.md#location), [User interface](user-interface.md#the-map)
 - **70. Fields that can be derived.** **Proposal:** drop `Branch.products` (it repeats `Product.branch`), and the `productive` and `public` values of `Role.kind` (they follow from the unit of the employment; keep `care` and `study`, which policies need). Mark running totals (`hoursUsed`, `unitsMade`, account balances) as caches that can be rebuilt from the books, so the books stay the one source of truth.
 
   → [Data model](data-model.md#principles)
-- **71. What a scenario gives, and what a run derives.** The model mixes what a scenario author writes (recipes, units, people, policies) with state the engine sets as it runs (`activity`, `position`, `hoursUsed`, status). **Proposal:** mark each field `scenario` or `run`. The scenario file's schema is the first set only; a saved run holds both, with the books.
+- **71. What a scenario gives, and what a run derives.** The model mixes what a scenario author writes (recipes, units, people, policies) with state the engine sets as it runs (`status`, `position`, `hoursUsed`, a run's steps). **Proposal:** mark each field `scenario` or `run`. The scenario file's schema is the first set only; a saved run holds both, with the books.
 
   → [Data model](data-model.md#scenario-and-rules)
 

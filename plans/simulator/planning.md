@@ -24,7 +24,7 @@ Each approach is one **policy module**. The scenario names the policy to use (`p
 
 ### The shape of a module
 
-- **One interface.** A policy is given a read-only view of the world (stocks, recipes, capacities, the crew available, recent sales, the clock) and returns **production orders** and **stock targets** per unit. It never writes to the state. The engine applies the orders in the "Demand and orders" step and everything downstream (production, logistics, accounting) runs as before.
+- **One interface.** A policy is given a read-only view of the world (stocks, recipes, capacities, the crew available, recent sales, the clock) and returns **production orders** and **stock targets** per unit ([data model](data-model.md#stock-targets-orders-and-shipments), [gap 65](gaps-decided.md#the-data)). It never writes to the state. The engine applies the orders in the "Demand and orders" step and everything downstream (production, logistics, accounting) runs as before.
 - **Two ways to be called:** every tick (pull reorders as stock falls) or once per planning period (the plans, say weekly). The module says which.
 - **Deterministic.** A policy draws any random numbers from the engine's one generator ([determinism](simulation-engine.md#random-numbers-and-determinism)), so a run with a given seed and policy repeats exactly.
 - **Solvers are separate from policies.** A linear solver (Jacobi, Gauss–Seidel, an exact solve) and an LP solver are libraries. `plan-io` and `plan-harmony` use the first kind or their own loop; `plan-lp` uses the second. The same linear solver also computes the values used by the [accounting check](#experiments).
@@ -36,7 +36,7 @@ Each approach is one **policy module**. The scenario names the policy to use (`p
 - **A target of final outputs *f*:** to begin with, the store's expected sales per period. Where targets come from in a real plan is open ([questions](../../notes-opus5_5/planning-and-computation.md#questions-to-keep)).
 - **A solver:** Jacobi iteration, *g* ← *Ag* + *f*, until the change is small. For the shoe chain, *A* is a few rows, so it can also be solved exactly; the exact answer is the test of the iteration.
 - **Constraints**, checked after the solve: machine capacity, and labour supply. If they are broken, cut the lowest-priority targets and solve again.
-- **Orders** issued per period from the gross outputs, in place of the reorder rule.
+- **Production orders** issued per period from the gross outputs, in place of the reorder rule.
 
 ## Experiments
 
