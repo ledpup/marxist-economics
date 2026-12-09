@@ -4,7 +4,7 @@
 
 # ledpup's answers on the gaps
 
-The answers as ledpup gave them, grouped by topic. A short note before each says what ledpup was answering; one after says what came of it, so a change of mind can be followed. The gaps themselves are in [Gaps in the brief](gaps-in-the-brief.md) (open) and [Decided gaps](gaps-decided.md).
+The answers as ledpup gave them, grouped by topic. A short note before each says what ledpup was answering; one after says what came of it, so a change of mind can be followed. The gaps themselves are in [Gaps in the brief](gaps-in-the-brief.md) (open), [Decided gaps](gaps-decided.md) and [Out of scope](out-of-scope.md).
 
 ## 2026-11-09: the first list of gaps
 
@@ -474,6 +474,18 @@ Claude said yes, exactly in phase 1, with two cautions: losses in the lines and 
 > Can a `meter` reading be an output or input instead?
 
 *Outcome:* yes. A meter reading is a quantity of a metered product: what a unit used of electricity and water is an input, its effluent is a waste output, and what a plant supplied in all is its output. Report's kinds are now `work`, `input`, `output` and `stockCount`; `input` also covers the batches a run takes from stock.
+
+## 2026-12-09: out of scope, and population (gaps 48, 58 and 59)
+
+*Context:* gap 58 proposed records for vacancies, applications and a council's decisions, to put gap 48's decisions (dismissal by vote, appeal, a search period, vacancies) in the data model. Gap 59 proposed a simulation rule for population: `fixed` in phase 1 (no births, deaths or moves, and runs kept to a year or two), `replacement` later.
+
+> 58 is out of scope for now. I guess 48 is out of scope too then. We should have an out of scope page. Some already decided should be moved into that.
+
+> 59 is out of scope for now too
+
+> Sorry, 59 proposal of fixed is correct. That effectively makes it out of scope, but it's just an open we can develop later.
+
+*Outcome:* a new page, [Out of scope](out-of-scope.md). Gaps 48 and 58 go there, with gap 48's decision and gap 58's proposal kept for when they come in, and so do the decided gaps that were already out of scope: 19 (expansion, large projects, the disaster fund), 43 (housing) and 50 (greenhouse gases). The page also lists what other decisions leave out: luxury goods, new technology, roads, commuting, repairs and the choice of materials. Gap 59 is decided as proposed: `simulationRules.population` is `fixed` in phase 1, and `replacement` is developed later. The data model gains the rule, and marks `lookingForWork` and dismissal as out of scope for now. Gaps 60 to 62, 67 and 70 to 73 are open.
 
 ---
 

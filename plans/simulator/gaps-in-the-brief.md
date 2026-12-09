@@ -4,10 +4,11 @@
 
 # Gaps in the brief
 
-What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided.
+What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
-**Open: 10** (58–62, 67 and 70–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
-**Decided: 63.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 8** (60–62, 67 and 70–73, from a review of the [data model](data-model.md), 2026-12-07). Each has a proposal that stands as the default until overruled.
+**Decided: 60.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Out of scope: 5.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
@@ -16,19 +17,10 @@ What a city-building simulation needs in order to make the economy visible (the 
 
 ### The economics
 
-- **58. Vacancies, applications and council decisions.** Gap 48 decided that units post vacancies and their assemblies accept or decline applicants, and that a dismissal is voted, recorded and can be appealed. None of these is in the [data model](data-model.md), and the council's other decisions (its working rules, gap 47) have no record either. **Proposal:**
-  - **Vacancy:** unit, role, hours a week, posted, filled or withdrawn.
-  - **Application:** person, vacancy, date, accepted or declined.
-  - **Decision:** unit, date, kind (`policies`, `admit`, `dismiss`, `appeal`), what was decided, the reason. Kept in the books, so a click on a unit shows its council's record. This makes [workers' democracy](workers-democracy.md) visible, as the hours are.
-
-  → [Data model](data-model.md#employment), [Workers' democracy](workers-democracy.md#what-the-simulation-takes-from-this)
-- **59. Population over time.** People age (children turn 12 and are paid to study; adults reach 65 and may retire), but nobody is born, dies, or moves in or out. A run of several years ages the town and leaves posts empty. **Proposal:** a simulation rule `simulationRules.population`: `fixed` (the default for phase 1: no births, deaths or moves, and runs kept to a year or two) or `replacement` (later: births, deaths and moves at rates from the seed, so the age structure stays steady, as simple reproduction needs).
-
-  → [Data model](data-model.md#scenario-and-rules)
 - **60. Training: how someone gets a role.** A Skill has a level and a pace that rises with experience, but nothing says how a person gets a skill in the first place. It will matter once people retire or are dismissed and a post has to be filled, and boutique lines (gap 46) have trainees. **Proposal:** phase 1 gives everyone their skills at the start. Later, a trainee is an employment in the role with `trainee: true`: their hours are worked and credited as anyone's, their pace starts low and rises, and the slower work raises the unit's production time, as gap 10 already allows for. Training at the school (students from 12) can come later still.
 
   → [Data model](data-model.md#skill)
-- **61. The end of a building's life.** Worn-out machines are replaced through the gate (phase 1), but buildings wear too (`lifeYears`) and nothing says what happens when one is worn out. **Proposal:** in phase 1, runs are far shorter than a building's life, so say so and do nothing. When construction comes in (with expansion, gap 19), a building is replaced or renewed by a construction unit, like any fixed means of production.
+- **61. The end of a building's life.** Worn-out machines are replaced through the gate (phase 1), but buildings wear too (`lifeYears`) and nothing says what happens when one is worn out. **Proposal:** in phase 1, runs are far shorter than a building's life, so say so and do nothing. When construction comes in (with expansion, [gap 19](out-of-scope.md#the-economics)), a building is replaced or renewed by a construction unit, like any fixed means of production.
 
   → [Accounting](accounting.md#wear-and-tear-f)
 - **62. Certificates between periods.** The books have certificates issued and spent, but not what happens to those left unspent: whether they can be saved up without limit, or lapse after a time. The GIC doesn't say; Marx's "theatre ticket" suggests they are only a claim for the period. **Proposal:** a simulation rule `simulationRules.certificates`: `keep` (the default: they don't lapse, and the balance is shown) or `lapse` after a set number of periods, with the lapsed hours shown. Invariant 5 ([Accounting](accounting.md#invariants)) is checked against what is spent, not what is held.

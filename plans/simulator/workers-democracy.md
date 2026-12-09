@@ -6,7 +6,7 @@
 
 How people organise social work: who runs a workplace, who decides its hours, who may join it or be asked to leave it, and what society owes those who don't work. Most of this sits above the economic structure, the books and the payout factor, but it decides who sets the rules the simulation runs on.
 
-Two models are contrasted: the GIC's *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*, which this project follows, and Cockshott and Cottrell's *[Towards a New Socialism](../../Documents/towards_a_new_socialism/README.md)* (TNS). Pannekoek's *[Workers' Councils](../../Documents/workers_councils/README.md)* fills in what the GIC says only in outline. The positions marked *ledpup's position* are ledpup's ([gap 47](gaps-decided.md#the-economics)); what happens after someone leaves a unit is [gap 48](gaps-decided.md#the-economics).
+Two models are contrasted: the GIC's *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*, which this project follows, and Cockshott and Cottrell's *[Towards a New Socialism](../../Documents/towards_a_new_socialism/README.md)* (TNS). Pannekoek's *[Workers' Councils](../../Documents/workers_councils/README.md)* fills in what the GIC says only in outline. The positions marked *ledpup's position* are ledpup's ([gap 47](gaps-decided.md#the-economics)); what happens after someone leaves a unit is [gap 48](out-of-scope.md#the-economics), which is out of scope for the simulation for now.
 
 ## Summary
 
@@ -74,7 +74,7 @@ What makes this different from capitalist firing:
 - **It is not a sentence to hunger.** Pannekoek wants "the praise or blame of the comrades" to replace "fear for hunger and perpetual risk of losing the job" ([I.3](../../Documents/workers_councils/13_Shop_Organization.md)), and the GIC objects when Leichter has a failed manager brought "to the subsistence level" as punishment ([9 d](../../Documents/fundamental_principles/09_Average_Working_Hour_as_Basis_of_Consumption.md#d-the-consumption-money-by-leichter)). Without unemployment as a system, dismissal from one unit doesn't carry that threat: the person keeps their household's certificates already earned and the free services everyone gets, and is free to join another unit.
 - **Not from above.** The GIC rejects closures decided "from above" that cause a workforce "to hit the pavement" ([9 g](../../Documents/fundamental_principles/09_Average_Working_Hour_as_Basis_of_Consumption.md#g-the-distribution-of-the-means-of-production)). No congress or authority dismisses individuals; only a unit's own workforce does.
 
-The weak point is the one TNS's guarantee protects against: a majority that dismisses a minority unfairly. So a dismissal is decided by the unit's assembly, by vote, with the reason in the books, and the dismissed worker can appeal to a body the congress of councils sets up ([gap 48](gaps-decided.md#the-economics)).
+The weak point is the one TNS's guarantee protects against: a majority that dismisses a minority unfairly. So a dismissal is decided by the unit's assembly, by vote, with the reason in the books, and the dismissed worker can appeal to a body the congress of councils sets up ([gap 48](out-of-scope.md#the-economics)).
 
 ## A job for those who want one, not full employment
 
@@ -111,6 +111,7 @@ This is close to the GIC's "those who do not work will not eat" ([16](../../Docu
 - **Each unit has a council, and its rules are the council's.** The working week, shifts, part-time patterns and boutique days are set per unit, in its council's policies (CouncilPolicies), with the scenario's simulation rules as defaults. The simulation rules stand for the congress's decisions. → [Data model](data-model.md#operationalunit)
 - **Councils are not modelled as meetings in the first builds.** Their decisions are inputs. A decision taken during a run (a shorter week from next month) is a logged command, like any other ([gap 35](gaps-decided.md#the-simulation)). Modelling assemblies and votes is for later.
 - **Employment can end**: by choice, by retirement, by the unit shrinking, or by dismissal. → [Data model](data-model.md#employment)
+- **Hiring, dismissal and appeals are out of scope for now** ([gaps 48 and 58](out-of-scope.md)). In phase 1 nobody is hired or dismissed during a run; each person keeps the employments the scenario gives them.
 - **Dismissal comes with dishonesty** ([gap 45](gaps-decided.md#the-simulation)): a worker caught cooking the books or shirking can be dismissed by their council, and then seeks a place elsewhere.
 - **A person can be outside every unit**, by choice, and is credited nothing. The screen should show them.
 

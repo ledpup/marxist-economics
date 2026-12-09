@@ -29,7 +29,7 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 | Child care unit | public | Child care centre | child care | child carer (8): 4 at the centre, 4 at home ([gap 8](gaps-decided.md#the-economics)); support |
 | Medical centre | public | Medical centre | primary care | doctor (1), nurse (1); support, including a receptionist |
 | Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | bookkeeper (2) ([gap 56](gaps-decided.md#the-economics)) |
-| None: existing housing | out of scope ([gap 43](gaps-decided.md#the-economics)) | Homes (about 50 dwellings), there from the start | — | — |
+| None: existing housing | out of scope ([gap 43](out-of-scope.md#the-economics)) | Homes (about 50 dwellings), there from the start | — | — |
 | None: existing roads | public, out of scope ([gap 49](gaps-decided.md#the-economics)) | Roads, there from the start | — | — |
 | Rest of the economy | boundary | Gate, at the map's edge | supply, receipt | — |
 
@@ -176,7 +176,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 - The slaughterhouse inside the map, applying the by-product method directly.
 - Waste collection, a mixed unit: free from homes, charged to units ([gap 49](gaps-decided.md#the-economics)).
 - Decommissioning a gas network, with the power station expanded to take its load ([gap 49](gaps-decided.md#the-economics)).
-- Greenhouse gases, recorded beside the hours, not costed ([gap 50](gaps-decided.md#the-economics)).
+- Greenhouse gases, recorded beside the hours, not costed ([gap 50](out-of-scope.md#the-economics)).
 - 10 % expansion ([E9](../../notes-opus5_5/fundamental-principles-economic-model.md#e9-expansion-of-production)).
 
 ---

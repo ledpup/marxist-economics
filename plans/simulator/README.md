@@ -20,6 +20,7 @@ The view is aerial, 2D and on a grid, a bit like SimCity. Goods are animated as 
 | --- | --- | --- |
 | [Gaps in the brief](gaps-in-the-brief.md) | What the brief below leaves out or needs to settle, with a proposal for each. **Start here.** | Draft |
 | [Decided gaps](gaps-decided.md) | The gaps already settled, with each decision and why | Draft |
+| [Out of scope](out-of-scope.md) | What the simulation leaves out for now, with what was decided or proposed for when it comes in | Draft |
 | [ledpup's answers on the gaps](gaps-answers.md) | The answers as ledpup gave them, by topic, with what each was replying to and what came of it | Record |
 | [Glossary](glossary.md) | The terms the simulation uses, the GIC's term behind each, and the Spanish | Draft |
 | [Data model](data-model.md) | The abstract model: definitions, the world, the books, policies | Draft |
@@ -39,7 +40,7 @@ The view is aerial, 2D and on a grid, a bit like SimCity. Goods are animated as 
 
 - **Terms:** "labour certificate", not "consumption money". "Direct transfer", not "giro settlement". "Shoemaker", not "cordwainer" (2026-12-02). See the [glossary](glossary.md).
 - **Joint production:** the by-product method. The main product carries all the hours up to the split-off point; the by-product carries only its own hours after it. See [Accounting](accounting.md#joint-products-the-by-product-method).
-- **Scope:** simple reproduction of the shoe chain. Luxury goods, which leave the cycle, are out of scope.
+- **Scope:** simple reproduction of the shoe chain. Luxury goods, which leave the cycle, are out of scope. Everything left out for now is listed in [Out of scope](out-of-scope.md).
 - **Random numbers** come from a seeded generator, so a run can be repeated.
 - **Languages:** English and Spanish, switchable at run time.
 
@@ -60,7 +61,8 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 - **Internationalisation** (2026-11-11): names in the data are translation keys; Spanish roles are named by trade or activity; numbers and dates are formatted by the browser's `Intl`; the Spanish terms stay provisional until checked against Spanish editions of the GIC and Marx.
 - **The designer and boutique lines** (2026-11-14): the designer works in the shoe factory; the mainline design is fixed means of production, worn per pair. Boutique lines (a later version) are made on 0, 1 or 2 of a shoemaker's days a week, with trainees on 2, at their own higher production time.
 - **Workers' democracy** (2026-11-14): each unit is run by its workers' council, which sets its own working week, shifts and part-time patterns and can dismiss as a last resort. Councils, not trade unions. A job for those who want one, not full employment. See [Workers' democracy](workers-democracy.md).
-- **Leaving a unit** (2026-12-06): a dismissal is voted by the unit's assembly, with the reason in its books, and can be appealed to a body set up by the congress of councils. Someone dismissed, or whose unit shrinks or closes, is credited their usual hours for 8 weeks while they look; units post vacancies and their assemblies accept or decline applicants (gap 48).
+- **Leaving a unit** (2026-12-06; out of scope for now, 2026-12-09, with the vacancies and council decisions of gap 58): a dismissal is voted by the unit's assembly, with the reason in its books, and can be appealed to a body set up by the congress of councils. Someone dismissed, or whose unit shrinks or closes, is credited their usual hours for 8 weeks while they look; units post vacancies and their assemblies accept or decline applicants (gap 48).
+- **Population** (2026-12-09): fixed in phase 1, with no births, deaths or moves, and runs kept to a year or two; replacement comes later (gap 59).
 - **Recipe steps** (2026-12-07): a recipe is a set of steps, hand or machine, each with its minutes at standard pace, its crew and machines, and the steps it waits for. Steps run in parallel unless one waits for another, and batches overlap as on a line. Labour per batch is the sum of each step's people × minutes; elapsed time is the longest chain of steps. Waiting and breaks go to pooled time, so the standard carries no allowances (gap 57; see [Work study](work-study.md)).
 - **Assets** (2026-12-08): one Asset for every fixed means of production: equipment (tools and machines together, since the step says who sets the pace), vehicles, buildings, tooling, containers, networks and designs; land, living assets and natural resources later. A design has no place and doesn't break. Machine and vehicle types are products. One rule passes an asset's hours on as f, recorded as AssetUse; what lasts less than an accounting period is circulating (gap 68).
 - **The simulation** (2026-11-11): a tick is one simulated minute, and play starts at real time; certificates weekly, books closed monthly and yearly. Hours are integer seconds, with remainders carried so the books balance exactly. Goods move in batches. Runs can be saved and loaded, and the books exported as CSV. Dishonesty (theft, cooking the books, shirking) comes soon after the first builds, but from phase 1 the engine keeps what happened apart from what was reported, and the books are written only from reports.

@@ -128,7 +128,7 @@ The GIC's rule is that a unit's product passes on at the branch's social average
 
 Suggestions only; nothing in the plans has been changed.
 
-- Treat the casualty record like greenhouse gases in [gap 50](../plans/simulator/gaps-decided.md#the-economics): out of scope for now; when it comes in, recorded beside production time, never converted into it.
+- Treat the casualty record like greenhouse gases in [gap 50](../plans/simulator/out-of-scope.md#the-economics): out of scope for now; when it comes in, recorded beside production time, never converted into it.
 - When it comes in: an Event (person, unit, function, tick, kind, body part, days lost, outcome) written by the medical centre, separate from the unit's report; exposure hours per function in the recipe; batches carry the counts forward. The engine already draws breakdowns and absence from the seed; injuries could be drawn the same way, with a rate that rises with pace and machine speed.
 
 ## Sources

@@ -302,7 +302,7 @@ Kaplan's source for the quotation is Montseny, *Mi experiencia en el Ministerio 
 
 ### What the equal hour changes
 
-*My reading.* A labour-time economy reduces the economic compulsion: everyone who works has an equal claim per hour, and those unable to work are credited hours. It doesn't remove it. Under the plans as they stand, those who refuse work receive no certificates ([gap 48](../plans/simulator/gaps-decided.md#the-economics)), and anyone can want more than their hours buy. ledpup's decision doesn't depend on settling who has chosen the work under capitalism: some who say they chose it may well be honest. What the decision does is make the choice real at both ends: the work is legal, and another trade is always open. How many stay is then a test of the equal hour. For the simulation it is out of scope.
+*My reading.* A labour-time economy reduces the economic compulsion: everyone who works has an equal claim per hour, and those unable to work are credited hours. It doesn't remove it. Under the plans as they stand, those who refuse work receive no certificates ([gap 48](../plans/simulator/out-of-scope.md#the-economics)), and anyone can want more than their hours buy. ledpup's decision doesn't depend on settling who has chosen the work under capitalism: some who say they chose it may well be honest. What the decision does is make the choice real at both ends: the work is legal, and another trade is always open. How many stay is then a test of the equal hour. For the simulation it is out of scope.
 
 ## For the simulation
 

@@ -77,7 +77,7 @@ H is the hours credited to people who don't work ([gap 9](gaps-decided.md#the-ec
 - Phase 1: the school, the child care unit and the medical centre are public units ([gap 29](gaps-decided.md#the-data)), and the retired and the ill are credited hours, so the factor is below 1 from the start. There is no expansion (a = 0).
 - The factor in use during a period is the last period's (policy `previousPeriod`), or a fixed value. At the close, the actual factor is computed and the difference shown. The book does not say how this is done; its one-year warehouse is a thought experiment, so the period is our choice ([gap 7](gaps-decided.md#the-economics)).
 - **N and D.** Compute the top line N = L − S and the bottom line D = L + L<sub>p</sub> + H as separate totals, with S the public units' net means of production and any expansion. FIC = N ÷ D. Any group of units reports N and D, and groups combine by adding both, exactly. Never average factors ([note](../../notes-opus5_5/payout-factor-at-scale.md#combining-regions)).
-- Expansion (a), special accumulation and the disaster fund keep their place in the formula but are zero until a later phase ([gap 19](gaps-decided.md#the-economics)).
+- Expansion (a), special accumulation and the disaster fund keep their place in the formula but are zero until a later phase ([gap 19](out-of-scope.md#the-economics)).
 
 ## Mixed units
 
@@ -89,7 +89,7 @@ The power station and the waterworks are mixed units ([gap 15](gaps-decided.md#t
 - The waterworks takes electricity from the power station as a unit, so it is charged for it, and passes it on in its production time per m³.
 - The waterworks also treats sewage ([gap 49](gaps-decided.md#the-economics)): free from homes, charged to units per m³ treated. Tannery effluent is its own product, with its own production time, since it takes much more treatment; the tannery's c includes it, so the leather carries the cost of cleaning up after it.
 - Heat is electric: there is no gas supply.
-- Greenhouse gases are not costed ([gap 50](gaps-decided.md#the-economics)). When they come in, they are a record beside the hours, not hours.
+- Greenhouse gases are not costed ([gap 50](out-of-scope.md#the-economics)). When they come in, they are a record beside the hours, not hours.
 
 ## Wear and tear (f)
 

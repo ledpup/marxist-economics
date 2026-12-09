@@ -96,7 +96,7 @@ It is not the arithmetic. Two things are not the payout factor's business at all
 **Two further points, neither a gap for the simulation:**
 
 - **Differences nobody chose.** The book allows a district's factor to differ for what it chooses. It says nothing on an older population (more H), or a region needing more public means of production. *My reading:* a shared factor for common costs plus a local deduction for local choices, as S split into a pooled and a local part.
-- **Resources are not counted.** The hours in a product are labour, past and present. A region with rich ore or soil has goods with fewer hours in them for the same use. The book has no place for this ([What the book leaves open](fundamental-principles-economic-model.md#what-the-book-leaves-open)), and, like greenhouse gases ([gap 50](../plans/simulator/gaps-decided.md#the-economics)), it is out of scope for the simulation. It is a finding about the book.
+- **Resources are not counted.** The hours in a product are labour, past and present. A region with rich ore or soil has goods with fewer hours in them for the same use. The book has no place for this ([What the book leaves open](fundamental-principles-economic-model.md#what-the-book-leaves-open)), and, like greenhouse gases ([gap 50](../plans/simulator/out-of-scope.md#the-economics)), it is out of scope for the simulation. It is a finding about the book.
 
 A practical one, of time: a factor needs all the reports, and at scale they arrive at different times. That is why the running factor has to be the last closed period's.
 

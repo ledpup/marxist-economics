@@ -185,7 +185,7 @@ From the brief.
 | Field | Notes |
 | --- | --- |
 | id, name | |
-| unit | The operational unit that runs it. Dwellings have none: they are existing housing, outside the books for now, with no hours and no wear ([gap 43](gaps-decided.md#the-economics)) |
+| unit | The operational unit that runs it. Dwellings have none: they are existing housing, outside the books for now, with no hours and no wear ([gap 43](out-of-scope.md#the-economics)) |
 | location, footprint | Grid cell of the top-left corner; width × height in cells |
 | kind | For drawing only: `dwelling`, `works`, `store`, `warehouse`, `depot`, `public`, `power`, `gate` (the edge of the map). What a building does follows from its functions ([gap 28](gaps-decided.md#the-data)) |
 | workstations | Its [workstations](#workstation): one for each function it hosts |
@@ -314,7 +314,7 @@ From the brief.
 | place | The building where the work is done. Usually the unit's own; a child carer caring at home works in their own dwelling ([gap 8](gaps-decided.md#the-economics)) |
 | hoursPerWeek, shift | Full time is 32 hours ([gap 44](gaps-decided.md#the-economics)). Anyone of working age may choose part-time ([gap 9](gaps-decided.md#the-economics)). Shift: start time and days. A child carer who also works part-time in a productive unit has two employments |
 | from, to | Dates |
-| endReason | `left`, `retired`, `unitShrank`, `dismissed`. A dismissal is decided by the unit's council ([gap 47](gaps-decided.md#the-economics), [gap 48](gaps-decided.md#the-economics)) |
+| endReason | `left`, `retired`, `unitShrank`, `dismissed`. A dismissal is decided by the unit's council ([gap 47](gaps-decided.md#the-economics)). How, and what follows, is [gap 48](out-of-scope.md#the-economics), out of scope for now |
 
 ### Absence
 
@@ -323,7 +323,7 @@ From the brief.
 | Field | Notes |
 | --- | --- |
 | person | |
-| kind | `retired` (from 65, by choice; at the start, drawn from the seed), `ill`, `injured` (drawn from the seed), `unableToWork` (permanently), `lookingForWork` (after a dismissal or a unit shrinking: [gap 48](gaps-decided.md#the-economics)), `primaryCarer` (of a child under 1) |
+| kind | `retired` (from 65, by choice; at the start, drawn from the seed), `ill`, `injured` (drawn from the seed), `unableToWork` (permanently), `lookingForWork` (after a dismissal or a unit shrinking; later, since [gap 48](out-of-scope.md#the-economics) is out of scope for now), `primaryCarer` (of a child under 1) |
 | from, to | Dates. `to` is the expected end for an illness or injury, the end of the search period for `lookingForWork`, and empty for a retirement |
 | hoursCredited | A week, without work (H), as `simulationRules.nonWorkers` sets them ([gap 9](gaps-decided.md#the-economics)): retired 20, as a top-up to any hours worked, up to 32 in all; ill and injured their usual hours; unable to work a full week; looking for work their usual hours. A primary carer: none, since they are paid as a child carer, as public work ([gap 8](gaps-decided.md#the-economics)) |
 
@@ -401,6 +401,7 @@ A scenario is one file (JSON or YAML) holding the definitions, the starting worl
 | simulationRules.childCare | Under 1: the primary carer is a full-time child carer, credited a full working week; the centre takes the child part-time only, up to the hours a week set here. From 1: the centre full-time, or a carer at home. From 6: school ([gap 8](gaps-decided.md#the-economics)) |
 | simulationRules.fixedCutOff | What lasts less than this is circulating (c, a consumable in the recipe), not an asset: a needle, a blade. Default: one accounting period ([gap 68](gaps-decided.md#the-data)) |
 | simulationRules.networkLosses | Per metered product: the share lost between the plant and its users (lines, leaks). It goes into the production time per kWh or m³, shared by every user, and is taken off before homes' use is found by subtraction. Default 0 in phase 1 ([gap 69](gaps-decided.md#the-data)) |
+| simulationRules.population | `fixed` in phase 1: no births, deaths or moves, and runs kept to a year or two. Later, `replacement`: births, deaths and moves at rates from the seed, so the age structure stays steady ([gap 59](gaps-decided.md#the-economics)) |
 | simulationRules.commuting | `notCosted` in phase 1 |
 | simulationRules.dishonesty | *Later* ([gap 45](gaps-decided.md#the-simulation)). Per kind (theft, false reports, feigned illness, shirking): on or off, and a rate. Off by default |
 | keyNumber | Hours per unit of money, with the money unit (default 0.01667 a dollar, that is $60 an hour). Converts the scenario's opening money figures once, at tick 0; the conversion is entered in the books and the number is never used again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md)). With no money figures, not needed |
