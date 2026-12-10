@@ -52,7 +52,7 @@ From the brief. A kind of work.
 | --- | --- |
 | id, nameKey | `role.shoemaker`. In Spanish, named by the trade or activity, not the person: see [Internationalisation](internationalisation.md#job-titles) |
 | kind | `care` (child carer) or `study` (student), which the [rules](#scenario-and-rules) on who is paid need; empty for every other role. Whether work is productive or public follows from the unit of the [employment](#employment), so it isn't stored ([gap 70](gaps-decided.md#the-data)) |
-| work | `direct` (crews a function, so its minutes go on batches) or `support` (bookkeeper, clerk, storeperson, maintenance fitter, cleaner: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)) |
+| work | `direct` (crews a function, so its minutes go on batches) or `support` (clerk, storeperson, maintenance fitter, cleaner: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)) |
 | apprenticeship | How long a trainee in the role trains before they are qualified, one to three years. Empty for a role learnt on the job ([gap 60](gaps-decided.md#the-economics)) |
 
 ### Branch
@@ -378,7 +378,7 @@ Append-only, and written by the run ([gap 71](gaps-decided.md#the-data)): a scen
 
 | Record | Fields |
 | --- | --- |
-| Report | What a unit states, written by its bookkeeper: unit, by, tick, period or event, kind (`work` logged, `input` used, `output` made, `stockCount` at a stocktake), and what it states (person and minutes; product and quantity; batches counted). A meter reading is an `input` or `output` of a [metered](#product) product: a unit's electricity and water are inputs it used, its effluent a waste output, and a plant's supply in all its output ([FreeSupply](#the-books) is found from them) |
+| Report | What a unit states, written by its clerk: unit, by, tick, period or event, kind (`work` logged, `input` used, `output` made, `stockCount` at a stocktake), and what it states (person and minutes; product and quantity; batches counted). A meter reading is an `input` or `output` of a [metered](#product) product: a unit's electricity and water are inputs it used, its effluent a waste output, and a plant's supply in all its output ([FreeSupply](#the-books) is found from them) |
 | Account | Owner (unit or household). Its balances (withdrawn from the community, transferred to the community, certificates held) are a *cache*: the sums of the records below that name it ([gap 70](gaps-decided.md#the-data)) |
 | WorkLog | Person, unit, run and step (empty for pooled time: waiting, setting up, support work), start, minutes worked |
 | Transfer | Direct transfer between units: date, from, to, batch (none for a [metered](#product) product), quantity, hours (f/c/l) |

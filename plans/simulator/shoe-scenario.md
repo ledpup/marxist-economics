@@ -28,14 +28,14 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 | School | public | School | teaching | teacher (4); students aged 12 and over are paid for their hours ([gap 8](gaps-decided.md#the-economics)); support |
 | Child care unit | public | Child care centre | child care | child carer (8): 4 at the centre, 4 at home ([gap 8](gaps-decided.md#the-economics)); support |
 | Medical centre | public | Medical centre | primary care | doctor (1), nurse (1); support, including a receptionist |
-| Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | bookkeeper (2) ([gap 56](gaps-decided.md#the-economics)) |
+| Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | clerk (2) ([gap 56](gaps-decided.md#the-economics)) |
 | None: existing housing | out of scope ([gap 43](out-of-scope.md#the-economics)) | Homes (about 50 dwellings), there from the start | — | — |
 | None: existing roads | public, out of scope ([gap 49](gaps-decided.md#the-economics)) | Roads, there from the start | — | — |
 | Rest of the economy | boundary | Gate, at the map's edge | supply, receipt | — |
 
 The designer works in the factory ([gap 14](gaps-decided.md#the-economics)). The factory makes one mainline shoe, strong and durable, for everyday use. Its design is done before the run and passes its hours to the pairs as f, like a machine.
 
-About 85 workers and 8 child carers; about 145 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: bookkeeper, clerk, storeperson, maintenance fitter, cleaner) are *new*; the brief's home carer is renamed child carer, and its cordwainer shoemaker.
+About 85 workers and 8 child carers; about 145 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: clerk, storeperson, maintenance fitter, cleaner) are *new*; the brief's home carer is renamed child carer, and its cordwainer shoemaker.
 
 A child under 1 is looked after full-time by their primary carer, who is a child carer for that year; the centre takes the infant part-time only. From 1 to 5, children spend the working day at the centre, or at home with a child carer. Of the four carers at home, one has an infant, one cares at home only, and two also work part-time in the shoe factory, on a morning or an afternoon shift; their children are at the centre during those hours. From 6, children go to school. The numbers are *invented*.
 
@@ -45,35 +45,34 @@ The school, the child care unit and the medical centre make the payout factor fa
 
 ## Support work
 
-Every workplace needs work that goes into no one batch ([gap 55](gaps-decided.md#the-economics)). Five support roles do it:
+Every workplace needs work that goes into no one batch ([gap 55](gaps-decided.md#the-economics)). Four support roles do it:
 
 | Role | What they do | In the simulation |
 | --- | --- | --- |
-| Bookkeeper | Keeps the unit's books: the work log, stock, direct transfers in and out, the close of each period, the reports to the public accounting office | Writes the books from reports ([gap 45](gaps-decided.md#the-simulation)); runs the stocktake |
-| Clerk | The office: orders, rosters and days off, vacancies, the council's minutes; at the medical centre, reception and records; at the freight unit, dispatch | Places the unit's orders; records the child carers' hours at home |
+| Clerk | The office. Keeps the unit's books: the work log, stock, direct transfers in and out, the close of each period, the reports to the public accounting office. Also orders, rosters and days off, vacancies, the council's minutes; at the medical centre, reception and records; at the freight unit, dispatch | Writes the books from reports ([gap 45](gaps-decided.md#the-simulation)); runs the stocktake; places the unit's orders; records the child carers' hours at home |
 | Storeperson | Receives deliveries, keeps the stores, makes up and loads outgoing shipments | Unloads and loads vehicles; a delivery waits until one is free |
 | Maintenance fitter | Services and repairs machines and the building; at the freight unit, the lorries | A broken machine stays broken until a fitter has repaired it |
 | Cleaner | Cleans the workplace | Cleans each building daily, by its floor area |
 
 None of them is a manager. The council decides who does what ([gap 47](gaps-decided.md#the-economics)); a delegate's or committee member's time on council business is worked time in their own role, not a role of its own.
 
-A large unit has its own support workers; a small one shares them. A cleaner or a bookkeeper who serves three small units holds three employments ([gap 25](gaps-decided.md#the-data)), sits in each unit's council, and each unit books their hours in its own l. In small units some support work is done by the unit's own trade: electricians and water workers maintain their plant, store workers keep the store's stock, drivers load their lorries. Full-time equivalents, *invented*:
+A large unit has its own support workers; a small one shares them. A cleaner or a clerk who serves three small units holds three employments ([gap 25](gaps-decided.md#the-data)), sits in each unit's council, and each unit books their hours in its own l. In small units some support work is done by the unit's own trade: electricians and water workers maintain their plant, store workers keep the store's stock, drivers load their lorries. Full-time equivalents, *invented*:
 
-| Unit | Bookkeeping | Office | Stores | Maintenance | Cleaning | Total |
-| --- | --- | --- | --- | --- | --- | --- |
-| Shoe factory | 1 | 1 | 2 | 2 | 1 | 7 |
-| Tannery | ¼ | — | ½ | ½ | ½ | 1¾ |
-| Components works | ¼ | — | ½ | ½ | ¼ | 1½ |
-| Power station | ¼ | — | — | electricians | ¼ | ½ |
-| Waterworks | ¼ | — | — | water workers | ¼ | ½ |
-| Freight unit | ¼ | ½ (dispatch) | drivers | 1 (lorries) | ¼ | 2 |
-| Consumer cooperative | ½ | — | store workers | — | ½ | 1 |
-| School | ¼ | ½ | — | ¼ | 1 | 2 |
-| Child care unit | ¼ | ½ | — | ¼ | 1 | 2 |
-| Medical centre | ¼ | 1 (reception) | — | — | ½ | 1¾ |
-| **Town** | **3½** | **3½** | **3** | **4½** | **5½** | **20** |
+| Unit | Office | Stores | Maintenance | Cleaning | Total |
+| --- | --- | --- | --- | --- | --- |
+| Shoe factory | 2 | 2 | 2 | 1 | 7 |
+| Tannery | ¼ | ½ | ½ | ½ | 1¾ |
+| Components works | ¼ | ½ | ½ | ¼ | 1½ |
+| Power station | ¼ | — | electricians | ¼ | ½ |
+| Waterworks | ¼ | — | water workers | ¼ | ½ |
+| Freight unit | ¾ (with dispatch) | drivers | 1 (lorries) | ¼ | 2 |
+| Consumer cooperative | ½ | store workers | — | ½ | 1 |
+| School | ¾ | — | ¼ | 1 | 2 |
+| Child care unit | ¾ | — | ¼ | 1 | 2 |
+| Medical centre | 1¼ (with reception) | — | — | ½ | 1¾ |
+| **Town** | **7** | **3** | **4½** | **5½** | **20** |
 
-Outside the shoe factory that is about 13 full-time equivalents, done by about 15 people, most of them working for two or three units. The public accounting office's two bookkeepers are not in the table: bookkeeping is the office's own work.
+Outside the shoe factory that is about 13 full-time equivalents, done by about 15 people, most of them working for two or three units. The public accounting office's two clerks are not in the table: keeping the books is the office's own work.
 
 The shoe factory's support hours are inside the book's 62,500. The tannery's and the components works' l (7,500 and 6,000 hours) were set before support work was counted, and are *to revise*. For the public units, support hours are part of their budgets, so they lower the payout factor like the rest of public work.
 
@@ -153,7 +152,7 @@ The figures above are in hours, as the book gives them. The scenario starts from
 
 ## Three shoe factories
 
-Phase 2 ([Phases](README.md#phases)). The book's three plants, from [8 d](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity) and [E3](../../research-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time), so that the branch has a real social average:
+Phase 1 ([Phases](README.md#phases)). The book's three plants, from [8 d](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity) and [E3](../../research-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time), so that the branch has a real social average:
 
 | Factory | Pairs a year | Hours a pair (its own figure) | Hours a year |
 | --- | --- | --- | --- |

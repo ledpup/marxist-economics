@@ -4,7 +4,7 @@
 
 # User interface
 
-*Stub.* What the person using the simulation sees and does. In phases 1 to 3 that is a console app ([Phases](README.md#phases)). The map, selection panels and on-screen controls after it are for the graphical view of phase 4, which comes later, if at all.
+*Stub.* What the person using the simulation sees and does. In phases 1 to 4 that is a console app ([Phases](README.md#phases)). The map, selection panels and on-screen controls after it are for the graphical view of phase 5, which comes later, if at all.
 
 ## The console
 
@@ -13,7 +13,7 @@ The console app runs a scenario from the command line, logs what happens as it r
 - **Options:** the scenario, the seed, how far to run (a number of days, or to a date), the language (`en` or `es`), how much to log, and the folder for the reports. It runs as fast as it can; play at real time is for the graphical view.
 - **The log**, one line per event, coloured by kind: work and production, transfers, certificates, period closes; warnings in yellow (a workstation waiting for an input, a broken machine, a queue at the store); a failed [invariant](accounting.md#invariants) in red, which stops the run. Each line also names its kind in a word, so nothing depends on colour alone. Colour is dropped when the output isn't a terminal, or when `NO_COLOR` is set.
 - **How much to log:** period closes only, one summary a day (the default), or every event. With every event, a single unit or person can be followed.
-- **The Markdown reports**, in the portable Markdown this repository uses (GFM, with `<sub>` for the GIC's subscripts): a folder per run with a `README.md` that lists the scenario, the seed and the build, and links to each period's books. From phase 3, the views of the hours below as Markdown tables. Run folders are not committed, except any kept as examples.
+- **The Markdown reports**, in the portable Markdown this repository uses (GFM, with `<sub>` for the GIC's subscripts): a folder per run with a `README.md` that lists the scenario, the seed and the build, and links to each period's books. From phase 4, the views of the hours below as Markdown tables. Run folders are not committed, except any kept as examples.
 - **Example of the daily log** (*illustrative*):
 
   ```text
@@ -56,7 +56,7 @@ Click a building, vehicle, crate or person. A side panel shows:
 
 ## Views of the hours
 
-The point of the simulation ([Plans](README.md#what-the-simulation-is-for)). In phase 3 these are Markdown reports written by the console app; colours and diagrams wait for the graphical view. A switch that reruns a period becomes a second run, with its report beside the first.
+The point of the simulation ([Plans](README.md#what-the-simulation-is-for)). In phase 4 these are Markdown reports written by the console app; colours and diagrams wait for the graphical view. A switch that reruns a period becomes a second run, with its report beside the first.
 
 - **Hours on the move:** colour crates by hours per unit, or by f/c/l share.
 - **A product's chain:** for a pair of shoes, a tree or flow diagram of where its hours came from, branch by branch.

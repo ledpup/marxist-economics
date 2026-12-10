@@ -557,6 +557,32 @@ While Claude was revising the plans:
 
 *Outcome:* the phases are now: 1, the headless core with one shoe factory; 2, the wider model, with the book's three factories and then scale; 3, views of the hours as Markdown reports, in English and Spanish; 4, a graphical view, later and only if the console builds show it is worth it. Phases 1 to 3 are a console app that logs the run in colour and writes its books as Markdown. The README's statement of what the simulation is for now names Castoriadis's political model beside the GIC's economics. The shoe scenario gains a section on the three factories, the user interface plan a section on the console, and the testing plan checks for both. On the language, the technology plan puts it under review and proposes C# over TypeScript: with the graphics last, one language for engine and map counts for little, and C#'s integer types and ledpup's knowledge of it count for a lot. It is ledpup's to decide. Gap 73's thin slice now runs from the console app, and stays open.
 
+## 2026-12-10: the wider model is bread, and what a phase is
+
+*Context:* the outcome above made the book's three shoe factories the whole of phase 2, the wider model, with Markdown reports as phase 3 and a graphical view as phase 4.
+
+> Wider model: having 3 factories is technically no more difficult than having one. The wider should be a baker. That requires: land, wheat, planting/havesting, fertiliser/pesticides, a council that will be considering what can be done to reduce nitrogen use (N2O) use and monoculture, mill (with another council that is considering windmills if only to annoy the fascists), and the bakery (who may be wondering where the other ingredients will be coming from)...
+>
+> The phases are about adding significant technology changes or more research for how the current world operats. One phase could be a fleshed out polical model from castoriadis. So yeah, the grpahical view and maybe the markdown reports as new phases. Definitely not 3 factories of all the same type.
+
+*Outcome:* a phase now adds a significant change of technology or a round of research into the real world. The phases are: 1, the shoe chain, with the book's three factories from the start; 2, the wider model, a bread chain (farm, mill, bakery) with its councils' questions on nitrogen and monoculture, wind power, and the other ingredients, then scale; 3, Castoriadis's political model fleshed out; 4, Markdown reports on the hours; 5, a graphical view, if at all. A new stub plan, [Bread scenario](bread-scenario.md), names what bread brings in (land, the seasons, seed kept back, straw and bran as by-products, nitrous oxide recorded under gap 50) and what is to research. The three-factory references in the shoe scenario, accounting and testing plans now say phase 1. The language is still under review.
+
+## 2026-12-10: the language is C#
+
+*Context:* the technology plan proposed C# over TypeScript for the engine and the console app: with the graphics last, one language for engine and map counts for little, while C#'s integer types and ledpup's knowledge of it count for a lot.
+
+> yes, use C#
+
+*Outcome:* the engine and console app are C#, on .NET 10: a `simulator/` solution with an engine library that does no input or output, a console app (Spectre.Console for the coloured log) and xUnit tests. Scenario files are JSON read into C# records. Hours are `long` seconds with overflow checking on. The rules for repeatable runs now name C#'s pitfalls (`System.Random`, `Math.Log`, `Math.Exp`, `Math.Pow`, the order of a `Dictionary`). Numbers and dates are formatted by .NET's cultures in the console; the language files stay in ICU MessageFormat so a later web view can share them. The web stack chosen when the map came first (TypeScript and PixiJS) is marked superseded: a web view would start from option B, the C# engine compiled to WebAssembly with a PixiJS map. Gaps 35, 36 and 41 carry a note of the change.
+
+## 2026-12-10: bookkeeper and clerk are one role (gap 55)
+
+*Context:* gap 55 had given every unit five support roles, with the books kept by a bookkeeper and the rest of the office (orders, rosters, vacancies, the council's minutes, reception, dispatch) by a clerk.
+
+> A bookkeeper is just an office worker, not very different to a clerk. Role could be "office staff" though you may have a better name.
+
+*Outcome:* the two are merged into one role, **clerk**, which keeps the books and runs the office. "Clerk" was kept over "office staff" because it names one person, as the other roles do, and is already the plain word for an office worker. There are now four support roles. In the shoe scenario's table of support work, the bookkeeping and office columns are added together into one "Office" column, with no change to any total (the town's is 7 full-time equivalents). The public accounting office has two clerks. The Spanish label stays *Administración*; *Contabilidad* goes.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

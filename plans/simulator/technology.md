@@ -4,11 +4,11 @@
 
 # Technology
 
-The engine and the console app come first ([Phases](README.md#phases), revised 2026-12-10), and a graphical view later, if at all. The decision below was made for a web map first, so the language is under review.
+The engine and the console app come first ([Phases](README.md#phases), revised 2026-12-10), and a graphical view later, if at all. **The engine and the console app are in C#** (decided 2026-12-10). The web stack below was chosen when the map came first; it is kept for phase 5, to be chosen again then.
 
 ## The language for the engine and console app
 
-*Under review* (2026-12-10). The engine has to keep integer books exactly, run about 10,000 people through a year of one-minute ticks in reasonable time, be read and checked by ledpup, and drive a console app with a coloured log and Markdown reports. Whether it can later run in a browser matters less now that the graphics may never come.
+**Decision** (2026-12-10): **C#**, on .NET 10 (LTS). The engine has to keep integer books exactly, run about 10,000 people through a year of one-minute ticks in reasonable time, be read and checked by ledpup, and drive a console app with a coloured log and Markdown reports. Whether it can later run in a browser matters less now that the graphics may never come.
 
 | Language | For | Against |
 | --- | --- | --- |
@@ -17,21 +17,27 @@ The engine and the console app come first ([Phases](README.md#phases), revised 2
 | **Rust** | Fastest, deterministic, compiles to WebAssembly well | A new language for ledpup; slow to write and to change while the model is still moving |
 | **Python** | Quick to write and read | Too slow for 10,000 people at one-minute ticks without rewriting the core in something else |
 
-**Proposal:** C#. With the graphics last, TypeScript's main advantage, one language for engine and map, counts for little, and C#'s integers and ledpup's knowledge of it count for a lot. If a web view comes, option B below keeps the C# engine. *To decide by ledpup.*
+*Why:* with the graphics last, TypeScript's main advantage, one language for engine and map, counts for little, and C#'s integers and ledpup's knowledge of it count for a lot. If a web view comes, option B below keeps the C# engine.
 
 ## The console app
 
-- A .NET console project in `simulator/`, beside the engine library and its tests (if C# is chosen).
+- A .NET solution in a `simulator/` folder at the root of this repository, with three projects:
+  - **Engine**: a class library with no input or output of its own: no console, files, clock or network. Everything it needs comes in through the scenario and commands, and everything it gives goes out as state, books and events. This is what keeps it testable, repeatable and able to run in a browser later.
+  - **Console**: the command-line app. It reads the scenario, runs the engine, writes the coloured log with Spectre.Console and the Markdown reports.
+  - **Tests**: xUnit, for the checks in [Testing](testing.md).
+- **Scenario files** are JSON, read into C# records with `System.Text.Json`. The records are the scenario schema that [gap 73](gaps-in-the-brief.md#the-simulation) proposes writing as types.
+- **Integers:** hours as `long` seconds, with overflow checking turned on for the engine (`CheckForOverflowUnderflow`), so an overflow stops the run instead of wrapping ([Accounting](accounting.md#numbers)).
+- Pin versions in the app's `AGENTS.md` (.NET 10, Spectre.Console, xUnit), so that code written for it matches what is installed.
 - Options, the coloured log and the Markdown reports are in [User interface](user-interface.md#the-console).
 - Text comes from the same translation files as any later view ([Internationalisation](internationalisation.md)), so the log and reports can be in Spanish.
 
 ## A later web view
 
-The rest of this plan is for phase 4, written when the web map came first. It is kept for when a graphical view is decided on.
+The rest of this plan is for phase 5, written when the web map came first. It is kept for when a graphical view is decided on.
 
 ### What any choice must allow
 
-- The [simulation engine](simulation-engine.md) runs **apart from the drawing**: in a Web Worker in the browser, and on its own for tests and batch runs.
+- The [simulation engine](simulation-engine.md) runs **apart from the drawing**: the C# engine compiled to WebAssembly in the browser, and on its own for the console app, tests and batch runs.
 - The map draws thousands of sprites at 60 frames a second with zoom, pan and picking (knowing what was clicked).
 - Panels, forms and tables (books, selection, settings) are ordinary web UI, where an SPA framework is better than a game engine.
 - Text comes from translation files ([Internationalisation](internationalisation.md)).
@@ -50,6 +56,8 @@ The rest of this plan is for phase 4, written when the web map came first. It is
 | **G. deck.gl** | Any, in a worker | deck.gl layers (WebGL) | Vue or React | Built for drawing and picking millions of points and lines on a zoomable map; strong if the town becomes a region | A data-visualisation library, not a game one: animation and sprites take more work |
 
 ### Decision
+
+*Superseded* (2026-12-10): the engine is now C#, so a web view would start from **option B**, the C# engine compiled to WebAssembly with a PixiJS map. Check then how far .NET's WebAssembly threading has come, to run the engine off the page's main thread. The decision taken when the map came first follows, for its reasoning on PixiJS, React and translations.
 
 **Option A**: TypeScript, Vite, PixiJS for the map, the engine in a Web Worker, React for panels, FormatJS (`react-intl`) for translations, Vitest for tests.
 

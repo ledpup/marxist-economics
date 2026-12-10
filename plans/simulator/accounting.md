@@ -9,7 +9,7 @@ The books are the point of the simulation: they are where the hours accumulate. 
 ## Numbers
 
 - Hours are held as **integer seconds**. Work is logged by the minute (one tick) and machine time by the second, so recording never rounds. A decimal unit such as the micro-hour would not do this: a minute is 16,666⅔ micro-hours.
-- In JavaScript, integers are exact up to about 9 × 10<sup>15</sup>. The book's whole economy (1,408 million hours, [E2](../../research-opus5_5/fundamental-principles-economic-model.md#e2-the-whole-economy)) is about 5 × 10<sup>12</sup> seconds, so there is room to spare. Past that, 64-bit integers.
+- Seconds are held as 64-bit integers (C#'s `long`), exact up to about 9 × 10<sup>18</sup>. The book's whole economy (1,408 million hours, [E2](../../research-opus5_5/fundamental-principles-economic-model.md#e2-the-whole-economy)) is about 5 × 10<sup>12</sup> seconds, so there is room to spare. A 32-bit `int` would not do: it holds about 2 × 10<sup>9</sup> seconds, less than the three shoe factories' year. Overflow checking is on in the engine, so an overflow stops the run instead of wrapping.
 - Divisions (a social average, wear per hour, a payout factor) round to the nearest second. The remainder is carried to the next entry, so totals balance exactly.
 - A rate per item is kept as a fraction, seconds over quantity (a crate of 20 pairs: 228,960 seconds), not as seconds per item. Cheap goods made in bulk take less than a second each: 10 million nails in 1,000 hours is 0.36 seconds a nail, which would round to nothing. Entries post whole batches or whole issues, so only their totals have to be whole seconds.
 - The screen shows hours to two decimals: 3.18 hours.
@@ -35,7 +35,7 @@ When a function finishes a batch, the new batch's hours are, from the point of v
 
 The hours build up on the batch's [run](data-model.md#run) as it is made ([gap 63](gaps-decided.md#the-data)): c when its inputs are taken, f and l as each step is worked. The screen shows them climbing.
 
-Time not spent on any one batch (setting up, idle time, and all the hours of the unit's support workers: bookkeeping, the office, the stores, maintenance, cleaning, [gap 55](gaps-decided.md#the-economics)) is pooled for the period and spread over the period's output in proportion to labour minutes. This is the "shared overheads" problem in the [shoe chain note](../../research-opus5_5/fundamental-principles-economic-model.md#what-the-fuller-chain-brings-out); the rule used should be shown in the unit's books.
+Time not spent on any one batch (setting up, idle time, and all the hours of the unit's support workers: the office and its books, the stores, maintenance, cleaning, [gap 55](gaps-decided.md#the-economics)) is pooled for the period and spread over the period's output in proportion to labour minutes. This is the "shared overheads" problem in the [shoe chain note](../../research-opus5_5/fundamental-principles-economic-model.md#what-the-fuller-chain-brings-out); the rule used should be shown in the unit's books.
 
 Separately from f/c/l, a batch can keep its **sources**: its hours broken down by the branch they originated in (leather, rubber, electricity, water …). This is for display only. The GIC's point is that no unit *needs* this history ([8 c](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#c-the-progress)).
 
@@ -55,7 +55,7 @@ For each branch and period: Σ (f + c + l) over its units ÷ Σ units of product
 - At the period's close, the actual average is computed, with each unit's over or under. Across the branch they sum to zero.
 - The difference between provisional and actual, over the goods already passed on, is recorded as a branch adjustment and shown. *To decide:* whether it is carried into the next period's provisional figure or charged back to the receivers.
 
-With one shoe factory, the average is that factory's figure. The phase 2 scenario has three, as in the book ([Shoe scenario](shoe-scenario.md#three-shoe-factories)).
+With one shoe factory, the average is that factory's figure. The phase 1 scenario has three, as in the book ([Shoe scenario](shoe-scenario.md#three-shoe-factories)).
 
 ## Labour certificates
 

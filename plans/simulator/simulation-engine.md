@@ -8,7 +8,7 @@
 
 ## Shape
 
-- **Headless.** No drawing, no browser APIs. It runs on its own, for the console app of phases 1 to 3 ([User interface](user-interface.md#the-console)), tests and batch runs; later, if a graphical view comes, beside it in the browser.
+- **Headless.** No drawing, no browser APIs. It runs on its own, for the console app of phases 1 to 4 ([User interface](user-interface.md#the-console)), tests and batch runs; later, if a graphical view comes, beside it in the browser.
 - **One entry point:** `step(state, ticks) → events`. The user interface sends commands (pause, speed, select) and receives events and snapshots. It never changes the state directly.
 - **Systems** run in a fixed order each tick (see below). Each reads and writes its own part of the state.
 
@@ -40,7 +40,7 @@ Each system sets the [status](data-model.md#status) of what it decides about, wi
 - **Batches overlap, as on a line:** a workstation can have several batches in progress, each at a different step. Each is a [run](data-model.md#run) ([gap 63](gaps-decided.md#the-data)), which holds the inputs it took and the hours built up on it, step by step. When its last step is done, the run becomes a batch in the building's stock.
 - **Who goes where is a fixed rule**, so runs repeat ([gap 35](gaps-decided.md#the-simulation)): when steps compete for a person or a machine, the oldest batch goes first, then the lower step id; of the free people with the role and skill, the one with the lowest id is chosen.
 - Time a freed person can only wait is worked time, credited like any other; it goes to the unit's pooled time, with breaks, setting-up and support work.
-- **Support work** ([gap 55](gaps-decided.md#the-economics)): a broken machine waits for a maintenance fitter to repair it; deliveries wait for a storeperson (or, in a small unit, whoever does the stores) to unload them; bookkeepers write the books from reports; cleaners clean each building daily. Their hours go to the unit's pooled time ([Accounting](accounting.md#the-production-time-of-a-batch)).
+- **Support work** ([gap 55](gaps-decided.md#the-economics)): a broken machine waits for a maintenance fitter to repair it; deliveries wait for a storeperson (or, in a small unit, whoever does the stores) to unload them; clerks write the books from reports; cleaners clean each building daily. Their hours go to the unit's pooled time ([Accounting](accounting.md#the-production-time-of-a-batch)).
 - A hand step takes its minutes divided by its crew's pace; a machine step takes its minutes, whoever is on it. Each person's pace is set at the start from the seed, with a small daily variation, and can rise with experience. A fast crew shortens the hand work, but never the machine time ([gap 10](gaps-decided.md#the-economics)).
 - The minutes each person actually works on each step go to the work log. A slower crew therefore raises the batch's l, while each worker is still credited hour for hour.
 - Finished batches go to the building's stock, ready for the next function or for shipping. Moves inside a building are not transfers.
@@ -66,8 +66,8 @@ Each system sets the [status](data-model.md#status) of what it decides about, wi
 The same build, scenario and seed give the same run. Runs from different builds need not match ([gap 35](gaps-decided.md#the-simulation)).
 
 - One seed in the scenario, and **one seeded generator** for the whole engine, with a fixed algorithm (for example PCG32 or xoshiro128\*\*).
-- People, units and buildings are always processed in id order. No iteration over hash maps whose order can vary.
-- Integers in the books ([Accounting](accounting.md#numbers)) and in everything that feeds them: pace in thousandths, durations in whole minutes. No `Math.random`, `Math.log`, `Math.exp` or `Math.pow` in the engine; their last digits can differ between browsers. Floating point is allowed only for positions on screen.
+- People, units and buildings are always processed in id order. No iteration over a `Dictionary` or `HashSet`, whose order isn't guaranteed.
+- Integers in the books ([Accounting](accounting.md#numbers)) and in everything that feeds them: pace in thousandths, durations in whole minutes. No `System.Random` (the engine's own generator is the only source of chance) and no `Math.Log`, `Math.Exp` or `Math.Pow` in the engine: they call the platform's maths library, whose last digits can differ between Windows, Linux and WebAssembly. Floating point is allowed only for positions on screen.
 - The engine never reads the real clock. Play speed changes how often the interface calls `step`, not what a step does. Commands given during a run are logged with their tick.
 - Test: the same scenario and seed give the same hash of the state after a year ([Testing](testing.md#determinism)).
 

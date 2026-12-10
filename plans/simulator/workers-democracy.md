@@ -109,7 +109,7 @@ This is close to the GIC's "those who do not work will not eat" ([16](../../Docu
 ## What the simulation takes from this
 
 - **Each unit has a council, and its rules are the council's.** The working week, shifts, part-time patterns and boutique days are set per unit, in its council's policies (CouncilPolicies), with the scenario's simulation rules as defaults. The simulation rules stand for the congress's decisions. → [Data model](data-model.md#operationalunit)
-- **Councils are not modelled as meetings in the first builds.** Their decisions are inputs. A decision taken during a run (a shorter week from next month) is a logged command, like any other ([gap 35](gaps-decided.md#the-simulation)). Modelling assemblies and votes is for later.
+- **Councils are not modelled as meetings in the first builds.** Their decisions are inputs. A decision taken during a run (a shorter week from next month) is a logged command, like any other ([gap 35](gaps-decided.md#the-simulation)). Modelling assemblies and votes is for phase 3 ([Phases](README.md#phases)).
 - **Employment can end**: by choice, by retirement, by the unit shrinking, or by dismissal. → [Data model](data-model.md#employment)
 - **Hiring, dismissal and appeals are out of scope for now** ([gaps 48 and 58](out-of-scope.md)). In phase 1 nobody is hired or dismissed during a run; each person keeps the employments the scenario gives them.
 - **Dismissal comes with dishonesty** ([gap 45](gaps-decided.md#the-simulation)): a worker caught cooking the books or shirking can be dismissed by their council, and then seeks a place elsewhere.

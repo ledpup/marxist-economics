@@ -61,7 +61,7 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Status | estado | What a workstation, run, asset or person is doing, why, and since when: "idle: no upper leather" ([gap 64](gaps-decided.md#the-data)) |
 | Stock target | existencias objetivo | A building's reorder point, order quantity and lead time for one product: what pull reorders by ([gap 65](gaps-decided.md#the-data)) |
 | Production order | orden de producción | How many batches of a function a unit is to make in a period, issued by a plan policy ([gap 65](gaps-decided.md#the-data)) |
-| Report | parte | What a unit states (work logged, inputs used, output, a stock count), written by its bookkeeper. The books are written from reports only ([gap 66](gaps-decided.md#the-data)) |
+| Report | parte | What a unit states (work logged, inputs used, output, a stock count), written by its clerk. The books are written from reports only ([gap 66](gaps-decided.md#the-data)) |
 | Freight | transporte de mercancías | |
 | Household | hogar | The people who live together in a dwelling: a family, a sharehouse or a commune ([gap 26](gaps-decided.md#the-data)) |
 | Sharehouse | piso compartido | A household whose adults keep their own certificates |
@@ -108,7 +108,6 @@ The model holds no gender, so in Spanish a role is named by its trade or activit
 | Teacher | Docencia |
 | Doctor | Medicina |
 | Nurse | Enfermería |
-| Bookkeeper | Contabilidad |
 | Clerk | Administración |
 | Storeperson | Almacén |
 | Maintenance fitter | Mantenimiento |
