@@ -40,7 +40,16 @@ Castoriadis's 1957 programme for a society run by workers' councils.
 | Area | What it holds | Research date | Author |
 | --- | --- | --- | --- |
 | [Reception of *Workers' Councils and the Economics of a Self-Managed Society*](castoriadis-workers-councils-reception.md) | How the text was answered (largely as "market socialism", a label its mechanism doesn't bear out), and how Castoriadis himself returned to it from 1964 to 1995. Points marked *unverified* or *not read* still need checking. | 2026-12-06 | Claude (Opus 5.5) |
+| [Workers' management](castoriadis-workers_management.md) | All three parts of the series read together: directors and executants, workers' control against workers' management (already argued in Part I, 1955), Part II's programme checked item by item with Solidarity page numbers, Part III's shop-floor sources, and Pannekoek's *Workers' Councils* set beside it. Answers the outline's open questions on Hungary, the plan factory and *The Imaginary Institution of Society*. | 2026-12-10 | ledpup (outline), Claude (Opus 5.5) |
 | [The political model of *Workers' Councils and the Economics of a Self-Managed Society*](workers-councils-political-model.md) | A guide to the proposal without the polemic: every assembly and council, who can overturn whom, drawn in six diagrams, and the planning chapters. Lists where Solidarity's translation softens Curtis's. | 2026-12-06 | Claude (Opus 5.5) |
+
+## On *The Blueprint*
+
+Beggs, Burgis and Sunkara's 2026 market socialism: democratic firms, public banks and a welfare state. The book isn't in this repository.
+
+| Area | What it holds | Research date | Author |
+| --- | --- | --- | --- |
+| [The economic model of *The Blueprint*](the-blueprint-economic-model.md) | A guide to the proposal without the Soviet history: its vocabulary, its rules set out in numbers, a worked year for one firm, and what it says on unemployment, illness, retirement and child care. Sets it beside the labour-time models and asks in what sense it is socialism. | 2026-12-10 | Claude (Opus 5.5) |
 
 ## Comparisons and extensions
 
