@@ -55,7 +55,7 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Recipe | receta | What a function needs and makes for one batch: inputs (power and water among them), outputs (main, by-product or waste), the steps of the work. The standard term in batch manufacturing. Divided by the batch size, its input lines give the [technical coefficients](#planning) |
 | Asset | activo | A fixed means of production: equipment (tools and machines), a vehicle, a building, tooling, a container, a network, a design; later land, living assets and natural resources. Its hours pass into products as f by one rule ([gap 68](gaps-decided.md#the-data)) |
 | Asset use | uso del activo | The record of an asset's past labour passing into a product as f. No new hours are worked |
-| Step | paso | One piece of the work on a batch: hand or machine, its minutes at standard pace, its crew and machines, and the steps it waits for. Steps that don't wait for each other run in parallel ([gap 57](gaps-decided.md#the-data)) |
+| Step | paso | One piece of the work on a batch: hand or machine, its minutes at standard pace, its crew and equipment, and the steps it waits for. Steps that don't wait for each other run in parallel ([gap 57](gaps-decided.md#the-data)) |
 | Workstation | puesto de trabajo | A function in a building, with its machines and the runs on it ([gap 63](gaps-decided.md#the-data)) |
 | Run | lote en curso | A batch being made: work in progress, with the inputs it took and the hours built up on it so far. Not a run of the simulation ([gap 63](gaps-decided.md#the-data)) |
 | Status | estado | What a workstation, run, asset or person is doing, why, and since when: "idle: no upper leather" ([gap 64](gaps-decided.md#the-data)) |

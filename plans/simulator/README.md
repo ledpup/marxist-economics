@@ -39,6 +39,14 @@ The first builds are a console app that logs the run and writes its books as Mar
 | [Internationalisation](internationalisation.md) | English and Spanish from the start; translatable data | Stub |
 | [Testing](testing.md) | Checks against the book's figures, invariants, determinism | Stub |
 
+## Research
+
+Research notes in [research/](research/) for the figures the plans need. The documents they cite are in [plans/research-docs](../research-docs/).
+
+| Note | What it holds | Research date | Author |
+| --- | --- | --- | --- |
+| [Recipes for the shoe chain](research/shoe-chain-recipes.md) | Draft recipes (inputs, outputs and steps) for the ten functions that make the shoe, from the EU's tanning reference and the ILO's and UNIDO's footwear studies. The shoe factory and the soles fit the scenario's hours; the tannery needs about two workers, not five, and thread and laces far fewer hours than the scenario gives. | 2026-12-10 | Claude (Opus 5.5) |
+
 ## Decisions taken from the brief
 
 - **Terms:** "labour certificate", not "consumption money". "Direct transfer", not "giro settlement". "Shoemaker", not "cordwainer" (2026-12-02). See the [glossary](glossary.md).
@@ -73,7 +81,7 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 - **Phases** (2026-12-10): set by what can be checked, not by the research needed: each step ends with a run that has a known answer, and adds no more than can be checked by reading its books. The engine is finished before any graphics, as a console app that logs the run in colour and writes Markdown, with the reports growing alongside it. The shoe town comes first (one factory, then the book's three, then the town and the payout factor); then bread, scale, the political model, random variation and dishonesty very late if at all, and last, if at all, the graphics. See [Phases](#phases).
 - **Each fact stored once** (2026-12-10): no lists that repeat a link held on the other side, no stored values that can be computed, and running totals are caches rebuilt from the books. Every field in the world comes from the scenario unless marked *Run*, set by the engine only (gaps 70 and 71).
 - **Buildings wear out** (2026-12-09): a building that reaches the end of its life without being renewed or refitted falls down; phase 1 runs are far shorter than that, and renewal comes with construction (gap 61).
-- **Recipe steps** (2026-12-07): a recipe is a set of steps, hand or machine, each with its minutes at standard pace, its crew and machines, and the steps it waits for. Steps run in parallel unless one waits for another, and batches overlap as on a line. Labour per batch is the sum of each step's people × minutes; elapsed time is the longest chain of steps. Waiting and breaks go to pooled time, so the standard carries no allowances (gap 57; see [Work study](work-study.md)).
+- **Recipe steps** (2026-12-07): a recipe is a set of steps, hand or machine, each with its minutes at standard pace, its crew and equipment, and the steps it waits for. Steps run in parallel unless one waits for another, and batches overlap as on a line. Labour per batch is the sum of each step's people × minutes; elapsed time is the longest chain of steps. Waiting and breaks go to pooled time, so the standard carries no allowances (gap 57; see [Work study](work-study.md)).
 - **Assets** (2026-12-08): one Asset for every fixed means of production: equipment (tools and machines together, since the step says who sets the pace), vehicles, buildings, tooling, containers, networks and designs; land, living assets and natural resources later. A design has no place and doesn't break. Machine and vehicle types are products. One rule passes an asset's hours on as f, recorded as AssetUse; what lasts less than an accounting period is circulating (gap 68).
 - **The simulation** (2026-11-11): a tick is one simulated minute, and play starts at real time; certificates weekly, books closed monthly and yearly. Hours are integer seconds, with remainders carried so the books balance exactly. Goods move in batches. Runs can be saved and loaded, and the books exported as CSV. Dishonesty (theft, cooking the books, shirking) comes in phase 5, with random variation (moved 2026-12-10), but from phase 1 the engine keeps what happened apart from what was reported, and the books are written only from reports.
 

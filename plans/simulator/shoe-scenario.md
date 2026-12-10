@@ -137,7 +137,9 @@ To fill in: the split for thread and laces, the power station, the waterworks, t
 
 ### Recipes
 
-To fill in, per function: inputs and outputs per batch; its [steps](data-model.md#step), each with its kind, minutes, crew, machines and the steps it waits for ([gap 57](gaps-decided.md#the-data)); electricity (kWh) and water (m³) among the inputs, and effluent (m³) among the outputs, as waste. A batch is a crate of 20 pairs (8 a day).
+To fill in, per function: inputs and outputs per batch; its [steps](data-model.md#step), each with its kind, minutes, crew, equipment and the steps it waits for ([gap 57](gaps-decided.md#the-data)); electricity (kWh) and water (m³) among the inputs, and effluent (m³) among the outputs, as waste. A batch is a crate of 20 pairs (8 a day).
+
+Drafts for the ten functions of the shoe chain, with their sources and what they imply for the figures above, are in [Recipes for the shoe chain](research/shoe-chain-recipes.md).
 
 ## Starting from money
 

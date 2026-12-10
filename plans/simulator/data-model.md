@@ -98,7 +98,7 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | --- | --- |
 | inputs | Each input's quantity ÷ main output, electricity and water included: they are rows of *A* like any other input |
 | waste outputs | Each ÷ main output: the coefficient of its treatment. Effluent treatment is a row of *A* |
-| steps (machine) | Machine wear: each machine step's minutes × its machines, ÷ the machine's life in hours of use ([asset type](#asset-types)). Tooling (lasts, moulds) per unit made, as for designs |
+| steps (machine) | Machine wear: each machine step's minutes × its equipment, ÷ the machine's life in hours of use ([asset type](#asset-types)). Tooling (lasts, moulds) per unit made, as for designs |
 | steps | Direct labour *l*: standard labour per batch (Σ people × minutes over the steps) ÷ main output ([gap 57](gaps-decided.md#the-data)) |
 
 - **Divide by the main output only.** By-products get no column of their own: Leontief allows one product per process, and the [by-product method](accounting.md#joint-products-the-by-product-method) leaves their hours with the main product.
@@ -116,7 +116,7 @@ From the brief ("braiding works", "thread works"), with the recipe it was missin
 | kind | `hand` or `machine`. A hand step runs at its crew's [pace](#skill), a machine step at the machine's pace, whoever is on it ([gap 10](gaps-decided.md#the-economics)) |
 | minutes | At standard pace (1) |
 | crew | List of (role, people, minimum skill level). Empty for a machine left running unattended |
-| machines | List of (equipment product, count), for a machine step. A hand step can list hand tools and tooling the same way (a last, a hammer), so their use is charged |
+| equipment | List of (asset type, count): the machines a step runs on and the tools and tooling it uses (a sewing machine, a hammer, a last), so their use is charged. Empty for hand work that uses nothing worth tracking |
 | after | The steps it waits for. Empty: it can start as soon as the batch does |
 
 Two figures follow from the steps, and neither is stored:
@@ -219,7 +219,7 @@ Its equipment and tooling are the assets whose [`workstation`](#asset) is this o
 | id, workstation | |
 | started | Tick. Runs at a workstation are ordered by it, then by id: the oldest goes first when steps compete for a person or a machine ([gap 57](gaps-decided.md#the-data)). No separate number is stored ([gap 70](gaps-decided.md#the-data)) |
 | inputs | The batches taken from stock when it started, with their hours: its c |
-| steps | The state of each [step](#step): `waiting`, `running` (its crew, its machines, the tick it started), or `done` |
+| steps | The state of each [step](#step): `waiting`, `running` (its crew, its equipment, the tick it started), or `done` |
 | hours | *Cache.* The f, c and l built up so far: c from the inputs, f from the [AssetUse](#the-books) charged to it, l from the [WorkLog](#the-books) minutes on its steps |
 | status | Its [status](#status): `running`, or `waiting` with the reason (waiting for a crew, for a machine, for a step before it) |
 
