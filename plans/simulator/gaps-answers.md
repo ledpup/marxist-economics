@@ -583,6 +583,14 @@ While Claude was revising the plans:
 
 *Outcome:* the two are merged into one role, **clerk**, which keeps the books and runs the office. "Clerk" was kept over "office staff" because it names one person, as the other roles do, and is already the plain word for an office worker. There are now four support roles. In the shoe scenario's table of support work, the bookkeeping and office columns are added together into one "Office" column, with no change to any total (the town's is 7 full-time equivalents). The public accounting office has two clerks. The Spanish label stays *Administración*; *Contabilidad* goes.
 
+## 2026-12-10: a history for the inspector (gap 72)
+
+*Context:* gap 72 proposed that each building, vehicle and person keep a short log of its recent events (the last 50) from the engine's event stream, for the selection panel only: not saved with the run and not part of the books.
+
+> Accept 72
+
+*Outcome:* the proposal is decided as it stood. The selection panel in the user interface plan now shows a building's, vehicle's or person's recent history, and the engine plan says each event names what it concerns, so the interface can keep that history outside the run's state. Gap 73 is the only one left open.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

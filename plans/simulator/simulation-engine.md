@@ -10,6 +10,7 @@
 
 - **Headless.** No drawing, no browser APIs. It runs on its own, for the console app of phases 1 to 5 ([User interface](user-interface.md#the-console)), tests and batch runs; later, if a graphical view comes, beside it in the browser.
 - **One entry point:** `step(state, ticks) → events`. The user interface sends commands (pause, speed, select) and receives events and snapshots. It never changes the state directly.
+- **Recent history.** Each event names the buildings, vehicles and people it concerns, so the interface can keep each one's last 50 events for the selection panel ([gap 72](gaps-decided.md#the-simulation)). The history is not part of the state: it is not saved and never feeds the books.
 - **Systems** run in a fixed order each tick (see below). Each reads and writes its own part of the state.
 
 ## The clock

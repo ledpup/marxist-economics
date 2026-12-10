@@ -47,6 +47,8 @@ Click a building, vehicle, crate or person. A side panel shows:
 | Person | Household, roles, skills and pace, what they are doing now and why, hours worked this week, certificates |
 | Gate | What has come in and gone out, and the balance |
 
+A building, vehicle or person also shows its **recent history**: its last 50 events, newest first ("10:02 took 2 m² of lining", "10:14 sewing machine 3 broke", "10:40 Ana Ruiz started closing"). The history is kept from the engine's events, is not saved with the run and is not part of the books ([gap 72](gaps-decided.md#the-simulation)).
+
 ## Time
 
 - Pause and play. The run starts at real time (1×).

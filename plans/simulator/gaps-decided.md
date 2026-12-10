@@ -6,7 +6,7 @@
 
 The gaps in the brief that have been settled, with the decision and why. Gaps keep the numbers they had while [open](gaps-in-the-brief.md#open). The answers that settled them are in [ledpup's answers on the gaps](gaps-answers.md). Gaps left out of the simulation for now, even where a decision was taken, are in [Out of scope](out-of-scope.md).
 
-**Decided: 65.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71.
+**Decided: 66.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 72.
 
 ## The economics
 
@@ -252,6 +252,7 @@ The gaps in the brief that have been settled, with the decision and why. Gaps ke
   - What happens to someone caught: a worker can be dismissed by their unit's council ([gap 47](#the-economics)). Anything beyond that is left open.
 
   → [Simulation engine](simulation-engine.md#dishonesty), [Data model](data-model.md#scenario-and-rules)
+- **72. A history for the inspector.** The books answer "how many hours"; nothing answered "what just happened here". **Decision:** each building, vehicle and person keeps a short log of its recent events (the last 50), taken from the engine's event stream: "10:02 took 2 m² of lining", "10:14 sewing machine 3 broke", "10:40 Ana Ruiz started closing". It is not saved with the run and is not part of the books; it is for the selection panel only. *Why:* the proposal, accepted by ledpup on 2026-12-10. Built from events the interface already receives, it adds nothing to the run's state, so it can't affect a replay ([gap 35](#the-simulation)) or the books. → [User interface](user-interface.md#selection), [Simulation engine](simulation-engine.md#shape)
 
 ## Internationalisation
 
