@@ -163,7 +163,7 @@ Phase 1 ([Phases](README.md#phases)). The book's three plants, from [8 d](../../
 
 Every pair passes on at 3.18 hours, whichever factory made it. Factories 1 and 3 are over and factory 2 is under, and across the branch they cancel.
 
-- The book gives only each factory's total. Their f, c and l, crews and machines are *to fill in*, by scaling factory 1's recipe and giving factory 2 a slower crew or older machines, so that its higher figure has a cause the run can show.
+- The book gives only each factory's total. Their f, c and l, crews and machines are *to fill in*, by scaling factory 1's recipe and giving factory 2 older machines or a slower crew (a pace set in the scenario, since random variation comes in phase 5), so that its higher figure has a cause the run can show.
 - *To decide:* whether the tannery and the components works grow to supply all three, or factories 2 and 3 take their inputs through the gate; and whether factories 2 and 3 are in the town or outside it, with their own people.
 - Nearly all the pairs leave through the gate, as now.
 
@@ -182,7 +182,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 - Most households are families; a few are sharehouses, and one is a commune ([gap 26](gaps-decided.md#the-data)). The mix is *invented*. Some people work for two units ([gap 25](gaps-decided.md#the-data)), like the child carers who also work in the shoe factory.
 - Each household draws its daily basket from the store.
 - Each person has a pace of their own, set at the start from the seed. In the shoe factory, cutting and closing are mostly hand work, so the shoemakers' pace shows in the factory's hours per pair. Sole moulding is mostly machine time, so it hardly shows there.
-- Random: who is absent, each person's pace and its daily variation, machine breakdowns, when a household shops, the age of each pair of shoes at the start.
+- Random, from phase 5 ([Phases](README.md#phases)): who is absent, each person's pace and its daily variation, machine breakdowns, when a household shops, the age of each pair of shoes at the start. Until then everyone works at standard pace, nobody is absent but on their day off, and pair ages and shopping times are spread by a fixed rule.
 
 ## Later versions
 

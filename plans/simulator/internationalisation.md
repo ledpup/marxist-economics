@@ -27,7 +27,7 @@ The model holds no gender ([gap 31](gaps-decided.md#the-data)), but Spanish job 
 
 ## Tooling
 
-- **In the console app** (C#, phases 1 to 4): the language files hold ICU MessageFormat, read with a .NET library for it (MessageFormat.NET, say; check it is maintained when work starts), so that a later web view can use the same files. The language is a command-line option.
+- **In the console app** (C#, phases 1 to 5): the language files hold ICU MessageFormat, read with a .NET library for it (MessageFormat.NET, say; check it is maintained when work starts), so that a later web view can use the same files. The language is a command-line option.
 - **In a later web view:** FormatJS, `react-intl` for the panels and `@formatjs/intl` for anything outside React ([Technology](technology.md#decision)). Its CLI extracts message keys and precompiles messages, so the browser does not download the ICU parser. The chosen language is remembered in the browser.
 - A test fails the build if a key is missing in either language ([Testing](testing.md)).
 - Pseudo-localisation (lengthened, accented text) to find untranslated strings and cramped layouts.

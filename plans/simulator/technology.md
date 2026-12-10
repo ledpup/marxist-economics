@@ -4,7 +4,7 @@
 
 # Technology
 
-The engine and the console app come first ([Phases](README.md#phases), revised 2026-12-10), and a graphical view later, if at all. **The engine and the console app are in C#** (decided 2026-12-10). The web stack below was chosen when the map came first; it is kept for phase 5, to be chosen again then.
+The engine and the console app come first ([Phases](README.md#phases), revised 2026-12-10), and a graphical view later, if at all. **The engine and the console app are in C#** (decided 2026-12-10). The web stack below was chosen when the map came first; it is kept for phase 6, to be chosen again then.
 
 ## The language for the engine and console app
 
@@ -33,7 +33,7 @@ The engine and the console app come first ([Phases](README.md#phases), revised 2
 
 ## A later web view
 
-The rest of this plan is for phase 5, written when the web map came first. It is kept for when a graphical view is decided on.
+The rest of this plan is for phase 6, written when the web map came first. It is kept for when a graphical view is decided on.
 
 ### What any choice must allow
 

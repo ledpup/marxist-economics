@@ -304,7 +304,7 @@ Their [skills](#skill), [employments](#employment) and [absences](#absence) (ret
 | --- | --- |
 | person, role | |
 | level | Which functions a person may do |
-| pace | How fast they work by hand, as a multiple of the average (from about 0.6 to 1.6, held as an integer in thousandths: 600 to 1,600), drawn from the seed; it can rise with experience. A slower crew raises the unit's production time. **Never** changes certificates: see [gap 10](gaps-decided.md#the-economics) |
+| pace | How fast they work by hand, as a multiple of the average (from about 0.6 to 1.6, held as an integer in thousandths: 600 to 1,600), drawn from the seed from phase 5, and until then 1,000 unless the scenario sets it; it can rise with experience. A slower crew raises the unit's production time. **Never** changes certificates: see [gap 10](gaps-decided.md#the-economics) |
 
 ### Employment
 
@@ -408,7 +408,7 @@ A scenario is one file (JSON or YAML) holding the definitions, the starting worl
 | simulationRules.population | `fixed` in phase 1: no births, deaths or moves, and runs kept to a year or two. Later, `replacement`: births, deaths and moves at rates from the seed, so the age structure stays steady ([gap 59](gaps-decided.md#the-economics)) |
 | simulationRules.certificates | `keep`: unspent certificates don't lapse, so a household can save, and its balance is shown ([gap 62](gaps-decided.md#the-economics)). Later, perhaps `lapse` after a set number of periods, to compare |
 | simulationRules.commuting | `notCosted` in phase 1 |
-| simulationRules.dishonesty | *Later* ([gap 45](gaps-decided.md#the-simulation)). Per kind (theft, false reports, feigned illness, shirking): on or off, and a rate. Off by default |
+| simulationRules.dishonesty | *Phase 5* ([gap 45](gaps-decided.md#the-simulation)). Per kind (theft, false reports, feigned illness, shirking): on or off, and a rate. Off by default |
 | keyNumber | Hours per unit of money, with the money unit (default 0.01667 a dollar, that is $60 an hour). Converts the scenario's opening money figures once, at tick 0; the conversion is entered in the books and the number is never used again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md)). With no money figures, not needed |
 
 The scenario file's schema is every field not marked *Run* ([gap 71](gaps-decided.md#the-data)). A saved run holds the scenario, the current state (both kinds of field) and the books; the books can be exported as CSV.

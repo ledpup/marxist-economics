@@ -26,7 +26,7 @@ Fertiliser, pesticides, fuel and the bakery's other ingredients come through the
 
 ## The councils' questions
 
-Each unit's council ([Workers' democracy](workers-democracy.md)) has a question to weigh. Until the political model of phase 3, the council's decision is an input to a run, so the scenario can be run both ways and the books compared.
+Each unit's council ([Workers' democracy](workers-democracy.md)) has a question to weigh. Until the political model of phase 4, the council's decision is an input to a run, so the scenario can be run both ways and the books compared.
 
 - **The farm: less nitrogen, and less monoculture.** Fertiliser rates, rotation with legumes that fix their own nitrogen, and what each does to the yield, the hours per tonne, and the nitrous oxide given off.
 - **The mill: wind power.** Whether to grind with a windmill rather than electricity from the power station: what building it costs in hours, how much it grinds in a year of real wind, and what happens on still days. Building it needs construction, which is out of scope for now ([gap 19](out-of-scope.md#the-economics)): *to decide* whether the windmill arrives through the gate, as a machine would.

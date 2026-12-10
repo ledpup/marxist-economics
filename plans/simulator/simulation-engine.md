@@ -8,7 +8,7 @@
 
 ## Shape
 
-- **Headless.** No drawing, no browser APIs. It runs on its own, for the console app of phases 1 to 4 ([User interface](user-interface.md#the-console)), tests and batch runs; later, if a graphical view comes, beside it in the browser.
+- **Headless.** No drawing, no browser APIs. It runs on its own, for the console app of phases 1 to 5 ([User interface](user-interface.md#the-console)), tests and batch runs; later, if a graphical view comes, beside it in the browser.
 - **One entry point:** `step(state, ticks) → events`. The user interface sends commands (pause, speed, select) and receives events and snapshots. It never changes the state directly.
 - **Systems** run in a fixed order each tick (see below). Each reads and writes its own part of the state.
 
@@ -66,6 +66,7 @@ Each system sets the [status](data-model.md#status) of what it decides about, wi
 The same build, scenario and seed give the same run. Runs from different builds need not match ([gap 35](gaps-decided.md#the-simulation)).
 
 - One seed in the scenario, and **one seeded generator** for the whole engine, with a fixed algorithm (for example PCG32 or xoshiro128\*\*).
+- **Nothing varies at random until phase 5** ([Phases](README.md#phases)): everyone works at standard pace unless the scenario sets a crew's pace, nobody falls ill, and machines don't break. Days off, the age of each pair of shoes at the start and when households shop are spread by a fixed rule. The rules above for illness, pace and breakdowns are for when variation comes in.
 - People, units and buildings are always processed in id order. No iteration over a `Dictionary` or `HashSet`, whose order isn't guaranteed.
 - Integers in the books ([Accounting](accounting.md#numbers)) and in everything that feeds them: pace in thousandths, durations in whole minutes. No `System.Random` (the engine's own generator is the only source of chance) and no `Math.Log`, `Math.Exp` or `Math.Pow` in the engine: they call the platform's maths library, whose last digits can differ between Windows, Linux and WebAssembly. Floating point is allowed only for positions on screen.
 - The engine never reads the real clock. Play speed changes how often the interface calls `step`, not what a step does. Commands given during a run are logged with their tick.
@@ -73,7 +74,7 @@ The same build, scenario and seed give the same run. Runs from different builds 
 
 ## Dishonesty
 
-*Later, soon after the first builds* ([gap 45](gaps-decided.md#the-simulation)). Theft, cooking the books and shirking, each a policy, off by default.
+*Phase 5, with random variation* ([Phases](README.md#phases); [gap 45](gaps-decided.md#the-simulation)). Theft, cooking the books and shirking, each a policy, off by default.
 
 - **From phase 1**, the engine keeps what happened (goods in each place, minutes actually worked) apart from what is reported, and the books are written only from [reports](data-model.md#the-books) ([gap 66](gaps-decided.md#the-data)). With dishonesty off, the two always agree; a test checks it.
 - A person's opportunism, drawn from the seed, and the chance of being seen decide whether they take an opportunity.
@@ -81,7 +82,7 @@ The same build, scenario and seed give the same run. Runs from different builds 
 
 ## Performance
 
-- State held as arrays of plain numbers per field (structure of arrays), not as objects per person, once numbers reach the thousands.
+- State held as arrays of plain numbers per field (structure of arrays), not as objects per person, once numbers reach the thousands (phase 3, [Phases](README.md#phases)).
 - People who are at home or at work do nothing between their events: schedule the next event rather than check every tick.
 - The target is about 10,000 people, every one an agent ([gap 36](gaps-decided.md#the-simulation)). Past that, whole units could switch to aggregate mode: a crew is a count, not people. Not built for now.
 
