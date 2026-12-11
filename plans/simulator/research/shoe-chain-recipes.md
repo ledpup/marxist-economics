@@ -343,6 +343,8 @@ Suggestions only. Nothing in the plans has been changed except a link to this no
 - **Thread and laces.** Three ways out: (a) bring thread and laces through the gate and drop the textile worker; (b) let the components works make them for the rest of the economy too, sending most of them out through the gate as the shoe factory does its shoes; or (c) keep the small runs and give the textile worker a second employment ([gap 25](../gaps-decided.md#the-data)). Whichever is chosen, the figures in the [components works table](../shoe-scenario.md#components-works-invented-a-year) should come down.
 - **The tannery's crew.** Either revise the tannery to about 2 chemical workers, or keep 5 and give it the ILO's less mechanised recipe, with hand padding and drying on boards. The second is a real choice a council might make, and the books would show its cost.
 
+  *Decided 2026-12-12: the five stay for the proof of concept, with the recipes above unchanged, and the tannery is modernised later. See [gap 76](../gaps-decided.md#the-economics).*
+
 ## ledpup's prompt
 
 > Research the recipes required to complete a function. We could start with just the ones directly related to shoes to begin with. They are:

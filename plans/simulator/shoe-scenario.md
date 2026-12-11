@@ -126,6 +126,8 @@ The book has no line for design: the designer's hours are in its l. The book che
 
 The "energy and water" line comes from the power station and the waterworks, and includes treating the tannery's effluent. Its split is *to fill in*.
 
+The 7,500 hours and the five chemical workers are about three times what the [recipes](research/shoe-chain-recipes.md#how-many-workers) need. They are kept for the proof of concept, and the hours the recipes don't use are booked as waiting ([gap 76](gaps-decided.md#the-economics)).
+
 ### Components works (*invented*, a year)
 
 | Product | f | c | l | Total |
@@ -222,6 +224,8 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 
 ## Later versions
 
+- A modern tannery, with about two chemical workers instead of five, once the numbers are known to add up ([gap 76](gaps-decided.md#the-economics)).
+- Other materials in place of some of those made from oil, such as the soles' synthetic rubber and the polyester thread and laces ([gap 76](gaps-decided.md#the-economics)).
 - Boutique lines ([gap 46](gaps-decided.md#the-economics)): small runs led by the designer, much more labour a pair, made on 0, 1 or 2 days of a shoemaker's week (trainees 2), with the designer designing and teaching, bought by people with an interest in shoes at their higher production time.
 - Synthetic and textile mainline shoes beside the leather one ([gap 51](gaps-decided.md#the-economics)). Each has its own recipe and social average. The synthetic upper (polyurethane-coated fabric, from a coating works) and the textile upper (canvas or knit, from a weaving or knitting mill) come through the gate instead of from the tannery. By default about one person in six prefers leather, one in two synthetic and one in three textile. A leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months.
 - The slaughterhouse inside the map, applying the by-product method directly.

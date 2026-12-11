@@ -6,7 +6,7 @@
 
 The gaps in the brief that have been settled, with the decision and why. Gaps keep the numbers they had while [open](gaps-in-the-brief.md#open). The answers that settled them are in [ledpup's answers on the gaps](gaps-answers.md). Gaps left out of the simulation for now, even where a decision was taken, are in [Out of scope](out-of-scope.md).
 
-**Decided: 67.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 72, 74.
+**Decided: 68.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 72, 74, 76.
 
 ## The economics
 
@@ -129,6 +129,12 @@ The gaps in the brief that have been settled, with the decision and why. Gaps ke
   - **Who.** Anyone credited for hours worked, child carers and students included. A primary carer of a child under 1 is credited the full year, as now ([gap 8](#the-economics)), with nothing added. A retired person who still works counts their leave as hours worked for the top-up to 32. Students' and teachers' leave falls in the school holidays, whose length is *to fill in*.
   - **In the simulation.** A rule, `simulationRules.leave` (weeks a year, default 6; closed days, default 10), switchable to compare. Leave is an [absence](data-model.md#absence) of kind `leave`. Until phase 5, leave is spread by a fixed rule, like the days off.
   - *Why:* ledpup's answer of 2026-12-11. → [Shoe scenario](shoe-scenario.md#scale), [Accounting](accounting.md#labour-certificates), [Data model](data-model.md#absence), [Workers' democracy](workers-democracy.md#what-the-council-decides)
+- **76. The tannery keeps five chemical workers for now.** The [recipes](research/shoe-chain-recipes.md#how-many-workers) need about 2,400 hours of direct work a year, about two chemical workers, where the scenario has five and 7,500 hours. **Decision:** keep the five, and the 7,500 hours, for the proof of concept. Modernise once the numbers are known to add up.
+  - **In the books.** The recipes stay as drafted, with modern machines. The hours they don't use are waiting: worked time, credited like any other, which goes to the tannery's pooled time and into the leather ([gap 57](#the-data)). The leather still passes on at 30,000 hours (18,000 by the by-product method), and the [book check](shoe-scenario.md#two-versions) still gives 125,000.
+  - **Modernising later.** Two full-timers work about 2,900 hours a year, so the leather would carry about 4,600 hours less, a little over 0.1 hours a pair. That breaks the book check's 125,000, so it is a change to the default version only.
+  - **Where the five come from.** Not from the GIC. The book's figures (1930, revised 1935) cover the shoe factory only, and it calls them "fictitious". The tannery's 7,500 hours are Claude's [illustration](../../research-opus5_5/fundamental-principles-economic-model.md#following-a-shoe-through-the-chain), and happen to match the ILO's less mechanised tannery of 1981.
+  - **Materials made from oil.** The chain runs on them: synthetic rubber, process oil, polyester yarn, polyurethane adhesive, the lorries' fuel. ledpup expects a socialist society to cut some of them from production. The proof of concept keeps the materials capitalist production used, as [gap 51](#the-economics) has it. Replacing them comes later, and each replacement needs its own recipe, with its own hours.
+  - *Why:* ledpup's answer of 2026-12-12. Changing the staffing and checking the arithmetic at the same time would make a wrong number harder to trace. → [Shoe scenario](shoe-scenario.md#tannery-the-notes-illustration-a-year), [Recipes](research/shoe-chain-recipes.md#for-the-plans)
 
 ## The data
 

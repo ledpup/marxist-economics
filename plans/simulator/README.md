@@ -45,7 +45,7 @@ Research notes in [research/](research/) for the figures the plans need. The doc
 
 | Note | What it holds |
 | --- | --- |
-| [Recipes for the shoe chain](research/shoe-chain-recipes.md)<br>Claude (Opus 5.5), 2026-12-10 | Draft recipes (inputs, outputs and steps) for the ten functions that make the shoe, from the EU's tanning reference and the ILO's and UNIDO's footwear studies. The shoe factory and the soles fit the scenario's hours; the tannery needs about two workers, not five, and thread and laces far fewer hours than the scenario gives. |
+| [Recipes for the shoe chain](research/shoe-chain-recipes.md)<br>Claude (Opus 5.5), 2026-12-10 | Draft recipes (inputs, outputs and steps) for the ten functions that make the shoe, from the EU's tanning reference and the ILO's and UNIDO's footwear studies. The shoe factory and the soles fit the scenario's hours; the tannery needs about two workers, not five (five are kept for now, gap 76), and thread and laces far fewer hours than the scenario gives. |
 
 ## Decisions taken from the brief
 
@@ -69,6 +69,7 @@ ledpup's answers on the gaps (2026-11-09) settled more. The details are in [Deci
 - **People who do not work** (2026-11-10): retirement is a choice from 65, credited 20 hours a week on top of any work, up to a full week; part-time work is open at any age; the ill and injured are credited their usual hours until fit. Children consume out of the adults' certificates, with nothing extra per child. Their credited hours lower the payout factor.
 - **A 32-hour week** (2026-11-10): four days of 8 hours. Units run at capacity Monday to Friday; each full-timer's day off can fall on any weekday, and some may choose five days. Part-time is a 4-hour morning or afternoon shift.
 - **Paid leave** (2026-12-11): 6 weeks a year, credited at usual hours and paid through the payout factor; two weeks fall on the days units close. A full-timer works 1,472 hours a year, and the shoe factory needs about 42½ full-time equivalents, with 35 shoemakers (gap 74).
+- **The tannery's crew** (2026-12-12): five chemical workers, though the recipes need about two, until the numbers are known to add up; then it is modernised. Replacing materials made from oil also comes later (gap 76).
 - **Repeatable runs** (2026-11-11): one seeded generator; the same build, scenario and seed give the same run. Runs from different builds need not match.
 - **Internationalisation** (2026-11-11): names in the data are translation keys; Spanish roles are named by trade or activity; numbers and dates are formatted for the current language; the Spanish terms stay provisional until checked against Spanish editions of the GIC and Marx.
 - **The designer and boutique lines** (2026-11-14): the designer works in the shoe factory; the mainline design is fixed means of production, worn per pair. Boutique lines (a later version) are made on 0, 1 or 2 of a shoemaker's days a week, with trainees on 2, at their own higher production time.

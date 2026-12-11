@@ -621,6 +621,14 @@ While Claude was revising the plans:
 
 *Outcome:* the decision stands, still marked as ledpup's. Gap 47 and [Workers' democracy](workers-democracy.md#the-council-can-dismiss) now quote the passage, from "Absolute Wage Equality" in Part Two of *On the Content of Socialism*, and the page says where the two differ: Castoriadis has the primary group act, not the whole unit, and offers no appeal or support while looking.
 
+## 2026-12-12: the tannery's crew, and materials made from oil (gap 76)
+
+*Context:* the [recipes note](research/shoe-chain-recipes.md#summary) found the tannery overstaffed for modern methods: about two chemical workers would do, not the scenario's five. It offered two ways out: cut the crew to two, or keep five and give them the ILO's less mechanised recipe.
+
+> overstaffed: yes, the original data was from 1930 or 1935. Keep it overstaffed for the proof of concept. We can modernise it once I know the numbers add up. Admittedly, this causes a schism as we're using modern materials from petroleum but with staff numbers from the pre-petroleum age. Under socialism some of the oil-based products would have to be cut from the production process. Right now we're burning through the carboniferous and wrecking the planet in the process. Socialists would prefer a society that doesn't sacrifice the planet for profit.
+
+*Outcome:* gap 76, decided. The five chemical workers and their 7,500 hours stay, with the recipes as drafted; the hours the recipes don't use are booked as waiting. Modernising the tannery and replacing materials made from oil are both listed under the shoe scenario's later versions. On the dates, only the shoe factory's figures are the GIC's. The tannery's are Claude's illustration, and match an ILO design of 1981, so the crew is less mechanised than today's but not from before petroleum.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
