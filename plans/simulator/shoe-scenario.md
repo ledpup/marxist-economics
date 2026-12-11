@@ -8,9 +8,9 @@ The first scenario: the shoe chain from [Following a shoe through the chain](../
 
 ## Scale
 
-The book's factory makes 40,000 pairs a year with 62,500 hours of work. Over 250 working days that is **160 pairs and 250 hours of work a day**. A full-time week is 32 hours, four days of 8 ([gap 44](gaps-decided.md#the-economics)), or about 1,600 hours a year, so the factory needs **about 39 full-time equivalents**, with about 31 at work every day. Small enough to simulate every person, and large enough to need a map.
+The book's factory makes 40,000 pairs a year with 62,500 hours of work. Over 250 working days that is **160 pairs and 250 hours of work a day**. A full-time week is 32 hours, four days of 8 ([gap 44](gaps-decided.md#the-economics)). With 6 weeks of paid leave ([gap 74](gaps-decided.md#the-economics)), a full-timer works 46 weeks, or 1,472 hours a year, so the factory needs **about 42½ full-time equivalents**, with about 31 at work every day. Small enough to simulate every person, and large enough to need a map.
 
-The book's 62,500 hours are everyone's hours in the factory, not only the shoemakers'. The 39 include the people who keep the books, run the office and the stores, maintain the machines and clean ([gap 55](gaps-decided.md#the-economics)): about 31 work on the shoes and 8 on everything else.
+The book's 62,500 hours are everyone's hours in the factory, not only the shoemakers'. The 42½ include the people who keep the books, run the office and the stores, maintain the machines and clean ([gap 55](gaps-decided.md#the-economics)): about 34 work on the shoes and 8½ on everything else. Before paid leave it was 39: 31 and 8.
 
 ## Units, buildings and functions
 
@@ -18,7 +18,7 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 
 | Operational unit | Type | Building | Functions | Roles (people) |
 | --- | --- | --- | --- | --- |
-| Shoe factory | productive | Shoe factory | cutting, closing, lasting, finishing | shoemaker (32, two of them part-time child carers), designer (1); support (7): see [Support work](#support-work) |
+| Shoe factory | productive | Shoe factory | cutting, closing, lasting, finishing | shoemaker (35, two of them part-time child carers), designer (1); support (7): see [Support work](#support-work) |
 | Tannery | productive | Tannery | tanning, leather finishing | chemical worker (5); support |
 | Components works | productive | Components works | sole moulding, flash grinding, thread works, braiding works | chemical worker (4), textile worker (1); support |
 | Power station | mixed | Power station | generation | electrician (3); support |
@@ -29,13 +29,14 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 | Child care unit | public | Child care centre | child care | child carer (8): 4 at the centre, 4 at home ([gap 8](gaps-decided.md#the-economics)); support |
 | Medical centre | public | Medical centre | primary care | doctor (1), nurse (1); support, including a receptionist |
 | Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | clerk (2) ([gap 56](gaps-decided.md#the-economics)) |
+| Town watch | public | None: it patrols every building | patrol, plant alarms | rostered from the town's workers, about 10 full-time equivalents ([gap 75](gaps-in-the-brief.md#the-economics), proposed) |
 | None: existing housing | out of scope ([gap 43](out-of-scope.md#the-economics)) | Homes (about 50 dwellings), there from the start | — | — |
 | None: existing roads | public, out of scope ([gap 49](gaps-decided.md#the-economics)) | Roads, there from the start | — | — |
 | Rest of the economy | boundary | Gate, at the map's edge | supply, receipt | — |
 
 The designer works in the factory ([gap 14](gaps-decided.md#the-economics)). The factory makes one mainline shoe, strong and durable, for everyday use. Its design is done before the run and passes its hours to the pairs as f, like a machine.
 
-About 85 workers and 8 child carers; about 145 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: clerk, storeperson, maintenance fitter, cleaner) are *new*; the brief's home carer is renamed child carer, and its cordwainer shoemaker.
+About 90 workers and 8 child carers; about 150 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: clerk, storeperson, maintenance fitter, cleaner) are *new*; the brief's home carer is renamed child carer, and its cordwainer shoemaker.
 
 A child under 1 is looked after full-time by their primary carer, who is a child carer for that year; the centre takes the infant part-time only. From 1 to 5, children spend the working day at the centre, or at home with a child carer. Of the four carers at home, one has an infant, one cares at home only, and two also work part-time in the shoe factory, on a morning or an afternoon shift; their children are at the centre during those hours. From 6, children go to school. The numbers are *invented*.
 
@@ -72,7 +73,7 @@ A large unit has its own support workers; a small one shares them. A cleaner or 
 | Medical centre | 1¼ (with reception) | — | — | ½ | 1¾ |
 | **Town** | **7** | **3** | **4½** | **5½** | **20** |
 
-Outside the shoe factory that is about 13 full-time equivalents, done by about 15 people, most of them working for two or three units. The public accounting office's two clerks are not in the table: keeping the books is the office's own work.
+The figures are the work, before leave: covering 6 weeks of paid leave ([gap 74](gaps-decided.md#the-economics)) takes about one person in eleven more, so the shoe factory's 7 need about 7½. Outside the shoe factory that is about 13 full-time equivalents, done by about 15 people, most of them working for two or three units. The public accounting office's two clerks are not in the table: keeping the books is the office's own work.
 
 The shoe factory's support hours are inside the book's 62,500. The tannery's and the components works' l (7,500 and 6,000 hours) were set before support work was counted, and are *to revise*. For the public units, support hours are part of their budgets, so they lower the payout factor like the rest of public work.
 
@@ -179,7 +180,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 
 ## People and the day
 
-- Units run 08:00–16:00, Monday to Friday ([gap 44](gaps-decided.md#the-economics)). Each full-timer has one weekday off, and the days off are spread evenly over the week, so the factory runs at capacity every day; a few choose all five days. Part-time shifts are 08:00–12:00 or 12:00–16:00, and part-timers may add a fifth day. People travel from home to work; how they get there (on foot, by bike, bus or car) is not modelled ([gap 16](gaps-decided.md#the-economics)).
+- Units run 08:00–16:00, Monday to Friday ([gap 44](gaps-decided.md#the-economics)). Each full-timer has one weekday off, and the days off are spread evenly over the week, so the factory runs at capacity every day; a few choose all five days. Everyone has 6 weeks of paid leave a year: two on the ten weekdays the units close, and four when they choose, agreed with their council, which spreads them over the year ([gap 74](gaps-decided.md#the-economics)). Part-time shifts are 08:00–12:00 or 12:00–16:00, and part-timers may add a fifth day. People travel from home to work; how they get there (on foot, by bike, bus or car) is not modelled ([gap 16](gaps-decided.md#the-economics)).
 - Everyone has one pair of shoes, which lasts a year ([gap 18](gaps-decided.md#the-economics)). In the later version with three kinds of shoe, a leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months ([gap 51](gaps-decided.md#the-economics)). At the start, each pair has a random age, so pairs wear out on different days. When a pair is worn out, its owner goes to the store for a new one, paid from the household's certificates.
 - Most households are families; a few are sharehouses, and one is a commune ([gap 26](gaps-decided.md#the-data)). The mix is *invented*. Some people work for two units ([gap 25](gaps-decided.md#the-data)), like the child carers who also work in the shoe factory.
 - Each household draws its daily basket from the store.

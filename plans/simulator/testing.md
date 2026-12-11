@@ -24,7 +24,7 @@
 - The [invariants](accounting.md#invariants) hold after every tick.
 - A crew with a slower pace gives a higher production time per pair on hand work, about the same on machine work, and the same certificates per hour worked. A crew's pace can be set in the scenario from phase 1; drawn at random, with its daily variation, from phase 5 ([Phases](README.md#phases)).
 - With child care and students switched off, the payout factor rises by what their hours took.
-- With retirement and sick pay switched off (H = 0), the payout factor rises, and total claims (factor × (L + L<sub>p</sub> + H)) still equal the product left for consumption.
+- With retirement, sick pay and paid leave switched off (H = 0), the payout factor rises, and total claims (factor × (L + L<sub>p</sub> + H)) still equal the product left for consumption.
 
 ## Determinism
 
