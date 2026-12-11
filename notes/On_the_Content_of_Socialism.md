@@ -107,6 +107,8 @@ On 2026-12-07 the whole of Part One (vol. 1, pp. 290–308) was compared word by
 | p. 308 | done not it some unforeseeable future | done not in some unforeseeable future |
 | p. 308 | the armed masses and the installation of | the armed masses and the instauration of |
 
+**Headings.** The book prints no heading before the first paragraph, only the subtitle, "From the Critique of Bureaucracy to the Idea of the Proletariat's Autonomy" (p. 290), so the online copy's "[Introduction]" is removed, as in Part Three. Part Two's "[Introduction]" is in the book (vol. 2, p. 90): it is one of Brinton's headings, which Curtis prints in brackets ("In editing Brinton's translation, we have retained the headings he has added to the text, placing them in brackets", note on p. 90).
+
 Left as the online copies have them: "step-by-step", "trade union", "ever-extending" and "Bee-hive", because the book breaks each of these at the end of a line and doesn't show whether the hyphen belongs to the word; the dash style (spaced en dashes for the book's em dashes); and the curly quotation marks.
 
 ### Misprints in the printed edition

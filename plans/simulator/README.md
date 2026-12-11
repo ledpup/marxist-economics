@@ -113,56 +113,6 @@ From the first step:
 5. **Variation and dishonesty.** *Very late, if at all.* Each person's pace drawn from the seed, with its daily variation; illness and injury; machine breakdowns that wait for a fitter; days off, shoe ages and shopping spread at random. Then dishonesty ([gap 45](gaps-decided.md#the-simulation)): theft, cooking the books and shirking, each a policy, with each person's opportunism drawn from the seed. Check: the invariants and the determinism hash; a slower crew raises the hours per pair on hand work, hardly at all on machine work, and leaves certificates per hour unchanged; with dishonesty on, the books part from what happened, and the controls of [14 b](../../Documents/fundamental_principles/14b_The_Control_of_Operational_Life_II.md#b-control-under-communism) (the stocktake, each unit against its branch's average, each public unit against its budget) find what they can.
 6. **A graphical view.** *Later, if the console builds show it is worth it.* The map (buildings, zoom and pan, a selection panel); then people and goods in motion; then the views of the hours on screen. Out of scope for now, with the rest of the graphical layer ([gap 67](out-of-scope.md#the-data)).
 
-## ledpup's brief
-
-> Create a plan(s) for a software simulation of the model. The software will be the simulation of production. As we have shoes already worked out, start with that. We'll want multiple plans for each of the different areas. An abstract model of the data, the simulation module (that operates over the model), the user interface, etc. Stub most of it out for now. A plan for a sub-component can just have a few lines if need be. Find gaps I have with the below.
->
-> **Model components**
->
-> The components we will need to model are in dot points, with some of their properties.
->
-> - Person: id, name, gender (m/f/not disclosed), age, roles (id, skill level, hours worked), employer(s), residence
-> - Role: id, name (home carer, electrician, chemical worker, cordwainer, designer, student)
-> - Consumable: id, name, production hours
-> - Machine: id, name, production hours, depreciation (wear and tear)
-> - Building: id, name, location, type (residential, productive, consumer store), capacity, functions, machines, consumables
-> - Function: id, name, role id. Functions are things like "braiding works", "thread works". A building can have multiple functions.
-> - Location: lat, long
-> - Transport: id, name, speed, operator, location
-> - Operational unit: id, name, type (public, private, mixed), location, employees (list of person)
->
-> **Simulation**
->
-> The software will appear as an aerial viewpoint to the user of the operational units, the links between them, and residencies. It will work a bit like [SimCity](https://en.wikipedia.org/wiki/SimCity). A grid is fine. 2 dimensional is fine. This is not a transport simulation, although we want to animate goods moving around. The buildings can be clicked on. When clicked, we'll be able to see a list of the people who are there and what they are doing. Each day, consumables will need to be delivered to the buildings, people need to arrive at work, machines are used, components are made and transported to the next part of the production process (may be moved within the building or transported). We'll use random numbers for some things so have a seed.
->
-> The main point is to see the hours accumulate, transfer into the products, and how they then go into the next product as a consumable. In many ways, the end product (the shoe) becomes a consumable for the worker to be able to come back the next day. I.e., it re-enters the production process again. Only luxury items don't do that and we don't need to consider these here.
->
-> **Technology choices**
->
-> I want it to run on a website. Can be JavaScript, Web Assembly, or anything that can animate a number of simple objects around our map. We'll want to zoom in/out. We'll need to be able to click on the visible elements - transport, buildings most. The languages I'm used to are C#, Blazor or other SPA (Vue, React), JavaScript. I'm not tied to anything in particular. A game engine that can run on Web Assembly might be good. Provide options. Ultimately, I may want to simulate a large amount of data, so we want something efficient.
->
-> **Other changes**
->
-> - Use "by-product method" for joint production
-> - Use "labour certificate" instead of "consumption money"
-> - Use "direct transfer" instead of "giro settlement"
->
-> **Important**
->
-> - Design this with internationalisation in mind. We want to be able to switch languages easily. Can support English and Spanish to begin with.
->
-> **Shoe example**
->
-> - Buildings
->   - Tannery
->   - Sole moulding works
->   - Power station
->   - Homes (where workers live)
->
-> We don't necessarily need all of those buildings as separate buildings. Buildings can have multiple functions.
->
-> Create a new "plans" folder.
-
 ---
 
 [↑ Marxist Economics](../../README.md)
