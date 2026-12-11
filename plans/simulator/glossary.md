@@ -73,6 +73,7 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Waterworks | planta de agua | The mixed unit that supplies water and treats sewage: charged to units, free to homes |
 | Effluent | efluente | Waste water from a unit: a waste output of its recipe, treated by the waterworks and charged to the unit |
 | Pace | ritmo | How fast a person works by hand |
+| Minder | vigilancia de máquinas (to check) | A person who watches running machines and mends breaks, rather than working on them throughout. One minder can watch several machines, which the model doesn't cover yet ([Work study](work-study.md#several-machines-for-one-person-and-machine-interference)). The English translation of *Capital* says "tent" for "tend": "giving the workman more machinery to tent" (vol. I, ch. 15, 3 c). That is the word of the Lancashire mills, where a minder was a *tenter*, not a misprint |
 | Seed | semilla | |
 | Simulation rules | reglas de la simulación | The settings a scenario gives a run (SimulationRules). They stand for decisions of the congress of councils ([data model](data-model.md#scenario-and-rules)) |
 | Council policies | políticas del consejo | A council's own settings (CouncilPolicies), in the same shape as the simulation rules, which they override for its unit: the working week, shifts, boutique days ([gap 47](gaps-decided.md#the-economics)) |

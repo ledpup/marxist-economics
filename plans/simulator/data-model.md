@@ -16,7 +16,7 @@ The abstract model the simulation runs over. It is independent of language and s
 - **Ids** are stable strings in scenario files (`role.shoemaker`, `bld.tannery`) and small integers at run time.
 - **Names are translation keys** for anything defined by the scenario (`role.shoemaker` → "Shoemaker" / "Zapatero"). People's names are plain text. See [Internationalisation](internationalisation.md).
 - **Hours are integer seconds**, never floating point. See [Accounting](accounting.md#numbers).
-- **Quantities are metric** ([gap 23](gaps-decided.md#the-data)): m, m², m³, kg, kWh, and counts (pairs, boxes). The engine, the books and scenario files hold nothing else. US customary units, if they come, are a display layer in the interface only.
+- **Quantities are metric** ([gap 23](gaps-decided.md#the-data)): m, m², m³, kg, kWh, and counts (pairs, pieces, boxes). The engine, the books and scenario files hold nothing else. US customary units, if they come, are a display layer in the interface only.
 - **Every quantity of hours keeps its split** into f, c and l, so the screen can always show where a product's hours came from.
 - **Each fact is stored once** ([gap 70](gaps-decided.md#the-data)). A link is held on one side only, by the thing that belongs to the other: a building names its unit, and the unit's buildings are found from that, not kept as a list. A value that follows from other fields is computed when needed, not stored. Running totals the engine keeps for speed are marked *cache*: they can be rebuilt from the books at any time, and the books stay the one source of truth.
 - **What a scenario gives, and what a run sets** ([gap 71](gaps-decided.md#the-data)). Definitions and rules come from the scenario. The books are written by the run. In the world, every field is given by the scenario, as its opening value where the run changes it (stock, a person's household), unless it is marked *Run*: set by the engine only, and never in a scenario file. A whole entity marked *Run* (a run on a workstation, an order) is created by the engine. The scenario file's schema is the fields not marked *Run*; a saved run holds both, with the books.
@@ -72,7 +72,7 @@ The brief's "Consumable", widened. A *kind* of thing; quantities of it are [batc
 | Field | Notes |
 | --- | --- |
 | id, nameKey | `prod.upper-leather` |
-| unit | `pair`, `m2`, `kg`, `m`, `kWh`, `m3`, `box`, `basket` |
+| unit | `pair`, `piece`, `m2`, `kg`, `m`, `kWh`, `m3`, `box`, `basket`. `piece` counts single things: hides, eyelets, shanks, cones |
 | category | `circulating` (raw material, consumable: c), `fixed` (an asset type: a sewing machine, a lorry, a last: f), `consumer` (for households), `service` (freight, electricity, water, which are used as they are made). Whether something is fixed or circulating is set by how long it lasts: see [simulationRules.fixedCutOff](#scenario-and-rules) |
 | asset | Fixed products only: the [asset type](#asset-types) |
 | delivery | `shipped` (in batches, by vehicle) or `metered` (by wire or pipe, measured as it flows, with no batches or vehicles: electricity, water, effluent) ([gap 69](gaps-decided.md#the-data)) |

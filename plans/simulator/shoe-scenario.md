@@ -83,9 +83,9 @@ The shoe factory's support hours are inside the book's 62,500. The tannery's and
                 │                                                                         │
  GATE ──hides, chemicals──► TANNERY ──upper leather──────────────────────► SHOE FACTORY ──shoes──► COOPERATIVE ◄── HOMES
  (rest of        │                                                           ▲   ▲   │              STORE
-  the economy) ──synthetic rubber──► COMPONENTS WORKS ──soles, thread, laces─┘   │   └──offcuts──► GATE
+  the economy) ──rubber, yarn──────► COMPONENTS WORKS ──soles, thread, laces─┘   │   └──offcuts──► GATE
                  │                                                                │
-                 └──lining, boxes, adhesive, eyelets, fuel ───────────────────────┘
+                 └──lining, components, adhesive, eyelets, boxes, fuel ───────────┘
  Every arrow between buildings is a freight leg run by the freight unit,
  except electricity and water, which go by wire and pipe.
  Shoes not bought in the town go back through the gate.
@@ -173,7 +173,40 @@ Every pair passes on at 3.18 hours, whichever factory made it. Factories 1 and 3
 
 One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the-economics)).
 
-- **Supplies** at fixed production times, converted from the scenario's estimated money prices by the key number on day one, and not converted again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md#opening-figures-for-the-shoe-scenario)). The gate is the model's explicit outside: it is not followed, and after day one it keeps the converted hours, and money is not used again ([gap 52](gaps-decided.md#the-economics)). It supplies hides, chemicals, synthetic rubber, lining, boxes, adhesive, eyelets, fuel, replacement machines, medical supplies, and the households' daily basket (food, clothes other than shoes; heat is electric, from the power station).
+- **Supplies** at fixed production times, converted from the scenario's estimated money prices by the key number on day one, and not converted again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md#opening-figures-for-the-shoe-scenario)). The gate is the model's explicit outside: it is not followed, and after day one it keeps the converted hours, and money is not used again ([gap 52](gaps-decided.md#the-economics)). It supplies the inputs of the chain's recipes in the table below, fuel for the lorries, replacement machines, medical supplies, and the households' daily basket (food, clothes other than shoes; heat is electric, from the power station).
+
+  The inputs the [recipes](research/shoe-chain-recipes.md) need from the gate:
+
+  | To | Product | Unit |
+  | --- | --- | --- |
+  | Tannery | Wet-salted hides, about 30 kg each | piece |
+  | Tannery | Beamhouse and tanning chemicals: lime, sodium sulphide, deliming and bating agents, pickling salt and acid, chrome tanning powder | kg |
+  | Tannery | Post-tanning chemicals: retanning agents, dyes, fatliquors | kg |
+  | Tannery | Finishing chemicals: fillers, pigments, binders, lacquers | kg |
+  | Components works | Synthetic rubber (SBR) | kg |
+  | Components works | Rubber fillers: silica, clay | kg |
+  | Components works | Process oil | kg |
+  | Components works | Compounding chemicals: zinc oxide, stearic acid, sulphur, accelerators, antioxidant, pigment | kg |
+  | Components works | Polyester filament yarn, for thread | kg |
+  | Components works | Thread bonding agent | kg |
+  | Components works | Thread lubricant | kg |
+  | Components works | Cones | piece |
+  | Components works | Polyester yarn, for laces | kg |
+  | Components works | Acetate tipping film | kg |
+  | Components works | Acetone | kg |
+  | Components works | Lace bags, 20 pairs each | piece |
+  | Shoe factory | Lining | m² |
+  | Shoe factory | Sock lining material | m² |
+  | Shoe factory | Insoles, toe puffs, heel stiffeners | pair |
+  | Shoe factory | Shanks | piece |
+  | Shoe factory | Eyelets | piece |
+  | Shoe factory | Edge-folding cement | kg |
+  | Shoe factory | Lasting cement | kg |
+  | Shoe factory | Sole adhesive | kg |
+  | Shoe factory | Finishing cream and wax | kg |
+  | Shoe factory | Boxes, with tissue | box |
+
+  The lining could come from the tannery's finished split instead, and thread and laces could come through the gate, which would drop the yarn and the textile worker's other inputs. Both are *to decide* ([Recipes: for the plans](research/shoe-chain-recipes.md#for-the-plans)).
 - **Receives** the shoes the town doesn't buy (nearly all of them: about 125 people buy one pair a year each, against 160 pairs a day) and the leather offcuts.
 - Keeps books like any unit. Over a period, what it receives and what it supplies should roughly match: that is simple reproduction for the town as a whole. The difference is shown, not hidden.
 

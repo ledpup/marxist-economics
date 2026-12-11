@@ -38,6 +38,11 @@ Each system sets the [status](data-model.md#status) of what it decides about, wi
 - A function works in **batches** (a crate of 20 pairs), not single items.
 - A recipe is a set of [steps](data-model.md#step) ([gap 57](gaps-decided.md#the-data)). A batch starts when its inputs are in stock and the crew and machines (not broken) of its starting steps are free. Its inputs are taken from the building's stock when it starts.
 - Each step starts when the steps in its after are done and its own crew and machines are free. Only a step's crew works it, and a person works one step at a time; whoever isn't on a step is free for other work.
+- **Steps and shifts:**
+  - A step with no crew, a machine left running unattended, ignores shifts. It starts when the steps in its after are done and its machines are free, and runs to the end of its minutes, overnight and at weekends included.
+  - A step with a crew runs only in its crew's shift. One still unfinished when the shift ends pauses and resumes at the crew's next shift, and the run is `idle: off shift` meanwhile. This covers a machine step with a crew as well: a twister stops when its minder goes home.
+  - A run also waits off shift between steps: when a step with no crew ends at night, the next hand step waits for the morning. A tannery batch loaded on Monday morning is sammed as wet blue on Friday ([Recipes for the shoe chain](research/shoe-chain-recipes.md#tanning)).
+  - The minutes a machine runs overnight count towards its wear, but nobody's hours are logged, so a run's f rises overnight while its l doesn't.
 - **Batches overlap, as on a line:** a workstation can have several batches in progress, each at a different step. Each is a [run](data-model.md#run) ([gap 63](gaps-decided.md#the-data)), which holds the inputs it took and the hours built up on it, step by step. When its last step is done, the run becomes a batch in the building's stock.
 - **Who goes where is a fixed rule**, so runs repeat ([gap 35](gaps-decided.md#the-simulation)): when steps compete for a person or a machine, the oldest batch goes first, then the lower step id; of the free people with the role and skill, the one with the lowest id is chosen.
 - Time a freed person can only wait is worked time, credited like any other; it goes to the unit's pooled time, with breaks, setting-up and support work.
