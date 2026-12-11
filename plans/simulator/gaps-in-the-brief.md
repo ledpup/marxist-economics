@@ -7,7 +7,7 @@
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
 **Open: 1** (73, from a review of the [data model](data-model.md), 2026-12-07). It has a proposal that stands as the default until overruled.
-**Decided: 66.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Decided: 67.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 **Out of scope: 6.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 

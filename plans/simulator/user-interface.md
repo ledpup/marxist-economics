@@ -65,7 +65,7 @@ The point of the simulation ([Plans](README.md#what-the-simulation-is-for)). Unt
 - **Unit books:** the period's (f + c) + l, written out as the book does.
 - **Branch table:** units, output, own figure, social average, over and under.
 - **Fast and slow:** a crew's members with their pace, the minutes each batch took, the unit's hours per pair against the branch average, and everyone's certificates per hour, which stay the same.
-- **Payout factor:** the formula with this period's numbers, showing what the school, child care, the retired and the ill take. A switch reruns the period with child care, students, retirement or sick pay unpaid, for comparison.
+- **Payout factor:** the formula with this period's numbers, showing what the school, child care, the retired, the ill and those on leave take. A switch reruns the period with child care, students, retirement, sick pay or leave unpaid, for comparison.
 - **The loop:** a pair of shoes from factory to store to a household, and the household's worker back at the factory the next day, with the books showing where the hours stop.
 
 ## Other

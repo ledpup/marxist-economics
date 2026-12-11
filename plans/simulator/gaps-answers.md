@@ -591,6 +591,16 @@ While Claude was revising the plans:
 
 *Outcome:* the proposal is decided as it stood. The selection panel in the user interface plan now shows a building's, vehicle's or person's recent history, and the engine plan says each event names what it concerns, so the interface can keep that history outside the run's state. Gap 73 is the only one left open.
 
+## 2026-12-11: paid leave (gap 74)
+
+*Context:* asked whether the GIC gives paid leave, Claude found that it doesn't: certificates are hours worked, and only Marx's fund for those unable to work covers anyone else. The scenario's full-time year of about 1,600 hours had assumed 50 weeks of work. Claude suggested crediting leave from the social fund, as sick pay is.
+
+> Add 6 weeks of paid leave
+
+> We'll need more shoemakers if we have leave
+
+*Outcome:* gap 74. Every worker has 6 weeks of paid leave a year, credited at their usual hours as H, through the payout factor, not charged to the unit. Two weeks fall on the ten weekdays the units close; the other four are agreed with the council and spread over the year. A full-timer works 46 weeks, 1,472 hours, so the shoe factory needs about 42½ full-time equivalents instead of 39, and its shoemakers go from 32 to 35. The town has about 90 workers and 150 people instead of 85 and 145. Students' and teachers' leave in the school holidays is *to fill in*.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
