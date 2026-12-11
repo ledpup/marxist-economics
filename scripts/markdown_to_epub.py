@@ -90,6 +90,8 @@ BOOKS = {
     # book of its own (Curtis printed its parts in Political and Social
     # Writings, vols. 1 and 2), so it has no cover. `# ` headings are parts.
     "Documents/On_the_Content_of_Socialism.md": {"split": 2},
+    "Documents/Eclipse_and_Re-emergence_of_the_Communist_Movement.md": {
+        "cover": "PDFs/ECLIPSE AND RE-EMERGENCE OF THE COMMUNIST MOVEMENT.pdf", "split": 1},
 }
 
 LANGUAGE = "en"
