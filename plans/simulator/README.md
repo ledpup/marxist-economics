@@ -18,34 +18,34 @@ The first builds are a console app that logs the run and writes its books as Mar
 
 ## The plans
 
-| Plan | What it covers | Status |
-| --- | --- | --- |
-| [Gaps in the brief](gaps-in-the-brief.md) | What the brief below leaves out or needs to settle, with a proposal for each. **Start here.** | Draft |
-| [Decided gaps](gaps-decided.md) | The gaps already settled, with each decision and why | Draft |
-| [Out of scope](out-of-scope.md) | What the simulation leaves out for now, with what was decided or proposed for when it comes in | Draft |
-| [ledpup's answers on the gaps](gaps-answers.md) | The answers as ledpup gave them, by topic, with what each was replying to and what came of it | Record |
-| [Glossary](glossary.md) | The terms the simulation uses, the GIC's term behind each, and the Spanish | Draft |
-| [Data model](data-model.md) | The abstract model: definitions, the world, the books, policies | Draft |
-| [The key number](key-number.md) | Day one: the GIC's one-off conversion of money to hours, a first estimate of the number, and the opening dollar figures for the shoe scenario | Draft |
-| [Work study](work-study.md) | How the recipes compare with work study (time and motion study): steps, standard pace, waiting and allowances; what is covered, what is left out and why | Draft |
-| [Shoe scenario](shoe-scenario.md) | The first scenario: units, buildings, functions, recipes and figures | Draft |
-| [Bread scenario](bread-scenario.md) | The wider model, phase 2: a farm, a mill and a bakery, from the field to the loaf, and the questions their councils weigh | Stub |
-| [Workers' democracy](workers-democracy.md) | Who runs a workplace and sets its rules: workers' councils, not trade unions; dismissal; a job for those who want one. Contrasts the GIC with *Towards a New Socialism* | Draft |
-| [Accounting](accounting.md) | The books: direct transfers, social average, labour certificates, payout factor, by-product method, invariants | Draft |
-| [Simulation engine](simulation-engine.md) | The clock, the daily cycle, the systems that run each tick, random numbers and determinism, dishonesty | Stub |
-| [Planning](planning.md) | A plan for final outputs (Leontief, Jacobi) as a later alternative to the pull system, and how to compare the two | Stub |
-| [User interface](user-interface.md) | The console app's log and Markdown reports; later the map, zoom, selection panels, time controls and views of the hours | Stub |
-| [Technology](technology.md) | C# for the engine and console app, and options for a later web view | Draft |
-| [Internationalisation](internationalisation.md) | English and Spanish from the start; translatable data | Stub |
-| [Testing](testing.md) | Checks against the book's figures, invariants, determinism | Stub |
+| Plan | What it covers |
+| --- | --- |
+| [Gaps in the brief](gaps-in-the-brief.md)<br>*Draft* | What the brief below leaves out or needs to settle, with a proposal for each. **Start here.** |
+| [Decided gaps](gaps-decided.md)<br>*Draft* | The gaps already settled, with each decision and why |
+| [Out of scope](out-of-scope.md)<br>*Draft* | What the simulation leaves out for now, with what was decided or proposed for when it comes in |
+| [ledpup's answers on the gaps](gaps-answers.md)<br>*Record* | The answers as ledpup gave them, by topic, with what each was replying to and what came of it |
+| [Glossary](glossary.md)<br>*Draft* | The terms the simulation uses, the GIC's term behind each, and the Spanish |
+| [Data model](data-model.md)<br>*Draft* | The abstract model: definitions, the world, the books, policies |
+| [The key number](key-number.md)<br>*Draft* | Day one: the GIC's one-off conversion of money to hours, a first estimate of the number, and the opening dollar figures for the shoe scenario |
+| [Work study](work-study.md)<br>*Draft* | How the recipes compare with work study (time and motion study): steps, standard pace, waiting and allowances; what is covered, what is left out and why |
+| [Shoe scenario](shoe-scenario.md)<br>*Draft* | The first scenario: units, buildings, functions, recipes and figures |
+| [Bread scenario](bread-scenario.md)<br>*Stub* | The wider model, phase 2: a farm, a mill and a bakery, from the field to the loaf, and the questions their councils weigh |
+| [Workers' democracy](workers-democracy.md)<br>*Draft* | Who runs a workplace and sets its rules: workers' councils, not trade unions; dismissal; a job for those who want one. Contrasts the GIC with *Towards a New Socialism* |
+| [Accounting](accounting.md)<br>*Draft* | The books: direct transfers, social average, labour certificates, payout factor, by-product method, invariants |
+| [Simulation engine](simulation-engine.md)<br>*Stub* | The clock, the daily cycle, the systems that run each tick, random numbers and determinism, dishonesty |
+| [Planning](planning.md)<br>*Stub* | A plan for final outputs (Leontief, Jacobi) as a later alternative to the pull system, and how to compare the two |
+| [User interface](user-interface.md)<br>*Stub* | The console app's log and Markdown reports; later the map, zoom, selection panels, time controls and views of the hours |
+| [Technology](technology.md)<br>*Draft* | C# for the engine and console app, and options for a later web view |
+| [Internationalisation](internationalisation.md)<br>*Stub* | English and Spanish from the start; translatable data |
+| [Testing](testing.md)<br>*Stub* | Checks against the book's figures, invariants, determinism |
 
 ## Research
 
 Research notes in [research/](research/) for the figures the plans need. The documents they cite are in [plans/research-docs](../research-docs/).
 
-| Note | What it holds | Research date | Author |
-| --- | --- | --- | --- |
-| [Recipes for the shoe chain](research/shoe-chain-recipes.md) | Draft recipes (inputs, outputs and steps) for the ten functions that make the shoe, from the EU's tanning reference and the ILO's and UNIDO's footwear studies. The shoe factory and the soles fit the scenario's hours; the tannery needs about two workers, not five, and thread and laces far fewer hours than the scenario gives. | 2026-12-10 | Claude (Opus 5.5) |
+| Note | What it holds |
+| --- | --- |
+| [Recipes for the shoe chain](research/shoe-chain-recipes.md)<br>Claude (Opus 5.5), 2026-12-10 | Draft recipes (inputs, outputs and steps) for the ten functions that make the shoe, from the EU's tanning reference and the ILO's and UNIDO's footwear studies. The shoe factory and the soles fit the scenario's hours; the tannery needs about two workers, not five, and thread and laces far fewer hours than the scenario gives. |
 
 ## Decisions taken from the brief
 
