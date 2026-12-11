@@ -591,6 +591,28 @@ While Claude was revising the plans:
 
 *Outcome:* the proposal is decided as it stood. The selection panel in the user interface plan now shows a building's, vehicle's or person's recent history, and the engine plan says each event names what it concerns, so the interface can keep that history outside the run's state. Gap 73 is the only one left open.
 
+## 2026-12-11: paid leave (gap 74)
+
+*Context:* asked whether the GIC gives paid leave, Claude found that it doesn't: certificates are hours worked, and only Marx's fund for those unable to work covers anyone else. The scenario's full-time year of about 1,600 hours had assumed 50 weeks of work. Claude suggested crediting leave from the social fund, as sick pay is.
+
+> Add 6 weeks of paid leave
+
+> We'll need more shoemakers if we have leave
+
+*Outcome:* gap 74. Every worker has 6 weeks of paid leave a year, credited at their usual hours as H, through the payout factor, not charged to the unit. Two weeks fall on the ten weekdays the units close; the other four are agreed with the council and spread over the year. A full-timer works 46 weeks, 1,472 hours, so the shoe factory needs about 42½ full-time equivalents instead of 39, and its shoemakers go from 32 to 35. The town has about 90 workers and 150 people instead of 85 and 145. Students' and teachers' leave in the school holidays is *to fill in*.
+
+## 2026-12-11: a security roster (gap 75)
+
+*Context:* ledpup asked why Castoriadis has the workers in a factory protect it, and suggested scheduled security staff instead. Claude found the passage in Curtis's translation ("each council being in charge of policing its own area"): Castoriadis's reason is that there are to be no "specialized bands of armed men", not that guarding is dull. Claude worked through the roster's numbers: with two on every shift, a third of the shifts are nights, so a block of four shifts can't have at most one night.
+
+> Why could we not have security staff that are scheduled to patrol the grounds? 2 per shift perhaps and 3 shifts a day.
+>
+> If it's shoemakers and cleaners (etc.), we could have a security roster. Occasionally you're expected to work security. Night shifts are harder, so maybe only one in a block. For shift workers, I think it's fairly common to do 4 shifts. Each could be 8 hours long. So 3 day shifts and one night shift. Not sure of the maths on that though.
+
+> Add the security roster too as another gap
+
+*Outcome:* gap 75, open with a proposal. A town watch rostered from the town's workers, unarmed. Two on the morning and evening shifts and one at night, so that ledpup's block of three day shifts and one night fits: 365 such blocks and about 91 of four day shifts cover the year. A block is one 32-hour working week; each full-timer works about one week in eight on watch. The watch is a public unit, about 10 full-time equivalents, and needs about 10 more workers in the town.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
