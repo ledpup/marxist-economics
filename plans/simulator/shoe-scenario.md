@@ -29,6 +29,7 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 | Child care unit | public | Child care centre | child care | child carer (8): 4 at the centre, 4 at home ([gap 8](gaps-decided.md#the-economics)); support |
 | Medical centre | public | Medical centre | primary care | doctor (1), nurse (1); support, including a receptionist |
 | Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | clerk (2) ([gap 56](gaps-decided.md#the-economics)) |
+| Town watch | public | None: it patrols every building | patrol, plant alarms | rostered from the town's workers, about 10 full-time equivalents ([gap 75](gaps-in-the-brief.md#the-economics), proposed) |
 | None: existing housing | out of scope ([gap 43](out-of-scope.md#the-economics)) | Homes (about 50 dwellings), there from the start | — | — |
 | None: existing roads | public, out of scope ([gap 49](gaps-decided.md#the-economics)) | Roads, there from the start | — | — |
 | Rest of the economy | boundary | Gate, at the map's edge | supply, receipt | — |

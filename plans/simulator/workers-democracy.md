@@ -46,7 +46,7 @@ TNS takes the opposite view of councils: "Soviets are transitory institutions, n
 | --- | --- |
 | The length of the working day and week ([gap 44](gaps-decided.md#the-economics)) | The production plan, and each unit's production budget within it |
 | Shifts, and which days the unit runs | The payout factor and how it is set ([gap 7](gaps-decided.md#the-economics)) |
-| Full-time and part-time patterns, days off ([gap 9](gaps-decided.md#the-economics)), when leave is taken ([gap 74](gaps-decided.md#the-economics)) | Who is paid as public work: child carers, students ([gap 8](gaps-decided.md#the-economics)) |
+| Full-time and part-time patterns, days off ([gap 9](gaps-decided.md#the-economics)), when leave is taken ([gap 74](gaps-decided.md#the-economics)), when its workers take their turns on the town watch ([gap 75](gaps-in-the-brief.md#the-economics)) | Who is paid as public work: child carers, students ([gap 8](gaps-decided.md#the-economics)) |
 | Artisan hours: boutique days and the trainee route ([gap 46](gaps-decided.md#the-economics)) | Credits for those who don't work: retirement, illness ([gap 9](gaps-decided.md#the-economics)); the weeks of paid leave ([gap 74](gaps-decided.md#the-economics)) |
 | Who joins the unit, and dismissal | General standards: expansion limits, the budgets of public units |
 | Who does which task, and training | |
