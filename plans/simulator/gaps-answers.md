@@ -613,6 +613,14 @@ While Claude was revising the plans:
 
 *Outcome:* gap 75, open with a proposal. A town watch rostered from the town's workers, unarmed. Two on the morning and evening shifts and one at night, so that ledpup's block of three day shifts and one night fits: 365 such blocks and about 91 of four day shifts cover the year. A block is one 32-hour working week; each full-timer works about one week in eight on watch. The watch is a public unit, about 10 full-time equivalents, and needs about 10 more workers in the town.
 
+## 2026-12-12: dismissal in Castoriadis (gap 47)
+
+*Context:* gap 47 and the workers' democracy page gave "the council can dismiss" as ledpup's position, supported from the GIC and Pannekoek. Only gap 48 mentioned that Castoriadis says something similar.
+
+> "The council can dismiss": it's true that it was my decision, taken before I had read Castoriadis, but it aligns with Castoriadis. It's in `02_Part_Two`.
+
+*Outcome:* the decision stands, still marked as ledpup's. Gap 47 and [Workers' democracy](workers-democracy.md#the-council-can-dismiss) now quote the passage, from "Absolute Wage Equality" in Part Two of *On the Content of Socialism*, and the page says where the two differ: Castoriadis has the primary group act, not the whole unit, and offers no appeal or support while looking.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

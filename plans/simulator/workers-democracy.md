@@ -12,7 +12,7 @@ Two models are contrasted: the GIC's *[Fundamental Principles](../../Documents/f
 
 - **The workers' council runs the operational unit.** The workforce in general assembly, with delegates where a unit is too big to meet as one, decides how its work is organised. Not a manager, not a union, not a planning authority.
 - **Councils, not trade unions.** A union bargains over the price of labour power with an employer. Without wages and employers there is nothing for it to bargain over, and history shows unions turned into the instrument that disempowers councils.
-- **The council can dismiss** (*ledpup's position*). This is where we break with TNS, which removes the firing sanction. Dismissal is a last resort, decided by the workforce, and the person is free to work elsewhere.
+- **The council can dismiss** (*ledpup's position*). This is where we break with TNS, which removes the firing sanction. Dismissal is a last resort, decided by the workforce, and the person is free to work elsewhere. Castoriadis [says much the same](../../Documents/On_the_Content_of_Socialism/02_Part_Two.md#absolute-wage-equality).
 - **A job for those who want one, not full employment** (*ledpup's position*). Those unable to work are supported regardless. Those who refuse to take part are left to their choice. Nobody is obliged to work.
 
 ## Councils, not trade unions
@@ -66,7 +66,13 @@ So TNS does move people out of workplaces, but only through Planning, judging a 
 
 ### The council can dismiss
 
-*ledpup's position:* a shop or factory controlled by its workers' council can't function without the ability to dismiss someone. There are cases where it is the only practical option: someone who won't do the work, endangers others, or makes the collective unworkable. Dismissal doesn't stop that person from seeking work elsewhere.
+A shop or factory controlled by its workers' council can't function without the ability to dismiss someone. There are cases where it is the only practical option: someone who won't do the work, endangers others, or makes the collective unworkable. Dismissal doesn't stop that person from seeking work elsewhere.
+
+ledpup took this position before reading Castoriadis, but the two agree. In *On the Content of Socialism*, labour discipline comes from the workers themselves, and it ends in the same sanction ([Part Two, "Absolute Wage Equality"](../../Documents/On_the_Content_of_Socialism/02_Part_Two.md#absolute-wage-equality)):
+
+> As a general rule, the primary group in a workshop ensures the discipline of any particular individual. Anyone who proves incorrigible can be made to leave that particular shop. It would then be up to this recalcitrant individual to seek entry into another primary group of workers and to get accepted by them or else to remain jobless.
+
+Two things differ. Castoriadis gives discipline to the primary group and has the person leave its shop; here the whole unit's assembly decides, and the person leaves the unit. And he offers neither an appeal nor support while looking for another place, which [gap 48](out-of-scope.md#the-economics) adds.
 
 What makes this different from capitalist firing:
 
