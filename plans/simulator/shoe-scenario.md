@@ -206,7 +206,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
   | Shoe factory | Finishing cream and wax | kg |
   | Shoe factory | Boxes, with tissue | box |
 
-  The lining could come from the tannery's finished split instead, and thread and laces could come through the gate, which would drop the yarn and the textile worker's other inputs. Both are *to decide* ([Recipes: for the plans](research/shoe-chain-recipes.md#for-the-plans)).
+  About half the lining could come from the tannery's finished split instead, and thread and laces could come through the gate, which would drop the yarn and the textile worker's other inputs. Both are *to decide* ([Recipes: for the plans](research/shoe-chain-recipes.md#for-the-plans)).
 - **Receives** the shoes the town doesn't buy (nearly all of them: about 125 people buy one pair a year each, against 160 pairs a day) and the leather offcuts.
 - Keeps books like any unit. Over a period, what it receives and what it supplies should roughly match: that is simple reproduction for the town as a whole. The difference is shown, not hidden.
 

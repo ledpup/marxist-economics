@@ -11,7 +11,7 @@ The sources are the European Union's reference document on tanning, the ILO's te
 ## Summary
 
 - **The scenario's own figures hold up for the shoe factory and the soles.** The recipes below give the shoe factory 60 minutes of direct work a pair. That leaves about a fifth of the shoemakers' hours for breaks, waiting and setting up, inside the book's 62,500 hours. The figure sits between UNIDO's 2000 survey (37 minutes in Italy, 90 in Hungary) and the ILO's 1982 design for a factory of 200 pairs a day (91 minutes). Soles come to 8 minutes a pair, against the scenario's 6,000 hours for 40,000 pairs.
-- **The tannery is overstaffed for modern methods.** A tannery with drums, splitting, shaving and a spray line needs about 23 hours of work for a batch of 20 hides. At about 100 batches a year that is about 2,300 hours, or about two full-time chemical workers, not the scenario's five. Two workers would match German tanneries' output per employee in 2007. The scenario's 7,500 hours match the ILO's deliberately less mechanised tannery of 1981 instead, with hand padding and leather nailed out on boards to dry. Either is real; the council's choice between them is a question like [slowing the machines](../../../research-opus5_5/slowing-machines.md).
+- **The tannery is overstaffed for modern methods.** A tannery with drums, splitting, shaving and a spray line needs about 25 hours of work for a batch of 20 hides. At about 100 batches a year that is about 2,400 hours, or about two full-time chemical workers, not the scenario's five. Two workers would match German tanneries' output per employee in 2007. The scenario's 7,500 hours match the ILO's deliberately less mechanised tannery of 1981 instead, with hand padding and leather nailed out on boards to dry. Either is real; the council's choice between them is a question like [slowing the machines](../../../research-opus5_5/slowing-machines.md).
 - **Thread and laces are tiny.** 40,000 pairs need about 1,000 km of thread a year (about 45 kg) and 80,000 laces. A twisting and bonding line makes a year's thread in about 9 short runs, about 50 hours of work. The scenario gives thread 1,250 hours, about twenty times too many. Laces come to about 400 hours a year, against the scenario's 1,500. The one textile worker would have work for about a quarter of the year.
 - **Water, effluent and energy come from the EU's figures.** Raw hide to wet blue takes 13–18 m³ of water a tonne and the rest 6–10 m³, by the EU's best available techniques for salted hides. That is about 9 m³ and 5 m³ for a batch of 20 hides, nearly all of it returned as effluent. Energy is set by heating water and drying: about 300 kWh a batch if the tannery dries with heat pumps, about 500 kWh with resistance heating (*my calculation*). Both are well under the EU ceiling of 14 GJ a tonne, which also covers heating the building.
 - **The recipes raise six questions for the data model.** Lasts stay in the shoe across eight steps. Moulds, lasts and dies come in sizes. Drums run overnight, outside the working day. A twister or braider needs a minder, not a full-time crew. Some inputs the gate doesn't yet list. And heating and lighting the building aren't a batch's. See [For the plans](#for-the-plans).
@@ -181,16 +181,16 @@ Standard labour 410 person-minutes (about 6.8 hours). Elapsed time about 75 hour
 
 ### Leather finishing
 
-Wet blue to finished upper leather: splitting, shaving, retanning, dyeing and fatliquoring, drying, staking, buffing, coating and plating. The finish is a corrected-grain upper, as in the ILO's project.
+Wet blue to finished upper leather: splitting, shaving, retanning, dyeing and fatliquoring, drying, staking, buffing, coating and plating. The finish is a corrected-grain upper, as in the ILO's project. The split goes with the grain through the drum and the dryer, but is shaved and buffed on its own and isn't coated: it is finished as a suede lining.
 
-Inputs: wet blue, 40 sides (about 420 kg); post-tanning chemicals (retanning agents, dyes, fatliquors) 60 kg; finishing chemicals (fillers, pigments, binders, lacquers) 30 kg; water 5 m³; electricity 190 kWh.
-Outputs: finished upper leather 90 m² (`main`); finished split 30 m² (`byProduct`, for linings); shavings and trimmings about 80 kg, buffing dust about 1 kg (`waste`); tannery effluent 5 m³ (`waste`).
+Inputs: wet blue, 40 sides (about 420 kg); post-tanning chemicals (retanning agents, dyes, fatliquors) 60 kg; finishing chemicals (fillers, pigments, binders, lacquers) 30 kg; water 5 m³; electricity 200 kWh.
+Outputs: finished upper leather 90 m² (`main`); finished suede split 30 m² (`byProduct`, for linings); shavings and trimmings about 80 kg, buffing dust about 1 kg (`waste`); tannery effluent 5 m³ (`waste`).
 
 | Step | Kind | Minutes | Crew | Equipment | After |
 | --- | --- | --- | --- | --- | --- |
 | 1. split | hand | 60 | 2 chemical workers | 1 band-knife splitting machine | |
 | 2. shave | hand | 140 | 1 chemical worker | 1 shaving machine | 1 |
-| 3. weigh, load drum, dose | hand | 45 | 1 chemical worker | 1 retanning drum | 2 |
+| 3. weigh, load drum, dose | hand | 45 | 1 chemical worker | 1 retanning drum | 2, 14 |
 | 4. neutralise, retan, dye and fatliquor | machine | 300 | | 1 retanning drum | 3 |
 | 5. unload and pile on horses | hand | 20 | 1 chemical worker | | 4 |
 | 6. drain on horses | machine | 720 | | horses | 5 |
@@ -200,18 +200,21 @@ Outputs: finished upper leather 90 m² (`main`); finished split 30 m² (`byProdu
 | 10. buff grain and dedust | hand | 60 | 1 chemical worker | 1 buffing machine with dust extraction | 9 |
 | 11. coat (base, colour and top coats) | hand | 90 | 2 chemical workers | 1 roller coater or spray booth with drying tunnel | 10 |
 | 12. plate or emboss | hand | 40 | 1 chemical worker | 1 hydraulic plating press | 11 |
-| 13. measure, grade and sort | hand | 30 | 2 chemical workers | 1 measuring machine | 12 |
+| 13. measure, grade and sort | hand | 30 | 2 chemical workers | 1 measuring machine | 12, 15 |
+| 14. shave splits to lining thickness | hand | 50 | 1 chemical worker | 1 shaving machine | 1 |
+| 15. stake splits, buff to a nap and dedust | hand | 40 | 1 chemical worker | 1 staking machine, 1 buffing machine with dust extraction | 8 |
 
-Standard labour 985 person-minutes (about 16.4 hours). Elapsed time about 32 hours. To dry wet leather the setting-out step comes first, and the ILO's toggling, nailing and hang-drying are here a dryer.
+Standard labour 1,075 person-minutes (about 17.9 hours). Elapsed time about 32 hours. To dry wet leather the setting-out step comes first, and the ILO's toggling, nailing and hang-drying are here a dryer.
 
+- **The split.** Splitting at wet blue leaves the grain at upper thickness and the flesh split below it. The split is shaved to a lining's 0.8–1.0 mm (step 14) and drummed with the grain, so it takes the upper's colour. A lining in another colour would need a drum run of its own. After drying it is buffed on the flesh side to a suede nap (step 15), and skips the grain's coating and plating. The ILO's project finishes its splits the same way, as "suede shoe linings" ([ILO tanning](#sources), ch. IV). A suede lining must be dyed fast, or it rubs off on the wearer's socks. The two split steps' minutes are *my estimates*, from the grain's shaving and buffing scaled by area.
 - **Times and chemicals.** The ILO's retanning, dyeing and fatliquoring run in smaller drums, two batches a day. Its quantities are percentages of shaved weight: 8% retanning agent, 1% acid dye, fatliquors and formic acid, in floats at 40–60 °C ([ILO tanning](#sources), ch. IV, stage 12). Scaled to this batch, and checked against the EU's proportions above, that gives about 60 kg of post-tanning and 30 kg of finishing chemicals (*my calculation*).
 - **Water and effluent.** 6–10 m³ a tonne of raw hide for post-tanning and finishing ([BAT conclusions](#sources), table 1); 8 m³ a tonne gives 5 m³.
 - **Waste.** Per tonne: tanned solids, shavings and trimmings about 225 kg, finished trimmings about 30 kg, buffing dust about 2 kg ([BREF](#sources), figure 3.1). The lower figure here assumes the splits are finished and used, not thrown away.
-- **Energy.** About 190 kWh a batch (*my calculation*). The ILO's machine loads, scaled by hide (about 1 kWh a hide for shaving, 0.5 for buffing, 0.3 each for splitting and plating), give about 50 kWh. Hot water for the drum floats at 40–60 °C takes about 70 kWh. Drying about 120 kg of water takes about 45 kWh by vacuum drying with a heat pump, at 1.37 MJ a kilogram ([BREF](#sources), table 4.26). The finish's drying tunnel takes about 20 kWh. Without a heat pump the drying would take 7.2 MJ a kilogram, about 240 kWh, and the batch about 390 kWh. In a tannery heated by fuel, the EU's figures put drying and hot water at about a third of all energy each, space heating at 17–20%, and machinery and process vessels at only 9–12% ([BREF](#sources), table 3.22).
+- **Energy.** About 190 kWh a batch (*my calculation*). The ILO's machine loads, scaled by hide (about 1 kWh a hide for shaving, 0.5 for buffing, 0.3 each for splitting and plating), give about 50 kWh, and shaving and buffing the splits about 10 more. Hot water for the drum floats at 40–60 °C takes about 70 kWh. Drying about 120 kg of water takes about 45 kWh by vacuum drying with a heat pump, at 1.37 MJ a kilogram ([BREF](#sources), table 4.26). The finish's drying tunnel takes about 20 kWh. Without a heat pump the drying would take 7.2 MJ a kilogram, about 240 kWh, and the batch about 400 kWh. In a tannery heated by fuel, the EU's figures put drying and hot water at about a third of all energy each, space heating at 17–20%, and machinery and process vessels at only 9–12% ([BREF](#sources), table 3.22).
 
 ### How many workers
 
-The two recipes come to about **23 hours a batch, 1.2 hours a hide** of direct work, or about 2,300 hours a year for 98 batches (*my calculation*). With a quarter more for waiting and setting up, that is about 2 full-time chemical workers.
+The two recipes come to about **25 hours a batch, 1.2 hours a hide** of direct work, or about 2,400 hours a year for 98 batches (*my calculation*). With a quarter more for waiting and setting up, that is about 2 full-time chemical workers.
 
 | Tannery | Hours of work a hide | Upper and split leather a worker a year |
 | --- | --- | --- |
@@ -305,7 +308,7 @@ A year's laces, 40,000 pairs, are **about 50 batches, 380 hours of work and 210 
 | Product | Scenario, a year | Direct labour from the recipes, a year (*my calculation*) | |
 | --- | --- | --- | --- |
 | Shoes | l 62,500, of which shoemakers about 49,700 | 40,000 | Fits: about 20% pooled time |
-| Upper leather | l 7,500 | About 2,300 | Fits the ILO's 1981 tannery, not a modern one: about 2 workers, not 5 |
+| Upper leather | l 7,500 | About 2,400 | Fits the ILO's 1981 tannery, not a modern one: about 2 workers, not 5 |
 | Soles | l 6,000 | About 5,300 | Fits |
 | Thread | 1,250 in all | About 50, and about 53 kg of yarn | About 20 times too high |
 | Laces | 1,500 in all | About 380, and about 210 kg of yarn | About 3 times too high |
@@ -331,7 +334,11 @@ Suggestions only. Nothing in the plans has been changed except a link to this no
   The data model's units also need a count, `piece`, for hides, eyelets and cones.
 
   *Adopted 2026-12-11: see the gate's table in [The rest of the economy](../shoe-scenario.md#the-rest-of-the-economy), and `piece` in the [data model](../data-model.md#product).*
-- **Splits as lining.** The tannery's finished split is the lining the ILO's project makes from its splits ("suede shoe linings"). Taking the factory's lining from the tannery would give the by-product method a by-product that is used in the same chain.
+- **Splits as lining.** The tannery's finished suede split is the lining the ILO's project makes from its splits ("suede shoe linings"). Cowhide split is a common real lining, between the better pig, goat and calf linings and the textile of mass-market shoes.
+  - *Enough for about half.* The tannery makes about 2,940 m² of split a year (98 batches × 30 m²). The factory cuts about 6,000 m² of lining (2,000 crates × 3.0 m²), and splits cut with more waste than grain leather, being irregular and thin at the edges. So the splits cover roughly 40–45% of the lining (*my calculation*). A real arrangement that fits is a leather quarter lining at the heel, where the wear is, with a textile vamp lining from the gate. The cutting recipe would then take two lining inputs.
+  - *Where else it would go.* The recipe already finishes the split, and the waste figures assume it is used. If the factory keeps all its lining from the gate, the split needs another destination, such as out through the gate like the offcuts.
+  - *The hours.* The split leaves the grain at step 1 of leather finishing, but the drum, the dryer and the sorting are shared. By the by-product method the split carries only its own steps 14 and 15, about 1.5 hours a batch, and the shared hours stay with the upper leather. Both go into the same shoe, so the hours a pair are the same however they are divided. What the chain saves is the lining the gate no longer supplies, less the split's own work and the chemicals it takes up in the drum.
+  - *For the model.* The existing by-products leave through the gate (offcuts) or loop inside one unit (flash). The split would be the first to pass from one unit to another inside the chain.
 - **The building's own energy.** Heating and lighting a building aren't any batch's, and in a cold climate heating may be the largest use. They are a unit's overhead, like support work. They could go to pooled time, metered by the building rather than by the step. The kWh in the recipes above are the processes' only.
 - **Thread and laces.** Three ways out: (a) bring thread and laces through the gate and drop the textile worker; (b) let the components works make them for the rest of the economy too, sending most of them out through the gate as the shoe factory does its shoes; or (c) keep the small runs and give the textile worker a second employment ([gap 25](../gaps-decided.md#the-data)). Whichever is chosen, the figures in the [components works table](../shoe-scenario.md#components-works-invented-a-year) should come down.
 - **The tannery's crew.** Either revise the tannery to about 2 chemical workers, or keep 5 and give it the ILO's less mechanised recipe, with hand padding and drying on boards. The second is a real choice a council might make, and the books would show its cost.
