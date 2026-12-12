@@ -10,7 +10,7 @@ The first scenario: the shoe chain from [Following a shoe through the chain](../
 
 The book's factory makes 40,000 pairs a year with 62,500 hours of work. Over 250 working days that is **160 pairs and 250 hours of work a day**. A full-time week is 32 hours, four days of 8 ([gap 44](gaps-decided.md#the-economics)). With 6 weeks of paid leave ([gap 74](gaps-decided.md#the-economics)), a full-timer works 46 weeks, or 1,472 hours a year, so the factory needs **about 42½ full-time equivalents**, with about 31 at work every day. Small enough to simulate every person, and large enough to need a map.
 
-The book's 62,500 hours are everyone's hours in the factory, not only the shoemakers'. The 42½ include the people who keep the books, run the office and the stores, maintain the machines and clean ([gap 55](gaps-decided.md#the-economics)): about 34 work on the shoes and 8½ on everything else. Before paid leave it was 39: 31 and 8.
+The book's 62,500 hours are everyone's hours in the factory, not only the shoemakers'. The 42½ include the people who keep the books, run the office and the stores, and maintain the machines, and the time everyone spends cleaning ([gap 55](gaps-decided.md#the-economics)): the work on the shoes takes about 34 and everything else 8½. Before paid leave it was 39: 31 and 8.
 
 ## Units, buildings and functions
 
@@ -18,7 +18,7 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 
 | Operational unit | Type | Building | Functions | Roles (people) |
 | --- | --- | --- | --- | --- |
-| Shoe factory | productive | Shoe factory | cutting, closing, lasting, finishing | shoemaker (35, two of them part-time child carers), designer (1); support (7): see [Support work](#support-work) |
+| Shoe factory | productive | Shoe factory | cutting, closing, lasting, finishing | shoemaker (36, two of them part-time child carers), designer (1); support (6): see [Support work](#support-work) |
 | Tannery | productive | Tannery | tanning, leather finishing | chemical worker (5); support |
 | Components works | productive | Components works | sole moulding, flash grinding, thread works, braiding works | chemical worker (4), textile worker (1); support |
 | Power station | mixed | Power station | generation | electrician (3); support |
@@ -35,7 +35,7 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 
 The designer works in the factory ([gap 14](gaps-decided.md#the-economics)). The factory makes one mainline shoe, strong and durable, for everyday use. Its design is done before the run and passes its hours to the pairs as f, like a machine.
 
-About 90 workers and 8 child carers; about 150 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: clerk, storeperson, maintenance fitter, cleaner) are *new*; the brief's home carer is renamed child carer, and its cordwainer shoemaker.
+About 90 workers and 8 child carers; about 150 people in all, with children, students and the retired. Roles not in the brief (textile worker, water worker, driver, store worker, teacher, doctor, nurse, and the support roles: clerk, storeperson, maintenance fitter) are *new*; the brief's home carer is renamed child carer, and its cordwainer shoemaker.
 
 A child under 1 is looked after full-time by their primary carer, who is a child carer for that year; the centre takes the infant part-time only. From 1 to 5, children spend the working day at the centre, or at home with a child carer. Of the four carers at home, one has an infant, one cares at home only, and two also work part-time in the shoe factory, on a morning or an afternoon shift; their children are at the centre during those hours. From 6, children go to school. The numbers are *invented*.
 
@@ -45,22 +45,29 @@ The school, the child care unit and the medical centre make the payout factor fa
 
 ### Where the buildings stand
 
-*Proposed* with the patrols of the workplaces, which come in at phase 1d ([gap 75](gaps-in-the-brief.md#the-economics)). The shoe factory, the components works and the freight depot stand together as the works. The tannery stands apart, away from the homes and downwind of them, for its odours and air emissions, but on the works patrol's round. The school, the child care centre and the medical centre stand together as the public district, with the cooperative store nearby. The power station and the waterworks stand outside the town. Each group of workplaces has a patrol, run by its units' councils and worked in turn by their workers; the homes are not patrolled. Distances are *to fill in*.
+*Proposed* with the rostered work, patrols and cleaning, which comes in at phase 1d ([gap 75](gaps-in-the-brief.md#the-economics)). The shoe factory, the components works and the freight depot stand together as the works. The tannery stands apart, away from the homes and downwind of them, for its odours and air emissions, but on the works' rounds. The school, the child care centre and the medical centre stand together as the public district, with the cooperative store nearby. The power station and the waterworks stand outside the town. Each group of workplaces has a patrol and a general cleaning round, run by its units' councils and worked in turn by their workers; the homes are not patrolled. The power station and the waterworks do their own cleaning. Distances are *to fill in*.
 
 ## Support work
 
-Every workplace needs work that goes into no one batch ([gap 55](gaps-decided.md#the-economics)). Four support roles do it:
+Every workplace needs work that goes into no one batch ([gap 55](gaps-decided.md#the-economics)). Three support roles do most of it, and cleaning is shared by everyone:
 
 | Role | What they do | In the simulation |
 | --- | --- | --- |
 | Clerk | The office. Keeps the unit's books: the work log, stock, direct transfers in and out, the close of each period, the reports to the public accounting office. Also orders, rosters and days off, vacancies, the council's minutes; at the medical centre, reception and records; at the freight unit, dispatch | Writes the books from reports ([gap 45](gaps-decided.md#the-simulation)); runs the stocktake; places the unit's orders; records the child carers' hours at home |
 | Storeperson | Receives deliveries, keeps the stores, makes up and loads outgoing shipments | Unloads and loads vehicles; a delivery waits until one is free |
-| Maintenance fitter | Services and repairs machines and the building; at the freight unit, the lorries | A broken machine stays broken until a fitter has repaired it |
-| Cleaner | Cleans the workplace | Cleans each building daily, by its floor area |
+| Maintenance fitter | Services and repairs machines and the building, its plumbing included; at the freight unit, the lorries | A broken machine stays broken until a fitter has repaired it |
 
-None of them is a manager. The council decides who does what ([gap 47](gaps-decided.md#the-economics)); a delegate's or committee member's time on council business is worked time in their own role, not a role of its own.
+**Cleaning is nobody's role** (2026-12-12). It is rostered work, like the patrols, and everyone in the unit takes a turn, clerks, storepeople and technical workers included ([gap 75](gaps-in-the-brief.md#the-economics)):
 
-A large unit has its own support workers; a small one shares them. A cleaner or a clerk who serves three small units holds three employments ([gap 25](gaps-decided.md#the-data)), sits in each unit's council, and each unit books their hours in its own l. In small units some support work is done by the unit's own trade: electricians and water workers maintain their plant, store workers keep the store's stock, drivers load their lorries. Full-time equivalents, *invented*:
+- **The shop floor** takes some knowledge of the production process, so the unit's own workers clean it.
+- **General cleaning** is the toilets, showers, kitchens and eating areas, offices and corridors, every working day. Anyone can do it, and units whose buildings stand together share a round.
+- **Specialist work** is not part of it: sewage and water treatment are the water workers' trade, and a building's plumbing is the fitter's.
+
+The shifts and blocks come in at phase 1d. Until then each unit's cleaning hours are pooled time, shared evenly among its workers.
+
+None of the support workers is a manager. The council decides who does what ([gap 47](gaps-decided.md#the-economics)); a delegate's or committee member's time on council business is worked time in their own role, not a role of its own.
+
+A large unit has its own support workers; a small one shares them. A clerk or a fitter who serves three small units holds three employments ([gap 25](gaps-decided.md#the-data)), sits in each unit's council, and each unit books their hours in its own l. In small units some support work is done by the unit's own trade: electricians and water workers maintain their plant, store workers keep the store's stock, drivers load their lorries. Full-time equivalents, *invented* (the cleaning is the hours of work, not people):
 
 | Unit | Office | Stores | Maintenance | Cleaning | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -76,7 +83,7 @@ A large unit has its own support workers; a small one shares them. A cleaner or 
 | Medical centre | 1¼ (with reception) | — | — | ½ | 1¾ |
 | **Town** | **7** | **3** | **4½** | **5½** | **20** |
 
-The figures are the work, before leave: covering 6 weeks of paid leave ([gap 74](gaps-decided.md#the-economics)) takes about one person in eleven more, so the shoe factory's 7 need about 7½. Outside the shoe factory that is about 13 full-time equivalents, done by about 15 people, most of them working for two or three units. The public accounting office's two clerks are not in the table: keeping the books is the office's own work.
+The figures are the work, before leave: covering 6 weeks of paid leave ([gap 74](gaps-decided.md#the-economics)) takes about one person in eleven more, so the shoe factory's 7 need about 7½: six support workers, and a little of everyone's time for the cleaning, which is why it has 36 shoemakers and not 35. Outside the shoe factory the three support roles come to about 8½ full-time equivalents, done by about 10 people, most of them working for two or three units. The other 4½ are cleaning, shared by all the units' workers; it takes about 5 more people in their other roles, and which ones is *to fill in*. The public accounting office's two clerks are not in the table: keeping the books is the office's own work.
 
 The shoe factory's support hours are inside the book's 62,500. The tannery's and the components works' l (7,500 and 6,000 hours) were set before support work was counted, and are *to revise*. For the public units, support hours are part of their budgets, so they lower the payout factor like the rest of public work.
 

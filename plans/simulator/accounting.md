@@ -35,7 +35,7 @@ When a function finishes a batch, the new batch's hours are, from the point of v
 
 The hours build up on the batch's [run](data-model.md#run) as it is made ([gap 63](gaps-decided.md#the-data)): c when its inputs are taken, f and l as each step is worked. The screen shows them climbing.
 
-Time not spent on any one batch (setting up, idle time, and all the hours of the unit's support workers: the office and its books, the stores, maintenance, cleaning, [gap 55](gaps-decided.md#the-economics)) is pooled for the period and spread over the period's output in proportion to labour minutes. This is the "shared overheads" problem in the [shoe chain note](../../research-opus5_5/fundamental-principles-economic-model.md#what-the-fuller-chain-brings-out); the rule used should be shown in the unit's books.
+Time not spent on any one batch (setting up, idle time, and all the unit's support work: the office and its books, the stores, maintenance, [gap 55](gaps-decided.md#the-economics), and the cleaning and patrols its workers take in turn, [gap 75](gaps-in-the-brief.md#the-economics)) is pooled for the period and spread over the period's output in proportion to labour minutes. This is the "shared overheads" problem in the [shoe chain note](../../research-opus5_5/fundamental-principles-economic-model.md#what-the-fuller-chain-brings-out); the rule used should be shown in the unit's books.
 
 Separately from f/c/l, a batch can keep its **sources**: its hours broken down by the branch they originated in (leather, rubber, electricity, water …). This is for display only. The GIC's point is that no unit *needs* this history ([8 c](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#c-the-progress)).
 

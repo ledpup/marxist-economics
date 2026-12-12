@@ -69,7 +69,7 @@ The simulation never needs to measure anyone. Its recipes are given in the scena
 
 ### Waiting goes to pooled time
 
-Only a step's crew works it, so while a machine step runs, the rest of the function's crew is free. They take up a step of this batch or another if there is one, and otherwise wait. Work study covers this waiting with its allowance for unoccupied time, added to the job's standard. In the simulation the minutes are worked time like any other: each person is credited for them, and they go to the unit's **pooled time**, beside setting-up and the hours of the support workers ([Accounting](accounting.md#the-production-time-of-a-batch)). Pooled time is spread over the period's output.
+Only a step's crew works it, so while a machine step runs, the rest of the function's crew is free. They take up a step of this batch or another if there is one, and otherwise wait. Work study covers this waiting with its allowance for unoccupied time, added to the job's standard. In the simulation the minutes are worked time like any other: each person is credited for them, and they go to the unit's **pooled time**, beside setting-up and the hours of support work ([Accounting](accounting.md#the-production-time-of-a-batch)). Pooled time is spread over the period's output.
 
 So direct labour on a batch is exactly the labour of its steps, and the plan's standard agrees with the books at standard pace. Waiting shows up as a cost of the unit, where a better arrangement of the work could reduce it.
 

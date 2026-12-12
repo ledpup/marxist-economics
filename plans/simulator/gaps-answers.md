@@ -639,6 +639,22 @@ While Claude was revising the plans:
 
 *Outcome:* gap 76, decided. The five chemical workers and their 7,500 hours stay, with the recipes as drafted; the hours the recipes don't use are booked as waiting. Modernising the tannery and replacing materials made from oil are both listed under the shoe scenario's later versions. On the dates, only the shoe factory's figures are the GIC's. The tannery's are Claude's illustration, and match an ILO design of 1981, so the crew is less mechanised than today's but not from before petroleum.
 
+## 2026-12-12: cleaning is rostered work, not a role (gaps 55 and 75)
+
+*Context:* gap 55 (2026-12-02) had given every unit a cleaner as one of its support roles, at ledpup's request for "cleaners, etc.". Gap 75 had since proposed patrols worked in turn by everyone, and made them all of phase 1d.
+
+> Cleaner will not be a dedicated role. Phase 1d should be about rostered work. Blocks and shifts for patrols and also cleaning duty. Cleaning is to clean the shop floor (which requires at least some knowledge of the production process) but also general cleaning. Clerks, storepeople, and technical workers will be rostered on to cleaning and patrol duties.
+
+> That includes cleaning toilets, showers, kitchen areas, etc.
+
+*Context for the next answer:* Claude's first draft of gap 75 cited Castoriadis on rotation, and Ratgeb (Vaneigem) for "brief shifts", noting only in passing that he would leave unpleasant tasks to those who don't mind them.
+
+> Castoriadis and Marx talk of varieties of work. But this decision also refers to Vaneigem. He admits some work will have to be done, but it will only be done by people who don't mind so much. I bet he had migrants and women in mind when he wrote that. But no, cleaning will need to be done by everyone.
+>
+> There will be specialists for cleaning. These work in sewage, water treatment, plumbing (to a certain extent). That's different.
+
+*Outcome:* the cleaner's role is dropped, leaving three support roles (gap 55), and phase 1d becomes rostered work. The hours of cleaning stay as they were (5½ full-time equivalents in the town, one of them in the shoe factory), so no unit's l changes; the shoe factory has 36 shoemakers instead of 35, since everyone gives some time to cleaning. Gap 75 is now "Rostered work" and stays open for Claude's proposals: shop-floor cleaning by each unit's own workers, general cleaning in a daily round shared by units that stand together, and blocks that mix cleaning and patrols. Mixing them gives enough day shifts for ledpup's block of three days and a night, which the patrols alone didn't have. The gap gives the reasons, with Marx and Castoriadis for variety of work and Vaneigem argued against, and keeps sewage, water treatment and plumbing as trades (the water workers and the fitters). One problem is left *to decide*: the public district's few workers would be on the roster nearly one week in four.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
