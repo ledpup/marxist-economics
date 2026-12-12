@@ -38,6 +38,7 @@ Branch ◄──── Product ◄─────────────── 
                      (equipment, vehicle, building, tooling, container, network, design;
                       productionHours, life, used)
 Role ◄─────────────── Skill ◄── Person ──── Employment ──── OperationalUnit
+                                 ├── RosteredShift ──► Duty (patrol, cleaning) ──► the units it serves
                                  └── Household ── lives in ── Building (dwelling)
 Vehicle (an asset) ── owned by the freight unit, driven by a Person; carries Shipment (Batch, from → to)
 Workstation (a function in a building) ── Run (a batch being made: inputs taken, steps, f/c/l so far) ──► Batch
@@ -52,7 +53,7 @@ From the brief. A kind of work.
 | --- | --- |
 | id, nameKey | `role.shoemaker`. In Spanish, named by the trade or activity, not the person: see [Internationalisation](internationalisation.md#job-titles) |
 | kind | `care` (child carer) or `study` (student), which the [rules](#scenario-and-rules) on who is paid need; empty for every other role. Whether work is productive or public follows from the unit of the [employment](#employment), so it isn't stored ([gap 70](gaps-decided.md#the-data)) |
-| work | `direct` (crews a function, so its minutes go on batches) or `support` (clerk, storeperson, maintenance fitter: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)). Cleaning and patrols are no role's: they are rostered among everyone, and their hours are pooled too ([gap 75](gaps-in-the-brief.md#the-economics)) |
+| work | `direct` (crews a function, so its minutes go on batches) or `support` (clerk, storeperson, maintenance fitter: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)). Cleaning and patrols are no role's: they are [duties](#duty), rostered among everyone, and their hours are pooled too ([gap 75](gaps-in-the-brief.md#the-economics)) |
 | apprenticeship | How long a trainee in the role trains before they are qualified, one to three years. Empty for a role learnt on the job ([gap 60](gaps-decided.md#the-economics)) |
 
 ### Branch
@@ -290,11 +291,17 @@ From the brief.
 | id, name | Plain text, not translated |
 | birthDate | Age is derived from the simulation's date |
 | household | Replaces "residence": the household lives in a dwelling |
-| status | *Run.* What they are doing now, and why: a [status](#status) whose state is their activity, `home`, `travelling`, `working` (with function), `shopping`, `studying`, `atChildCare` (a child under 6 at the centre), `atMedicalCentre` (as a patient), `caring`, `absent`. For the selection panel ([gap 32](gaps-decided.md#the-data)) |
+| status | *Run.* What they are doing now, and why: a [status](#status) whose state is their activity, `home`, `travelling`, `working` (with its function or, on a rostered shift, its [duty](#duty)), `shopping`, `studying`, `atChildCare` (a child under 6 at the centre), `atMedicalCentre` (as a patient), `caring`, `absent`. For the selection panel ([gap 32](gaps-decided.md#the-data)) |
 | position | *Run.* Building, or x and y while travelling. At tick 0, everyone is at home |
 | opportunism | *Later* ([gap 45](gaps-decided.md#the-simulation)). How readily they take a dishonest chance; drawn from the seed |
 
 Their [skills](#skill), [employments](#employment) and [absences](#absence) (retirement, illness and the rest) are those that name them ([gap 70](gaps-decided.md#the-data)). The employments replace "employer(s)": a person can work for several units at once ([gap 25](gaps-decided.md#the-data)).
+
+**Nobody is in two places at once** ([gap 75](gaps-in-the-brief.md#the-economics)):
+
+- **One activity.** A person has one status and one position, so they do one thing in one place at any tick. Going from sewing to cleaning changes their activity, never their role.
+- **One timetable.** A person's timetable is all the shifts they are due to work. It is computed, not stored: the usual shifts of their employments, less their [absences](#absence), with their [rostered shifts](#rosteredshift) in place of the usual ones. No two shifts in it may overlap, across all their employments. The engine gives nobody a shift that would break this, and refuses a scenario whose employments overlap.
+- **Crews come from the timetable.** A [step](#step) takes as crew only people whose timetable has them at their usual work in that building at that tick.
 
 ### Skill
 
@@ -329,6 +336,30 @@ Their [skills](#skill), [employments](#employment) and [absences](#absence) (ret
 | kind | `retired` (from 65, by choice; at the start, drawn from the seed), `ill`, `injured` (drawn from the seed), `unableToWork` (permanently), `lookingForWork` (after a dismissal or a unit shrinking; later, since [gap 48](out-of-scope.md#the-economics) is out of scope for now), `primaryCarer` (of a child under 1), `leave` (paid leave, [gap 74](gaps-decided.md#the-economics)) |
 | from, to | Dates. `to` is the expected end for an illness or injury, the end of the search period for `lookingForWork`, and empty for a retirement |
 | hoursCredited | Not stored: computed each week from the kind, the person's usual hours (their [employments](#employment)) and `simulationRules.nonWorkers` ([gap 70](gaps-decided.md#the-data)), and recorded in the [CertificateIssue](#the-books). Hours a week, without work (H) ([gap 9](gaps-decided.md#the-economics)): retired 20, as a top-up to any hours worked, up to 32 in all; ill and injured their usual hours; unable to work a full week; looking for work their usual hours; on leave their usual hours, up to `simulationRules.leave` weeks a year. A primary carer: none, since they are paid as a child carer, as public work ([gap 8](gaps-decided.md#the-economics)) |
+
+### Duty
+
+*New, phase 1d. Proposed* ([gap 75](gaps-in-the-brief.md#the-economics)). A piece of rostered work: work that is nobody's role, taken in turn by everyone in the units. Set by the councils of the units it serves, and until phase 4 by the scenario.
+
+| Field | Notes |
+| --- | --- |
+| id, nameKey | `duty.works-patrol` |
+| kind | `patrol`, `shopFloor` or `generalCleaning`. |
+| units | List of (unit, share). Their workers take the turns, and its hours are divided among their l by the shares, which add up to 1. A shop floor has one unit |
+| buildings | Those it covers |
+| shifts | List of (days, start, length, people needed). Days are `unitsOpen`, `unitsClosed` or `all` |
+
+### RosteredShift
+
+*New, phase 1d. Proposed* ([gap 75](gaps-in-the-brief.md#the-economics)). *Run.* One person's turn on a duty. The engine fills them from the duties' shifts, by a fixed rule.
+
+| Field | Notes |
+| --- | --- |
+| person, duty | |
+| start, length | Ticks |
+| block | The block it is part of: one working week of four shifts, with at most one night. Empty for a part-timer's half shift |
+
+A block replaces all the person's usual shifts that week; a part-timer's half shift replaces the usual shift it falls on. So rostered work counts towards a person's usual hours a week, and isn't added to them.
 
 ### Household
 
@@ -380,7 +411,7 @@ Append-only, and written by the run ([gap 71](gaps-decided.md#the-data)): a scen
 | --- | --- |
 | Report | What a unit states, written by its clerk: unit, by, tick, period or event, kind (`work` logged, `input` used, `output` made, `stockCount` at a stocktake), and what it states (person and minutes; product and quantity; batches counted). A meter reading is an `input` or `output` of a [metered](#product) product: a unit's electricity and water are inputs it used, its effluent a waste output, and a plant's supply in all its output ([FreeSupply](#the-books) is found from them) |
 | Account | Owner (unit or household). Its balances (withdrawn from the community, transferred to the community, certificates held) are a *cache*: the sums of the records below that name it ([gap 70](gaps-decided.md#the-data)) |
-| WorkLog | Person, unit, run and step (empty for pooled time: waiting, setting up, support work, cleaning and patrols), start, minutes worked |
+| WorkLog | Person, unit, run and step (empty for pooled time: waiting, setting up, support work, cleaning and patrols), [duty](#duty) (for a rostered shift only; its hours go to the duty's units by their shares, rather than to the person's own unit), start, minutes worked. No two of a person's entries overlap |
 | Transfer | Direct transfer between units: date, from, to, batch (none for a [metered](#product) product), quantity, hours (f/c/l) |
 | AssetUse | An asset's past labour passing into a product as f: no new hours are worked ([gap 68](gaps-decided.md#the-data)). Asset, unit, tick, use (in the asset's own measure: 45 machine minutes, 12 km, 20 pairs, 1 day), hours (use × productionHours ÷ life, in seconds, the remainder carried), charged to (a [run](#run), or the unit's pooled time for the period, as a building's daily share). In the product all of it is f, whatever the asset's own split; it can carry the asset's source branch for the view of a product's chain |
 | CertificateIssue | Person, household, period, hours worked, hours credited without work and why (from the person's [absences](#absence)), payout factor, certificates issued |

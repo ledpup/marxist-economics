@@ -75,8 +75,9 @@ The giro office becomes the **public accounting office**, from the book's own "g
 | Pace | ritmo | How fast a person works by hand |
 | Minder | vigilancia de máquinas (to check) | A person who watches running machines and mends breaks, rather than working on them throughout. One minder can watch several machines, which the model doesn't cover yet ([Work study](work-study.md#several-machines-for-one-person-and-machine-interference)). The English translation of *Capital* says "tent" for "tend": "giving the workman more machinery to tent" (vol. I, ch. 15, 3 c). That is the word of the Lancashire mills, where a minder was a *tenter*, not a misprint |
 | Rostered work | trabajo por turnos rotativos (to check) | Work that is nobody's role, taken in turn by everyone in the units: patrols and cleaning ([gap 75](gaps-in-the-brief.md#the-economics)) |
+| Duty | tarea rotativa (to check) | A piece of rostered work: a patrol, a shop floor's cleaning or a general cleaning round. An activity, not a role: a shoemaker on patrol is still a shoemaker ([data model](data-model.md#duty)) |
 | Block | bloque de turnos (to check) | One turn on the roster: a working week of four 8-hour shifts, with at most one night |
-| Shop-floor cleaning | limpieza del taller | Cleaning the workshops, round the machines and benches. Done by people who know something of the production process |
+| Shop-floor cleaning | limpieza del taller | Cleaning the workshops, round the machines and benches. Done by everyone in the unit, office workers included, once they have been shown how |
 | General cleaning | limpieza general | Toilets, showers, kitchens and eating areas, offices, corridors. Anyone can do it |
 | Patrol | ronda de vigilancia (to check) | An unarmed round of the workplaces while they stand empty, to watch for fire, faults and theft. Not a police force |
 | Seed | semilla | |

@@ -57,15 +57,15 @@ Every workplace needs work that goes into no one batch ([gap 55](gaps-decided.md
 | Storeperson | Receives deliveries, keeps the stores, makes up and loads outgoing shipments | Unloads and loads vehicles; a delivery waits until one is free |
 | Maintenance fitter | Services and repairs machines and the building, its plumbing included; at the freight unit, the lorries | A broken machine stays broken until a fitter has repaired it |
 
-**Cleaning is nobody's role** (2026-12-12). It is rostered work, like the patrols, and everyone in the unit takes a turn, clerks, storepeople and technical workers included ([gap 75](gaps-in-the-brief.md#the-economics)):
+**Cleaning is nobody's role** (2026-12-12). It is rostered work, like the patrols, and everyone in the unit takes a turn, shoemakers, clerks, storepeople and technical workers included ([gap 75](gaps-in-the-brief.md#the-economics)):
 
-- **The shop floor** takes some knowledge of the production process, so the unit's own workers clean it.
-- **General cleaning** is the toilets, showers, kitchens and eating areas, offices and corridors, every working day. Anyone can do it, and units whose buildings stand together share a round.
+- **The shop floor** takes some knowledge of the production process. Everyone in the unit cleans it, office workers included, once they have been shown how: they should all know how the shoes are made.
+- **General cleaning** is the toilets, showers, kitchens and eating areas, offices and corridors, every working day.
 - **Specialist work** is not part of it: sewage and water treatment are the water workers' trade, and a building's plumbing is the fitter's.
 
 The shifts and blocks come in at phase 1d. Until then each unit's cleaning hours are pooled time, shared evenly among its workers.
 
-None of the support workers is a manager. The council decides who does what ([gap 47](gaps-decided.md#the-economics)); a delegate's or committee member's time on council business is worked time in their own role, not a role of its own.
+There are no managers - this is a self-managed workplace. The council decides who does what ([gap 47](gaps-decided.md#the-economics)); a delegate's time on council business is worked time in their own role, not a role of its own.
 
 A large unit has its own support workers; a small one shares them. A clerk or a fitter who serves three small units holds three employments ([gap 25](gaps-decided.md#the-data)), sits in each unit's council, and each unit books their hours in its own l. In small units some support work is done by the unit's own trade: electricians and water workers maintain their plant, store workers keep the store's stock, drivers load their lorries. Full-time equivalents, *invented* (the cleaning is the hours of work, not people):
 

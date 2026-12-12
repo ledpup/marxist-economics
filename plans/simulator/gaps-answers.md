@@ -655,6 +655,26 @@ While Claude was revising the plans:
 
 *Outcome:* the cleaner's role is dropped, leaving three support roles (gap 55), and phase 1d becomes rostered work. The hours of cleaning stay as they were (5½ full-time equivalents in the town, one of them in the shoe factory), so no unit's l changes; the shoe factory has 36 shoemakers instead of 35, since everyone gives some time to cleaning. Gap 75 is now "Rostered work" and stays open for Claude's proposals: shop-floor cleaning by each unit's own workers, general cleaning in a daily round shared by units that stand together, and blocks that mix cleaning and patrols. Mixing them gives enough day shifts for ledpup's block of three days and a night, which the patrols alone didn't have. The gap gives the reasons, with Marx and Castoriadis for variety of work and Vaneigem argued against, and keeps sewage, water treatment and plumbing as trades (the water workers and the fitters). One problem is left *to decide*: the public district's few workers would be on the roster nearly one week in four.
 
+*Context for the next answer:* Claude's summaries of the decision said "everyone", but then named only clerks, storepeople and technical workers.
+
+> Rostered work: it's for everyone in the unit - you only listed support workers. Shoemakers too. Everyone.
+
+*Outcome:* the summaries in the README, the shoe scenario and gaps 55 and 75 now name the shoemakers too. No numbers change: gap 75 already counted everyone in the units on the roster.
+
+*Context for the next answer:* ledpup asked how to prevent a person being in two places at once, and whether a shoemaker should have several roles (shoemaking, cleaning, security) or one role and an activity. Claude recommended one role, one activity at a time, and one timetable per person in which no shifts overlap.
+
+> Data-model may help
+
+*Context for the next answer:* gap 75 had the shop floor cleaned by "those who work there, the fitters, and anyone else once they have been shown", and the shoe scenario had those who know the production process as the best to clean it.
+
+> The shop floor cleaning: my intention is that everyone does it. Office workers should know how shoes are made. They can't just jump straight into it is all.
+
+*Context for the next answer:* Claude had put being shown the shop floor into the data model, as a date on each employment, and into phase 1d's checks.
+
+> It shouldn't affect the data model. It's more an observation rather than anything we want in code.
+
+*Outcome:* everyone in the unit cleans its shop floor, once they have been shown how. That is an observation in gap 75, with no field and no check for it. For the double-booking, the data model gains Duty and RosteredShift, and a timetable for each person, computed from their employments, absences and rostered shifts. The 11 hours' rest between shifts is Claude's proposal in gap 75.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
