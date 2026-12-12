@@ -33,7 +33,7 @@ The whole book is also available as a single file: [On_the_Content_of_Socialism.
   - [Marxism and the Idea of the Proletariat’s Autonomy](01_Part_One.md#marxism-and-the-idea-of-the-proletariats-autonomy)
   - [Workers’ Management of Production](01_Part_One.md#workers-management-of-production)
   - [Alienation in Capitalist Society](01_Part_One.md#alienation-in-capitalist-society)
-- [Part Two](02_Part_Two.md)
+- [Part Two](02_Part_Two.md) (*Workers' Councils and the Economics of a Self-Managed Society*)
   - [Introduction](02_Part_Two.md#introduction)
   - [The Root of the Crisis of Capitalism](02_Part_Two.md#the-root-of-the-crisis-of-capitalism)
   - [The Principles of Socialist Society](02_Part_Two.md#the-principles-of-socialist-society)

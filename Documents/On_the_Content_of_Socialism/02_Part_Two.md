@@ -1,5 +1,6 @@
 ---
 title: "Part Two"
+alternative_title: "Workers' Councils and the Economics of a Self-Managed Society"
 book: "On the Content of Socialism"
 author: Cornelius Castoriadis
 up: README.md

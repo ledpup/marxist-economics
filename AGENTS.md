@@ -104,7 +104,7 @@ Follow `Documents/fundamental_principles/` as the model.
    next: 04_Progress_in_the_Formulation_of_the_Problem.md
    ---
    ```
-   The first file has no `prev`, and the last has no `next`.
+   The first file has no `prev`, and the last has no `next`. A chapter also known by another title has it in `alternative_title`, after `title` (as Part Two of *On the Content of Socialism* has Brinton's title, *Workers' Councils and the Economics of a Self-Managed Society*).
 2. A navigation bar, then `---`:
    `[← <prev title>](prev.md) · [↑ Contents](README.md) · [<next title> →](next.md)`
 3. One `#` heading with the chapter number and title as the book gives it (`# 3. The unit of account in communism`). Sections use `##` (`## a. The regulation of production`), and so on down.
