@@ -29,6 +29,7 @@ The first builds are a console app that logs the run and writes its books as Mar
 | [The key number](key-number.md)<br>*Draft* | Day one: the GIC's one-off conversion of money to hours, a first estimate of the number, and the opening dollar figures for the shoe scenario |
 | [Work study](work-study.md)<br>*Draft* | How the recipes compare with work study (time and motion study): steps, standard pace, waiting and allowances; what is covered, what is left out and why |
 | [Shoe scenario](shoe-scenario.md)<br>*Draft* | The first scenario: units, buildings, functions, recipes and figures |
+| [Recipes for the shoe chain](shoe-chain-recipes.md)<br>Claude (Opus 5.5), 2026-12-10 | Draft recipes (inputs, outputs and steps) for the ten functions that make the shoe, from the EU's tanning reference and the ILO's and UNIDO's footwear studies. The shoe factory and the soles fit the scenario's hours; the tannery needs about two workers, not five (five are kept for now, gap 76), and thread and laces far fewer hours than the scenario gives. |
 | [Bread scenario](bread-scenario.md)<br>*Stub* | The wider model, phase 2: a farm, a mill and a bakery, from the field to the loaf, and the questions their councils weigh |
 | [Workers' democracy](workers-democracy.md)<br>*Draft* | Who runs a workplace and sets its rules: workers' councils, not trade unions; dismissal; a job for those who want one. Contrasts the GIC with *Towards a New Socialism* |
 | [Accounting](accounting.md)<br>*Draft* | The books: direct transfers, social average, labour certificates, payout factor, by-product method, invariants |
@@ -39,13 +40,7 @@ The first builds are a console app that logs the run and writes its books as Mar
 | [Internationalisation](internationalisation.md)<br>*Stub* | English and Spanish from the start; translatable data |
 | [Testing](testing.md)<br>*Stub* | Checks against the book's figures, invariants, determinism |
 
-## Research
-
-Research notes in [research/](research/) for the figures the plans need. The documents they cite are in [plans/research-docs](../research-docs/).
-
-| Note | What it holds |
-| --- | --- |
-| [Recipes for the shoe chain](research/shoe-chain-recipes.md)<br>Claude (Opus 5.5), 2026-12-10 | Draft recipes (inputs, outputs and steps) for the ten functions that make the shoe, from the EU's tanning reference and the ILO's and UNIDO's footwear studies. The shoe factory and the soles fit the scenario's hours; the tannery needs about two workers, not five (five are kept for now, gap 76), and thread and laces far fewer hours than the scenario gives. |
+Documents cited in the research for the plans are in [plans/research-docs](../research-docs/).
 
 ## Decisions taken from the brief
 

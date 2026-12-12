@@ -6,14 +6,14 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
-**Open: 2** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11). Each has a proposal that stands as the default until overruled.
-**Decided: 68.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 7** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 79 to 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
+**Decided: 70.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 **Out of scope: 6.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
 
-Where to start building, and the work that is rostered: patrols and cleaning.
+Where to start building; the work that is rostered, patrols and cleaning; and what the shoe chain's recipes ask of the plans.
 
 ### The economics
 
@@ -27,7 +27,7 @@ Where to start building, and the work that is rostered: patrols and cleaning.
     - *The shop floor:* the workshops, round and under the machines and benches. It takes at least some knowledge of the production process: which machines must be stopped first, what is waste and what is work in progress, which chemicals are about. Everyone in the unit does it, office workers included, but nobody goes straight into it: they are shown how first. Learning how the shoes are made is part of the point. This is an observation about the work, not a rule for the simulation, which lets anyone in the unit be rostered to its shop floor. The same goes for the medical centre's treatment rooms.
     - *General cleaning:* toilets, showers, kitchens and eating areas, offices, corridors. Anyone can do it, and it is needed every working day. Units whose buildings stand together share one round, as they share a patrol, since a small unit has less than two hours of it a day.
     - Clearing one's own bench at the end of the day stays part of the job, and isn't rostered.
-  - **Why patrols.** Units run 08:00–16:00 on weekdays ([gap 44](gaps-decided.md#the-economics)), so the workplaces stand empty in the evenings, at night and at weekends, while the tannery's drums run overnight unattended ([recipes](research/shoe-chain-recipes.md#for-the-plans)). Nobody watches for fire, flooding or a failing machine, or for theft. Castoriadis has no police and no "specialized bands of armed men": "Workers in factories, offices, and rural communes will constitute the units of a nonpermanent, territorially based militia, each council being in charge of policing its own area" ([On the Content of Socialism](../../Documents/On_the_Content_of_Socialism.md#the-central-power-the-assembly-and-the-governmental-council)).
+  - **Why patrols.** Units run 08:00–16:00 on weekdays ([gap 44](gaps-decided.md#the-economics)), so the workplaces stand empty in the evenings, at night and at weekends, while the tannery's drums run overnight unattended ([gap 77](gaps-decided.md#the-data)). Nobody watches for fire, flooding or a failing machine, or for theft. Castoriadis has no police and no "specialized bands of armed men": "Workers in factories, offices, and rural communes will constitute the units of a nonpermanent, territorially based militia, each council being in charge of policing its own area" ([On the Content of Socialism](../../Documents/On_the_Content_of_Socialism.md#the-central-power-the-assembly-and-the-governmental-council)).
   - **The councils' patrols, not the town's.** Each patrol is organised by the workers' councils of the units whose buildings it covers, as Castoriadis has each council police its own area. No town or regional council runs it. These councils are not soviets: a soviet of 1905 or 1917 was a council of deputies for a whole city or district, elected from its workplaces, while a workers' council here is the assembly of one workplace ([Workers' democracy](workers-democracy.md#councils-not-trade-unions)).
   - **Workplaces only.** The patrols cover the workplaces, not the homes.
   - **Where the buildings stand.** Buildings that stand together share a patrol and a general cleaning round, so where they stand decides how many of each there are:
@@ -57,9 +57,54 @@ Where to start building, and the work that is rostered: patrols and cleaning.
 
   → [Shoe scenario](shoe-scenario.md#support-work), [Workers' democracy](workers-democracy.md#what-the-council-decides), [README](README.md#phases)
 
+- **81. The tannery's split: where it goes, and what hours it carries.** Splitting a hide leaves the grain, which becomes the upper leather, and a flesh split below it. The [recipes](shoe-chain-recipes.md#leather-finishing) finish the split as suede lining, as the ILO's project does, but the scenario has the shoe factory's lining come through the gate, and gives the split nowhere to go. Cowhide split is a common real lining, between the better pig, goat and calf linings and the textile of mass-market shoes.
+  - **Enough for under half.** The tannery makes about 2,940 m² of split a year (98 batches × 30 m²). The factory cuts about 6,000 m² of lining (2,000 crates × 3.0 m²), and splits cut with more waste than grain leather, being irregular and thin at the edges. So they cover roughly 40–45% of it.
+  - **The hours are unsettled.** The [by-product method](accounting.md#joint-products-the-by-product-method) gives a by-product only the hours of the functions applied to it after the split-off point. The split's own work is two steps *inside* leather finishing (14 and 15, about 1.5 hours a batch, or 147 a year), and they can't be a function of their own, since between them the split shares the drum and the dryer with the grain. The leather offcuts have the same problem: they are said to carry the hours of collecting and baling them, but no recipe has a step for it.
+
+  **Proposal:**
+  - **Where it goes.** In phase 1 all the lining comes from the gate, and the split leaves through the gate, like the offcuts. *Later version:* a split lining at the heel, where the wear is, with a textile lining in the vamp from the gate, so cutting takes two lining inputs. The split would then be the first by-product to pass from one unit to another inside the chain.
+  - **Its hours.** A step can name the by-product it is for. Its labour and wear go to that by-product, and everything else, the shared drum and dryer included, stays with the main product. A step that names none is for the main product, as now.
+  - **The book check names none**, so the upper leather still passes on at 30,000 hours. In the default version the split's steps, and their share of the tannery's pooled time, leave with it.
+  - If the split does become lining, it goes into the same shoe as the leather, so the hours a pair are the same however the two divide them. What the chain saves is the lining the gate no longer supplies.
+
+  → [Accounting](accounting.md#joint-products-the-by-product-method), [Data model](data-model.md#step), [Shoe scenario](shoe-scenario.md#the-rest-of-the-economy)
+
+- **82. Thread and laces: too little work for a textile worker.** The shoe factory's 40,000 pairs need about 50 hours of thread-making a year and about 380 of lace-making ([recipes](shoe-chain-recipes.md#checked-against-the-scenario)). That is about 430 hours, against the 1,472 a full-timer works, and the scenario has the shoe factory take in 2,750 hours of thread and laces (1,250 and 1,500). Three ways out:
+  - *(a)* Bring both through the gate, and drop the textile worker.
+  - *(b)* Have the components works make them for the rest of the economy too, sending most of them out through the gate, as the shoe factory does its shoes.
+  - *(c)* Keep the small runs, and give the textile worker a second employment ([gap 25](gaps-decided.md#the-data)).
+
+  **Proposal:** (b). It keeps the thread works and braiding works the brief asks for, and a full job. With a fifth of the time pooled, as in the shoe factory, nearly two-thirds of the textile worker's work on thread and laces would leave through the gate (*Claude's calculation*). The figures for thread and laces in the [components works table](shoe-scenario.md#components-works-invented-a-year) come down whichever is chosen: what the shoe factory takes in would carry about 540 hours of work, with pooled time, plus the yarn, the electricity and the wear. That lowers the book's 125,000, so, as with the tannery ([gap 76](gaps-decided.md#the-economics)), the change is to the default version only. The book check keeps the 2,750, with the hours the recipes don't use booked as waiting; how the 2,750 divides into f, c and l is *to fill in*.
+
+  → [Shoe scenario](shoe-scenario.md#components-works-invented-a-year)
+
+### The data
+
+- **79. Equipment a batch keeps from one step to the next.** A [step](data-model.md#step) takes its equipment when it starts and frees it when it ends. Two things in the [recipes](shoe-chain-recipes.md) don't work like that:
+  - **Lasts.** A last goes into the shoe at the first step of lasting and comes out at the eleventh. As the model stands the lasts would be free after step 1, so a single set would serve any number of crates. With about 275 minutes in lasting and a crate an hour, the factory needs about 6 sets of 20 pairs.
+  - **Drums.** The hides stay in the drum from loading, through the soak and the lime, until they are unloaded. As the model stands the drum is free between steps, so when a soak ends at night and the next hand step waits for the morning, another batch could be loaded into a full drum.
+
+  The hours come out right either way. What goes wrong is how many batches can be in progress at once. **Proposal:** a step's equipment can say **until**, a later step in the recipe: the batch's [run](data-model.md#run) keeps that machine or set until that step ends, waiting included, and the steps between use the one it holds. Empty, it is freed when its own step ends, as now. Lasts say until step 11 of lasting; the tannery's drums until the unloading step. Lasts stay `tooling`, worn per pair, and a drum's wear is still counted in the minutes of the machine steps. The alternative, making lasts a `container` that moves with the batch, would not cover the drums. It is needed from step 1a, which has both the tannery and the shoe factory.
+
+  → [Data model](data-model.md#step), [Simulation engine](simulation-engine.md#production)
+
+- **80. The building's own energy and water.** Electricity and water are inputs of a recipe ([gap 69](gaps-decided.md#the-data)), so only batches use them. Heating and lighting a building belong to no batch, and neither do its toilets, showers and kitchens. A school or a medical centre has no recipe at all, so it would use no power. In a cold climate heating may be a workplace's largest use. [Accounting](accounting.md#the-production-time-of-a-batch) pools *time* that goes into no batch, and the building's wear, but not c. **Proposal:**
+  - **Building** gains a daily use of each [metered](data-model.md#product) product: so many kWh and m³ on a day the unit is open, and on a day it is closed. The unit that runs the building is charged for it by direct transfer, like the rest of its power and water.
+  - **In the books** it is c. A productive unit spreads it over the period's output by the same rule as its pooled time. A public unit's is part of its budget.
+  - **Flat through the year** in phase 1. Seasons come in with the farm (phase 2a).
+  - **The shoe factory's 2,500 hours.** The scenario charges the factory 2,500 hours a year for electricity. The recipes' machines use about 42,000 kWh (2,000 crates × 21). Converted at the [key number](key-number.md)'s $60 an hour, that would be about $3.57 a kWh, far above any ordinary price. So the building must use most of the power, or the power station's electricity must carry many hours a kWh, or the 2,500 is too high. The power station's books are still *to fill in*, and settle which. The book check keeps the 2,500.
+
+  The quantities are *to fill in*. Electricity is needed from step 1a, for the shoe factory's line, and the rest from 1c.
+
+  → [Data model](data-model.md#building), [Accounting](accounting.md#the-production-time-of-a-batch), [Shoe scenario](shoe-scenario.md#shoe-factory-the-books-figures-a-year)
+
+- **83. Sizes.** Lasts, cutting dies and sole moulds come one per size, a crate holds a run of sizes, and people have feet of one size. Nothing in the plans says so. **Proposal:** phase 1 ignores sizes. A shoe is a shoe, and fits whoever buys it; one set of tooling covers a crate's whole run; and changing moulds and dies between sizes is setting up, in pooled time. If accepted, it moves to [Out of scope](out-of-scope.md). *Why:* sizes would multiply the products, the stock targets and the tooling, and change no hours beyond the setting-up.
+
+  → [Data model](data-model.md#asset-types), [Shoe scenario](shoe-scenario.md#recipes)
+
 ### The simulation
 
-- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
+- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); gaps 79 to 82 are what they leave to settle before step 1a. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
 
   → [README](README.md#phases), [Testing](testing.md)
 

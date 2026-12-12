@@ -1,20 +1,20 @@
-[↑ Simulator plans](../README.md#research)
+[↑ Simulator plans](README.md)
 
 ---
 
 # Recipes for the shoe chain
 
-The [shoe scenario](../shoe-scenario.md#recipes) leaves its recipes to fill in: for each function, the inputs and outputs of a batch, and the [steps](../data-model.md#step), each with its kind, minutes, crew, equipment and the steps it waits for. This note drafts recipes for the ten functions that make the shoe: cutting, closing, lasting and finishing in the shoe factory; tanning and leather finishing in the tannery; sole moulding, flash grinding, thread works and braiding works in the components works. It is a research note by Claude, written from a brief by ledpup.
+The [shoe scenario](shoe-scenario.md#recipes) leaves its recipes to fill in: for each function, the inputs and outputs of a batch, and the [steps](data-model.md#step), each with its kind, minutes, crew, equipment and the steps it waits for. This note drafts recipes for the ten functions that make the shoe: cutting, closing, lasting and finishing in the shoe factory; tanning and leather finishing in the tannery; sole moulding, flash grinding, thread works and braiding works in the components works. It is a research note by Claude, written from a brief by ledpup.
 
 The sources are the European Union's reference document on tanning, the ILO's technical memoranda on tanning and on footwear, UNIDO's survey of footwear costs, and a few patents and makers' figures. Each source is cited where it is used. Points marked *my estimate* are figures chosen to fit the sources where none gives the number. Points marked *my calculation* are arithmetic. Neither is something a source states.
 
 ## Summary
 
 - **The scenario's own figures hold up for the shoe factory and the soles.** The recipes below give the shoe factory 60 minutes of direct work a pair. That leaves about a fifth of the shoemakers' hours for breaks, waiting and setting up, inside the book's 62,500 hours. The figure sits between UNIDO's 2000 survey (37 minutes in Italy, 90 in Hungary) and the ILO's 1982 design for a factory of 200 pairs a day (91 minutes). Soles come to 8 minutes a pair, against the scenario's 6,000 hours for 40,000 pairs.
-- **The tannery is overstaffed for modern methods.** A tannery with drums, splitting, shaving and a spray line needs about 25 hours of work for a batch of 20 hides. At about 100 batches a year that is about 2,400 hours, or about two full-time chemical workers, not the scenario's five. Two workers would match German tanneries' output per employee in 2007. The scenario's 7,500 hours match the ILO's deliberately less mechanised tannery of 1981 instead, with hand padding and leather nailed out on boards to dry. Either is real; the council's choice between them is a question like [slowing the machines](../../../research-opus5_5/slowing-machines.md).
+- **The tannery is overstaffed for modern methods.** A tannery with drums, splitting, shaving and a spray line needs about 25 hours of work for a batch of 20 hides. At about 100 batches a year that is about 2,400 hours, or about two full-time chemical workers, not the scenario's five. Two workers would match German tanneries' output per employee in 2007. The scenario's 7,500 hours match the ILO's deliberately less mechanised tannery of 1981 instead, with hand padding and leather nailed out on boards to dry. Either is real; the council's choice between them is a question like [slowing the machines](../../research-opus5_5/slowing-machines.md).
 - **Thread and laces are tiny.** 40,000 pairs need about 1,000 km of thread a year (about 45 kg) and 80,000 laces. A twisting and bonding line makes a year's thread in about 9 short runs, about 50 hours of work. The scenario gives thread 1,250 hours, about twenty times too many. Laces come to about 400 hours a year, against the scenario's 1,500. The one textile worker would have work for about a quarter of the year.
 - **Water, effluent and energy come from the EU's figures.** Raw hide to wet blue takes 13–18 m³ of water a tonne and the rest 6–10 m³, by the EU's best available techniques for salted hides. That is about 9 m³ and 5 m³ for a batch of 20 hides, nearly all of it returned as effluent. Energy is set by heating water and drying: about 300 kWh a batch if the tannery dries with heat pumps, about 500 kWh with resistance heating (*my calculation*). Both are well under the EU ceiling of 14 GJ a tonne, which also covers heating the building.
-- **The recipes raise six questions for the data model.** Lasts stay in the shoe across eight steps. Moulds, lasts and dies come in sizes. Drums run overnight, outside the working day. A twister or braider needs a minder, not a full-time crew. Some inputs the gate doesn't yet list. And heating and lighting the building aren't a batch's. See [For the plans](#for-the-plans).
+- **The recipes raise six questions for the data model.** Lasts stay in the shoe across eight steps. Moulds, lasts and dies come in sizes. Drums run overnight, outside the working day. A twister or braider needs a minder, not a full-time crew. Some inputs weren't on the gate's list. And heating and lighting the building aren't a batch's. [For the plans](#for-the-plans) says which gap settles each.
 
 ## The shoe
 
@@ -23,7 +23,7 @@ The scenario's shoe is "one mainline shoe, strong and durable, for everyday use"
 | Part | Material | From |
 | --- | --- | --- |
 | Upper (vamp, quarters, tongue) | Chrome-tanned upper leather, about 22 dm² a pair as cut | Tannery |
-| Lining | Leather or textile, about 15 dm² a pair (*my estimate*) | Gate (or the tannery's splits: see [For the plans](#for-the-plans)) |
+| Lining | Leather or textile, about 15 dm² a pair (*my estimate*) | Gate (or the tannery's splits: [gap 81](gaps-in-the-brief.md#the-economics)) |
 | Sock lining | Leather or textile, about 4 dm² a pair (*my estimate*) | Gate |
 | Insole, toe puff, heel stiffener, shank | Board and thermoplastic sheet, cut to size | Gate |
 | Eyelets | 10 a pair | Gate |
@@ -70,9 +70,9 @@ The ILO's 1982 memorandum lists 31 operations for a cemented shoe, and the worke
 
 Bally International's appraisal of the Hungarian industry in 1993 found cemented-shoe factories making 150–200 pairs a day with 41 productive workers, and 450–500 pairs with 81 ([Bally 1993](#sources)): **4 to 6 pairs per productive worker a day**.
 
-The scenario's factory makes 160 pairs a day. Its shoemakers' hours are the book's 62,500, less the designer's 1,600 and the 11,200 of support work, cleaning included: about 49,700 hours, or about **75 minutes a pair** on shift, breaks included (*my calculation*). The recipes below take **60 minutes a pair** of direct work: cutting 9, closing 30, lasting 15, finishing 6. That is 1,200 person-minutes a crate, 40,000 hours a year. The other 9,700 hours, about 20% of the shoemakers' time, go to [pooled time](../accounting.md#the-production-time-of-a-batch): breaks and lunch, which are worked time ([gap 44](../gaps-decided.md#the-economics)), waiting and setting up. That is about 6.4 pairs per shoemaker a day, at the top of the Hungarian range and below Italy's.
+The scenario's factory makes 160 pairs a day. Its shoemakers' hours are the book's 62,500, less the designer's 1,600 and the 11,200 of support work, cleaning included: about 49,700 hours, or about **75 minutes a pair** on shift, breaks included (*my calculation*). The recipes below take **60 minutes a pair** of direct work: cutting 9, closing 30, lasting 15, finishing 6. That is 1,200 person-minutes a crate, 40,000 hours a year. The other 9,700 hours, about 20% of the shoemakers' time, go to [pooled time](accounting.md#the-production-time-of-a-batch): breaks and lunch, which are worked time ([gap 44](gaps-decided.md#the-economics)), waiting and setting up. That is about 6.4 pairs per shoemaker a day, at the top of the Hungarian range and below Italy's.
 
-The kind of each step follows [Slowing the machines](../../../research-opus5_5/slowing-machines.md#three-kinds-of-pace). The clicking press, sewing machines, skiving machine and lasting machines are operator-paced: the worker sets the rhythm. They are therefore `hand` steps that list their machine as equipment, as the data model allows. The heat setter and the chiller are tunnels with a fixed dwell, so they are `machine` steps with no crew. The minutes are *my estimates*, fitted to the totals above. The crew is the scenario's **shoemaker** throughout. In a factory the trades are distinct, clicker, closer, laster and finisher, which a later version could give as skills.
+The kind of each step follows [Slowing the machines](../../research-opus5_5/slowing-machines.md#three-kinds-of-pace). The clicking press, sewing machines, skiving machine and lasting machines are operator-paced: the worker sets the rhythm. They are therefore `hand` steps that list their machine as equipment, as the data model allows. The heat setter and the chiller are tunnels with a fixed dwell, so they are `machine` steps with no crew. The minutes are *my estimates*, fitted to the totals above. The crew is the scenario's **shoemaker** throughout. In a factory the trades are distinct, clicker, closer, laster and finisher, which a later version could give as skills.
 
 ### Cutting
 
@@ -144,7 +144,7 @@ Standard labour 120 person-minutes (6 a pair).
 
 ### Electricity
 
-The recipes carry about **21 kWh a crate**, about 1 kWh a pair, for the machines alone (*my estimate*, from motor sizes and running times). Most of it goes to lasting: its heat setter, activator and chiller, and compressed air for its pneumatic machines. Heating and lighting the building are left out: they belong to no batch (see [For the plans](#for-the-plans)). For comparison, MIT's life-cycle study of an athletic shoe gives 52 MJ (about 14 kWh) of factory electricity a pair, with the sole taking about 85% of the manufacturing energy, for injection moulding and foaming ([MIT](#sources)). An Italian maker of 600 employees used 174,000 kWh a month ([Cambridge IFM](#sources)), but gives no output in pairs.
+The recipes carry about **21 kWh a crate**, about 1 kWh a pair, for the machines alone (*my estimate*, from motor sizes and running times). Most of it goes to lasting: its heat setter, activator and chiller, and compressed air for its pneumatic machines. Heating and lighting the building are left out: they belong to no batch ([gap 80](gaps-in-the-brief.md#the-data)). For comparison, MIT's life-cycle study of an athletic shoe gives 52 MJ (about 14 kWh) of factory electricity a pair, with the sole taking about 85% of the manufacturing energy, for injection moulding and foaming ([MIT](#sources)). An Italian maker of 600 employees used 174,000 kWh a month ([Cambridge IFM](#sources)), but gives no output in pairs.
 
 ## Tannery
 
@@ -176,7 +176,7 @@ Standard labour 410 person-minutes (about 6.8 hours). Elapsed time about 75 hour
 - **Times.** Wet-salted hides soak 8–20 hours, and cattle hides lime for about 18 hours ([tanning lecture](#sources); [Wikipedia](#sources), unverified). The ILO's drum sequence is a 30-minute wash, 30 minutes of deliming, 30 of bating at 37 °C, and another 30-minute wash. Pickling is 10 minutes with salt and calcium formate, then an hour with sulphuric acid. Tanning is 1–2 hours with 3% chrome powder, overnight, then about 6 hours after 4.7% more chrome and 0.7% of a basifying agent, ending at pH 3.8–3.9 and 30–35 °C. The pieces are then piled for 24 hours to drain ([ILO tanning](#sources), ch. IV, stages 4–8). The ILO's drums turn at about 5 revolutions a minute on 7.5 kW motors.
 - **Chemicals.** A conventional tannery uses about 500 kg of chemicals a tonne of raw hide ([BREF](#sources), figure 3.1). By weight they are standard inorganic chemicals 40%, other organic 7%, tanning agents 23%, dyes 4%, fatliquors 8% and finishing chemicals 10% (table 3.2). For a 600 kg batch, the beamhouse and tanning share is about 185 kg (*my calculation*). The ILO's percentages of limed weight give about 50 kg of chrome powder for this batch (*my calculation*: 7.7% of 672 kg).
 - **Water and effluent.** The EU's best available techniques allow 13–18 m³ a tonne of salted hide from raw to wet blue ([BAT conclusions](#sources), table 1); 15 m³ a tonne gives 9 m³. The EU's input–output figure for a conventional tannery has waste water equal to water in, at 15–50 m³ a tonne. Per tonne it carries COD 230–250 kg, chromium 5–6 kg and sulphide about 10 kg ([BREF](#sources), figure 3.1). The hair dissolves into the effluent in this hair-burning lime; a hair-saving lime would make it a by-product.
-- **By-products and waste.** Per tonne: untanned trimmings about 120 kg and fleshings 70–350 kg (figure 3.1; the figure prints "g", evidently kg). Effluent treatment leaves about 500 kg of sludge at 40% dry matter a tonne. In the scenario that sludge arises at the waterworks, which treats the tannery's effluent ([gap 49](../gaps-decided.md#the-economics)).
+- **By-products and waste.** Per tonne: untanned trimmings about 120 kg and fleshings 70–350 kg (figure 3.1; the figure prints "g", evidently kg). Effluent treatment leaves about 500 kg of sludge at 40% dry matter a tonne. In the scenario that sludge arises at the waterworks, which treats the tannery's effluent ([gap 49](gaps-decided.md#the-economics)).
 - **Energy.** About 100 kWh a batch (*my calculation*): about 50 kWh for the drum motors (a smaller drum than the ILO's, turning intermittently for about 12 hours in all), about 20 kWh for fleshing and sammying, and about 30 kWh to heat the bating water to 37 °C. The EU's ceiling for raw to wet blue is 3 GJ a tonne (about 500 kWh for this batch), but that includes heating the building ([BAT conclusions](#sources), table 6).
 
 ### Leather finishing
@@ -248,7 +248,7 @@ Outputs: moulded soles with flash, 20 pairs (`main`).
 Standard labour 120 person-minutes (6 a pair).
 
 - **Compound.** The mix here is about 55% rubber by weight, with silica or clay filler, oil and curatives (*my estimate*). One example of a sole compound has about 1.5 parts of sulphur per hundred of rubber, with accelerators and a silica filler ([shoe sole slides](#sources)). The 13 kg here covers 20 pairs at about 600 g a pair, plus about 8% for flash (*my estimate*). Sulphur and accelerators go in last, on the mill, for 4–6 minutes, so the compound can't start to cure ([University of Moratuwa](#sources)).
-- **Curing.** A patent gives 3–6 minutes at 160–170 °C, within a range of 2–7 minutes; a press maker gives 2–15 minutes generally ([US 4072461](#sources); [Dunkes](#sources)). The press is process-paced: the operator loads one station while the others cure ([Slowing the machines](../../../research-opus5_5/slowing-machines.md#components-works)). A six-station sole press is sold with 8.8 kW of electric heating a station ([made-in-china listing](#sources)).
+- **Curing.** A patent gives 3–6 minutes at 160–170 °C, within a range of 2–7 minutes; a press maker gives 2–15 minutes generally ([US 4072461](#sources); [Dunkes](#sources)). The press is process-paced: the operator loads one station while the others cure ([Slowing the machines](../../research-opus5_5/slowing-machines.md#components-works)). A six-station sole press is sold with 8.8 kW of electric heating a station ([made-in-china listing](#sources)).
 - **Electricity.** About 20 kWh a batch (*my estimate*): the mill's motor, and the press's platens and hydraulics at part duty. A 2025 study found 5.76 kWh a pair for injection-moulded soles ([MDPI](#sources)), a different process. Heating the moulds from cold each morning is setting up, and goes to pooled time.
 
 The labour fits the scenario. With flash grinding, soles take about 8 minutes a pair, or about 5,300 hours a year, against the scenario's 6,000 hours of l for soles.
@@ -264,7 +264,7 @@ Outputs: soles, 20 pairs (`main`); rubber flash and dust, about 1 kg (`waste`, o
 | 2. grind edges | hand | 20 | 1 chemical worker | 1 grinding wheel with dust extraction | 1 |
 | 3. count and pack in crate | hand | 5 | 1 chemical worker | | 2 |
 
-Standard labour 40 person-minutes (2 a pair). Grinding is hand-fed and operator-paced ([Slowing the machines](../../../research-opus5_5/slowing-machines.md#components-works)).
+Standard labour 40 person-minutes (2 a pair). Grinding is hand-fed and operator-paced ([Slowing the machines](../../research-opus5_5/slowing-machines.md#components-works)).
 
 ### Thread works
 
@@ -317,33 +317,19 @@ The textile worker would have about 430 hours of thread and laces a year, a quar
 
 ## For the plans
 
-Suggestions only. Nothing in the plans has been changed except a link to this note.
+What the recipes ask of the plans is now in the gaps, each with a decision or a proposal (moved there 2026-12-13).
 
-- **Lasts travel with the batch.** A last goes into the shoe at the first lasting step and comes out at the last, eight steps later. A [step](../data-model.md#step) lists its machines and tooling for its own minutes only. Lasts behave like the [asset kind](../data-model.md#asset-types) `container`, "moves with the batch": taken when the run starts, returned when a named step ends. The number of sets then limits how many crates can be in lasting at once. With an elapsed time of about 275 minutes and a crate an hour, the factory needs about 6 sets of 20 pairs.
-- **Sizes.** Lasts, cutting dies and sole moulds come one per size, and a crate holds a run of sizes. Phase 1 can ignore sizes: a set of tooling covers one crate's run, and changing moulds and dies between sizes is setting up, in pooled time.
-- **Overnight steps.** The tannery's soaking, liming, tanning and draining run through the night, unattended. The data model already allows a machine step with no crew ([gap 57](../gaps-decided.md#the-data)). The engine must let such a step run outside 08:00–16:00, while hand steps wait for the morning. *Adopted 2026-12-11: see [Steps and shifts](../simulation-engine.md#production).*
-- **Minders.** The twister and the braiding machine need a minder to mend breaks, not a full-time crew. In real mills one person minds several: Marx's "more machinery to tent". The recipes give them a crew of one, because the model has [no share of a person's attention](../work-study.md#several-machines-for-one-person-and-machine-interference). At the shoe chain's volumes the difference is a few hundred hours a year.
-- **The gate's list.** The recipes need several inputs the scenario's gate doesn't list:
-  - insoles, toe puffs, heel stiffeners and shanks (UNIDO's "structural components");
-  - sock lining material;
-  - polyester yarn for the thread and the laces;
-  - fillers and compounding chemicals for the rubber;
-  - acetate tipping film and cones;
-  - tannery chemicals in three groups: beamhouse and tanning, post-tanning, and finishing.
-
-  The data model's units also need a count, `piece`, for hides, eyelets and cones.
-
-  *Adopted 2026-12-11: see the gate's table in [The rest of the economy](../shoe-scenario.md#the-rest-of-the-economy), and `piece` in the [data model](../data-model.md#product).*
-- **Splits as lining.** The tannery's finished suede split is the lining the ILO's project makes from its splits ("suede shoe linings"). Cowhide split is a common real lining, between the better pig, goat and calf linings and the textile of mass-market shoes.
-  - *Enough for about half.* The tannery makes about 2,940 m² of split a year (98 batches × 30 m²). The factory cuts about 6,000 m² of lining (2,000 crates × 3.0 m²), and splits cut with more waste than grain leather, being irregular and thin at the edges. So the splits cover roughly 40–45% of the lining (*my calculation*). A real arrangement that fits is a leather quarter lining at the heel, where the wear is, with a textile vamp lining from the gate. The cutting recipe would then take two lining inputs.
-  - *Where else it would go.* The recipe already finishes the split, and the waste figures assume it is used. If the factory keeps all its lining from the gate, the split needs another destination, such as out through the gate like the offcuts.
-  - *The hours.* The split leaves the grain at step 1 of leather finishing, but the drum, the dryer and the sorting are shared. By the by-product method the split carries only its own steps 14 and 15, about 1.5 hours a batch, and the shared hours stay with the upper leather. Both go into the same shoe, so the hours a pair are the same however they are divided. What the chain saves is the lining the gate no longer supplies, less the split's own work and the chemicals it takes up in the drum.
-  - *For the model.* The existing by-products leave through the gate (offcuts) or loop inside one unit (flash). The split would be the first to pass from one unit to another inside the chain.
-- **The building's own energy.** Heating and lighting a building aren't any batch's, and in a cold climate heating may be the largest use. They are a unit's overhead, like support work. They could go to pooled time, metered by the building rather than by the step. The kWh in the recipes above are the processes' only.
-- **Thread and laces.** Three ways out: (a) bring thread and laces through the gate and drop the textile worker; (b) let the components works make them for the rest of the economy too, sending most of them out through the gate as the shoe factory does its shoes; or (c) keep the small runs and give the textile worker a second employment ([gap 25](../gaps-decided.md#the-data)). Whichever is chosen, the figures in the [components works table](../shoe-scenario.md#components-works-invented-a-year) should come down.
-- **The tannery's crew.** Either revise the tannery to about 2 chemical workers, or keep 5 and give it the ILO's less mechanised recipe, with hand padding and drying on boards. The second is a real choice a council might make, and the books would show its cost.
-
-  *Decided 2026-12-12: the five stay for the proof of concept, with the recipes above unchanged, and the tannery is modernised later. See [gap 76](../gaps-decided.md#the-economics).*
+| Point | Where it went |
+| --- | --- |
+| Overnight steps | Decided: [gap 77](gaps-decided.md#the-data) |
+| The gate's list, and `piece` as a unit | Decided: [gap 78](gaps-decided.md#the-data) |
+| Minders for the twister and the braiding machine | Decided, left for later: [gap 57](gaps-decided.md#the-data) |
+| The tannery's crew | Decided: [gap 76](gaps-decided.md#the-economics) |
+| Lasts that travel with the batch, and drums that stay full between steps | Open: [gap 79](gaps-in-the-brief.md#the-data) |
+| The building's own energy | Open: [gap 80](gaps-in-the-brief.md#the-data) |
+| Splits as lining | Open: [gap 81](gaps-in-the-brief.md#the-economics) |
+| Thread and laces | Open: [gap 82](gaps-in-the-brief.md#the-economics) |
+| Sizes | Open: [gap 83](gaps-in-the-brief.md#the-data) |
 
 ## ledpup's prompt
 
@@ -353,14 +339,14 @@ Suggestions only. Nothing in the plans has been changed except a link to this no
 
 ## Sources
 
-Copies of the reports are kept in [plans/research-docs](../../research-docs/).
+Copies of the reports are kept in [plans/research-docs](../research-docs/).
 
-- **ILO 1982.** International Labour Office and UNIDO, *Small-Scale Manufacture of Footwear*, Technology Series, Technical Memorandum No. 2 (Geneva, 1982; ISBN 92-2-103079-2): chapter II, tables II.4 and II.5. [Local copy](../../research-docs/SMALL-SCALE%20MANUFACTURE%20OF%20FOOTWEAR.pdf), from [UNIDO](https://downloads.unido.org/ot/47/92/4792953/10001-15000_12099.pdf).
-- **ILO tanning.** International Labour Office and UNIDO, *Tanning of Hides and Skins*, Technical Memorandum No. 1 (Geneva, 1981; UNIDO edition 1982, UNIDO/IS.326): chapter IV, the 200-hides-a-day project. [Local copy](../../research-docs/TANNING%20OF%20HIDES%20AND%20SKINS.pdf), from [UNIDO](https://downloads.unido.org/ot/47/92/4792620/10001-15000_11749.pdf).
-- **UNIDO 2000.** Ferenc Schmél, *Structure of Production Costs in Footwear Manufacture*, UNIDO Leather and Leather Products Industry Panel, 14th session, Zlín, December 2000. [Local copy](../../research-docs/STRUCTURE%20OF%20PRODUCTION%20COSTS%20IN%20FOOTWEAR%20MANUFACTURE.pdf), from [leatherpanel.org](https://leatherpanel.org/sites/default/files/publications-attachments/structure_of_production_costs_in_footwear_manufacture.pdf).
-- **Bally 1993.** Bally International for UNIDO, *Transfer of Technology in Footwear Manufacture and Quality Control: Appraisal Mission of Hungarian Footwear Industry*, project UC/HUN/92/195, May 1993. [Local copy](../../research-docs/APPRAISAL%20MISSION%20OF%20HUNGARIAN%20FOOTWEAR%20INDUSTRY.pdf), from [UNIDO](https://downloads.unido.org/ot/48/04/4804994/20001-_20398.pdf).
-- **BREF.** European Commission, Joint Research Centre, *Best Available Techniques (BAT) Reference Document for the Tanning of Hides and Skins* (2013): figure 3.1, tables 1.3, 3.2, 3.22 and 4.26. [Local copy](../../research-docs/BEST%20AVAILABLE%20TECHNIQUES%20REFERENCE%20DOCUMENT%20FOR%20THE%20TANNING%20OF%20HIDES%20AND%20SKINS.pdf), from [INERIS](https://aida.ineris.fr/sites/aida/files/documents-bref/TAN_BREF_022013.pdf).
-- **BAT conclusions.** Commission Implementing Decision 2013/84/EU of 11 February 2013, *Official Journal* L 45, 16 February 2013: tables 1 (water) and 6 (energy). [Local copy](../../research-docs/BAT%20CONCLUSIONS%20FOR%20THE%20TANNING%20OF%20HIDES%20AND%20SKINS.pdf), from [EUR-Lex](https://eur-lex.europa.eu/eli/dec_impl/2013/84/oj/eng).
+- **ILO 1982.** International Labour Office and UNIDO, *Small-Scale Manufacture of Footwear*, Technology Series, Technical Memorandum No. 2 (Geneva, 1982; ISBN 92-2-103079-2): chapter II, tables II.4 and II.5. [Local copy](../research-docs/SMALL-SCALE%20MANUFACTURE%20OF%20FOOTWEAR.pdf), from [UNIDO](https://downloads.unido.org/ot/47/92/4792953/10001-15000_12099.pdf).
+- **ILO tanning.** International Labour Office and UNIDO, *Tanning of Hides and Skins*, Technical Memorandum No. 1 (Geneva, 1981; UNIDO edition 1982, UNIDO/IS.326): chapter IV, the 200-hides-a-day project. [Local copy](../research-docs/TANNING%20OF%20HIDES%20AND%20SKINS.pdf), from [UNIDO](https://downloads.unido.org/ot/47/92/4792620/10001-15000_11749.pdf).
+- **UNIDO 2000.** Ferenc Schmél, *Structure of Production Costs in Footwear Manufacture*, UNIDO Leather and Leather Products Industry Panel, 14th session, Zlín, December 2000. [Local copy](../research-docs/STRUCTURE%20OF%20PRODUCTION%20COSTS%20IN%20FOOTWEAR%20MANUFACTURE.pdf), from [leatherpanel.org](https://leatherpanel.org/sites/default/files/publications-attachments/structure_of_production_costs_in_footwear_manufacture.pdf).
+- **Bally 1993.** Bally International for UNIDO, *Transfer of Technology in Footwear Manufacture and Quality Control: Appraisal Mission of Hungarian Footwear Industry*, project UC/HUN/92/195, May 1993. [Local copy](../research-docs/APPRAISAL%20MISSION%20OF%20HUNGARIAN%20FOOTWEAR%20INDUSTRY.pdf), from [UNIDO](https://downloads.unido.org/ot/48/04/4804994/20001-_20398.pdf).
+- **BREF.** European Commission, Joint Research Centre, *Best Available Techniques (BAT) Reference Document for the Tanning of Hides and Skins* (2013): figure 3.1, tables 1.3, 3.2, 3.22 and 4.26. [Local copy](../research-docs/BEST%20AVAILABLE%20TECHNIQUES%20REFERENCE%20DOCUMENT%20FOR%20THE%20TANNING%20OF%20HIDES%20AND%20SKINS.pdf), from [INERIS](https://aida.ineris.fr/sites/aida/files/documents-bref/TAN_BREF_022013.pdf).
+- **BAT conclusions.** Commission Implementing Decision 2013/84/EU of 11 February 2013, *Official Journal* L 45, 16 February 2013: tables 1 (water) and 6 (energy). [Local copy](../research-docs/BAT%20CONCLUSIONS%20FOR%20THE%20TANNING%20OF%20HIDES%20AND%20SKINS.pdf), from [EUR-Lex](https://eur-lex.europa.eu/eli/dec_impl/2013/84/oj/eng).
 - **Footwear.**
   - [Coats, men's formal shoes](https://www.coats.com/en/industries/footwear/applications/dress-and-casual/mens-formal-shoes/): thread and ticket by seam.
   - [Coats thread consumption guide](https://www.scribd.com/doc/132579890/Thread-Consumption-Guide-doc): allowance for waste.
@@ -379,8 +365,8 @@ Copies of the reports are kept in [plans/research-docs](../../research-docs/).
   - [madehow, Shoelace](https://www.madehow.com/Volume-6/Shoelace.html); [braider listing](https://www.alibaba.com/product-introduction/High-Speed-16-32-48-Spindle_1600633697491.html): braiding and tipping.
 
   Vendor and patent figures say what is possible, not common practice.
-- **Related notes.** [Slowing the machines](../../../research-opus5_5/slowing-machines.md); [Work study](../work-study.md); [the economic model's shoe chain](../../../research-opus5_5/fundamental-principles-economic-model.md#following-a-shoe-through-the-chain).
+- **Related notes.** [Slowing the machines](../../research-opus5_5/slowing-machines.md); [Work study](work-study.md); [the economic model's shoe chain](../../research-opus5_5/fundamental-principles-economic-model.md#following-a-shoe-through-the-chain).
 
 ---
 
-[↑ Simulator plans](../README.md#research)
+[↑ Simulator plans](README.md)

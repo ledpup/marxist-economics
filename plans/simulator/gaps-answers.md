@@ -633,7 +633,7 @@ While Claude was revising the plans:
 
 ## 2026-12-12: the tannery's crew, and materials made from oil (gap 76)
 
-*Context:* the [recipes note](research/shoe-chain-recipes.md#summary) found the tannery overstaffed for modern methods: about two chemical workers would do, not the scenario's five. It offered two ways out: cut the crew to two, or keep five and give them the ILO's less mechanised recipe.
+*Context:* the [recipes note](shoe-chain-recipes.md#summary) found the tannery overstaffed for modern methods: about two chemical workers would do, not the scenario's five. It offered two ways out: cut the crew to two, or keep five and give them the ILO's less mechanised recipe.
 
 > overstaffed: yes, the original data was from 1930 or 1935. Keep it overstaffed for the proof of concept. We can modernise it once I know the numbers add up. Admittedly, this causes a schism as we're using modern materials from petroleum but with staff numbers from the pre-petroleum age. Under socialism some of the oil-based products would have to be cut from the production process. Right now we're burning through the carboniferous and wrecking the planet in the process. Socialists would prefer a society that doesn't sacrifice the planet for profit.
 

@@ -136,7 +136,7 @@ The book has no line for design: the designer's hours are in its l. The book che
 
 The "energy and water" line comes from the power station and the waterworks, and includes treating the tannery's effluent. Its split is *to fill in*.
 
-The 7,500 hours and the five chemical workers are about three times what the [recipes](research/shoe-chain-recipes.md#how-many-workers) need. They are kept for the proof of concept, and the hours the recipes don't use are booked as waiting ([gap 76](gaps-decided.md#the-economics)).
+The 7,500 hours and the five chemical workers are about three times what the [recipes](shoe-chain-recipes.md#how-many-workers) need. They are kept for the proof of concept, and the hours the recipes don't use are booked as waiting ([gap 76](gaps-decided.md#the-economics)).
 
 ### Components works (*invented*, a year)
 
@@ -152,7 +152,7 @@ To fill in: the split for thread and laces, the power station, the waterworks, t
 
 To fill in, per function: inputs and outputs per batch; its [steps](data-model.md#step), each with its kind, minutes, crew, equipment and the steps it waits for ([gap 57](gaps-decided.md#the-data)); electricity (kWh) and water (m³) among the inputs, and effluent (m³) among the outputs, as waste. A batch is a crate of 20 pairs (8 a day).
 
-Drafts for the ten functions of the shoe chain, with their sources and what they imply for the figures above, are in [Recipes for the shoe chain](research/shoe-chain-recipes.md).
+Drafts for the ten functions of the shoe chain, with their sources and what they imply for the figures above, are in [Recipes for the shoe chain](shoe-chain-recipes.md).
 
 ## Starting from money
 
@@ -188,7 +188,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 
 - **Supplies** at fixed production times, converted from the scenario's estimated money prices by the key number on day one, and not converted again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md#opening-figures-for-the-shoe-scenario)). The gate is the model's explicit outside: it is not followed, and after day one it keeps the converted hours, and money is not used again ([gap 52](gaps-decided.md#the-economics)). It supplies the inputs of the chain's recipes in the table below, fuel for the lorries, replacement machines, medical supplies, and the households' daily basket (food, clothes other than shoes; heat is electric, from the power station).
 
-  The inputs the [recipes](research/shoe-chain-recipes.md) need from the gate:
+  The inputs the [recipes](shoe-chain-recipes.md) need from the gate ([gap 78](gaps-decided.md#the-data)):
 
   | To | Product | Unit |
   | --- | --- | --- |
@@ -219,7 +219,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
   | Shoe factory | Finishing cream and wax | kg |
   | Shoe factory | Boxes, with tissue | box |
 
-  About half the lining could come from the tannery's finished split instead, and thread and laces could come through the gate, which would drop the yarn and the textile worker's other inputs. Both are *to decide* ([Recipes: for the plans](research/shoe-chain-recipes.md#for-the-plans)).
+  About half the lining could come from the tannery's finished split instead, and thread and laces could come through the gate, which would drop the yarn and the textile worker's other inputs. Both are *to decide* ([gaps 81 and 82](gaps-in-the-brief.md#the-economics)).
 - **Receives** the shoes the town doesn't buy (nearly all of them: about 125 people buy one pair a year each, against 160 pairs a day) and the leather offcuts.
 - Keeps books like any unit. Over a period, what it receives and what it supplies should roughly match: that is simple reproduction for the town as a whole. The difference is shown, not hidden.
 
