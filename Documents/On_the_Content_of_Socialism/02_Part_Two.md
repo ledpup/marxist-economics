@@ -13,7 +13,7 @@ next: 03_Part_Three.md
 
 # Part Two
 
-## [Introduction]
+## Introduction
 
 The development of modern society and what has happened to the working-class movement over the last 100 years (and in particular since 1917) have compelled us to make a radical revision of the ideas on which that movement has been based.
 
@@ -85,7 +85,7 @@ As for the substance of the text, we have deliberately reduced historical and li
 
 In the first chapter of his book *The Workers’ Councils* (Melbourne, 1950), Anton Pannekoek develops a similar analysis of the problems confronting socialist society. On fundamental issues, our points of view are very close.)
 
-### [Institutions That People Can Understand and Control]
+### Institutions That People Can Understand and Control
 
 The guiding principle of our effort to elaborate the content of socialism is as follows: Workers’ management will be possible only if people’s attitudes to social organization alter radically. This in turn will take place only if the institutions embodying this organization become a *meaningful* part of their real daily lives. Just as work will have a meaning only when people *understand* and *dominate* it, so will the institutions of socialist society have to become *understandable* and *controllable*. (Bakunin once described the problem of socialism as being one of “integrating individuals into structures that they can understand and control.”)
 
@@ -97,7 +97,7 @@ Under socialism, people will dominate the workings and institutions of society, 
 
 “In full knowledge of the relevant facts”: In these few words lies the whole problem of democracy.[^29] It is meaningless to ask people to voice their opinions if they are not aware of the relevant facts. This has long been stressed by the reactionary or fascist critics of bourgeois “democracy,” and even by the most cynical Stalinist.[^30] It is obvious that bourgeois democracy is a farce, if only because literally *nobody* in capitalist society can express an opinion in knowledge of the relevant facts, least of all the mass of the people from whom political and economic realities and the real meaning of the questions asked are systematically hidden. But the answer is not to vest power in the hands of a few incompetent and uncontrollable bureaucrats. The answer is to transform social reality in such a way that essential data and fundamental problems are understood by everyone, enabling everyone to express opinions in full knowledge of the relevant facts.
 
-### [Direct Democracy and Centralization]
+### Direct Democracy and Centralization
 
 To decide means to decide for oneself. To decide who is to decide already is not quite deciding for oneself. The only total form of democracy is therefore *direct democracy*. And the factory council exercises authority and replaces the factory’s general assembly only when the latter is not in session.[^31]
 
@@ -119,7 +119,7 @@ The reason is obvious: If one fragments any institution accomplishing a signific
 
 Socialist society therefore will have to provide a socialist solution to the problem of centralization. This answer can only be the assumption of power by a federation of workers’ councils and the institution of a central assembly of councils and of a council government. We will see further on that such an assembly and such a government do not signify a *delegation* of popular power but are, on the contrary, an *expression* of that power. At this stage we only want to discuss the principles that will govern the relationship of such bodies to the local councils and other grass-roots groups. These principles are important, for they will affect the functioning of all institutions in a socialist society.
 
-### [The Flow of Information and Decisions]
+### The Flow of Information and Decisions
 
 In a society where the people have been robbed of political power and where this power is in the hands of a centralizing authority, the essential relationship between this authority and its subordinate organs (and ultimately, the people) can be summed up as follows: Channels of communication from the base to the summit only transmit *information*, whereas channels from the summit to the base transmit *decisions* (plus, perhaps, that minimum of information deemed necessary for the understanding and execution of the decisions made at the summit). The whole setup expresses not only a monopoly of power by the summit — a monopoly of decision-making authority — but also a monopoly of the *conditions* necessary for the exercise of power. The summit alone has the “sum total” of information needed to evaluate and decide. In modern society it can only be by accident that any individual or body gains access to information other than that relating to his immediate milieu. The system seeks to avoid, or at any rate it does not encourage, such “accidents.”
 
@@ -187,7 +187,7 @@ Socialist society, therefore, will not be afflicted with any kind of technical c
 
 ## Workers’ Management: The Factory
 
-### [Functions]
+### Functions
 
 It is well known that workers can organize their own work at the level of a workshop or of part of a factory. Bourgeois industrial sociologists not only recognize this fact but point out that “primary groups” of workers often get on with their job better if management leaves them alone and doesn’t constantly try to “direct” them.[^35]
 
@@ -201,13 +201,13 @@ The most useful way of discussing this problem is not to weigh up, in the abstra
 
 Present managerial functions are of four main types and we will discuss them in turn.
 
-***1. [Coercive functions.]*** These functions, and the jobs that go along with them (supervisors, foremen, part of the “personnel” department) will be done away with, purely and simply. Each group of workers is quite capable of disciplining itself. It also is capable of granting authority to people drawn from its own ranks should it feel this to be needed for the carrying out of a particular job.
+***1. Coercive functions.*** These functions, and the jobs that go along with them (supervisors, foremen, part of the “personnel” department) will be done away with, purely and simply. Each group of workers is quite capable of disciplining itself. It also is capable of granting authority to people drawn from its own ranks should it feel this to be needed for the carrying out of a particular job.
 
-***2. [Administrative functions.]*** These relate to jobs that, in themselves, are in no way managerial in character, but involve rather the execution of tasks necessary to the functioning of the company without being directly connected with the manufacturing process. Most of these jobs are now carried out in “offices [*bureaux*].” Among them are accountancy and the “commercial” and “general” services of the company. The development of modern production has divided up, compartmentalized, and socialized this work, just as it has done to production itself. Nine-tenths of people working in offices attached to factories carry out compartmentalized tasks of execution. Throughout their life they will do little else. Important changes will have to be brought about here.
+***2. Administrative functions.*** These relate to jobs that, in themselves, are in no way managerial in character, but involve rather the execution of tasks necessary to the functioning of the company without being directly connected with the manufacturing process. Most of these jobs are now carried out in “offices [*bureaux*].” Among them are accountancy and the “commercial” and “general” services of the company. The development of modern production has divided up, compartmentalized, and socialized this work, just as it has done to production itself. Nine-tenths of people working in offices attached to factories carry out compartmentalized tasks of execution. Throughout their life they will do little else. Important changes will have to be brought about here.
 
 The capitalist structure of the factory generally results in considerable over-staffing of these areas,[^39] and a socialist reorganization probably will result in a substantial savings of labor in these fields. Some of these departments will not only diminish in size, but will witness a radical transformation of their functions. In the last few years, “commercial services” have everywhere grown enormously. In a planned socialist economy, they will be concerned mainly with the bookkeeping aspects of obtaining supplies and making deliveries. They will be in contact with similar departments in supply factories and with stores that sell to consumers. Once the necessary transformations have been brought about, offices will be considered “workshops” like all others, organizing their own work and keeping in contact with other shops for purposes of coordination. They will enjoy no particular rights by virtue of the nature of their work. They have, in fact, no such rights today, and it is as a result of other factors (the division between manual and “intellectual” labor, the more pronounced hierarchy found in offices) that individuals heading up these departments sometimes can rise to the summit of the genuine “management” of the company.
 
-***3. [Technical functions.]*** These are at present carried out by people ranging from consultant engineers to draftsmen. Here too, modern industry has created a “collective” apparatus in which work is divided up and socialized, and which is made up nine-tenths of executants working in compartmentalized jobs. But while pointing this out in relation to what goes on *within* these particular departments, we must recognize too that these departments carry out managerial functions in relation to the rest of the factory — areas directly related to production. Once production targets have been set, it is this collective technical apparatus that selects — or is charged with selecting — the appropriate ways and means, looks into the necessary changes in tooling, determines the sequence and the details of various operations, etc. In theory, the production areas merely carry out the instructions issued from the technical departments. Supposedly, a complete separation exists between those who draw up the plans and those who are charged with carrying them out under the concrete conditions of mass production.
+***3. Technical functions.*** These are at present carried out by people ranging from consultant engineers to draftsmen. Here too, modern industry has created a “collective” apparatus in which work is divided up and socialized, and which is made up nine-tenths of executants working in compartmentalized jobs. But while pointing this out in relation to what goes on *within* these particular departments, we must recognize too that these departments carry out managerial functions in relation to the rest of the factory — areas directly related to production. Once production targets have been set, it is this collective technical apparatus that selects — or is charged with selecting — the appropriate ways and means, looks into the necessary changes in tooling, determines the sequence and the details of various operations, etc. In theory, the production areas merely carry out the instructions issued from the technical departments. Supposedly, a complete separation exists between those who draw up the plans and those who are charged with carrying them out under the concrete conditions of mass production.
 
 Up to a point, all this is based on something real. Today, both specialization and technical and scientific competence are the privilege of a minority. But it does not follow at all that the best way to use this expertise is to leave it to the “experts” to decide everything about the production process. Competence is, by definition, restricted in its scope. Outside his particular sector, or outside the particular processes he is familiar with, the technician is no better equipped to make a responsible decision than anyone else. Even within his own field, his viewpoint is inevitably limited. He will often know little about other sectors and may tend to minimize their importance although these sectors have a definite bearing on his own. Moreover — and this is more important — the technician is separated from the real process of production.
 
@@ -231,11 +231,11 @@ Some technicians already at the top, or on their way there, will side squarely w
 
 It is therefore extremely likely that workers’ power in the factory, after having swept aside a small number of technical bureaucrats, will find support among a substantial number of other technicians. It should succeed, without major conflict, in integrating the remainder into the cooperative network of the factory.
 
-***4. [Truly managerial functions.]*** The people “consulted” by a company chairman or managing director before he makes an important decision usually number less than a dozen, even in the largest of firms. This very narrow stratum of management has two main tasks. On the one hand, it has to make decisions concerning investment, stocks, output, etc., in relation to market fluctuations and long-term prospects. On the other hand, it has to “coordinate” the various differences between various segments of the bureaucratic apparatus.
+***4. Truly managerial functions.*** The people “consulted” by a company chairman or managing director before he makes an important decision usually number less than a dozen, even in the largest of firms. This very narrow stratum of management has two main tasks. On the one hand, it has to make decisions concerning investment, stocks, output, etc., in relation to market fluctuations and long-term prospects. On the other hand, it has to “coordinate” the various differences between various segments of the bureaucratic apparatus.
 
 Some of these functions will disappear altogether in a planned economy, in particular those related to the fluctuations of the market (scale of production, levels of investment, etc.). Others would be considerably reduced: Coordinating the different shops of a factory would be much easier if the producers organized their own work and if different groups, shops, or departments could contact each other directly. Still other functions might be enhanced, such as genuine discussions of what might be possible in the future, or of how to do things, or about the present or future role of the enterprise in the overall development of the economy.
 
-### [Institutions]
+### Institutions
 
 Under socialism, “managerial” tasks at *factory* level could be carried out by two bodies:
 
@@ -245,11 +245,11 @@ b) *The general assembly* of all those who work in the plant, whether manual wor
 
 This general assembly will embody the restoration of direct democracy into what should, in modern society, be its basic unit: the place of work. The assembly will have to ratify all but routine decisions of the factory council. It will be empowered to question, challenge, amend, reject, or endorse any decision made by the council. The general assembly itself will decide on all sorts of questions to be submitted to the council. The assembly will meet regularly, say, one or two days each month. There will, in addition, exist procedures for calling such general assemblies, if this is wanted by a given number of workers, shops, or delegates.
 
-## [The Content of Workers’ Management at Factory Level]
+## The Content of Workers’ Management at Factory Level
 
 What will be the *actual* content of workers’ management at the factory level, the permanent tasks it will have to accomplish? It will help us to discuss this problem if we differentiate schematically between the static and the dynamic aspects of workers’ management.
 
-### [Immediate Content]
+### Immediate Content
 
 Looked at in a static way, the overall plan might allocate to a given enterprise a target to be achieved within a given period of time (we will examine further on how such targets are to be determined). The general means to be allocated to the enterprise (to achieve its target) also will be broadly outlined by the plan. For example, the plan will decide that the annual production of a given automobile factory should be so many cars and that for this purpose such and such a quantity of raw materials, power, machinery, etc., should be made available. At the same time, it will set how many work hours (in other words, the number of workers, since the length of the workday is fixed) will be allocated to achieve this goal.
 
@@ -263,7 +263,7 @@ Autonomy also is limited in relation to available material *means*. The workers 
 
 On a small scale, this happens even today in integrated engineering factories (car factories, for instance), where a substantial part of the tooling utilized in one shop may be made in another shop of the same factory. Close cooperation between plants making machine tools and plants using them could quickly lead to considerable changes in the means of production currently used.[^40]
 
-### [Subsequent Possibilities]
+### Subsequent Possibilities
 
 Let us now take a look at workers’ management at the factory level in its dynamic aspect, i.e., the function of workers’ management in *developing and transforming* socialist production. More precisely, let us look at how the development and transformation of socialist production will become the *primary objective* of workers’ management. Everything we have suggested so far will now have to be reexamined. In this way we shall see how the limits to autonomy will gradually be pushed back.
 
@@ -291,7 +291,7 @@ The residues of capitalism’s division of labor gradually will have to be elimi
 
 ## Simplification and Rationalization of General Economic Problems
 
-### [Simplification and Rationalization of Data]
+### Simplification and Rationalization of Data
 
 The functioning of the socialist economy implies that the producers themselves will consciously manage all economic activity. This management will be exercised at all levels, and in particular at the overall or central level. It is completely illusory to believe that either a central bureaucracy left to itself or even a bureaucracy “controlled” by the workers could guide the economy toward socialism. Such a bureaucracy could only lead society toward new forms of exploitation. It is also wrong to think that “automatic” objective mechanisms could be established that, like the automatic pilot of a modern jet airplane, could at each moment direct the economy in the desired direction. It is just as impossible for an “enlightened” bureaucracy, the mechanisms of a “true market” (supposedly restored to its pristine and original, precapitalist, purity), or the regulatory control afforded by some electronic supercomputer to achieve such an ideal end. Any plan presupposes a fundamental decision on the rate of growth of the economy, and this in turn depends essentially on decisions concerning the distribution of the social product between investment and consumption.
 
@@ -305,7 +305,7 @@ A condensation of this type is *possible*, first, because there is at least a ra
 
 A discussion of the relevant devices, techniques, and possibilities is therefore indispensable, starting right now. They enable us to carry out a vast clearing of ground. Without them, workers’ management would collapse under the weight of the very subject matter it ought to be getting a handle on. The content of such a discussion is in no sense a “purely technical” one, and at each stage we will be guided by the general principles already outlined here.
 
-### [The “Plan Factory”]
+### The “Plan Factory”
 
 A production plan, whether it deals with one factory or the economy as a whole, is a type of reasoning (made up of a great number of secondary arguments). It can be boiled down to two premises and one conclusion. The two premises are the material means initially at one’s disposal (equipment, stocks, labor, etc.) and the target one is aiming at (production of so many specified objects and services, within a given period of time). We will refer to these premises as the “*initial conditions*” and the “*ultimate target*.” The “conclusion” is the path to be followed from initial conditions to ultimate target. In practice this means a certain number of intermediate products to be made within a given period. We will call these conclusions the “*intermediate targets*.”
 

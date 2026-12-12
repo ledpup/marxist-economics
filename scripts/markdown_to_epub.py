@@ -6,7 +6,8 @@
     python scripts/markdown_to_epub.py Documents/<slug>.md --split 2 --part "Part I"
     python scripts/markdown_to_epub.py --out-dir somewhere --no-cover
 
-Output goes to epub/<slug>.epub (epub/<slug>-Part_I.epub for one part). For a Kindle, send the file with Send to
+Output goes to epub/<slug>.epub (epub/<slug>-Part_I.epub for one part, or
+the `name` BOOKS gives). For a Kindle, send the file with Send to
 Kindle (the app, amazon.com/sendtokindle, or by email): Amazon converts the
 EPUB and delivers it to older Kindles too. Kindles can't open an EPUB copied
 over USB; convert it to AZW3 with Calibre for that.
@@ -58,41 +59,70 @@ from markdown_header import read_front_matter, split_front_matter
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# The books built when no file is named: the PDF whose first page is the
-# cover, the deepest heading level that starts a chapter, and (for a book
-# wanted in part) the start of the `# ` heading of the one part to build.
-BOOKS = {
-    "Documents/fundamental_principles_of_communist_production_and_distribution.md": {
-        "cover": "PDFs/FUNDAMENTAL PRINCIPLES OF COMMUNIST PRODUCTION AND DISTRIBUTION.pdf",
-        "split": 1},
-    "Documents/towards_a_new_socialism.md": {
-        "cover": "PDFs/TOWARDS A NEW SOCIALISM.pdf", "split": 1},
-    "Documents/Pannekoek-Workers_Councils.md": {
-        "cover": "PDFs/Pannekoek-WORKERS' COUNCILS.pdf", "split": 2},
-    # The text is from marxists.org; the cover is the front (right) half of
-    # the first page of a scan of the 1972 pamphlet, which shows both covers.
-    "Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md": {
-        "cover": "PDFs/WORKERS' COUNCILS AND THE ECONOMICS OF A SELF-MANAGED SOCIETY.pdf",
-        "cover_clip": (0.5, 0, 1, 1), "split": 1},
+# The books built when no file is named, each from one single-file text (`md`):
+# the PDF or image for the cover, the deepest heading level that starts a
+# chapter, and (for a book wanted in part) the start of the `# ` heading of
+# the one part to build. `name` replaces the output file's name (the Markdown
+# file's stem, plus the part) and `title` the book's title, for a text built
+# into more than one book or one translated twice. `titlepage` replaces the
+# source's title page and the part's heading, for a part that is a work in
+# its own right; `titlepage_source` gives the first line of the source title
+# page's lines to keep after it, and the line that ends them.
+BOOKS = [
+    {"md": "Documents/fundamental_principles_of_communist_production_and_distribution.md",
+     "cover": "PDFs/FUNDAMENTAL PRINCIPLES OF COMMUNIST PRODUCTION AND DISTRIBUTION.pdf",
+     "split": 1},
+    {"md": "Documents/towards_a_new_socialism.md",
+     "cover": "PDFs/TOWARDS A NEW SOCIALISM.pdf", "split": 1},
+    {"md": "Documents/Pannekoek-Workers_Councils.md",
+     "cover": "PDFs/Pannekoek-WORKERS' COUNCILS.pdf", "split": 2},
+    # Castoriadis's text in two translations. Brinton's is from marxists.org;
+    # the cover is the front (right) half of the first page of a scan of the
+    # 1972 pamphlet, which shows both covers.
+    {"md": "Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md",
+     "name": "Workers_Councils_and_the_Economics_of_a_Self-Managed_Society-Brinton_translation",
+     "title": "Workers' Councils and the Economics of a Self-Managed Society (Brinton translation)",
+     "cover": "PDFs/WORKERS' COUNCILS AND THE ECONOMICS OF A SELF-MANAGED SOCIETY.pdf",
+     "cover_clip": (0.5, 0, 1, 1), "split": 1},
+    # Curtis's is Part Two of On the Content of Socialism, printed in Political
+    # and Social Writings, vol. 2, not as a book of its own, so it has no cover.
+    # Its title page has Brinton's title, then the source's lines on Part 2.
+    {"md": "Documents/On_the_Content_of_Socialism.md",
+     "name": "Workers_Councils_and_the_Economics_of_a_Self-Managed_Society-Curtis_translation",
+     "title": "Workers' Councils and the Economics of a Self-Managed Society (Curtis translation)",
+     "split": 2, "part": "Part Two",
+     "titlepage": """# Workers’ Councils and the Economics of a Self-Managed Society
+
+**Cornelius Castoriadis**
+
+Translated by David Ames Curtis
+
+*Curtis’s translation was published as Part Two of “On the Content of
+Socialism,” in Castoriadis’s* Political and Social Writings, *vol. 2
+(Minneapolis: University of Minnesota Press, 1988), pp. 90–154. This book
+takes its title from Maurice Brinton’s earlier translation (London:
+Solidarity, 1972).*
+""",
+     "titlepage_source": ("**Part 2**", "**Part 3**")},
     # The text is from SI Online; the cover is Elephant Editions' 1990
     # edition of Sharkey's translation (chapters 1 and 2), from Open Library.
-    "Documents/From_Wildcat_Strike_to_Total_Self-Management.md": {
-        "cover": "covers/From_Wildcat_Strike_to_Total_Self-Management.jpg", "split": 1},
+    {"md": "Documents/From_Wildcat_Strike_to_Total_Self-Management.md",
+     "cover": "covers/From_Wildcat_Strike_to_Total_Self-Management.jpg", "split": 1},
     # Part I only ("Marxism and Revolutionary Theory"). The cover is the top of
     # the scan's title page, above a library's barcode label.
-    "Documents/The_Imaginary_Institution_of_Society.md": {
-        "cover": "PDFs/Castoriadis-The_Imaginary_Institution_of_Society.pdf",
-        "cover_clip": (0, 0, 1, 0.6), "split": 2, "part": "Part I"},
+    {"md": "Documents/The_Imaginary_Institution_of_Society.md",
+     "cover": "PDFs/Castoriadis-The_Imaginary_Institution_of_Society.pdf",
+     "cover_clip": (0, 0, 1, 0.6), "split": 2, "part": "Part I"},
     # The text is from Knabb's website; the cover is PM Press's 2024 edition.
-    "Documents/The_Society_of_the_Spectacle.md": {
-        "cover": "covers/The_Society_of_the_Spectacle.jpg", "split": 1},
+    {"md": "Documents/The_Society_of_the_Spectacle.md",
+     "cover": "covers/The_Society_of_the_Spectacle.jpg", "split": 1},
     # The text is from the Anarchist Library; it was never published as a
     # book of its own (Curtis printed its parts in Political and Social
     # Writings, vols. 1 and 2), so it has no cover. `# ` headings are parts.
-    "Documents/On_the_Content_of_Socialism.md": {"split": 2},
-    "Documents/Eclipse_and_Re-emergence_of_the_Communist_Movement.md": {
-        "cover": "PDFs/ECLIPSE AND RE-EMERGENCE OF THE COMMUNIST MOVEMENT.pdf", "split": 1},
-}
+    {"md": "Documents/On_the_Content_of_Socialism.md", "split": 2},
+    {"md": "Documents/Eclipse_and_Re-emergence_of_the_Communist_Movement.md",
+     "cover": "PDFs/ECLIPSE AND RE-EMERGENCE OF THE COMMUNIST MOVEMENT.pdf", "split": 1},
+]
 
 LANGUAGE = "en"
 
@@ -160,18 +190,23 @@ def split_chapters(markdown, split=1):
     return ["\n".join(p).strip() + "\n" for p in parts]
 
 
-def read_markdown(md_path, part=None):
+def read_markdown(md_path, part=None, titlepage=None):
     """The file's text without its YAML front matter, which is metadata for
     readers of the Markdown, not part of the book. With `part`, only the
-    title page and the `# ` section whose heading starts with it."""
+    title page and the `# ` section whose heading starts with it; with
+    `titlepage` too, that title page (a BOOKS entry's) in place of the
+    source's and of the part's heading."""
     text = split_front_matter(md_path.read_text(encoding="utf-8"))[1]
-    return select_part(text, part)[0] if part else text
+    return select_part(text, part, titlepage)[0] if part else text
 
 
-def select_part(markdown, part):
+def select_part(markdown, part, titlepage=None):
     """(title page plus the `# ` section whose heading starts with `part`, that
     heading). The title page is everything before the second `# ` heading; the
-    part's heading is added to it, so that it says what the book holds."""
+    part's heading is added to it, so that it says what the book holds.
+    `titlepage` is (Markdown, (first line, end line)): it replaces the title
+    page and the part's heading, and is followed by the source title page's
+    lines from the first line (not included) to the end line."""
     sections, fenced = [[]], False
     for line in markdown.splitlines():
         if line.lstrip().startswith(("```", "~~~")):
@@ -184,6 +219,13 @@ def select_part(markdown, part):
     if len(found) != 1:
         sys.exit(f"--part {part!r} matches {len(found)} '# ' headings")
     heading = found[0][0][2:].strip()
+    if titlepage:
+        page, (first, end) = titlepage
+        lines = [l.rstrip() for l in sections[0]]
+        if first not in lines or end not in lines:
+            sys.exit(f"the title page has no line {first!r} or {end!r}")
+        kept = sections[0][lines.index(first) + 1:lines.index(end)]
+        return page.rstrip() + "\n\n" + "\n".join(kept).rstrip() + "\n\n" + "\n".join(found[0][1:]) + "\n", heading
     title_page = "\n".join(sections[0]).rstrip() + f"\n\n*{heading}*\n\n"
     return title_page + "\n".join(found[0]) + "\n", heading
 
@@ -309,8 +351,8 @@ class Chapter:
         return self.headings[0][1] if self.headings else self.filename
 
 
-def build_chapters(md_path, md, split, part=None):
-    text, defs = extract_definitions(read_markdown(md_path, part))
+def build_chapters(md_path, md, split, part=None, titlepage=None):
+    text, defs = extract_definitions(read_markdown(md_path, part, titlepage))
     parts = split_chapters(text, split)
     placed, images, chapters = set(), {}, []
     for n, part in enumerate(parts):
@@ -450,17 +492,20 @@ def ncx(items, title, book_id, depth):
 """
 
 
-def build_epub(md_path, out_dir, cover_file, split=1, cover_clip=None, part=None):
+def build_epub(md_path, out_dir, cover_file, split=1, cover_clip=None, part=None,
+               out_name=None, book_title=None, titlepage=None):
     md_path = Path(md_path).resolve()
     slug = md_path.stem
-    chapters, images = build_chapters(md_path, make_renderer(), split, part)
-    title, authors = title_and_authors(md_path, split_chapters(read_markdown(md_path, part), split)[0])
+    chapters, images = build_chapters(md_path, make_renderer(), split, part, titlepage)
+    title, authors = title_and_authors(md_path, split_chapters(read_markdown(md_path, part, titlepage), split)[0])
     if part:
         # "Marxism and Revolutionary Theory (The Imaginary Institution of Society, Part I)"
         heading = select_part(read_markdown(md_path), part)[1]
         label, _, name = heading.partition(": ")
         title = f"{name} ({title}, {label})" if name else f"{title}: {heading}"
         slug = f"{slug}-{re.sub(r'[^A-Za-z0-9]+', '_', label).strip('_')}"
+    slug = out_name or slug
+    title = book_title or title
     book_id = f"urn:uuid:{uuid.uuid5(uuid.NAMESPACE_URL, 'marxist-economics/' + slug)}"
     modified = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     cover = render_cover(cover_file, cover_clip) if cover_file else None
@@ -547,17 +592,28 @@ def main():
                          "(such as 'Part I'), written to epub/<slug>-<part>.epub")
     args = ap.parse_args()
 
-    inputs = args.markdown or list(BOOKS)
-    for name in inputs:
-        path = (ROOT / name) if not Path(name).is_absolute() else Path(name)
-        key = path.resolve().relative_to(ROOT).as_posix() if path.resolve().is_relative_to(ROOT) else None
-        book = BOOKS.get(key, {})
+    if args.markdown:
+        jobs = []
+        for name in args.markdown:
+            path = (ROOT / name) if not Path(name).is_absolute() else Path(name)
+            key = path.resolve().relative_to(ROOT).as_posix() if path.resolve().is_relative_to(ROOT) else None
+            books = [b for b in BOOKS if b["md"] == key]
+            if args.part:   # a part asked for on the command line is a book of its own
+                books = [b for b in books if b.get("part") == args.part] or [
+                    {k: v for k, v in b.items() if k in ("md", "cover", "cover_clip", "split")}
+                    for b in books[:1]]
+            jobs += [(path, b) for b in books or [{}]]
+    else:
+        jobs = [(ROOT / b["md"], b) for b in BOOKS]
+    for path, book in jobs:
         cover = args.cover_pdf or (ROOT / book["cover"] if "cover" in book else None)
         split = args.split or book.get("split", 1)
         print(f"{path.name}:")
         clip = None if args.cover_pdf else book.get("cover_clip")
         part = args.part or book.get("part")
-        out = build_epub(path, Path(args.out_dir), None if args.no_cover else cover, split, clip, part)
+        out = build_epub(path, Path(args.out_dir), None if args.no_cover else cover, split, clip, part,
+                         book.get("name"), book.get("title"),
+                         (book["titlepage"], book["titlepage_source"]) if "titlepage" in book else None)
         print(f"  wrote {out}")
 
 
