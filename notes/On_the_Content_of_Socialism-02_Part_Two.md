@@ -60,19 +60,19 @@ The points in the government, party and market tables that Buick raised were che
 
 - **Solidarity's additions.** Brinton's pamphlet has Solidarity's preface ("Our Preface", March 1972), footnotes marked s1 to s20, panels at the end of chapter 4 setting out the composition and functions of the factory council, the general assembly and the central assembly of delegates, and diagrams ([figures](../Documents/workers_councils_and_the_economics_of_a_self-managed_society/figures/)). None of these is in the French.
 - **Brinton's own sentences.** Brinton adds words of his own here and there, such as "which in our opinion should be discussed rationally and without excitement" on the central assembly, and "If war or civil war developed" before the militia.
-- **Numbering and headings.** Brinton numbers the text in chapters (1 to 10) and lettered sections, and adds headings. Curtis keeps Brinton's sub-headings in square brackets, as he says in his translator's note; the French has none of them.
+- **Numbering and headings.** Brinton numbers the text in chapters (1 to 10) and lettered sections, and adds headings. Curtis keeps Brinton's sub-headings in square brackets, as he says in his translator's note; the French has none of them. This collection prints them without the brackets.
 - **Notes.** Solidarity omitted "one or two of the original footnotes" and moved "one or two others" into the text (note s2 to [the preface](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#0-our-preface-by-solidarity-group-london-march-1972)). Curtis's notes are Castoriadis's, numbered 27 to 55 with the rest of *On the Content of Socialism*.
 
 ## Sections in the two translations
 
 | Curtis | Brinton |
 | --- | --- |
-| [Introduction] | [1. Introduction](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#1-introduction) |
+| Introduction | [1. Introduction](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#1-introduction) |
 | The Root of the Crisis of Capitalism | [2. The Crisis of Capitalism](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#2-the-crisis-of-capitalism) |
 | The Principles of Socialist Society | [3. Basic Principles of Socialist Society](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#3-basic-principles-of-socialist-society) |
 | Socialism Is the Transformation of Work | [4. Socialism and the Transformation of Work](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#4-socialism-and-the-transformation-of-work) |
 | Workers' Management: The Factory | [5. Workers' Management: The Factory](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#5-workers-management-the-factory) |
-| [The Content of Workers' Management at Factory Level] | [6. The Content of Workers' Management at Factory Level](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#6-the-content-of-workers-management-at-factory-level) |
+| The Content of Workers' Management at Factory Level | [6. The Content of Workers' Management at Factory Level](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#6-the-content-of-workers-management-at-factory-level) |
 | Simplification and Rationalization of General Economic Problems | [7. General Problems of Socialist Economy](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#7-general-problems-of-socialist-economy) |
 | The Management of the Economy | [8. The Management of the Economy](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#8-the-management-of-the-economy) |
 | The Management of Society | [9. The Management of Society](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md#9-the-management-of-society) |
