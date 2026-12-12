@@ -613,6 +613,16 @@ While Claude was revising the plans:
 
 *Outcome:* gap 75, open with a proposal. A town watch rostered from the town's workers, unarmed. Two on the morning and evening shifts and one at night, so that ledpup's block of three day shifts and one night fits: 365 such blocks and about 91 of four day shifts cover the year. A block is one 32-hour working week; each full-timer works about one week in eight on watch. The watch is a public unit, about 10 full-time equivalents, and needs about 10 more workers in the town.
 
+## 2026-12-12: patrols of the workplaces, not a town watch (gap 75)
+
+*Context:* gap 75 proposed a single town watch for the whole town, a public unit rostered from all its workers. Two would be on the morning and evening shifts and one at night, patrolling every building and watching the alarms of the power station and the waterworks.
+
+> 75: it is not a town watch. It is organised by the workers' council, not a regional council. We need to make the distinction. These are not soviets. The waterworks and the power generator would likely not be in town anyway (unless rooftop solar and battery). The patrol is for the workers' buildings, not the residential houses. The shoe factory, component works and tannery may be housed close together. But tanneries have air pollutants, don't they? It may have to be isolated. The school, child care and medical centre can be housed in the same district with one patrol.
+
+> This will be phase 1d
+
+*Outcome:* gap 75 stays open, with a revised proposal. Patrols of the workplaces, organised by the workers' councils of the units whose buildings stand together, with no town or regional council, and the gap says how these councils differ from soviets. The homes aren't patrolled. Yes: the EU's reference document on tanning lists sulphides, ammonia, organic solvents and dust among a tannery's air emissions, and odours that bring complaints from neighbours. So the tannery stands apart, away from homes and downwind, but on the works patrol's round. One patrol covers the works (shoe factory, components works, depot) and one the public district (school, child care, medical centre, with the cooperative store). The power station and waterworks stand outside the town, and their alarms call their own workers on call. Patrols run only while the buildings stand empty. The works' night watcher also takes in the public district, where nothing runs overnight. That comes to about 9.8 full-time equivalents, as before. The patrols are support work shared by their units, booked in each unit's l, no longer a public unit. They come in at phase 1d, after the town. How far the tannery must stand from homes is *to fill in*.
+
 ## 2026-12-12: dismissal in Castoriadis (gap 47)
 
 *Context:* gap 47 and the workers' democracy page gave "the council can dismiss" as ledpup's position, supported from the GIC and Pannekoek. Only gap 48 mentioned that Castoriadis says something similar.

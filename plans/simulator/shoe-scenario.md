@@ -29,7 +29,6 @@ The brief's buildings (tannery, sole moulding works, power station, homes), plus
 | Child care unit | public | Child care centre | child care | child carer (8): 4 at the centre, 4 at home ([gap 8](gaps-decided.md#the-economics)); support |
 | Medical centre | public | Medical centre | primary care | doctor (1), nurse (1); support, including a receptionist |
 | Public accounting office | public | In the medical centre's building | general social accounting: direct transfers, certificates | clerk (2) ([gap 56](gaps-decided.md#the-economics)) |
-| Town watch | public | None: it patrols every building | patrol, plant alarms | rostered from the town's workers, about 10 full-time equivalents ([gap 75](gaps-in-the-brief.md#the-economics), proposed) |
 | None: existing housing | out of scope ([gap 43](out-of-scope.md#the-economics)) | Homes (about 50 dwellings), there from the start | — | — |
 | None: existing roads | public, out of scope ([gap 49](gaps-decided.md#the-economics)) | Roads, there from the start | — | — |
 | Rest of the economy | boundary | Gate, at the map's edge | supply, receipt | — |
@@ -43,6 +42,10 @@ A child under 1 is looked after full-time by their primary carer, who is a child
 The power station and the waterworks meter every unit: units are charged per kWh and per m³, and homes are supplied free, their use found by subtraction ([Mixed units](accounting.md#mixed-units)). The tannery is the waterworks' biggest user among units, and is charged for treating its effluent ([gap 49](gaps-decided.md#the-economics)). There is no gas: homes are heated, and the tannery and components works get their process heat, by electricity.
 
 The school, the child care unit and the medical centre make the payout factor fall below 1 from the start, and so does the free supply of power and water to homes. Their budgets, in hours a year, are *to fill in*.
+
+### Where the buildings stand
+
+*Proposed* with the patrols of the workplaces, which come in at phase 1d ([gap 75](gaps-in-the-brief.md#the-economics)). The shoe factory, the components works and the freight depot stand together as the works. The tannery stands apart, away from the homes and downwind of them, for its odours and air emissions, but on the works patrol's round. The school, the child care centre and the medical centre stand together as the public district, with the cooperative store nearby. The power station and the waterworks stand outside the town. Each group of workplaces has a patrol, run by its units' councils and worked in turn by their workers; the homes are not patrolled. Distances are *to fill in*.
 
 ## Support work
 
