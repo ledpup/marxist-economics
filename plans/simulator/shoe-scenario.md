@@ -99,7 +99,8 @@ The shoe factory's support hours are inside the book's 62,500. The tannery's and
                  └──lining, components, adhesive, eyelets, boxes, fuel ───────────┘
  Every arrow between buildings is a freight leg run by the freight unit,
  except electricity and water, which go by wire and pipe.
- Shoes not bought in the town go back through the gate.
+ Shoes not bought in the town go back through the gate, and so do the
+ thread and laces the shoe factory doesn't need.
 ```
 
 ## Figures
@@ -143,8 +144,10 @@ The 7,500 hours and the five chemical workers are about three times what the [re
 | Product | f | c | l | Total |
 | --- | --- | --- | --- | --- |
 | Soles | 700 | 7,300 (rubber, electricity, freight) | 6,000 | 14,000 |
-| Thread | — | — | — | 1,250 |
-| Laces | — | — | — | 1,500 |
+| Thread | — | — | — | 1,250 (book check only) |
+| Laces | — | — | — | 1,500 (book check only) |
+
+The thread and laces rows are what the shoe factory takes in, and only the book check keeps them. By the [recipes](shoe-chain-recipes.md#checked-against-the-scenario) its 40,000 pairs need only about 540 hours of work on thread and laces, pooled time included. In the default version that is what the shoe factory takes in, with the yarn, the electricity and the wear added, and the textile worker spends the rest of the year, nearly two-thirds of it, on thread and laces for the rest of the economy ([gap 82](gaps-decided.md#the-economics)).
 
 To fill in: the split for thread and laces, the power station, the waterworks, the freight unit, the store. The downstream figures in [the note](../../research-opus5_5/fundamental-principles-economic-model.md#downstream-from-the-factory-to-the-worker) give the store's share (0.20 hours a pair) and the freight.
 
@@ -164,6 +167,8 @@ The figures above are in hours, as the book gives them. The scenario starts from
 | --- | --- | --- | --- |
 | **Book check** | 14,000 hours | 1,250 + 61,250 + 62,500 = 125,000; 3.125 a pair | Reproduces the book's figures. A test, not the default |
 | **By-product method** (default) | 2,000 hours: the slaughterhouse's post-split-off hours only | 1,250 + 49,250 + 62,500 = 113,000; 2.825 a pair | The brief's choice of method. Shows how much an accounting convention moves the figure |
+
+The default's figures show the change of method alone. Its thread and laces also carry fewer hours ([gap 82](gaps-decided.md#the-economics)), which takes off up to 2,200 hours, about 0.05 a pair, once the yarn, the electricity and the wear are filled in.
 
 ## Three shoe factories
 
@@ -219,8 +224,8 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
   | Shoe factory | Finishing cream and wax | kg |
   | Shoe factory | Boxes, with tissue | box |
 
-  About half the lining could come from the tannery's finished split instead, and thread and laces could come through the gate, which would drop the yarn and the textile worker's other inputs. Both are *to decide* ([gaps 81 and 82](gaps-in-the-brief.md#the-economics)).
-- **Receives** the shoes the town doesn't buy (nearly all of them: about 125 people buy one pair a year each, against 160 pairs a day) and the leather offcuts.
+  About half the lining could come from the tannery's finished split instead: *to decide* ([gap 81](gaps-in-the-brief.md#the-economics)).
+- **Receives** the shoes the town doesn't buy (nearly all of them: about 125 people buy one pair a year each, against 160 pairs a day), the leather offcuts, and most of the thread and laces: a fixed amount a year, by default about 2,000 km of thread and 70,000 pairs of laces ([gap 82](gaps-decided.md#the-economics)).
 - Keeps books like any unit. Over a period, what it receives and what it supplies should roughly match: that is simple reproduction for the town as a whole. The difference is shown, not hidden.
 
 ## People and the day

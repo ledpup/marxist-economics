@@ -691,6 +691,14 @@ While Claude was revising the plans:
 
 *Outcome:* gap 79, decided. A step's equipment is a list of asset type, count and until, and a run records what it holds. In the recipes, the lasts, the drums and the tannery's horses now say until when they are kept. The horses had been listed only at the draining step, and are now taken when the hides are unloaded onto them.
 
+## 2026-12-13: thread and laces (gap 82)
+
+*Context:* the recipes for the shoe chain give the textile worker only about 430 hours of thread and laces a year for the shoe factory, a quarter of a full-time year. Gap 82 offered three ways out: (a) bring both in through the gate and drop the textile worker; (b) make them for the rest of the economy too, sending most out through the gate; (c) give the textile worker a second employment. Claude proposed (b).
+
+> 82: b is good, out the gate.
+
+*Outcome:* gap 82, decided as proposed. The textile worker keeps a full job, and nearly two-thirds of the thread and laces leave through the gate. The shoe factory takes in far fewer hours of them in the default version; the book check keeps its 2,750, so that it still gives 125,000. The amounts that leave are Claude's figures.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

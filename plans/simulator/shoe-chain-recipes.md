@@ -49,8 +49,8 @@ A stitched-on sole (Blake or stitchdown) would be stronger still, at the cost of
 | Tanning | Tannery | 20 wet-salted hides, about 600 kg | About 2 a week, 98 a year |
 | Leather finishing | Tannery | The wet blue of one tanning batch: 40 sides | As tanning |
 | Sole moulding, flash grinding | Components works | 20 pairs of soles, matching a crate | 8 a day |
-| Thread works | Components works | 25 cones of 5,000 m | About 9 a year |
-| Braiding works | Components works | 800 pairs of laces | About 50 a year |
+| Thread works | Components works | 25 cones of 5,000 m | About 9 a year for the shoe factory, about 25 in all |
+| Braiding works | Components works | 800 pairs of laces | About 50 a year for the shoe factory, about 137 in all |
 
 **Until.** In the Equipment column, "(until 5)" means the batch keeps that equipment until step 5 ends, waiting included. Without it, the equipment is freed when its own step ends ([gap 79](gaps-decided.md#the-data)).
 
@@ -315,7 +315,7 @@ A year's laces, 40,000 pairs, are **about 50 batches, 380 hours of work and 210 
 | Thread | 1,250 in all | About 50, and about 53 kg of yarn | About 20 times too high |
 | Laces | 1,500 in all | About 380, and about 210 kg of yarn | About 3 times too high |
 
-The textile worker would have about 430 hours of thread and laces a year, a quarter of a full-time year.
+The textile worker would have about 430 hours of thread and laces a year, a quarter of a full-time year. The rest of their year goes on thread and laces for the rest of the economy ([gap 82](gaps-decided.md#the-economics)).
 
 ## For the plans
 
@@ -328,9 +328,9 @@ What the recipes ask of the plans is now in the gaps, each with a decision or a 
 | Lasts that travel with the batch, and drums that stay full between steps | Decided: [gap 79](gaps-decided.md#the-data) |
 | Minders for the twister and the braiding machine | Decided, left for later: [gap 57](gaps-decided.md#the-data) |
 | The tannery's crew | Decided: [gap 76](gaps-decided.md#the-economics) |
+| Thread and laces | Decided: [gap 82](gaps-decided.md#the-economics) |
 | The building's own energy | Open: [gap 80](gaps-in-the-brief.md#the-data) |
 | Splits as lining | Open: [gap 81](gaps-in-the-brief.md#the-economics) |
-| Thread and laces | Open: [gap 82](gaps-in-the-brief.md#the-economics) |
 | Sizes | Open: [gap 83](gaps-in-the-brief.md#the-data) |
 
 ## ledpup's prompt

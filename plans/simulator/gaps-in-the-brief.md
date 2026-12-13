@@ -6,8 +6,8 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
-**Open: 6** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 80 to 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
-**Decided: 71.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 5** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 80, 81 and 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
+**Decided: 72.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 **Out of scope: 6.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
@@ -69,15 +69,6 @@ Where to start building; the work that is rostered, patrols and cleaning; and wh
 
   → [Accounting](accounting.md#joint-products-the-by-product-method), [Data model](data-model.md#step), [Shoe scenario](shoe-scenario.md#the-rest-of-the-economy)
 
-- **82. Thread and laces: too little work for a textile worker.** The shoe factory's 40,000 pairs need about 50 hours of thread-making a year and about 380 of lace-making ([recipes](shoe-chain-recipes.md#checked-against-the-scenario)). That is about 430 hours, against the 1,472 a full-timer works, and the scenario has the shoe factory take in 2,750 hours of thread and laces (1,250 and 1,500). Three ways out:
-  - *(a)* Bring both through the gate, and drop the textile worker.
-  - *(b)* Have the components works make them for the rest of the economy too, sending most of them out through the gate, as the shoe factory does its shoes.
-  - *(c)* Keep the small runs, and give the textile worker a second employment ([gap 25](gaps-decided.md#the-data)).
-
-  **Proposal:** (b). It keeps the thread works and braiding works the brief asks for, and a full job. With a fifth of the time pooled, as in the shoe factory, nearly two-thirds of the textile worker's work on thread and laces would leave through the gate (*Claude's calculation*). The figures for thread and laces in the [components works table](shoe-scenario.md#components-works-invented-a-year) come down whichever is chosen: what the shoe factory takes in would carry about 540 hours of work, with pooled time, plus the yarn, the electricity and the wear. That lowers the book's 125,000, so, as with the tannery ([gap 76](gaps-decided.md#the-economics)), the change is to the default version only. The book check keeps the 2,750, with the hours the recipes don't use booked as waiting; how the 2,750 divides into f, c and l is *to fill in*.
-
-  → [Shoe scenario](shoe-scenario.md#components-works-invented-a-year)
-
 ### The data
 
 - **80. The building's own energy and water.** Electricity and water are inputs of a recipe ([gap 69](gaps-decided.md#the-data)), so only batches use them. Heating and lighting a building belong to no batch, and neither do its toilets, showers and kitchens. A school or a medical centre has no recipe at all, so it would use no power. In a cold climate heating may be a workplace's largest use. [Accounting](accounting.md#the-production-time-of-a-batch) pools *time* that goes into no batch, and the building's wear, but not c. **Proposal:**
@@ -96,7 +87,7 @@ Where to start building; the work that is rostered, patrols and cleaning; and wh
 
 ### The simulation
 
-- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); gaps 80 to 82 are what they leave to settle before step 1a. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
+- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); gaps 80 and 81 are what they leave to settle before step 1a. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
 
   → [README](README.md#phases), [Testing](testing.md)
 
