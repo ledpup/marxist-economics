@@ -699,6 +699,20 @@ While Claude was revising the plans:
 
 *Outcome:* gap 82, decided as proposed. The textile worker keeps a full job, and nearly two-thirds of the thread and laces leave through the gate. The shoe factory takes in far fewer hours of them in the default version; the book check keeps its 2,750, so that it still gives 125,000. The amounts that leave are Claude's figures.
 
+## 2026-12-13: the tannery's split and the lining (gap 81)
+
+*Context:* gap 81 asked where the tannery's split should go, and what hours it should carry. Claude proposed that in phase 1 all the lining comes in through the gate and the split leaves through it, and that a step could name the by-product its hours go to.
+
+> 81: can you find photos or a diagram of what we're talking about and save it? I don't know what lining, split, grain, flesh split, vamp are. I'm fine for things to come in from the gate to keep things simple, which is what I believe is suggested.
+
+*Outcome:* the lining comes from the gate and the split leaves through it. The recipes note has [the words, in pictures](shoe-chain-recipes.md#the-words-in-pictures). ledpup hadn't answered on the split's hours, so that part stayed open.
+
+*Context for the next answer:* Claude made its proposal simpler: in phase 1 the split and the leather offcuts leave through the gate with no hours, which overstates the shoe by at most about 0.01 hours a pair.
+
+> Yes, no hours is fine if it's a tiny fraction.
+
+*Outcome:* gap 81, decided. It is about 0.4% of the shoe's hours. The rule is kept to the split and the offcuts; a by-product with real work of its own is still costed.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

@@ -115,7 +115,7 @@ The brief chooses the by-product method ([Joint products](../../research-opus5_5
 - A `waste` output, such as effluent, carries no hours. Its treatment is charged back to the function that made it, as c ([gap 69](gaps-decided.md#the-data)).
 - In the shoe chain:
   - **Hides** come from the slaughterhouse, outside the chain at first, so the method is applied through the hides' arrival figure: post-split-off hours only. See [Shoe scenario](shoe-scenario.md#two-versions).
-  - **Leather offcuts** from cutting are a by-product. They go to the rest of the economy (for leatherboard), carrying only the hours of collecting and baling them.
+  - **Leather offcuts** from cutting are a by-product. They go to the rest of the economy (for leatherboard). So does the tannery's finished **split**. Both leave with no hours, a simplification for phase 1: their own work stays with the main product. It is a tiny fraction of the shoe's: the split's is about 0.4%, and the offcuts' isn't in any recipe ([gap 81](gaps-decided.md#the-economics)).
   - **Flash** from sole moulding is a by-product that is ground and fed back into moulding: a loop inside one unit, carrying only the grinding hours.
 - Each unit's books state that the by-product method was used, so the record shows where production time is measured and where it is agreed.
 

@@ -6,8 +6,8 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
-**Open: 5** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 80, 81 and 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
-**Decided: 72.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 4** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 80 and 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
+**Decided: 73.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 **Out of scope: 6.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
@@ -57,18 +57,6 @@ Where to start building; the work that is rostered, patrols and cleaning; and wh
 
   → [Shoe scenario](shoe-scenario.md#support-work), [Workers' democracy](workers-democracy.md#what-the-council-decides), [README](README.md#phases)
 
-- **81. The tannery's split: where it goes, and what hours it carries.** Splitting a hide leaves the grain, which becomes the upper leather, and a flesh split below it. The [recipes](shoe-chain-recipes.md#leather-finishing) finish the split as suede lining, as the ILO's project does, but the scenario has the shoe factory's lining come through the gate, and gives the split nowhere to go. Cowhide split is a common real lining, between the better pig, goat and calf linings and the textile of mass-market shoes.
-  - **Enough for under half.** The tannery makes about 2,940 m² of split a year (98 batches × 30 m²). The factory cuts about 6,000 m² of lining (2,000 crates × 3.0 m²), and splits cut with more waste than grain leather, being irregular and thin at the edges. So they cover roughly 40–45% of it.
-  - **The hours are unsettled.** The [by-product method](accounting.md#joint-products-the-by-product-method) gives a by-product only the hours of the functions applied to it after the split-off point. The split's own work is two steps *inside* leather finishing (14 and 15, about 1.5 hours a batch, or 147 a year), and they can't be a function of their own, since between them the split shares the drum and the dryer with the grain. The leather offcuts have the same problem: they are said to carry the hours of collecting and baling them, but no recipe has a step for it.
-
-  **Proposal:**
-  - **Where it goes.** In phase 1 all the lining comes from the gate, and the split leaves through the gate, like the offcuts. *Later version:* a split lining at the heel, where the wear is, with a textile lining in the vamp from the gate, so cutting takes two lining inputs. The split would then be the first by-product to pass from one unit to another inside the chain.
-  - **Its hours.** A step can name the by-product it is for. Its labour and wear go to that by-product, and everything else, the shared drum and dryer included, stays with the main product. A step that names none is for the main product, as now.
-  - **The book check names none**, so the upper leather still passes on at 30,000 hours. In the default version the split's steps, and their share of the tannery's pooled time, leave with it.
-  - If the split does become lining, it goes into the same shoe as the leather, so the hours a pair are the same however the two divide them. What the chain saves is the lining the gate no longer supplies.
-
-  → [Accounting](accounting.md#joint-products-the-by-product-method), [Data model](data-model.md#step), [Shoe scenario](shoe-scenario.md#the-rest-of-the-economy)
-
 ### The data
 
 - **80. The building's own energy and water.** Electricity and water are inputs of a recipe ([gap 69](gaps-decided.md#the-data)), so only batches use them. Heating and lighting a building belong to no batch, and neither do its toilets, showers and kitchens. A school or a medical centre has no recipe at all, so it would use no power. In a cold climate heating may be a workplace's largest use. [Accounting](accounting.md#the-production-time-of-a-batch) pools *time* that goes into no batch, and the building's wear, but not c. **Proposal:**
@@ -87,7 +75,7 @@ Where to start building; the work that is rostered, patrols and cleaning; and wh
 
 ### The simulation
 
-- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); gaps 80 and 81 are what they leave to settle before step 1a. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
+- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); gap 80 is what they leave to settle before step 1a. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
 
   → [README](README.md#phases), [Testing](testing.md)
 

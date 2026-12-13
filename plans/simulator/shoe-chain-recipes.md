@@ -23,7 +23,7 @@ The scenario's shoe is "one mainline shoe, strong and durable, for everyday use"
 | Part | Material | From |
 | --- | --- | --- |
 | Upper (vamp, quarters, tongue) | Chrome-tanned upper leather, about 22 dm² a pair as cut | Tannery |
-| Lining | Leather or textile, about 15 dm² a pair (*my estimate*) | Gate (or the tannery's splits: [gap 81](gaps-in-the-brief.md#the-economics)) |
+| Lining | Leather or textile, about 15 dm² a pair (*my estimate*) | Gate |
 | Sock lining | Leather or textile, about 4 dm² a pair (*my estimate*) | Gate |
 | Insole, toe puff, heel stiffener, shank | Board and thermoplastic sheet, cut to size | Gate |
 | Eyelets | 10 a pair | Gate |
@@ -40,6 +40,33 @@ Sources for the quantities:
 - **Laces.** Lace charts give about 90 cm for five pairs of eyelets with straight lacing, and 100 cm with criss-cross lacing ([lace length charts](#sources)).
 
 A stitched-on sole (Blake or stitchdown) would be stronger still, at the cost of a sole-stitching machine, a second thread and about 3 more minutes a pair. The ILO's Type 3 footwear shows the operations ([ILO 1982](#sources), ch. III, II). The cemented shoe is kept because it is what both surveys cost.
+
+### The words, in pictures
+
+**The outside of the shoe.** A derby, the style the recipes make. The stitched-on "lace guard" of this pair isn't in the recipes, where the eyelets go straight into the quarters.
+
+![The side of a black leather derby shoe, with the quarter, the lace guard and the vamp labelled](figures/parts-of-a-derby-shoe.jpg)
+
+**The inside.** A shoe with its toe cut off. The lining is the red layer inside the brown upper. This one has a welt, a strip stitched round the edge to hold the sole on. The recipes' shoe has none, because its sole is glued. The drawing labels the whole upper "vamp/upper"; strictly, the vamp is only its front.
+
+![A cutaway drawing of a laced shoe, with the lining, insole, outsole, tongue, vamp and heel labelled](figures/shoe-cutaway.png)
+
+**The hide.** Where the upper leather and the split come from.
+
+![A hide seen from the edge, sliced level into the grain, which becomes upper leather, and the split underneath, which becomes suede](figures/splitting-a-hide.svg)
+
+| Word | What it is |
+| --- | --- |
+| Upper | Everything above the sole: the vamp, the quarters and the tongue |
+| Vamp | The front of the upper, over the toes and the top of the foot. It creases when you walk |
+| Quarters | The two sides and back of the upper, round the heel. On a derby they lie on top of the vamp and carry the lace holes |
+| Lining | The layer inside the upper, against the foot. Leather or cloth |
+| Sock lining | The thin layer on top of the insole, under the foot |
+| Grain | The smooth outer surface of the hide, where the hair was. Also the top sheet that has it, after splitting. It makes the upper |
+| To split | To slice a hide level into two thinner sheets, with a band knife |
+| Split, or flesh split | The sheet underneath, from the flesh side of the hide. It has no smooth surface. Buffed, it is suede |
+
+*Pictures:* "[Parts of a shoe - Derby style](https://commons.wikimedia.org/wiki/File:Parts_of_a_shoe_-_Derby_style.jpg)" by SageGreenRider, 2023, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), reduced in size. "[Shoe-parts-en](https://commons.wikimedia.org/wiki/File:Shoe-parts-en.svg)" by Themightyquill, after Frederick J. Allen, 2011, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), converted to PNG. The hide is drawn by Claude for this note.
 
 ## Batches
 
@@ -186,7 +213,7 @@ Standard labour 410 person-minutes (about 6.8 hours). Elapsed time about 75 hour
 Wet blue to finished upper leather: splitting, shaving, retanning, dyeing and fatliquoring, drying, staking, buffing, coating and plating. The finish is a corrected-grain upper, as in the ILO's project. The split goes with the grain through the drum and the dryer, but is shaved and buffed on its own and isn't coated: it is finished as a suede lining.
 
 Inputs: wet blue, 40 sides (about 420 kg); post-tanning chemicals (retanning agents, dyes, fatliquors) 60 kg; finishing chemicals (fillers, pigments, binders, lacquers) 30 kg; water 5 m³; electricity 200 kWh.
-Outputs: finished upper leather 90 m² (`main`); finished suede split 30 m² (`byProduct`, for linings); shavings and trimmings about 80 kg, buffing dust about 1 kg (`waste`); tannery effluent 5 m³ (`waste`).
+Outputs: finished upper leather 90 m² (`main`); finished suede split 30 m² (`byProduct`, out through the gate in phase 1: [gap 81](gaps-decided.md#the-economics)); shavings and trimmings about 80 kg, buffing dust about 1 kg (`waste`); tannery effluent 5 m³ (`waste`).
 
 | Step | Kind | Minutes | Crew | Equipment | After |
 | --- | --- | --- | --- | --- | --- |
@@ -328,9 +355,9 @@ What the recipes ask of the plans is now in the gaps, each with a decision or a 
 | Lasts that travel with the batch, and drums that stay full between steps | Decided: [gap 79](gaps-decided.md#the-data) |
 | Minders for the twister and the braiding machine | Decided, left for later: [gap 57](gaps-decided.md#the-data) |
 | The tannery's crew | Decided: [gap 76](gaps-decided.md#the-economics) |
+| Splits as lining | Decided: [gap 81](gaps-decided.md#the-economics) |
 | Thread and laces | Decided: [gap 82](gaps-decided.md#the-economics) |
 | The building's own energy | Open: [gap 80](gaps-in-the-brief.md#the-data) |
-| Splits as lining | Open: [gap 81](gaps-in-the-brief.md#the-economics) |
 | Sizes | Open: [gap 83](gaps-in-the-brief.md#the-data) |
 
 ## ledpup's prompt

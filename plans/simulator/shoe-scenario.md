@@ -100,7 +100,7 @@ The shoe factory's support hours are inside the book's 62,500. The tannery's and
  Every arrow between buildings is a freight leg run by the freight unit,
  except electricity and water, which go by wire and pipe.
  Shoes not bought in the town go back through the gate, and so do the
- thread and laces the shoe factory doesn't need.
+ thread and laces the shoe factory doesn't need, and the tannery's split.
 ```
 
 ## Figures
@@ -224,8 +224,8 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
   | Shoe factory | Finishing cream and wax | kg |
   | Shoe factory | Boxes, with tissue | box |
 
-  About half the lining could come from the tannery's finished split instead: *to decide* ([gap 81](gaps-in-the-brief.md#the-economics)).
-- **Receives** the shoes the town doesn't buy (nearly all of them: about 125 people buy one pair a year each, against 160 pairs a day), the leather offcuts, and most of the thread and laces: a fixed amount a year, by default about 2,000 km of thread and 70,000 pairs of laces ([gap 82](gaps-decided.md#the-economics)).
+  All the lining comes from the gate in phase 1, though the tannery's split could supply some of it later ([gap 81](gaps-decided.md#the-economics)).
+- **Receives** the shoes the town doesn't buy (nearly all of them: about 125 people buy one pair a year each, against 160 pairs a day), the leather offcuts, the tannery's finished split (about 2,940 m² a year, [gap 81](gaps-decided.md#the-economics)), and most of the thread and laces: a fixed amount a year, by default about 2,000 km of thread and 70,000 pairs of laces ([gap 82](gaps-decided.md#the-economics)).
 - Keeps books like any unit. Over a period, what it receives and what it supplies should roughly match: that is simple reproduction for the town as a whole. The difference is shown, not hidden.
 
 ## People and the day
@@ -240,6 +240,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 ## Later versions
 
 - A modern tannery, with about two chemical workers instead of five, once the numbers are known to add up ([gap 76](gaps-decided.md#the-economics)).
+- The tannery's split as lining at the heel of the shoe, with a textile lining from the gate in the front ([gap 81](gaps-decided.md#the-economics)).
 - Other materials in place of some of those made from oil, such as the soles' synthetic rubber and the polyester thread and laces ([gap 76](gaps-decided.md#the-economics)).
 - Boutique lines ([gap 46](gaps-decided.md#the-economics)): small runs led by the designer, much more labour a pair, made on 0, 1 or 2 days of a shoemaker's week (trainees 2), with the designer designing and teaching, bought by people with an interest in shoes at their higher production time.
 - Synthetic and textile mainline shoes beside the leather one ([gap 51](gaps-decided.md#the-economics)). Each has its own recipe and social average. The synthetic upper (polyurethane-coated fabric, from a coating works) and the textile upper (canvas or knit, from a weaving or knitting mill) come through the gate instead of from the tannery. By default about one person in six prefers leather, one in two synthetic and one in three textile. A leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months.
