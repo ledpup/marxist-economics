@@ -52,6 +52,8 @@ A stitched-on sole (Blake or stitchdown) would be stronger still, at the cost of
 | Thread works | Components works | 25 cones of 5,000 m | About 9 a year |
 | Braiding works | Components works | 800 pairs of laces | About 50 a year |
 
+**Until.** In the Equipment column, "(until 5)" means the batch keeps that equipment until step 5 ends, waiting included. Without it, the equipment is freed when its own step ends ([gap 79](gaps-decided.md#the-data)).
+
 **Hides.** The EU's reference document puts a bovine hide at 15–40 kg ([BREF](#sources), 3.1). A heavy European hide is taken at 30 kg salted, giving about 4.5 m² of grain leather and 1.5 m² of split (*my estimate*). The ILO's smaller hides give 2.6 m² and 1.12 m² from 14 kg ([ILO tanning](#sources), ch. IV, I), and scaling them by weight would overstate a heavy hide, whose extra weight is thickness as well as area. The shoe factory needs about 8,800 m² of upper leather a year (40,000 pairs × 22 dm²), so about 1,960 hides: about 8 a day, or 98 batches of 20 (*my calculation*).
 
 ## Shoe factory
@@ -113,7 +115,7 @@ Outputs: soled shoes, 20 pairs (`main`); roughing dust, a little (`waste`).
 
 | Step | Kind | Minutes | Crew | Equipment | After |
 | --- | --- | --- | --- | --- | --- |
-| 1. tack insoles to lasts | hand | 30 | 1 shoemaker | 20 pairs of lasts | |
+| 1. tack insoles to lasts | hand | 30 | 1 shoemaker | 20 pairs of lasts (until 11) | |
 | 2. insert toe puffs and stiffeners, mould back parts | hand | 30 | 1 shoemaker | 1 back-part moulding machine | |
 | 3. last toes | hand | 40 | 1 shoemaker | 1 toe-lasting machine | 1, 2 |
 | 4. last seats and sides | hand | 40 | 1 shoemaker | 1 seat and side lasting machine | 3 |
@@ -159,15 +161,15 @@ Outputs: wet blue, sammed, 40 sides, about 420 kg (`main`); fleshings about 120 
 
 | Step | Kind | Minutes | Crew | Equipment | After |
 | --- | --- | --- | --- | --- | --- |
-| 1. weigh, trim and load drum | hand | 30 | 2 chemical workers | scale, 1 drum | |
+| 1. weigh, trim and load drum | hand | 30 | 2 chemical workers | scale, 1 drum (until 5) | |
 | 2. soak | machine | 720 | | 1 drum | 1 |
 | 3. drain, dose lime and sulphide | hand | 15 | 1 chemical worker | 1 drum | 2 |
 | 4. lime and unhair | machine | 1,080 | | 1 drum | 3 |
 | 5. unload and flesh | hand | 60 | 2 chemical workers | 1 fleshing machine | 4 |
 | 6. cut into sides | hand | 20 | 1 chemical worker | | 5 |
-| 7. load drum, dose and check (delime, bate, pickle, tan) | hand | 30 | 1 chemical worker | 1 drum | 6 |
+| 7. load drum, dose and check (delime, bate, pickle, tan) | hand | 30 | 1 chemical worker | 1 drum (until 9) | 6 |
 | 8. delime, bate, pickle and chrome-tan | machine | 1,080 | | 1 drum | 7 |
-| 9. unload and pile on horses | hand | 20 | 2 chemical workers | | 8 |
+| 9. unload and pile on horses | hand | 20 | 2 chemical workers | horses (until 11) | 8 |
 | 10. drain on horses | machine | 1,440 | | horses | 9 |
 | 11. sammy | hand | 40 | 2 chemical workers | 1 sammying machine | 10 |
 
@@ -190,9 +192,9 @@ Outputs: finished upper leather 90 m² (`main`); finished suede split 30 m² (`b
 | --- | --- | --- | --- | --- | --- |
 | 1. split | hand | 60 | 2 chemical workers | 1 band-knife splitting machine | |
 | 2. shave | hand | 140 | 1 chemical worker | 1 shaving machine | 1 |
-| 3. weigh, load drum, dose | hand | 45 | 1 chemical worker | 1 retanning drum | 2, 14 |
+| 3. weigh, load drum, dose | hand | 45 | 1 chemical worker | 1 retanning drum (until 5) | 2, 14 |
 | 4. neutralise, retan, dye and fatliquor | machine | 300 | | 1 retanning drum | 3 |
-| 5. unload and pile on horses | hand | 20 | 1 chemical worker | | 4 |
+| 5. unload and pile on horses | hand | 20 | 1 chemical worker | horses (until 7) | 4 |
 | 6. drain on horses | machine | 720 | | horses | 5 |
 | 7. set out | hand | 60 | 2 chemical workers | 1 setting-out machine | 6 |
 | 8. dry | machine | 240 | | 1 vacuum or toggle dryer | 7 |
@@ -323,9 +325,9 @@ What the recipes ask of the plans is now in the gaps, each with a decision or a 
 | --- | --- |
 | Overnight steps | Decided: [gap 77](gaps-decided.md#the-data) |
 | The gate's list, and `piece` as a unit | Decided: [gap 78](gaps-decided.md#the-data) |
+| Lasts that travel with the batch, and drums that stay full between steps | Decided: [gap 79](gaps-decided.md#the-data) |
 | Minders for the twister and the braiding machine | Decided, left for later: [gap 57](gaps-decided.md#the-data) |
 | The tannery's crew | Decided: [gap 76](gaps-decided.md#the-economics) |
-| Lasts that travel with the batch, and drums that stay full between steps | Open: [gap 79](gaps-in-the-brief.md#the-data) |
 | The building's own energy | Open: [gap 80](gaps-in-the-brief.md#the-data) |
 | Splits as lining | Open: [gap 81](gaps-in-the-brief.md#the-economics) |
 | Thread and laces | Open: [gap 82](gaps-in-the-brief.md#the-economics) |

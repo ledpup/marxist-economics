@@ -38,7 +38,7 @@ Work measurement sets a standard time in five stages:
 
 ### Steps and their kind
 
-A recipe is a set of steps. Each step has a kind, its minutes at standard pace, its crew (role, people, minimum skill level), its equipment, and the steps it waits for. Cutting a crate of 20 pairs, for example, could be (the steps and minutes are invented, to show the form):
+A recipe is a set of steps. Each step has a kind, its minutes at standard pace, its crew (role, people, minimum skill level), its equipment (which the batch can keep until a later step, [gap 79](gaps-decided.md#the-data)), and the steps it waits for. Cutting a crate of 20 pairs, for example, could be (the steps and minutes are invented, to show the form):
 
 | Step | Kind | Minutes | Crew | Equipment | After |
 | --- | --- | --- | --- | --- | --- |

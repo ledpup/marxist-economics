@@ -6,8 +6,8 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
-**Open: 7** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 79 to 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
-**Decided: 70.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 6** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 80 to 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
+**Decided: 71.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 **Out of scope: 6.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
@@ -80,14 +80,6 @@ Where to start building; the work that is rostered, patrols and cleaning; and wh
 
 ### The data
 
-- **79. Equipment a batch keeps from one step to the next.** A [step](data-model.md#step) takes its equipment when it starts and frees it when it ends. Two things in the [recipes](shoe-chain-recipes.md) don't work like that:
-  - **Lasts.** A last goes into the shoe at the first step of lasting and comes out at the eleventh. As the model stands the lasts would be free after step 1, so a single set would serve any number of crates. With about 275 minutes in lasting and a crate an hour, the factory needs about 6 sets of 20 pairs.
-  - **Drums.** The hides stay in the drum from loading, through the soak and the lime, until they are unloaded. As the model stands the drum is free between steps, so when a soak ends at night and the next hand step waits for the morning, another batch could be loaded into a full drum.
-
-  The hours come out right either way. What goes wrong is how many batches can be in progress at once. **Proposal:** a step's equipment can say **until**, a later step in the recipe: the batch's [run](data-model.md#run) keeps that machine or set until that step ends, waiting included, and the steps between use the one it holds. Empty, it is freed when its own step ends, as now. Lasts say until step 11 of lasting; the tannery's drums until the unloading step. Lasts stay `tooling`, worn per pair, and a drum's wear is still counted in the minutes of the machine steps. The alternative, making lasts a `container` that moves with the batch, would not cover the drums. It is needed from step 1a, which has both the tannery and the shoe factory.
-
-  → [Data model](data-model.md#step), [Simulation engine](simulation-engine.md#production)
-
 - **80. The building's own energy and water.** Electricity and water are inputs of a recipe ([gap 69](gaps-decided.md#the-data)), so only batches use them. Heating and lighting a building belong to no batch, and neither do its toilets, showers and kitchens. A school or a medical centre has no recipe at all, so it would use no power. In a cold climate heating may be a workplace's largest use. [Accounting](accounting.md#the-production-time-of-a-batch) pools *time* that goes into no batch, and the building's wear, but not c. **Proposal:**
   - **Building** gains a daily use of each [metered](data-model.md#product) product: so many kWh and m³ on a day the unit is open, and on a day it is closed. The unit that runs the building is charged for it by direct transfer, like the rest of its power and water.
   - **In the books** it is c. A productive unit spreads it over the period's output by the same rule as its pooled time. A public unit's is part of its budget.
@@ -104,7 +96,7 @@ Where to start building; the work that is rostered, patrols and cleaning; and wh
 
 ### The simulation
 
-- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); gaps 79 to 82 are what they leave to settle before step 1a. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
+- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); gaps 80 to 82 are what they leave to settle before step 1a. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
 
   → [README](README.md#phases), [Testing](testing.md)
 

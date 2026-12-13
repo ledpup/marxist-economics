@@ -675,6 +675,22 @@ While Claude was revising the plans:
 
 *Outcome:* everyone in the unit cleans its shop floor, once they have been shown how. That is an observation in gap 75, with no field and no check for it. For the double-booking, the data model gains Duty and RosteredShift, and a timetable for each person, computed from their employments, absences and rostered shifts. The 11 hours' rest between shifts is Claude's proposal in gap 75.
 
+## 2026-12-13: equipment kept for several steps (gap 79)
+
+*Context:* from the recipes for the shoe chain. A step freed its equipment when it ended, but lasts stay in the shoes for eleven steps, and hides stay in the drum through several. Gap 79 proposed that a step's equipment can be kept until a later step.
+
+> 79: yes, equipment can stay for multiple steps. I guess this is another field? Do you put in the field on the recipe and say it's used for the whole recipe (each step)?
+
+*Context for the next answer:* Claude answered that it is one new field, `until`, on the step and not the recipe, because a tanning batch is in the drum for only some of its steps.
+
+> What if you had two pieces of equipment used on one step and they are used until different steps?
+
+*Context for the next answer:* Claude answered that `until` belongs to each line of the step's equipment, so each piece has its own, and asked whether to record the gap as decided that way.
+
+> Yes, record 79 as decided and update the docs.
+
+*Outcome:* gap 79, decided. A step's equipment is a list of asset type, count and until, and a run records what it holds. In the recipes, the lasts, the drums and the tannery's horses now say until when they are kept. The horses had been listed only at the draining step, and are now taken when the hides are unloaded onto them.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
