@@ -723,6 +723,14 @@ While Claude was revising the plans:
 
 *Outcome:* gap 80, decided. The climate is warm temperate, with cooling and no heating at work. On where shoes are made: nearly nine pairs in ten are made in Asia, but more than half of the world's in China, then India, then Vietnam. Claude estimated the shoe factory's own use from surveys of Cambodian garment factories, where the building takes about as much power as the machines. That leaves the scenario's 2,500 hours for electricity looking too high; the book check keeps them.
 
+## 2026-12-14: what to build first (gap 73)
+
+*Context:* gap 73 had been open since 2026-12-07. It proposed filling in the recipes, then writing a thin slice in code: gate → tannery → shoe factory → store, with its books checked. The recipes were drafted on 2026-12-10, and what they left to settle had since been decided.
+
+> 73: it has taken a long time to get this far, without a single line of code being written. I want to break it down into small chunks so I can see what is going on. Proposal seems okay
+
+*Outcome:* gap 73, decided as proposed, but in small pieces. A new page, [Build steps](build-steps.md), breaks phase 1a into ten steps, each with something to run and one known answer to check it by; the next doesn't start until ledpup has looked at the last. Claude wrote step 1 the same day, the first code: the shoe factory's yearly books, converted from money to hours, which give the book's 125,000 hours for 40,000 pairs. Gaps 75 and 83 are open.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

@@ -6,7 +6,7 @@
 
 Plans for a simulation of production under the GIC's model in the *[Fundamental Principles](../../Documents/fundamental_principles/README.md)*. The economics is summarised in [The economic model of the *Fundamental Principles*](../../research-opus5_5/fundamental-principles-economic-model.md). The simulation starts with the shoe chain worked out in that note.
 
-These are drafts. Most plans are stubs: they name the parts and the open questions, and get filled in as work starts.
+These are drafts. Most plans are stubs: they name the parts and the open questions, and get filled in as work starts. The code is in [simulator/](../../simulator/README.md), and [Build steps](build-steps.md) says how far it has got.
 
 ## What the simulation is for
 
@@ -20,6 +20,7 @@ The first builds are a console app that logs the run and writes its books as Mar
 
 | Plan | What it covers |
 | --- | --- |
+| [Build steps](build-steps.md)<br>*In progress* | The code, broken into small steps, each with something to run and an answer to check it by. Says which are done |
 | [Gaps in the brief](gaps-in-the-brief.md)<br>*Draft* | What the brief below leaves out or needs to settle, with a proposal for each. **Start here.** |
 | [Decided gaps](gaps-decided.md)<br>*Draft* | The gaps already settled, with each decision and why |
 | [Out of scope](out-of-scope.md)<br>*Draft* | What the simulation leaves out for now, with what was decided or proposed for when it comes in |
@@ -94,13 +95,13 @@ Revised 2026-12-10. **The phases are set by what can be checked.** Each step end
 
 From the first step:
 
-- **The Markdown reports grow with the engine**, since they are how each step is checked: each unit's books; a batch's hours split into f, c and l, with where they came from, branch by branch (its [sources](data-model.md#batch)); the branch table; the payout factor with its numbers.
+- **The Markdown reports grow with the engine** (from [build step](build-steps.md) 2), since they are how each step is checked: each unit's books; a batch's hours split into f, c and l, with where they came from, branch by branch (its [sources](data-model.md#batch)); the branch table; the payout factor with its numbers.
 - **Text comes from message keys**, with the English language file ([Internationalisation](internationalisation.md)). Spanish is a task, not a phase, done once its terms have been checked against Spanish editions ([Glossary](glossary.md)).
 - **What happened is kept apart from what was reported**, and the books are written only from reports ([gap 66](gaps-decided.md#the-data)).
 - **Nothing varies at random** until phase 5. Everyone works at standard pace, unless the scenario sets a crew's pace; nobody falls ill; machines don't break. Whatever has to be spread out (days off, the age of each pair of shoes at the start, when households shop) is spread by a fixed rule.
 
-1. **The shoe town.** It starts once the shoe scenario's recipes are filled in ([gap 73](gaps-in-the-brief.md#the-simulation)).
-   - **1a. One shoe factory.** The thin slice: gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants). Check: the [book check](shoe-scenario.md#two-versions) version gives factory 1 125,000 hours for 40,000 pairs ([E1](../../research-opus5_5/fundamental-principles-economic-model.md#e1-the-production-equation-one-unit)), and the [key number](key-number.md) turns the day-one money books back into 1,250 hours of f and 61,250 of c.
+1. **The shoe town.** Started 2026-12-14 ([gap 73](gaps-decided.md#the-simulation)).
+   - **1a. One shoe factory.** Built in ten small steps ([Build steps](build-steps.md)). The thin slice: gate → tannery and components works → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants). Check: the [book check](shoe-scenario.md#two-versions) version gives factory 1 125,000 hours for 40,000 pairs ([E1](../../research-opus5_5/fundamental-principles-economic-model.md#e1-the-production-equation-one-unit)), and the [key number](key-number.md) turns the day-one money books back into 1,250 hours of f and 61,250 of c.
    - **1b. Three shoe factories**, the book's ([Shoe scenario](shoe-scenario.md#three-shoe-factories)). Factory 2's higher figure has a cause the run can show: older machines, or a slower crew set in the scenario. Check: the branch gives 652,500 hours for 205,000 pairs, 3.18 a pair, and the factories' overs and unders sum to zero ([E3](../../research-opus5_5/fundamental-principles-economic-model.md#e3-the-social-average-production-time)).
    - **1c. The town.** Households and people's days; weekly certificates; the school, child care and the medical centre; power and water, with the free supply to homes; the payout factor. Check: the factor's formula with the run's own N and D ([E7](../../research-opus5_5/fundamental-principles-economic-model.md#e7-the-payout-factor-fic)); switching off child care, students or retirement raises it by what they took; total claims equal the product left for consumption; the loop from shoe to worker.
    - **1d. Rostered work** ([gap 75](gaps-in-the-brief.md#the-economics)): the work that is nobody's role, taken in turn by everyone in the units, shoemakers, clerks, storepeople and technical workers included, in blocks of four shifts with at most one night. Patrols of the works and of the public district while the buildings stand empty; cleaning of the shop floor, by everyone in the unit once they have been shown how, office workers included; and general cleaning (toilets, showers, kitchens, offices) every working day. The units' councils run the roster. Check: every patrol and cleaning shift is filled, no block has more than one night, no two entries in a person's work log overlap (nobody is in two places at once), and everyone on a roster does the same number of blocks, give or take one. With cleaning alone each unit's l is what it was in 1c. With patrols it rises by the unit's agreed share of their hours, the shoe factory's above the book's 62,500 by exactly that share.

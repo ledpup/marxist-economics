@@ -6,14 +6,14 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
-**Open: 3** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
-**Decided: 74.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 2** (75, 2026-12-11; 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
+**Decided: 75.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 **Out of scope: 6.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
 ## Open
 
-Where to start building; the work that is rostered, patrols and cleaning; and what the shoe chain's recipes ask of the plans.
+The work that is rostered, patrols and cleaning; and what the shoe chain's recipes ask of the plans.
 
 ### The economics
 
@@ -62,12 +62,6 @@ Where to start building; the work that is rostered, patrols and cleaning; and wh
 - **83. Sizes.** Lasts, cutting dies and sole moulds come one per size, a crate holds a run of sizes, and people have feet of one size. Nothing in the plans says so. **Proposal:** phase 1 ignores sizes. A shoe is a shoe, and fits whoever buys it; one set of tooling covers a crate's whole run; and changing moulds and dies between sizes is setting up, in pooled time. If accepted, it moves to [Out of scope](out-of-scope.md). *Why:* sizes would multiply the products, the stock targets and the tooling, and change no hours beyond the setting-up.
 
   → [Data model](data-model.md#asset-types), [Shoe scenario](shoe-scenario.md#recipes)
-
-### The simulation
-
-- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); what they left to settle before step 1a is now decided. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
-
-  → [README](README.md#phases), [Testing](testing.md)
 
 ---
 

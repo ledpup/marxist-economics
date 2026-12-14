@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Simulator.Engine</RootNamespace>
+    <AssemblyName>Simulator.Engine</AssemblyName>
+    <!-- An overflow in the books stops the run instead of wrapping. -->
+    <CheckForOverflowUnderflow>true</CheckForOverflowUnderflow>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+{
+  "moneyPerHour": 0.80,
+  "unit": {
+    "nameKey": "unit.shoe-factory",
+    "fixedMeans": 1000,
+    "circulatingMeans": 49000,
+    "hoursWorked": 62500,
+    "output": 40000
+  }
+}

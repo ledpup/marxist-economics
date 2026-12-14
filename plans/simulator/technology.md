@@ -25,7 +25,7 @@ The engine and the console app come first ([Phases](README.md#phases), revised 2
   - **Engine**: a class library with no input or output of its own: no console, files, clock or network. Everything it needs comes in through the scenario and commands, and everything it gives goes out as state, books and events. This is what keeps it testable, repeatable and able to run in a browser later.
   - **Console**: the command-line app. It reads the scenario, runs the engine, writes the coloured log with Spectre.Console and the Markdown reports.
   - **Tests**: xUnit, for the checks in [Testing](testing.md).
-- **Scenario files** are JSON, read into C# records with `System.Text.Json`. The records are the scenario schema that [gap 73](gaps-in-the-brief.md#the-simulation) proposes writing as types.
+- **Scenario files** are JSON, read into C# records with `System.Text.Json`. The records are the scenario schema ([gap 73](gaps-decided.md#the-simulation)), and grow with the [build steps](build-steps.md).
 - **Integers:** hours as `long` seconds, with overflow checking turned on for the engine (`CheckForOverflowUnderflow`), so an overflow stops the run instead of wrapping ([Accounting](accounting.md#numbers)).
 - Pin versions in the app's `AGENTS.md` (.NET 10, Spectre.Console, xUnit), so that code written for it matches what is installed.
 - Options, the coloured log and the Markdown reports are in [User interface](user-interface.md#the-console).

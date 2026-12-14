@@ -1,0 +1,14 @@
+{
+  "unit.shoe-factory": "Shoe factory",
+  "books.title": "{unit}: a year's books, from money to hours",
+  "books.key-number": "Key number: an hour of work is {moneyPerHour} in money, so 1 in money is {hoursPerMoney} hours.",
+  "books.line": "Line",
+  "books.money": "Money",
+  "books.hours": "Hours",
+  "books.f": "f: wear on machines and buildings",
+  "books.c": "c: raw materials, energy, freight",
+  "books.l": "l: hours worked",
+  "books.product": "Product",
+  "books.equation": "{f} + {c} + {l} = {product} working hours",
+  "books.per-pair": "{output} pairs, so {hours} hours a pair"
+}

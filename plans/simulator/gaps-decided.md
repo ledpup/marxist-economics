@@ -6,7 +6,7 @@
 
 The gaps in the brief that have been settled, with the decision and why. Gaps keep the numbers they had while [open](gaps-in-the-brief.md#open). The answers that settled them are in [ledpup's answers on the gaps](gaps-answers.md). Gaps left out of the simulation for now, even where a decision was taken, are in [Out of scope](out-of-scope.md).
 
-**Decided: 74.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 72, 74, 76, 77, 78, 79, 80, 81, 82.
+**Decided: 75.** 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 51, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 72, 73, 74, 76, 77, 78, 79, 80, 81, 82.
 
 ## The economics
 
@@ -301,6 +301,7 @@ The gaps in the brief that have been settled, with the decision and why. Gaps ke
 
   → [Simulation engine](simulation-engine.md#dishonesty), [Data model](data-model.md#scenario-and-rules)
 - **72. A history for the inspector.** The books answer "how many hours"; nothing answered "what just happened here". **Decision:** each building, vehicle and person keeps a short log of its recent events (the last 50), taken from the engine's event stream: "10:02 took 2 m² of lining", "10:14 sewing machine 3 broke", "10:40 Ana Ruiz started closing". It is not saved with the run and is not part of the books; it is for the selection panel only. *Why:* the proposal, accepted by ledpup on 2026-12-10. Built from events the interface already receives, it adds nothing to the run's state, so it can't affect a replay ([gap 35](#the-simulation)) or the books. → [User interface](user-interface.md#selection), [Simulation engine](simulation-engine.md#shape)
+- **73. What to build first.** Phase 1 starts from the data model, but nothing could run or be tested until the recipes existed. **Decision:** the recipes, then a thin slice in code, run from the console app: gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked ([Phases](README.md#phases), step 1a). It is built in ten small steps, each with something to run and an answer known beforehand, and ledpup looks at each before the next starts. The [recipes](shoe-chain-recipes.md) drafted on 2026-12-10 go into the scenario file as the steps reach them. Households and weekly certificates follow in step 1c. The scenario schema is written as C# types, a step at a time, and the data model is corrected to match it. *Why:* the proposal, accepted by ledpup on 2026-12-14, with the small steps at ledpup's request, so that what is going on can be seen. → [Build steps](build-steps.md), [Testing](testing.md)
 
 ## Internationalisation
 
