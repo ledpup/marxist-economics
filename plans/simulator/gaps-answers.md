@@ -263,7 +263,7 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 > We need to revise the decided point 5. In chapter 17 b of Fundamental Principles, GIC do an initial conversion of money to working hours. It's a one-off conversion. Investigate this as the start point for the simulation. We'll estimate some dollar values, do a best guess for the working hours equivalent, and then go from there. It was never my intention to deviate from their suggestion. We need to explore this avenue first. That means there is an "outside", explicitly acknowledged.
 
-*Outcome:* gap 5 is revised: the simulation starts from money books converted once by the key number, and the gate is the explicit outside. The new page [The key number](key-number.md) sets out what 17 b and 17 c say, a first estimate (default $60 an hour, 0.01667 hours a dollar) from three routes, and dollar figures for the shoe scenario, all marked as estimates. Gap 20 (day one) takes the key number as its method. Gap 52 is new and open: what the gate does after day one, and whether the outside keeps trading in money.
+*Outcome:* gap 5 is revised: the simulation starts from money books converted once by the key number, and the gate is the explicit outside. The new page [The key number](key-number.md) sets out what 17 b and 17 c say, a first estimate (default $60 an hour, 0.01667 hours a dollar) from three routes, and dollar figures for the shoe chain plan, all marked as estimates. Gap 20 (day one) takes the key number as its method. Gap 52 is new and open: what the gate does after day one, and whether the outside keeps trading in money.
 
 > After day one, we don't use money (your proposal). The $60 is just a variable default? It's fine. Can change that later if we want. I'm not concerned too much about variables. The equations and the logic need to be correct. We stick with the book as much as possible. If it's missing something or is incorrect, that's something important to investigate.
 
@@ -321,7 +321,7 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 ## 2026-12-02: support work (gap 55)
 
-*Context:* the shoe scenario staffed each unit with its trade only: the shoe factory had shoemakers and a designer.
+*Context:* the shoe chain plan staffed each unit with its trade only: the shoe factory had shoemakers and a designer.
 
 > Do we only have shoemakers and a designer? That's not enough. We need all the basic roles you need to run a workplace. Office staff (keep the books), cleaners, etc.
 
@@ -365,7 +365,7 @@ The answers as ledpup gave them, grouped by topic. A short note before each says
 
 > Accept 57
 
-*Outcome:* gap 57 is decided as proposed, and no gap is open. The data model gains a Step entity in place of the Function's crew, machines and minutes; the engine's production section, the glossary (Recipe, and a new Step), the shoe scenario's recipe list and the planning plan follow it.
+*Outcome:* gap 57 is decided as proposed, and no gap is open. The data model gains a Step entity in place of the Function's crew, machines and minutes; the engine's production section, the glossary (Recipe, and a new Step), the shoe chain plan's recipe list and the planning plan follow it.
 
 ## 2026-12-07: a review of the data model (gaps 58 to 73)
 
@@ -433,7 +433,7 @@ Claude said yes, exactly in phase 1, with two cautions: losses in the lines and 
 
 > Yes, that's done
 
-*Outcome:* the distribution part of gap 69 is settled: Purchase stays for the store; supply to units is a direct transfer; free supply to homes is one FreeSupply record per mixed unit per period, found by subtraction; Household.metered goes. The data model gains FreeSupply and `simulationRules.networkLosses` (default 0); the accounting plan's mixed units, the shoe scenario, the glossary and gap 15 (homes no longer metered one by one) follow. Storage, absences and recipe lines are still open in gap 69.
+*Outcome:* the distribution part of gap 69 is settled: Purchase stays for the store; supply to units is a direct transfer; free supply to homes is one FreeSupply record per mixed unit per period, found by subtraction; Household.metered goes. The data model gains FreeSupply and `simulationRules.networkLosses` (default 0); the accounting plan's mixed units, the shoe chain plan, the glossary and gap 15 (homes no longer metered one by one) follow. Storage, absences and recipe lines are still open in gap 69.
 
 ## 2026-12-09: energy, water and effluent in the recipe (gap 69)
 
@@ -441,7 +441,7 @@ Claude said yes, exactly in phase 1, with two cautions: losses in the lines and 
 
 > energy, water and effluent should be inputs and outputs, yes, like other consumables and products
 
-*Outcome:* the recipe-lines part of gap 69 is settled. In the data model, Function loses `energy`, `water` and `effluent`: electricity and water are inputs, and effluent is an output marked `waste` (a third kind beside `main` and `byProduct`), which carries no hours and whose treatment is charged back to the unit as c. A vehicle's `energy` becomes `fuel`, a consumable product and a quantity per cell travelled. Product gains `delivery`, and a Transfer of a metered product has no batch. The accounting plan's joint-products section, the glossary and the shoe scenario's recipe list follow. Storage and absences are still open in gap 69.
+*Outcome:* the recipe-lines part of gap 69 is settled. In the data model, Function loses `energy`, `water` and `effluent`: electricity and water are inputs, and effluent is an output marked `waste` (a third kind beside `main` and `byProduct`), which carries no hours and whose treatment is charged back to the unit as c. A vehicle's `energy` becomes `fuel`, a consumable product and a quantity per cell travelled. Product gains `delivery`, and a Transfer of a metered product has no batch. The accounting plan's joint-products section, the glossary and the shoe chain plan's recipe list follow. Storage and absences are still open in gap 69.
 
 ## 2026-12-09: storage and absences, and gap 69 decided
 
@@ -529,7 +529,7 @@ Claude revised the proposal: a skill level from 0 to 1,000, rising with hours wo
 
 > x and y: don't count in cells. We won't have a grid. Grids can form if there is grid town plan. Socialism will not want boring gridded cities ultimately, but work with the natural environment to create beautiful and functional cities.
 
-*Outcome:* there is no grid. x and y are in metres; a vehicle's speed is in metres a minute and its fuel per km; networks and land run along a route or over an area, not over cells; people and vehicles move in straight lines between buildings. The grid proposal for the map is dropped: when the map comes in, it follows the town's plan and the land. Gap 30, the out-of-scope entry for gap 67, the data model, the engine, the interface, the shoe scenario and the README follow. The brief's "A grid is fine" and earlier answers that mention the grid are left as they were recorded.
+*Outcome:* there is no grid. x and y are in metres; a vehicle's speed is in metres a minute and its fuel per km; networks and land run along a route or over an area, not over cells; people and vehicles move in straight lines between buildings. The grid proposal for the map is dropped: when the map comes in, it follows the town's plan and the land. Gap 30, the out-of-scope entry for gap 67, the data model, the engine, the interface, the shoe chain plan and the README follow. The brief's "A grid is fine" and earlier answers that mention the grid are left as they were recorded.
 
 ## 2026-12-10: fields that can be derived, and what a scenario gives (gaps 70 and 71)
 
@@ -555,7 +555,7 @@ While Claude was revising the plans:
 
 > How will that work with typescript? Maybe it's not the best language?
 
-*Outcome:* the phases are now: 1, the headless core with one shoe factory; 2, the wider model, with the book's three factories and then scale; 3, views of the hours as Markdown reports, in English and Spanish; 4, a graphical view, later and only if the console builds show it is worth it. Phases 1 to 3 are a console app that logs the run in colour and writes its books as Markdown. The README's statement of what the simulation is for now names Castoriadis's political model beside the GIC's economics. The shoe scenario gains a section on the three factories, the user interface plan a section on the console, and the testing plan checks for both. On the language, the technology plan puts it under review and proposes C# over TypeScript: with the graphics last, one language for engine and map counts for little, and C#'s integer types and ledpup's knowledge of it count for a lot. It is ledpup's to decide. Gap 73's thin slice now runs from the console app, and stays open.
+*Outcome:* the phases are now: 1, the headless core with one shoe factory; 2, the wider model, with the book's three factories and then scale; 3, views of the hours as Markdown reports, in English and Spanish; 4, a graphical view, later and only if the console builds show it is worth it. Phases 1 to 3 are a console app that logs the run in colour and writes its books as Markdown. The README's statement of what the simulation is for now names Castoriadis's political model beside the GIC's economics. The shoe chain plan gains a section on the three factories, the user interface plan a section on the console, and the testing plan checks for both. On the language, the technology plan puts it under review and proposes C# over TypeScript: with the graphics last, one language for engine and map counts for little, and C#'s integer types and ledpup's knowledge of it count for a lot. It is ledpup's to decide. Gap 73's thin slice now runs from the console app, and stays open.
 
 ## 2026-12-10: the wider model is bread, and what a phase is
 
@@ -565,7 +565,7 @@ While Claude was revising the plans:
 >
 > The phases are about adding significant technology changes or more research for how the current world operats. One phase could be a fleshed out polical model from castoriadis. So yeah, the grpahical view and maybe the markdown reports as new phases. Definitely not 3 factories of all the same type.
 
-*Outcome:* a phase now adds a significant change of technology or a round of research into the real world. The phases are: 1, the shoe chain, with the book's three factories from the start; 2, the wider model, a bread chain (farm, mill, bakery) with its councils' questions on nitrogen and monoculture, wind power, and the other ingredients, then scale; 3, Castoriadis's political model fleshed out; 4, Markdown reports on the hours; 5, a graphical view, if at all. A new stub plan, [Bread scenario](bread-scenario.md), names what bread brings in (land, the seasons, seed kept back, straw and bran as by-products, nitrous oxide recorded under gap 50) and what is to research. The three-factory references in the shoe scenario, accounting and testing plans now say phase 1. The language is still under review.
+*Outcome:* a phase now adds a significant change of technology or a round of research into the real world. The phases are: 1, the shoe chain, with the book's three factories from the start; 2, the wider model, a bread chain (farm, mill, bakery) with its councils' questions on nitrogen and monoculture, wind power, and the other ingredients, then scale; 3, Castoriadis's political model fleshed out; 4, Markdown reports on the hours; 5, a graphical view, if at all. A new stub plan, [Bread chain](bread-chain.md), names what bread brings in (land, the seasons, seed kept back, straw and bran as by-products, nitrous oxide recorded under gap 50) and what is to research. The three-factory references in the shoe chain plan, accounting and testing plans now say phase 1. The language is still under review.
 
 ## 2026-12-10: the language is C#
 
@@ -581,7 +581,7 @@ While Claude was revising the plans:
 
 > A bookkeeper is just an office worker, not very different to a clerk. Role could be "office staff" though you may have a better name.
 
-*Outcome:* the two are merged into one role, **clerk**, which keeps the books and runs the office. "Clerk" was kept over "office staff" because it names one person, as the other roles do, and is already the plain word for an office worker. There are now four support roles. In the shoe scenario's table of support work, the bookkeeping and office columns are added together into one "Office" column, with no change to any total (the town's is 7 full-time equivalents). The public accounting office has two clerks. The Spanish label stays *Administración*; *Contabilidad* goes.
+*Outcome:* the two are merged into one role, **clerk**, which keeps the books and runs the office. "Clerk" was kept over "office staff" because it names one person, as the other roles do, and is already the plain word for an office worker. There are now four support roles. In the shoe chain plan's table of support work, the bookkeeping and office columns are added together into one "Office" column, with no change to any total (the town's is 7 full-time equivalents). The public accounting office has two clerks. The Spanish label stays *Administración*; *Contabilidad* goes.
 
 ## 2026-12-10: a history for the inspector (gap 72)
 
@@ -637,7 +637,7 @@ While Claude was revising the plans:
 
 > overstaffed: yes, the original data was from 1930 or 1935. Keep it overstaffed for the proof of concept. We can modernise it once I know the numbers add up. Admittedly, this causes a schism as we're using modern materials from petroleum but with staff numbers from the pre-petroleum age. Under socialism some of the oil-based products would have to be cut from the production process. Right now we're burning through the carboniferous and wrecking the planet in the process. Socialists would prefer a society that doesn't sacrifice the planet for profit.
 
-*Outcome:* gap 76, decided. The five chemical workers and their 7,500 hours stay, with the recipes as drafted; the hours the recipes don't use are booked as waiting. Modernising the tannery and replacing materials made from oil are both listed under the shoe scenario's later versions. On the dates, only the shoe factory's figures are the GIC's. The tannery's are Claude's illustration, and match an ILO design of 1981, so the crew is less mechanised than today's but not from before petroleum.
+*Outcome:* gap 76, decided. The five chemical workers and their 7,500 hours stay, with the recipes as drafted; the hours the recipes don't use are booked as waiting. Modernising the tannery and replacing materials made from oil are both listed under the shoe chain plan's later versions. On the dates, only the shoe factory's figures are the GIC's. The tannery's are Claude's illustration, and match an ILO design of 1981, so the crew is less mechanised than today's but not from before petroleum.
 
 ## 2026-12-12: cleaning is rostered work, not a role (gaps 55 and 75)
 
@@ -659,13 +659,13 @@ While Claude was revising the plans:
 
 > Rostered work: it's for everyone in the unit - you only listed support workers. Shoemakers too. Everyone.
 
-*Outcome:* the summaries in the README, the shoe scenario and gaps 55 and 75 now name the shoemakers too. No numbers change: gap 75 already counted everyone in the units on the roster.
+*Outcome:* the summaries in the README, the shoe chain plan and gaps 55 and 75 now name the shoemakers too. No numbers change: gap 75 already counted everyone in the units on the roster.
 
 *Context for the next answer:* ledpup asked how to prevent a person being in two places at once, and whether a shoemaker should have several roles (shoemaking, cleaning, security) or one role and an activity. Claude recommended one role, one activity at a time, and one timetable per person in which no shifts overlap.
 
 > Data-model may help
 
-*Context for the next answer:* gap 75 had the shop floor cleaned by "those who work there, the fitters, and anyone else once they have been shown", and the shoe scenario had those who know the production process as the best to clean it.
+*Context for the next answer:* gap 75 had the shop floor cleaned by "those who work there, the fitters, and anyone else once they have been shown", and the shoe chain plan had those who know the production process as the best to clean it.
 
 > The shop floor cleaning: my intention is that everyone does it. Office workers should know how shoes are made. They can't just jump straight into it is all.
 
@@ -730,6 +730,18 @@ While Claude was revising the plans:
 > 73: it has taken a long time to get this far, without a single line of code being written. I want to break it down into small chunks so I can see what is going on. Proposal seems okay
 
 *Outcome:* gap 73, decided as proposed, but in small pieces. A new page, [Build steps](build-steps.md), breaks phase 1a into ten steps, each with something to run and one known answer to check it by; the next doesn't start until ledpup has looked at the last. Claude wrote step 1 the same day, the first code: the shoe factory's yearly books, converted from money to hours, which give the book's 125,000 hours for 40,000 pairs. Gaps 75 and 83 are open.
+
+## 2026-12-14: chains, not scenarios
+
+*Context:* the plans for shoes and for bread were called the shoe scenario and the bread scenario.
+
+> Calling it shoe or bread scenario isn't quite right. They're more industries... got a better name?
+
+*Context for the next answer:* Claude suggested "chain", which the plans already used, over "industry", which is too close to the GIC's "industrial branch": the shoe chain crosses several branches. "Scenario" would keep one meaning, the file a run starts from.
+
+> yes, rename them to chain
+
+*Outcome:* the plans are now [Shoe chain](shoe-chain.md) and [Bread chain](bread-chain.md), and the notes above use the new names too. The [glossary](glossary.md#the-simulation-only) defines chain, town and scenario. The shoe chain's page still describes the town as well; it can be split when bread comes in.
 
 ---
 

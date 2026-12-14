@@ -24,7 +24,7 @@ This is a research note by Claude, written from a brief by ledpup. Points marked
 | Gross output | *g* | All of an industry's product, whatever it is used for | A unit's production per period |
 | Intermediate output | *Ag* | The part used up inside the productive system | Batches shipped to other units as circulating means (c) |
 | Final (net) output | *f* | The part available for consumption or net investment | What reaches the store; additions to stock |
-| Technical coefficient | *a*<sub>ij</sub> | Product *i* needed directly per unit of product *j* | A line in a [recipe](../plans/simulator/shoe-scenario.md), divided by the batch size |
+| Technical coefficient | *a*<sub>ij</sub> | Product *i* needed directly per unit of product *j* | A line in a [recipe](../plans/simulator/shoe-chain.md), divided by the batch size |
 | Input–output table | *A* | The matrix of the above | All the recipes together |
 
 The balance is *g = Ag + f*. The book's chapter shows the two-industry case, puts it in matrix form in a note, and says the answer is "the inverse of the Leontief matrix (*I − A*)" multiplied into *f*. The same matrix gives labour values in chapter 3: values *v* satisfy *v = vA + l*, where *l* is the direct labour per unit, so *v = l(I − A)<sup>−1</sup>* ([E6 and E7 in the model note](towards-a-new-socialism-economic-model.md#e7-computing-it-at-scale)). One computation, two uses: quantities by columns, hours by rows. (*my reading*)

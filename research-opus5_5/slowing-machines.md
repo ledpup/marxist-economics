@@ -84,7 +84,7 @@ The reason capitalist machines run fast is that the machine is an investment tha
 
 ## What slowing costs in the books
 
-*My calculation*, from the shoe factory's figures ([shoe scenario](../plans/simulator/shoe-scenario.md#shoe-factory-the-books-figures-a-year)):
+*My calculation*, from the shoe factory's figures ([shoe chain](../plans/simulator/shoe-chain.md#shoe-factory-the-books-figures-a-year)):
 
 | Change | f | l | Hours a pair |
 | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ This note first concluded that a slower pace must therefore be agreed across the
 Suggestions only; nothing in the plans has been changed.
 
 - **Reword the README line** to say what gap 10 says: "A crew's pace changes hand time, not machine time." It is the machine cycle that is fixed, not the pace of work.
-- **Machine speed as a setting.** Give a machine a speed setting between a minimum and a maximum on its MachineType, chosen by the unit's workers' council. Machine minutes per batch scale with it. The shoe scenario's default stays the book's figures.
+- **Machine speed as a setting.** Give a machine a speed setting between a minimum and a maximum on its MachineType, chosen by the unit's workers' council. Machine minutes per batch scale with it. The shoe chain's default stays the book's figures.
 - **Line pacing as an option.** A function could be marked line-paced (a conveyor or rotary table) or not. Where it is, the slowest member of the crew sets the batch time; where it isn't, buffers let each person work at their own pace. That would let the simulation show the difference.
 - **A unit's trial of a slower pace**, justified by a casualty record and then adopted by the branch, with the social average moving, as a later scenario ([Casualties and labour time](casualties-and-labour-time.md#for-the-plans)).
 

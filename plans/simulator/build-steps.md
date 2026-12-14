@@ -21,9 +21,9 @@ These steps make up phase 1a of the [phases](README.md#phases). Phase 1b is brok
 | **7. The tannery.** Drums that run overnight, and the by-product method for the split | One batch of 20 hides, followed through the week | Loaded Monday 08:00, it is wet blue on Friday at 09:00. All its hours are in the upper leather, none in the split |
 | **8. The components works.** Soles, thread and laces | One batch of each | Minutes of work: soles 120 + 40, thread 330, laces 455 |
 | **9. Goods move between units.** Stock, orders, lorries and the store | A hide followed to a pair of shoes in the store, with a direct transfer at each handover | Every transfer has the same hours on both sides. No hours are lost or made on the way |
-| **10. A year of the whole chain** | Every unit's books, and a pair's hours traced back through the chain | The [book check](shoe-scenario.md#two-versions): 125,000 hours for 40,000 pairs. All the [invariants](accounting.md#invariants) hold, and two runs give the same books |
+| **10. A year of the whole chain** | Every unit's books, and a pair's hours traced back through the chain | The [book check](shoe-chain.md#two-versions): 125,000 hours for 40,000 pairs. All the [invariants](accounting.md#invariants) hold, and two runs give the same books |
 
-**What isn't built yet comes through the gate**, at the hours the [shoe scenario](shoe-scenario.md#figures) gives it. So the leather comes through the gate until step 7, and the soles until step 8. Electricity and water do until phase 1c.
+**What isn't built yet comes through the gate**, at the hours the [shoe chain](shoe-chain.md#figures) gives it. So the leather comes through the gate until step 7, and the soles until step 8. Electricity and water do until phase 1c.
 
 A step that turns out too big to check by reading its output is split in two.
 

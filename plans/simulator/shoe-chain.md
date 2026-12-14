@@ -2,9 +2,9 @@
 
 ---
 
-# Shoe scenario
+# Shoe chain
 
-The first scenario: the shoe chain from [Following a shoe through the chain](../../research-opus5_5/fundamental-principles-economic-model.md#following-a-shoe-through-the-chain), cut down to what one small town can show. The shoe factory's yearly totals are the book's ([7 d](../../Documents/fundamental_principles/07_The_Communist_Production.md#d-communist-reproduction)); the tannery's are from the note's illustration; everything else is invented and marked so.
+The first chain, from hide to shoe, and the town it sits in. It is the one in [Following a shoe through the chain](../../research-opus5_5/fundamental-principles-economic-model.md#following-a-shoe-through-the-chain), cut down to what one small town can show. The shoe factory's yearly totals are the book's ([7 d](../../Documents/fundamental_principles/07_The_Communist_Production.md#d-communist-reproduction)); the tannery's are from the note's illustration; everything else is invented and marked so.
 
 ## Scale
 
@@ -195,7 +195,7 @@ Every pair passes on at 3.18 hours, whichever factory made it. Factories 1 and 3
 
 One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the-economics)).
 
-- **Supplies** at fixed production times, converted from the scenario's estimated money prices by the key number on day one, and not converted again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md#opening-figures-for-the-shoe-scenario)). The gate is the model's explicit outside: it is not followed, and after day one it keeps the converted hours, and money is not used again ([gap 52](gaps-decided.md#the-economics)). It supplies the inputs of the chain's recipes in the table below, fuel for the lorries, replacement machines, medical supplies, and the households' daily basket (food, clothes other than shoes; cooling, cooking and hot water are electric, from the power station).
+- **Supplies** at fixed production times, converted from the scenario's estimated money prices by the key number on day one, and not converted again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md#opening-figures-for-the-shoe-chain)). The gate is the model's explicit outside: it is not followed, and after day one it keeps the converted hours, and money is not used again ([gap 52](gaps-decided.md#the-economics)). It supplies the inputs of the chain's recipes in the table below, fuel for the lorries, replacement machines, medical supplies, and the households' daily basket (food, clothes other than shoes; cooling, cooking and hot water are electric, from the power station).
 
   The inputs the [recipes](shoe-chain-recipes.md) need from the gate ([gap 78](gaps-decided.md#the-data)):
 

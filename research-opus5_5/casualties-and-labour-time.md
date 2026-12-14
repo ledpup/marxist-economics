@@ -90,7 +90,7 @@ Beside its production equation, each unit would keep, per period:
 2. **Exposures**, for harms that come later: hours worked with each hazardous substance and its measured concentration, noise, vibration, night work, cycle time and force for repetitive work. Life-cycle research already turns measured concentration and labour hours into DALYs per hour worked ([*ES&T* 2015](https://pubs.acs.org/esthag/article-abstract/49/14/8741/779130/Impact-of-Occupational-Exposure-to-Chemicals-in-Life-Cycle-Assessment-A-Novel-Characterization-Model-Based-on-Measured-Concentrations-and-Labor-Hours)). This is to injuries what fuel burned is to gases released: the record of the cause, kept because the effect arrives late.
 3. **Near misses**, which are many times more common than injuries and give a small unit something to measure.
 
-The record with names stays with the unit's council and the medical centre. The town in the simulation already has one ([shoe scenario](../plans/simulator/shoe-scenario.md#units-buildings-and-functions)).
+The record with names stays with the unit's council and the medical centre. The town in the simulation already has one ([shoe chain](../plans/simulator/shoe-chain.md#units-buildings-and-functions)).
 
 ### How it travels
 

@@ -49,6 +49,9 @@ The giro office becomes the **public accounting office**, from the book's own "g
 
 | Simulation | Spanish | Note |
 | --- | --- | --- |
+| Chain | cadena de producción | Units that feed each other to make one final product: the [shoe chain](shoe-chain.md) from hide to shoe, the [bread chain](bread-chain.md) from field to loaf. It crosses several branches: a branch is all the units that make the same product |
+| Town | pueblo (to check) | Where the chains sit, with what they share: homes, school, power station, waterworks, store |
+| Scenario | escenario | The file a run starts from: which chains, how many people, which figures and rules ([data model](data-model.md#scenario-and-rules)). The [book check](shoe-chain.md#two-versions) is one |
 | Rest of the economy | resto de la economía | The aggregate unit at the map's edge |
 | Batch, crate | lote, caja | |
 | Function | función | |

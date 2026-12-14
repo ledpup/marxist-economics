@@ -2,9 +2,9 @@
 
 ---
 
-# Bread scenario
+# Bread chain
 
-*Stub.* The wider model, phase 2 ([Phases](README.md#phases)): a second chain, of a different kind from the shoe chain, from the field to the loaf. The shoe chain runs every working day at a steady rate. Bread starts from land and a harvest that comes once a year, so it brings in what the shoe chain never needs: land as an asset, the seasons, a year's grain held in store, and councils with real choices to weigh. Every figure is *to research*, from how wheat is grown, milled and baked today.
+*Stub.* The wider model, phase 2 ([Phases](README.md#phases)): a second chain in the same town, of a different kind from the shoe chain, from the field to the loaf. The shoe chain runs every working day at a steady rate. Bread starts from land and a harvest that comes once a year, so it brings in what the shoe chain never needs: land as an asset, the seasons, a year's grain held in store, and councils with real choices to weigh. Every figure is *to research*, from how wheat is grown, milled and baked today.
 
 ## Units, buildings and functions
 

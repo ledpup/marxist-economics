@@ -4,7 +4,7 @@
 
 # Recipes for the shoe chain
 
-The [shoe scenario](shoe-scenario.md#recipes) leaves its recipes to fill in: for each function, the inputs and outputs of a batch, and the [steps](data-model.md#step), each with its kind, minutes, crew, equipment and the steps it waits for. This note drafts recipes for the ten functions that make the shoe: cutting, closing, lasting and finishing in the shoe factory; tanning and leather finishing in the tannery; sole moulding, flash grinding, thread works and braiding works in the components works. It is a research note by Claude, written from a brief by ledpup.
+The [shoe chain](shoe-chain.md#recipes) plan leaves its recipes to fill in: for each function, the inputs and outputs of a batch, and the [steps](data-model.md#step), each with its kind, minutes, crew, equipment and the steps it waits for. This note drafts recipes for the ten functions that make the shoe: cutting, closing, lasting and finishing in the shoe factory; tanning and leather finishing in the tannery; sole moulding, flash grinding, thread works and braiding works in the components works. It is a research note by Claude, written from a brief by ledpup. "The scenario" below means the figures given in that plan.
 
 The sources are the European Union's reference document on tanning, the ILO's technical memoranda on tanning and on footwear, UNIDO's survey of footwear costs, and a few patents and makers' figures. Each source is cited where it is used. Points marked *my estimate* are figures chosen to fit the sources where none gives the number. Points marked *my calculation* are arithmetic. Neither is something a source states.
 
