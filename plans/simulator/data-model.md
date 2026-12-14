@@ -196,6 +196,7 @@ From the brief.
 | kind | For drawing only: `dwelling`, `works`, `store`, `warehouse`, `depot`, `public`, `power`, `gate` (the edge of the map). What a building does follows from its functions ([gap 28](gaps-decided.md#the-data)) |
 | capacity | Only the limits that fit the building ([gap 27](gaps-decided.md#the-data)). Homes and workplaces are separate buildings. `residents` for a dwelling; `workersOnShift` for a workplace; `storage` in m³ for a workplace or a building that distributes goods (store, warehouse, depot). A delivery that won't fit waits; a function whose output won't fit stops |
 | asset | Its [asset](#asset), of kind `building`, with its life in years: part of f |
+| dailyUse | What the building itself uses, apart from any batch: list of ([metered](#product) product, quantity on an open day, quantity on a closed day). Lighting and cooling, in kWh; toilets, showers and kitchens, in m³. Charged to its unit as c, with the pooled time ([gap 80](gaps-decided.md#the-data)). Empty for a dwelling: homes' use is found by subtraction |
 
 Its workstations, one for each function it hosts, are those that name it; its equipment and tooling are the [assets](#asset) placed in it; its stock is the [storage](#storage) it owns, up to `capacity.storage` ([gap 70](gaps-decided.md#the-data)).
 
@@ -373,7 +374,7 @@ A block replaces all the person's usual shifts that week; a part-timer's half sh
 | pooled | Whether members' certificates go into one account. Default by kind: a family and a commune pool; a sharehouse doesn't |
 | account | Labour certificates: the [account](#the-books) or accounts whose owner it is. Pooled: one account for the household. Not pooled: one per adult, and a child draws on their parent's |
 | holdings | The [storage](#storage) it owns, with no limit. Consumer goods in use: one pair of shoes per member, each with its owner and the day it came into use ([gap 18](gaps-decided.md#the-economics)). At the start, each pair's age is random, from the seed |
-| basket | Daily needs from the rest of the economy: food and the like, as a product in hours. Heat is electric, so it comes free with the power, not in the basket |
+| basket | Daily needs from the rest of the economy: food and the like, as a product in hours. Cooling, cooking and hot water are electric, so they come free with the power, not in the basket |
 
 Its members are the people who name it; children depend on the adults they live with ([gap 70](gaps-decided.md#the-data)).
 

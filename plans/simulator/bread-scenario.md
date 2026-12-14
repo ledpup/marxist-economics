@@ -34,6 +34,7 @@ Each unit's council ([Workers' democracy](workers-democracy.md)) has a question 
 
 ## To research
 
+- A wheat that suits the shoe town's warm temperate climate ([gap 80](gaps-decided.md#the-data)), and when it is sown and harvested there.
 - A farm's year: field sizes, yields, the work and the machine hours per hectare for each task, fertiliser and pesticide rates.
 - The nitrous oxide given off per kilogram of nitrogen applied, and how rotation changes it.
 - A mill's and a bakery's throughput, crews and machines, at a size that feeds the town of about 10,000 people ([gap 36](gaps-decided.md#the-simulation)).

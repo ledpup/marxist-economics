@@ -713,6 +713,16 @@ While Claude was revising the plans:
 
 *Outcome:* gap 81, decided. It is about 0.4% of the shoe's hours. The rule is kept to the split and the offcuts; a by-product with real work of its own is still costed.
 
+## 2026-12-14: the climate, and a building's own energy (gap 80)
+
+*Context:* recipes were the only things that used power and water, so lighting and heating a building had nowhere to go. Gap 80 proposed that each building has a daily use of its own, charged to its unit and spread with the pooled time. It said that in a cold climate heating might be a workplace's largest use.
+
+> 80: don't use a cold climate. Use a temperate climate or even warmer. I'm guessing that most shoes are made in South-East Asia... they may prefer cooling more than heating.
+
+> Otherwise, using the pooled time is accurate.
+
+*Outcome:* gap 80, decided. The climate is warm temperate, with cooling and no heating at work. On where shoes are made: nearly nine pairs in ten are made in Asia, but more than half of the world's in China, then India, then Vietnam. Claude estimated the shoe factory's own use from surveys of Cambodian garment factories, where the building takes about as much power as the machines. That leaves the scenario's 2,500 hours for electricity looking too high; the book check keeps them.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

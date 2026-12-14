@@ -6,8 +6,8 @@
 
 What the [brief](README.md#ledpups-brief) leaves out, gets at odds with the GIC's model, or needs to settle before code is written. Gaps keep their numbers when they move from Open to Decided or to Out of scope.
 
-**Open: 4** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 80 and 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
-**Decided: 73.** In [Decided gaps](gaps-decided.md), each with the decision and why.
+**Open: 3** (73, from a review of the [data model](data-model.md), 2026-12-07; 75, 2026-12-11; 83, from the [recipes](shoe-chain-recipes.md), 2026-12-13). Each has a proposal that stands as the default until overruled.
+**Decided: 74.** In [Decided gaps](gaps-decided.md), each with the decision and why.
 **Out of scope: 6.** In [Out of scope](out-of-scope.md): what the simulation leaves out for now, with what was decided or proposed, for when it comes in.
 ledpup's answers, which settled them, are in [ledpup's answers on the gaps](gaps-answers.md).
 
@@ -59,23 +59,13 @@ Where to start building; the work that is rostered, patrols and cleaning; and wh
 
 ### The data
 
-- **80. The building's own energy and water.** Electricity and water are inputs of a recipe ([gap 69](gaps-decided.md#the-data)), so only batches use them. Heating and lighting a building belong to no batch, and neither do its toilets, showers and kitchens. A school or a medical centre has no recipe at all, so it would use no power. In a cold climate heating may be a workplace's largest use. [Accounting](accounting.md#the-production-time-of-a-batch) pools *time* that goes into no batch, and the building's wear, but not c. **Proposal:**
-  - **Building** gains a daily use of each [metered](data-model.md#product) product: so many kWh and m³ on a day the unit is open, and on a day it is closed. The unit that runs the building is charged for it by direct transfer, like the rest of its power and water.
-  - **In the books** it is c. A productive unit spreads it over the period's output by the same rule as its pooled time. A public unit's is part of its budget.
-  - **Flat through the year** in phase 1. Seasons come in with the farm (phase 2a).
-  - **The shoe factory's 2,500 hours.** The scenario charges the factory 2,500 hours a year for electricity. The recipes' machines use about 42,000 kWh (2,000 crates × 21). Converted at the [key number](key-number.md)'s $60 an hour, that would be about $3.57 a kWh, far above any ordinary price. So the building must use most of the power, or the power station's electricity must carry many hours a kWh, or the 2,500 is too high. The power station's books are still *to fill in*, and settle which. The book check keeps the 2,500.
-
-  The quantities are *to fill in*. Electricity is needed from step 1a, for the shoe factory's line, and the rest from 1c.
-
-  → [Data model](data-model.md#building), [Accounting](accounting.md#the-production-time-of-a-batch), [Shoe scenario](shoe-scenario.md#shoe-factory-the-books-figures-a-year)
-
 - **83. Sizes.** Lasts, cutting dies and sole moulds come one per size, a crate holds a run of sizes, and people have feet of one size. Nothing in the plans says so. **Proposal:** phase 1 ignores sizes. A shoe is a shoe, and fits whoever buys it; one set of tooling covers a crate's whole run; and changing moulds and dies between sizes is setting up, in pooled time. If accepted, it moves to [Out of scope](out-of-scope.md). *Why:* sizes would multiply the products, the stock targets and the tooling, and change no hours beyond the setting-up.
 
   → [Data model](data-model.md#asset-types), [Shoe scenario](shoe-scenario.md#recipes)
 
 ### The simulation
 
-- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); gap 80 is what they leave to settle before step 1a. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
+- **73. What to build first.** Phase 1 starts from the data model, but the shoe scenario's recipes are still *to fill in* ([Shoe scenario](shoe-scenario.md#recipes)), and without them nothing can run or be tested. Drafts for the shoe chain's ten functions exist ([recipes](shoe-chain-recipes.md), 2026-12-10); what they left to settle before step 1a is now decided. **Proposal:** the first milestone is the recipes filled in, then a thin slice in code, run from the console app ([Phases](README.md#phases), step 1a): gate → tannery → shoe factory → store, with work logs, transfers, wear and the [invariants](accounting.md#invariants) checked. Households and weekly certificates follow in step 1c. Writing the scenario schema as types will settle much of the model faster than more prose. The data model then describes that schema.
 
   → [README](README.md#phases), [Testing](testing.md)
 

@@ -14,7 +14,7 @@ The sources are the European Union's reference document on tanning, the ILO's te
 - **The tannery is overstaffed for modern methods.** A tannery with drums, splitting, shaving and a spray line needs about 25 hours of work for a batch of 20 hides. At about 100 batches a year that is about 2,400 hours, or about two full-time chemical workers, not the scenario's five. Two workers would match German tanneries' output per employee in 2007. The scenario's 7,500 hours match the ILO's deliberately less mechanised tannery of 1981 instead, with hand padding and leather nailed out on boards to dry. Either is real; the council's choice between them is a question like [slowing the machines](../../research-opus5_5/slowing-machines.md).
 - **Thread and laces are tiny.** 40,000 pairs need about 1,000 km of thread a year (about 45 kg) and 80,000 laces. A twisting and bonding line makes a year's thread in about 9 short runs, about 50 hours of work. The scenario gives thread 1,250 hours, about twenty times too many. Laces come to about 400 hours a year, against the scenario's 1,500. The one textile worker would have work for about a quarter of the year.
 - **Water, effluent and energy come from the EU's figures.** Raw hide to wet blue takes 13–18 m³ of water a tonne and the rest 6–10 m³, by the EU's best available techniques for salted hides. That is about 9 m³ and 5 m³ for a batch of 20 hides, nearly all of it returned as effluent. Energy is set by heating water and drying: about 300 kWh a batch if the tannery dries with heat pumps, about 500 kWh with resistance heating (*my calculation*). Both are well under the EU ceiling of 14 GJ a tonne, which also covers heating the building.
-- **The recipes raise six questions for the data model.** Lasts stay in the shoe across eight steps. Moulds, lasts and dies come in sizes. Drums run overnight, outside the working day. A twister or braider needs a minder, not a full-time crew. Some inputs weren't on the gate's list. And heating and lighting the building aren't a batch's. [For the plans](#for-the-plans) says which gap settles each.
+- **The recipes raise six questions for the data model.** Lasts stay in the shoe across eight steps. Moulds, lasts and dies come in sizes. Drums run overnight, outside the working day. A twister or braider needs a minder, not a full-time crew. Some inputs weren't on the gate's list. And lighting and cooling the building aren't a batch's. [For the plans](#for-the-plans) says which gap settles each.
 
 ## The shoe
 
@@ -173,7 +173,7 @@ Standard labour 120 person-minutes (6 a pair).
 
 ### Electricity
 
-The recipes carry about **21 kWh a crate**, about 1 kWh a pair, for the machines alone (*my estimate*, from motor sizes and running times). Most of it goes to lasting: its heat setter, activator and chiller, and compressed air for its pneumatic machines. Heating and lighting the building are left out: they belong to no batch ([gap 80](gaps-in-the-brief.md#the-data)). For comparison, MIT's life-cycle study of an athletic shoe gives 52 MJ (about 14 kWh) of factory electricity a pair, with the sole taking about 85% of the manufacturing energy, for injection moulding and foaming ([MIT](#sources)). An Italian maker of 600 employees used 174,000 kWh a month ([Cambridge IFM](#sources)), but gives no output in pairs.
+The recipes carry about **21 kWh a crate**, about 1 kWh a pair, for the machines alone (*my estimate*, from motor sizes and running times). Most of it goes to lasting: its heat setter, activator and chiller, and compressed air for its pneumatic machines. Lighting and cooling the building are left out: they belong to no batch, and take about as much again ([gap 80](gaps-decided.md#the-data)). For comparison, MIT's life-cycle study of an athletic shoe gives 52 MJ (about 14 kWh) of factory electricity a pair, with the sole taking about 85% of the manufacturing energy, for injection moulding and foaming ([MIT](#sources)). An Italian maker of 600 employees used 174,000 kWh a month ([Cambridge IFM](#sources)), but gives no output in pairs.
 
 ## Tannery
 
@@ -355,9 +355,9 @@ What the recipes ask of the plans is now in the gaps, each with a decision or a 
 | Lasts that travel with the batch, and drums that stay full between steps | Decided: [gap 79](gaps-decided.md#the-data) |
 | Minders for the twister and the braiding machine | Decided, left for later: [gap 57](gaps-decided.md#the-data) |
 | The tannery's crew | Decided: [gap 76](gaps-decided.md#the-economics) |
+| The building's own energy | Decided: [gap 80](gaps-decided.md#the-data) |
 | Splits as lining | Decided: [gap 81](gaps-decided.md#the-economics) |
 | Thread and laces | Decided: [gap 82](gaps-decided.md#the-economics) |
-| The building's own energy | Open: [gap 80](gaps-in-the-brief.md#the-data) |
 | Sizes | Open: [gap 83](gaps-in-the-brief.md#the-data) |
 
 ## ledpup's prompt

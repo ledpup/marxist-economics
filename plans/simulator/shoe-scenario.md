@@ -39,9 +39,13 @@ About 90 workers and 8 child carers; about 150 people in all, with children, stu
 
 A child under 1 is looked after full-time by their primary carer, who is a child carer for that year; the centre takes the infant part-time only. From 1 to 5, children spend the working day at the centre, or at home with a child carer. Of the four carers at home, one has an infant, one cares at home only, and two also work part-time in the shoe factory, on a morning or an afternoon shift; their children are at the centre during those hours. From 6, children go to school. The numbers are *invented*.
 
-The power station and the waterworks meter every unit: units are charged per kWh and per m³, and homes are supplied free, their use found by subtraction ([Mixed units](accounting.md#mixed-units)). The tannery is the waterworks' biggest user among units, and is charged for treating its effluent ([gap 49](gaps-decided.md#the-economics)). There is no gas: homes are heated, and the tannery and components works get their process heat, by electricity.
+The power station and the waterworks meter every unit: units are charged per kWh and per m³, and homes are supplied free, their use found by subtraction ([Mixed units](accounting.md#mixed-units)). The tannery is the waterworks' biggest user among units, and is charged for treating its effluent ([gap 49](gaps-decided.md#the-economics)). There is no gas: the homes' hot water, cooking and cooling, and the process heat of the tannery and the components works, are all electric.
 
 The school, the child care unit and the medical centre make the payout factor fall below 1 from the start, and so does the free supply of power and water to homes. Their budgets, in hours a year, are *to fill in*.
+
+### The climate
+
+Warm temperate: hot summers and mild winters, like many of the places where the world's shoes are made ([gap 80](gaps-decided.md#the-data)). Workplaces are lit and cooled, by fans on the shop floor and air conditioning in the offices, and not heated. Each building has a daily use of its own, apart from what its recipes use, charged to its unit with the pooled time. For the shoe factory it is about 150 kWh and 1.4 m³ on an open day; for the other workplaces, until they have floor areas, about 5 kWh and 45 litres for each person at work. All are *estimates*. The seasons come in with the farm, in phase 2.
 
 ### Where the buildings stand
 
@@ -191,7 +195,7 @@ Every pair passes on at 3.18 hours, whichever factory made it. Factories 1 and 3
 
 One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the-economics)).
 
-- **Supplies** at fixed production times, converted from the scenario's estimated money prices by the key number on day one, and not converted again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md#opening-figures-for-the-shoe-scenario)). The gate is the model's explicit outside: it is not followed, and after day one it keeps the converted hours, and money is not used again ([gap 52](gaps-decided.md#the-economics)). It supplies the inputs of the chain's recipes in the table below, fuel for the lorries, replacement machines, medical supplies, and the households' daily basket (food, clothes other than shoes; heat is electric, from the power station).
+- **Supplies** at fixed production times, converted from the scenario's estimated money prices by the key number on day one, and not converted again ([gap 5](gaps-decided.md#the-economics), [The key number](key-number.md#opening-figures-for-the-shoe-scenario)). The gate is the model's explicit outside: it is not followed, and after day one it keeps the converted hours, and money is not used again ([gap 52](gaps-decided.md#the-economics)). It supplies the inputs of the chain's recipes in the table below, fuel for the lorries, replacement machines, medical supplies, and the households' daily basket (food, clothes other than shoes; cooling, cooking and hot water are electric, from the power station).
 
   The inputs the [recipes](shoe-chain-recipes.md) need from the gate ([gap 78](gaps-decided.md#the-data)):
 

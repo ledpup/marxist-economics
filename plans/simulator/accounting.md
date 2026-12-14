@@ -35,7 +35,7 @@ When a function finishes a batch, the new batch's hours are, from the point of v
 
 The hours build up on the batch's [run](data-model.md#run) as it is made ([gap 63](gaps-decided.md#the-data)): c when its inputs are taken, f and l as each step is worked. The screen shows them climbing.
 
-Time not spent on any one batch (setting up, idle time, and all the unit's support work: the office and its books, the stores, maintenance, [gap 55](gaps-decided.md#the-economics), and the cleaning and patrols its workers take in turn, [gap 75](gaps-in-the-brief.md#the-economics)) is pooled for the period and spread over the period's output in proportion to labour minutes. This is the "shared overheads" problem in the [shoe chain note](../../research-opus5_5/fundamental-principles-economic-model.md#what-the-fuller-chain-brings-out); the rule used should be shown in the unit's books.
+Time not spent on any one batch (setting up, idle time, and all the unit's support work: the office and its books, the stores, maintenance, [gap 55](gaps-decided.md#the-economics), and the cleaning and patrols its workers take in turn, [gap 75](gaps-in-the-brief.md#the-economics)) is pooled for the period and spread over the period's output in proportion to labour minutes. The power and water a building uses for itself (lighting, cooling, toilets, showers, kitchens) belong to no batch either. They are c, and are spread by the same rule ([gap 80](gaps-decided.md#the-data)). This is the "shared overheads" problem in the [shoe chain note](../../research-opus5_5/fundamental-principles-economic-model.md#what-the-fuller-chain-brings-out); the rule used should be shown in the unit's books.
 
 Separately from f/c/l, a batch can keep its **sources**: its hours broken down by the branch they originated in (leather, rubber, electricity, water …). This is for display only. The GIC's point is that no unit *needs* this history ([8 c](../../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#c-the-progress)).
 
@@ -89,7 +89,7 @@ The power station and the waterworks are mixed units ([gap 15](gaps-decided.md#t
 - Losses in the lines and pipes (`simulationRules.networkLosses`, zero in phase 1) are a cost of supply: they go into the production time per kWh or m³, shared by every user. Left in the subtraction, they would be booked as free supply to homes and lower the payout factor. No bulk meter is added on the homes' feed, even with dishonesty ([gap 45](gaps-decided.md#the-simulation)): what a unit takes unmetered, or leaves off its meter reading, falls in the homes' share, as it would in a real town.
 - The waterworks takes electricity from the power station as a unit, so it is charged for it, and passes it on in its production time per m³.
 - The waterworks also treats sewage ([gap 49](gaps-decided.md#the-economics)): free from homes, charged to units per m³ treated. Tannery effluent is its own product, with its own production time, since it takes much more treatment; the tannery's c includes it, so the leather carries the cost of cleaning up after it.
-- Heat is electric: there is no gas supply.
+- Cooling, hot water and what heating there is are electric: there is no gas supply ([gap 80](gaps-decided.md#the-data)).
 - Greenhouse gases are not costed ([gap 50](out-of-scope.md#the-economics)). When they come in, they are a record beside the hours, not hours.
 
 ## Wear and tear (f)
