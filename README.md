@@ -39,7 +39,7 @@ These are documents found along the way. They may be of interest. We have either
 
 [Research notes](research-opus5_5/README.md)
 
-Research notes written with Claude on the texts in this collection: guides to each book's economic and political model, how the books were received, and comparisons that carry their ideas into questions they leave open. They are compiled from the texts and from secondary sources, and points marked *unverified* still need checking. They are not ledpup's own notes, which are in [notes-ledpup/](notes-ledpup/).
+Research notes written with Claude on the texts in this collection: guides to each book's economic and political model, how the books were received, and comparisons that carry their ideas into questions they leave open. They are compiled from the texts and from secondary sources, and points marked *unverified* still need checking.
 
 ## To read list
 
