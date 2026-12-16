@@ -8,12 +8,12 @@ The code, in small steps ([gap 73](gaps-decided.md#the-simulation)). Each step a
 
 These steps make up phase 1a of the [phases](README.md#phases). Phase 1b is broken down when 1a is finished.
 
-**Done: 1. Next: 2.**
+**Done: 1, 2. Next: 3.**
 
 | Step | What you see when you run it | The answer it must give |
 | --- | --- | --- |
 | **1. The yearly books.** *Done 2026-12-14* | The book's shoe factory: its money books converted to hours by the [key number](key-number.md), then added up | 1,250 + 61,250 + 62,500 = 125,000 hours; 3.125 a pair |
-| **2. One crate on paper.** The [recipes](shoe-chain-recipes.md#shoe-factory) for cutting, closing, lasting and finishing go into the scenario file. Nothing moves yet | What a crate of 20 pairs takes: materials, minutes of work at each step, and the longest chain of steps. Also written as the first Markdown report | 180 + 600 + 300 + 120 = 1,200 minutes of work, 60 a pair. Longest chains: 120, 390, 275 and 120 minutes |
+| **2. One crate on paper.** *Done 2026-12-16* The [recipes](shoe-chain-recipes.md#shoe-factory) for cutting, closing, lasting and finishing go into the scenario file. Nothing moves yet | What a crate of 20 pairs takes: materials, minutes of work at each step, and the longest chain of steps. Also written as the first Markdown report | 180 + 600 + 300 + 120 = 1,200 minutes of work, 60 a pair. Longest chains: 120, 390, 275 and 120 minutes |
 | **3. One crate through cutting.** The clock starts, with two shoemakers | A log, line by line: who starts and finishes which step, and when. The crate's hours rise as they work | Starts Monday 08:00, finishes 10:00, with 3 hours of work in it |
 | **4. One crate through the whole factory.** The shift ends at 16:00 and work in progress waits for the morning | The same log, over two days | Finishes Tuesday 15:05, with 20 hours of work in it |
 | **5. A week at the factory.** Everyone who works there, their days off, the machines, and many crates at once | One line a day: people at work, crates finished, what held the rest up. Hours on crates, and hours pooled (waiting, breaks, support work) | 8 crates a day once the line is full. Hours on crates + hours pooled = hours worked |

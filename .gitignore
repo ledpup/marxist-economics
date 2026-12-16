@@ -6,3 +6,4 @@ the-blueprint.epub
 bin/
 obj/
 .vs/
+simulator/runs/

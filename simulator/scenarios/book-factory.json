@@ -6,5 +6,174 @@
     "circulatingMeans": 49000,
     "hoursWorked": 62500,
     "output": 40000
+  },
+  "definitions": {
+    "roles": [
+      { "id": "role.shoemaker" }
+    ],
+    "products": [
+      { "id": "prod.upper-leather", "unit": "m2" },
+      { "id": "prod.lining", "unit": "m2" },
+      { "id": "prod.sock-lining", "unit": "m2" },
+      { "id": "prod.electricity", "unit": "kWh" },
+      { "id": "prod.cut-uppers", "unit": "pair" },
+      { "id": "prod.leather-offcuts", "unit": "kg" },
+      { "id": "prod.thread", "unit": "m" },
+      { "id": "prod.eyelet", "unit": "piece" },
+      { "id": "prod.edge-cement", "unit": "kg" },
+      { "id": "prod.closed-uppers", "unit": "pair" },
+      { "id": "prod.sole", "unit": "pair" },
+      { "id": "prod.insole", "unit": "pair" },
+      { "id": "prod.toe-puff", "unit": "pair" },
+      { "id": "prod.heel-stiffener", "unit": "pair" },
+      { "id": "prod.shank", "unit": "piece" },
+      { "id": "prod.lasting-cement", "unit": "kg" },
+      { "id": "prod.sole-adhesive", "unit": "kg" },
+      { "id": "prod.soled-shoes", "unit": "pair" },
+      { "id": "prod.lace", "unit": "pair" },
+      { "id": "prod.shoe-box", "unit": "box" },
+      { "id": "prod.finishing-cream", "unit": "kg" },
+      { "id": "prod.shoes", "unit": "pair" },
+
+      { "id": "prod.clicking-press", "unit": "piece" },
+      { "id": "prod.cutting-dies", "unit": "piece" },
+      { "id": "prod.clicking-board", "unit": "piece" },
+      { "id": "prod.knife", "unit": "piece" },
+      { "id": "prod.skiving-machine", "unit": "piece" },
+      { "id": "prod.marking-bench", "unit": "piece" },
+      { "id": "prod.sewing-machine", "unit": "piece" },
+      { "id": "prod.eyeleting-machine", "unit": "piece" },
+      { "id": "prod.last", "unit": "pair" },
+      { "id": "prod.back-part-moulder", "unit": "piece" },
+      { "id": "prod.toe-laster", "unit": "piece" },
+      { "id": "prod.seat-side-laster", "unit": "piece" },
+      { "id": "prod.heat-setter", "unit": "piece" },
+      { "id": "prod.roughing-machine", "unit": "piece" },
+      { "id": "prod.activator", "unit": "piece" },
+      { "id": "prod.sole-press", "unit": "piece" },
+      { "id": "prod.chiller", "unit": "piece" },
+      { "id": "prod.last-jack", "unit": "piece" },
+      { "id": "prod.polishing-machine", "unit": "piece" }
+    ],
+    "functions": [
+      {
+        "id": "fn.cutting",
+        "inputs": [
+          { "product": "prod.upper-leather", "quantity": 4.4 },
+          { "product": "prod.lining", "quantity": 3.0 },
+          { "product": "prod.sock-lining", "quantity": 0.8 },
+          { "product": "prod.electricity", "quantity": 2 }
+        ],
+        "outputs": [
+          { "product": "prod.cut-uppers", "quantity": 20, "kind": "main" },
+          { "product": "prod.leather-offcuts", "quantity": 1, "kind": "byProduct" }
+        ],
+        "steps": [
+          { "id": 1, "kind": "hand", "minutes": 100, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.clicking-press", "count": 1 }, { "product": "prod.cutting-dies", "count": 1 }] },
+          { "id": 2, "kind": "hand", "minutes": 40, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.clicking-board", "count": 1 }, { "product": "prod.knife", "count": 1 }] },
+          { "id": 3, "kind": "hand", "minutes": 20, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.clicking-board", "count": 1 }, { "product": "prod.knife", "count": 1 }] },
+          { "id": 4, "kind": "hand", "minutes": 20, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "after": [1, 2, 3] }
+        ]
+      },
+      {
+        "id": "fn.closing",
+        "inputs": [
+          { "product": "prod.cut-uppers", "quantity": 20 },
+          { "product": "prod.thread", "quantity": 500 },
+          { "product": "prod.eyelet", "quantity": 200 },
+          { "product": "prod.edge-cement", "quantity": 0.1 },
+          { "product": "prod.electricity", "quantity": 3 }
+        ],
+        "outputs": [
+          { "product": "prod.closed-uppers", "quantity": 20, "kind": "main" }
+        ],
+        "steps": [
+          { "id": 1, "kind": "hand", "minutes": 60, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.skiving-machine", "count": 1 }] },
+          { "id": 2, "kind": "hand", "minutes": 30, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.marking-bench", "count": 1 }] },
+          { "id": 3, "kind": "hand", "minutes": 60, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "after": [1] },
+          { "id": 4, "kind": "hand", "minutes": 120, "crew": [{ "role": "role.shoemaker", "people": 2 }],
+            "equipment": [{ "product": "prod.sewing-machine", "count": 2 }], "after": [2, 3] },
+          { "id": 5, "kind": "hand", "minutes": 60, "crew": [{ "role": "role.shoemaker", "people": 2 }],
+            "equipment": [{ "product": "prod.sewing-machine", "count": 2 }], "after": [4] },
+          { "id": 6, "kind": "hand", "minutes": 30, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "after": [5] },
+          { "id": 7, "kind": "hand", "minutes": 30, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.eyeleting-machine", "count": 1 }], "after": [6] },
+          { "id": 8, "kind": "hand", "minutes": 30, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "after": [7] }
+        ]
+      },
+      {
+        "id": "fn.lasting",
+        "inputs": [
+          { "product": "prod.closed-uppers", "quantity": 20 },
+          { "product": "prod.sole", "quantity": 20 },
+          { "product": "prod.insole", "quantity": 20 },
+          { "product": "prod.toe-puff", "quantity": 20 },
+          { "product": "prod.heel-stiffener", "quantity": 20 },
+          { "product": "prod.shank", "quantity": 40 },
+          { "product": "prod.lasting-cement", "quantity": 0.2 },
+          { "product": "prod.sole-adhesive", "quantity": 0.4 },
+          { "product": "prod.electricity", "quantity": 15 }
+        ],
+        "outputs": [
+          { "product": "prod.soled-shoes", "quantity": 20, "kind": "main" }
+        ],
+        "steps": [
+          { "id": 1, "kind": "hand", "minutes": 30, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.last", "count": 20, "until": 11 }] },
+          { "id": 2, "kind": "hand", "minutes": 30, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.back-part-moulder", "count": 1 }] },
+          { "id": 3, "kind": "hand", "minutes": 40, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.toe-laster", "count": 1 }], "after": [1, 2] },
+          { "id": 4, "kind": "hand", "minutes": 40, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.seat-side-laster", "count": 1 }], "after": [3] },
+          { "id": 5, "kind": "machine", "minutes": 10,
+            "equipment": [{ "product": "prod.heat-setter", "count": 1 }], "after": [4] },
+          { "id": 6, "kind": "hand", "minutes": 40, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.roughing-machine", "count": 1 }], "after": [5] },
+          { "id": 7, "kind": "hand", "minutes": 20, "crew": [{ "role": "role.shoemaker", "people": 1 }] },
+          { "id": 8, "kind": "hand", "minutes": 20, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "after": [6] },
+          { "id": 9, "kind": "hand", "minutes": 50, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.activator", "count": 1 }, { "product": "prod.sole-press", "count": 1 }], "after": [7, 8] },
+          { "id": 10, "kind": "machine", "minutes": 15,
+            "equipment": [{ "product": "prod.chiller", "count": 1 }], "after": [9] },
+          { "id": 11, "kind": "hand", "minutes": 30, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.last-jack", "count": 1 }], "after": [10] }
+        ]
+      },
+      {
+        "id": "fn.finishing",
+        "inputs": [
+          { "product": "prod.soled-shoes", "quantity": 20 },
+          { "product": "prod.lace", "quantity": 20 },
+          { "product": "prod.shoe-box", "quantity": 20 },
+          { "product": "prod.finishing-cream", "quantity": 0.1 },
+          { "product": "prod.electricity", "quantity": 1 }
+        ],
+        "outputs": [
+          { "product": "prod.shoes", "quantity": 20, "kind": "main" }
+        ],
+        "steps": [
+          { "id": 1, "kind": "hand", "minutes": 20, "crew": [{ "role": "role.shoemaker", "people": 1 }] },
+          { "id": 2, "kind": "hand", "minutes": 40, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "equipment": [{ "product": "prod.polishing-machine", "count": 1 }], "after": [1] },
+          { "id": 3, "kind": "hand", "minutes": 20, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "after": [2] },
+          { "id": 4, "kind": "hand", "minutes": 20, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "after": [3] },
+          { "id": 5, "kind": "hand", "minutes": 20, "crew": [{ "role": "role.shoemaker", "people": 1 }],
+            "after": [4] }
+        ]
+      }
+    ]
   }
 }

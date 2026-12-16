@@ -1,4 +1,5 @@
 using System.Globalization;
+using System.Reflection;
 using System.Text;
 using Simulator.App;
 using Simulator.Engine;
@@ -39,5 +40,24 @@ AnsiConsole.WriteLine(messages.Get("books.equation",
 AnsiConsole.WriteLine(messages.Get("books.per-pair",
     ("output", Number(books.Output)),
     ("hours", Number(books.HoursPerItem))));
+AnsiConsole.WriteLine();
+
+// Step 2: one batch on paper, from the recipes alone.
+var crate = CrateOnPaper.Build(scenario.Definitions, messages);
+crate.WriteToConsole();
+
+// The run's reports: a folder per run under runs/, with a README.md that says what was run.
+var scenarioName = Path.GetFileName(scenarioFile);
+var build = typeof(Scenario).Assembly
+    .GetCustomAttribute<AssemblyInformationalVersionAttribute>()?.InformationalVersion ?? "";
+var folder = Path.Combine("runs", $"{Path.GetFileNameWithoutExtension(scenarioFile)}-{DateTime.Now:yyyy-MM-dd-HHmmss}");
+Directory.CreateDirectory(folder);
+File.WriteAllText(Path.Combine(folder, "crate.md"), crate.ToMarkdown(messages.Get("crate.title")));
+File.WriteAllText(Path.Combine(folder, "README.md"), new Page()
+    .Table([messages.Get("report.scenario"), messages.Get("report.build")], [[scenarioName, build]])
+    .Text(messages.Get("report.contents") + ":")
+    .Text($"- [{messages.Get("crate.title")}](crate.md)")
+    .ToMarkdown(messages.Get("report.title", ("scenario", scenarioName))));
+AnsiConsole.WriteLine(messages.Get("report.saved", ("folder", Path.GetFullPath(folder))));
 
 static string Number(decimal value) => value.ToString("#,0.###");
