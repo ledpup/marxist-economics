@@ -22,6 +22,16 @@ internal sealed class Page
         return this;
     }
 
+    /// <summary>
+    /// A log: one line per event. On screen, lines in columns with the kind in its colour;
+    /// in Markdown, a table. Columns: time, kind, hours (right-aligned), what happened.
+    /// </summary>
+    public Page Log(IReadOnlyList<string> headers, IEnumerable<LogLine> lines)
+    {
+        blocks.Add(new LogBlock(headers, lines.ToList()));
+        return this;
+    }
+
     public void WriteToConsole()
     {
         foreach (var block in blocks)
@@ -41,6 +51,14 @@ internal sealed class Page
                     foreach (var row in t.Rows)
                         table.AddRow(row.Select(cell => new Text(cell)));
                     AnsiConsole.Write(table);
+                    break;
+                case LogBlock l:
+                    int Width(Func<LogLine, string> cell) => l.Lines.Max(x => cell(x).Length);
+                    var (time, kind, hours) = (Width(x => x.Time), Width(x => x.Kind), Width(x => x.Hours));
+                    foreach (var line in l.Lines)
+                        AnsiConsole.MarkupLine(
+                            $"{Markup.Escape(line.Time.PadRight(time))}  [{line.Colour}]{Markup.Escape(line.Kind.PadRight(kind))}[/]  " +
+                            $"{Markup.Escape(line.Hours.PadLeft(hours))}  {Markup.Escape(line.Text)}");
                     break;
             }
             AnsiConsole.WriteLine();
@@ -67,6 +85,12 @@ internal sealed class Page
                     foreach (var row in t.Rows)
                         md.Append("| ").AppendJoin(" | ", row.Select(c => c.Replace("|", "\\|"))).Append(" |\n");
                     break;
+                case LogBlock l:
+                    md.Append("| ").AppendJoin(" | ", l.Headers).Append(" |\n");
+                    md.Append("| --- | --- | ---: | --- |\n");
+                    foreach (var line in l.Lines)
+                        md.Append("| ").AppendJoin(" | ", new[] { line.Time, line.Kind, line.Hours, line.Text }.Select(c => c.Replace("|", "\\|"))).Append(" |\n");
+                    break;
             }
             md.Append('\n');
         }
@@ -79,4 +103,8 @@ internal sealed class Page
     private sealed record HeadingBlock(string Text);
     private sealed record TextBlock(string Text);
     private sealed record TableBlock(IReadOnlyList<string> Headers, IReadOnlyList<IReadOnlyList<string>> Rows);
+    private sealed record LogBlock(IReadOnlyList<string> Headers, IReadOnlyList<LogLine> Lines);
 }
+
+/// <summary>One line of a log. The kind is a word, so nothing depends on its colour (a Spectre.Console colour name).</summary>
+internal sealed record LogLine(string Time, string Kind, string Colour, string Text, string Hours);

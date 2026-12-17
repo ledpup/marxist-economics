@@ -9,6 +9,9 @@ public readonly record struct Hours(long Seconds)
     public static Hours From(decimal hours) =>
         new((long)decimal.Round(hours * SecondsPerHour, MidpointRounding.AwayFromZero));
 
+    /// <summary>Whole minutes of work, as one tick logs them.</summary>
+    public static Hours FromMinutes(long minutes) => new(minutes * 60);
+
     /// <summary>The same time in hours, for showing on screen. The books never use this.</summary>
     public decimal InHours => (decimal)Seconds / SecondsPerHour;
 

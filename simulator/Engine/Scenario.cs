@@ -3,8 +3,11 @@ using System.Text.Json.Serialization;
 
 namespace Simulator.Engine;
 
-/// <summary>What a scenario file holds. For now: one unit's yearly books in money, and the recipes of its functions.</summary>
-public sealed record Scenario(decimal MoneyPerHour, MoneyBooks Unit, Definitions Definitions)
+/// <summary>
+/// What a scenario file holds. For now: one unit's yearly books in money, the recipes of its functions,
+/// when the clock starts, and the people who work.
+/// </summary>
+public sealed record Scenario(decimal MoneyPerHour, MoneyBooks Unit, Definitions Definitions, Clock Clock, World World)
 {
     private static readonly JsonSerializerOptions Options = new(JsonSerializerDefaults.Web)
     {
@@ -20,6 +23,7 @@ public sealed record Scenario(decimal MoneyPerHour, MoneyBooks Unit, Definitions
         var scenario = JsonSerializer.Deserialize<Scenario>(json, Options)
             ?? throw new JsonException("The scenario is empty.");
         scenario.Definitions.Check();
+        scenario.World.Check(scenario.Definitions);
         return scenario;
     }
 }

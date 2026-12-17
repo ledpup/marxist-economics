@@ -7,6 +7,16 @@
     "hoursWorked": 62500,
     "output": 40000
   },
+  "clock": {
+    "startDate": "2027-01-04",
+    "dayStarts": "08:00"
+  },
+  "world": {
+    "people": [
+      { "id": 1, "name": "Ana Ruiz", "role": "role.shoemaker" },
+      { "id": 2, "name": "Ben Okafor", "role": "role.shoemaker" }
+    ]
+  },
   "definitions": {
     "roles": [
       { "id": "role.shoemaker" }
