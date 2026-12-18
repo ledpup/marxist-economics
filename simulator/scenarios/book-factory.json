@@ -9,7 +9,8 @@
   },
   "clock": {
     "startDate": "2027-01-04",
-    "dayStarts": "08:00"
+    "dayStarts": "08:00",
+    "dayEnds": "16:00"
   },
   "world": {
     "people": [

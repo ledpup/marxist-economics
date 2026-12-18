@@ -46,12 +46,12 @@ AnsiConsole.WriteLine();
 var crate = CrateOnPaper.Build(scenario.Definitions, messages);
 crate.WriteToConsole();
 
-// Step 3: the clock starts, and one crate goes through cutting.
-var cutting = CrateThroughCutting.Build(scenario, messages);
-var cuttingTitle = messages.Get("run.title", ("function", messages.Get(scenario.Definitions.Functions[0].Id)));
-AnsiConsole.Write(new Rule($"[bold]{Markup.Escape(cuttingTitle)}[/]").LeftJustified());
+// Steps 3 and 4: the clock starts, and one crate goes through the factory.
+var factory = CrateThroughFactory.Build(scenario, messages);
+var factoryTitle = messages.Get("run.title", ("unit", messages.Get(scenario.Unit.NameKey)));
+AnsiConsole.Write(new Rule($"[bold]{Markup.Escape(factoryTitle)}[/]").LeftJustified());
 AnsiConsole.WriteLine();
-cutting.WriteToConsole();
+factory.WriteToConsole();
 
 // The run's reports: a folder per run under runs/, with a README.md that says what was run.
 var scenarioName = Path.GetFileName(scenarioFile);
@@ -60,11 +60,11 @@ var build = typeof(Scenario).Assembly
 var folder = Path.Combine("runs", $"{Path.GetFileNameWithoutExtension(scenarioFile)}-{DateTime.Now:yyyy-MM-dd-HHmmss}");
 Directory.CreateDirectory(folder);
 File.WriteAllText(Path.Combine(folder, "crate.md"), crate.ToMarkdown(messages.Get("crate.title")));
-File.WriteAllText(Path.Combine(folder, "log.md"), cutting.ToMarkdown(cuttingTitle));
+File.WriteAllText(Path.Combine(folder, "log.md"), factory.ToMarkdown(factoryTitle));
 File.WriteAllText(Path.Combine(folder, "README.md"), new Page()
     .Table([messages.Get("report.scenario"), messages.Get("report.build")], [[scenarioName, build]])
     .Text(messages.Get("report.contents") + ":")
-    .Text($"- [{messages.Get("crate.title")}](crate.md)\n- [{cuttingTitle}](log.md)")
+    .Text($"- [{messages.Get("crate.title")}](crate.md)\n- [{factoryTitle}](log.md)")
     .ToMarkdown(messages.Get("report.title", ("scenario", scenarioName))));
 AnsiConsole.WriteLine(messages.Get("report.saved", ("folder", Path.GetFullPath(folder))));
 

@@ -1,12 +1,31 @@
 namespace Simulator.Engine;
 
-/// <summary>When the run starts. A tick is one minute, counted from midnight at the start of the first day.</summary>
+/// <summary>When the run starts, and the working day. A tick is one minute, counted from midnight at the start of the first day.</summary>
 /// <param name="StartDate">The first day.</param>
-/// <param name="DayStarts">When work starts each day.</param>
-public sealed record Clock(DateOnly StartDate, TimeOnly DayStarts)
+/// <param name="DayStarts">When the shift starts each day.</param>
+/// <param name="DayEnds">When it ends. Work in progress then waits for the morning.</param>
+public sealed record Clock(DateOnly StartDate, TimeOnly DayStarts, TimeOnly DayEnds)
 {
+    private const int MinutesPerDay = 24 * 60;
+
     /// <summary>The tick at which the first day's work starts.</summary>
-    public long FirstTick => DayStarts.Hour * 60 + DayStarts.Minute;
+    public long FirstTick => Minute(DayStarts);
+
+    /// <summary>Whether the minute starting at this tick is in the shift.</summary>
+    public bool OnShift(long tick) => tick % MinutesPerDay >= Minute(DayStarts) && tick % MinutesPerDay < Minute(DayEnds);
+
+    public bool IsDayStart(long tick) => tick % MinutesPerDay == Minute(DayStarts);
+
+    public bool IsDayEnd(long tick) => tick % MinutesPerDay == Minute(DayEnds);
+
+    private static int Minute(TimeOnly time) => time.Hour * 60 + time.Minute;
+
+    /// <summary>Stops the run if the day ends before it starts. A shift through midnight isn't needed yet.</summary>
+    public void Check()
+    {
+        if (DayEnds <= DayStarts)
+            throw new ScenarioException("The working day ends before it starts.");
+    }
 
     /// <summary>The date and time of a tick. Worked out from the start date, never from the real clock.</summary>
     public DateTime At(long tick) => StartDate.ToDateTime(TimeOnly.MinValue).AddMinutes(tick);

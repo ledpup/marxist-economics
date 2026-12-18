@@ -2,7 +2,10 @@ using Simulator.Engine;
 
 namespace Simulator.Tests;
 
-/// <summary>Build step 3: the clock starts, and one crate goes through cutting with two shoemakers.</summary>
+/// <summary>
+/// Build steps 3 and 4: the clock starts, and one crate goes through the shoe factory with two shoemakers.
+/// The shift ends at 16:00 and work in progress waits for the morning.
+/// </summary>
 public class SimulationTests
 {
     private static string BookFactory =>
@@ -10,37 +13,40 @@ public class SimulationTests
 
     private static Scenario Scenario => Engine.Scenario.Parse(BookFactory);
 
-    private static (Simulation Simulation, Run Run, List<SimEvent> Events) ThroughCutting()
+    /// <summary>Runs one crate from the first function until it is through them all, or a week has gone by.</summary>
+    private static (Simulation Simulation, List<SimEvent> Events) ThroughFactory(Clock? clock = null)
     {
         var scenario = Scenario;
-        var cutting = scenario.Definitions.Functions.Single(f => f.Id == "fn.cutting");
-        var simulation = new Simulation(cutting, scenario.World.People, scenario.Clock.FirstTick);
-        var run = simulation.StartRun();
+        var functions = scenario.Definitions.Functions;
+        var simulation = new Simulation(functions, scenario.World.People, clock ?? scenario.Clock);
+        simulation.StartRun(functions[0]);
         var events = new List<SimEvent>();
-        for (var t = 0; t < 24 * 60 && !run.Done; t++)
+        for (var t = 0; t < 7 * 24 * 60 && simulation.Runs.Count(r => r.Done) < functions.Count; t++)
             events.AddRange(simulation.Step());
-        return (simulation, run, events);
+        return (simulation, events);
     }
 
+    // Step 3: through cutting.
+
     [Fact]
-    public void The_crate_starts_Monday_0800_and_finishes_1000_with_3_hours_of_work()
+    public void Cutting_starts_Monday_0800_and_finishes_1000_with_3_hours_of_work()
     {
         var clock = Scenario.Clock;
-        var (_, run, _) = ThroughCutting();
+        var cutting = ThroughFactory().Simulation.Runs[0];
 
-        Assert.True(run.Done);
-        Assert.Equal(new DateTime(2027, 1, 4, 8, 0, 0), clock.At(run.Started));
-        Assert.Equal(DayOfWeek.Monday, clock.At(run.Started).DayOfWeek);
-        Assert.Equal(new DateTime(2027, 1, 4, 10, 0, 0), clock.At(run.Finished!.Value));
-        Assert.Equal(Hours.From(3), run.L);
+        Assert.Equal("fn.cutting", cutting.Function.Id);
+        Assert.Equal(new DateTime(2027, 1, 4, 8, 0, 0), clock.At(cutting.Started));
+        Assert.Equal(DayOfWeek.Monday, clock.At(cutting.Started).DayOfWeek);
+        Assert.Equal(new DateTime(2027, 1, 4, 10, 0, 0), clock.At(cutting.Finished!.Value));
+        Assert.Equal(Hours.From(3), cutting.L);
     }
 
     [Fact]
-    public void Who_works_which_step_follows_the_fixed_rule()
+    public void Who_works_which_step_of_cutting_follows_the_fixed_rule()
     {
         // Steps 1 and 2 start together, the lower step id taking the lower person id. Ben goes on to step 3;
         // step 4 waits for all three, and at 09:40 both are free, so Ana (id 1) takes it.
-        var (simulation, _, _) = ThroughCutting();
+        var simulation = ThroughFactory().Simulation;
         var first = Scenario.Clock.FirstTick;
 
         Assert.Equal(
@@ -49,32 +55,110 @@ public class SimulationTests
             new WorkLogEntry(2, 1, 3, first + 40, 20),
             new WorkLogEntry(1, 1, 1, first, 100),
             new WorkLogEntry(1, 1, 4, first + 100, 20),
-        ], simulation.WorkLog);
+        ], simulation.WorkLog.Where(w => w.Run == 1));
     }
 
     [Fact]
-    public void The_crates_hours_rise_as_they_work_and_match_the_work_log()
+    public void The_crates_hours_rise_as_they_work_through_cutting()
     {
-        var (simulation, run, events) = ThroughCutting();
+        var events = ThroughFactory().Events;
 
-        var finished = events.OfType<StepFinished>().Select(e => e.L.InHours * 60).ToList();
+        var finished = events.OfType<StepFinished>().Where(e => e.Function == "fn.cutting").Select(e => e.L.InHours * 60);
         Assert.Equal([80m, 120m, 160m, 180m], finished);
-        Assert.Equal(Hours.FromMinutes(simulation.WorkLog.Sum(w => w.Minutes)), run.L);
+    }
+
+    // Step 4: through the whole factory.
+
+    [Fact]
+    public void The_crate_finishes_Tuesday_1505_with_20_hours_of_work()
+    {
+        var clock = Scenario.Clock;
+        var runs = ThroughFactory().Simulation.Runs;
+
+        Assert.Equal(["fn.cutting", "fn.closing", "fn.lasting", "fn.finishing"], runs.Select(r => r.Function.Id));
+        Assert.All(runs, r => Assert.Equal(1, r.Crate));
+        Assert.Equal(new DateTime(2027, 1, 5, 15, 5, 0), clock.At(runs[^1].Finished!.Value));
+        Assert.Equal(DayOfWeek.Tuesday, clock.At(runs[^1].Finished!.Value).DayOfWeek);
+        Assert.Equal(Hours.From(20), runs[^1].L);
     }
 
     [Fact]
-    public void Two_runs_give_the_same_log()
+    public void Each_function_adds_its_standard_labour_and_hands_the_crate_on_at_once()
     {
-        Assert.Equal(ThroughCutting().Events, ThroughCutting().Events, new EventComparer());
+        var runs = ThroughFactory().Simulation.Runs;
+
+        Assert.Equal([180, 600, 300, 120], runs.Select(r => r.WorkedHere.Seconds / 60));
+        for (var i = 1; i < runs.Count; i++)
+        {
+            Assert.Equal(runs[i - 1].Finished, runs[i].Started);
+            Assert.Equal(runs[i - 1].L, runs[i].CarriedIn);
+        }
+    }
+
+    [Fact]
+    public void Closing_waits_overnight_for_its_last_step()
+    {
+        // Closing's step 7 ends at 16:00 with the shift; step 8 waits for Tuesday 08:00.
+        var clock = Scenario.Clock;
+        var (simulation, events) = ThroughFactory();
+        var closing = simulation.Runs.Single(r => r.Function.Id == "fn.closing");
+
+        var waits = Assert.Single(events.OfType<RunWaits>());
+        Assert.Equal(new RunWaits(clock.FirstTick + 8 * 60, 1, "fn.closing", Hours.From(12.5m)), waits);
+        Assert.Equal(new DateTime(2027, 1, 5, 8, 0, 0), clock.At(closing.Steps.Single(s => s.Step.Id == 8).Started!.Value));
+    }
+
+    [Fact]
+    public void Nobody_works_off_shift_and_the_work_log_matches_the_crate()
+    {
+        var clock = Scenario.Clock;
+        var simulation = ThroughFactory().Simulation;
+
+        Assert.All(simulation.WorkLog, w =>
+        {
+            Assert.True(clock.OnShift(w.Start));
+            Assert.True(clock.OnShift(w.Start + w.Minutes - 1));
+        });
+        Assert.Equal(Hours.FromMinutes(simulation.WorkLog.Sum(w => w.Minutes)), simulation.Runs[^1].L);
+    }
+
+    [Fact]
+    public void A_step_cut_by_the_end_of_the_shift_pauses_and_resumes_in_the_morning()
+    {
+        // A crate that comes in at 15:30: cutting's steps 1 and 2 get 30 minutes on Monday, and the rest on Tuesday.
+        var scenario = Scenario;
+        var simulation = new Simulation(scenario.Definitions.Functions, scenario.World.People, scenario.Clock);
+        simulation.Step(7 * 60 + 30);
+        var cutting = simulation.StartRun(scenario.Definitions.Functions[0]);
+        var events = new List<SimEvent>();
+        while (!cutting.Done)
+            events.AddRange(simulation.Step());
+
+        var monday = 15 * 60 + 30;
+        var tuesday = 24 * 60 + 8 * 60;
+        Assert.Equal([1, 2], events.OfType<StepPaused>().Select(e => e.Step));
+        Assert.All(events.OfType<StepPaused>(), e => Assert.Equal(16 * 60, e.Tick));
+        Assert.Equal([1, 2], events.OfType<StepResumed>().Select(e => e.Step));
+        Assert.All(events.OfType<StepResumed>(), e => Assert.Equal(tuesday, e.Tick));
+        Assert.Equal(
+        [
+            new WorkLogEntry(1, 1, 1, monday, 30),
+            new WorkLogEntry(2, 1, 2, monday, 30),
+            new WorkLogEntry(2, 1, 2, tuesday, 10),
+            new WorkLogEntry(2, 1, 3, tuesday + 10, 20),
+            new WorkLogEntry(1, 1, 1, tuesday, 70),
+            new WorkLogEntry(1, 1, 4, tuesday + 70, 20),
+        ], simulation.WorkLog);
+        Assert.Equal(tuesday + 90, cutting.Finished);
+        Assert.Equal(Hours.From(3), cutting.L);
     }
 
     [Fact]
     public void A_step_with_nobody_to_crew_it_waits()
     {
         var scenario = Scenario;
-        var cutting = scenario.Definitions.Functions.Single(f => f.Id == "fn.cutting");
-        var simulation = new Simulation(cutting, [], scenario.Clock.FirstTick);
-        var run = simulation.StartRun();
+        var simulation = new Simulation(scenario.Definitions.Functions, [], scenario.Clock);
+        var run = simulation.StartRun(scenario.Definitions.Functions[0]);
         simulation.Step(24 * 60);
 
         Assert.False(run.Done);
@@ -82,9 +166,16 @@ public class SimulationTests
         Assert.Equal(new Hours(0), run.L);
     }
 
+    [Fact]
+    public void Two_runs_give_the_same_log()
+    {
+        Assert.Equal(ThroughFactory().Events, ThroughFactory().Events, new EventComparer());
+    }
+
     [Theory]
     [InlineData("\"id\": 2, \"name\": \"Ben Okafor\", \"role\": \"role.shoemaker\"", "\"id\": 2, \"name\": \"Ben Okafor\", \"role\": \"role.shoemakr\"")] // a role that isn't there
     [InlineData("\"id\": 2, \"name\": \"Ben Okafor\"", "\"id\": 1, \"name\": \"Ben Okafor\"")]                                                       // two people with one id
+    [InlineData("\"dayEnds\": \"16:00\"", "\"dayEnds\": \"07:00\"")]                                                                                 // a day that ends before it starts
     public void A_broken_world_stops_the_run(string from, string to)
     {
         var json = BookFactory;
@@ -98,6 +189,8 @@ public class SimulationTests
         public bool Equals(SimEvent? a, SimEvent? b) => (a, b) switch
         {
             (StepStarted x, StepStarted y) => x with { People = [] } == y with { People = [] } && x.People.SequenceEqual(y.People),
+            (StepPaused x, StepPaused y) => x with { People = [] } == y with { People = [] } && x.People.SequenceEqual(y.People),
+            (StepResumed x, StepResumed y) => x with { People = [] } == y with { People = [] } && x.People.SequenceEqual(y.People),
             (StepFinished x, StepFinished y) => x with { People = [] } == y with { People = [] } && x.People.SequenceEqual(y.People),
             _ => object.Equals(a, b),
         };

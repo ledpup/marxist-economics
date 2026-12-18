@@ -16,4 +16,5 @@ public readonly record struct Hours(long Seconds)
     public decimal InHours => (decimal)Seconds / SecondsPerHour;
 
     public static Hours operator +(Hours a, Hours b) => new(a.Seconds + b.Seconds);
+    public static Hours operator -(Hours a, Hours b) => new(a.Seconds - b.Seconds);
 }

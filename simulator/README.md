@@ -1,8 +1,8 @@
 # Simulator
 
-A simulation of production in labour time, after the GIC's *[Fundamental Principles](../Documents/fundamental_principles/README.md)*. It is built in [small steps](../plans/simulator/build-steps.md). So far it does steps 1 to 3: the shoe factory's yearly books, converted from money to hours; one crate of 20 pairs on paper, read from the recipes for cutting, closing, lasting and finishing (its materials, the minutes of work at each step, and the longest chain of steps); and the same crate through cutting with two shoemakers, minute by minute from Monday 08:00, logging who starts and finishes each step and the hours of work building up on the crate.
+A simulation of production in labour time, after the GIC's *[Fundamental Principles](../Documents/fundamental_principles/README.md)*. It is built in [small steps](../plans/simulator/build-steps.md). So far it does steps 1 to 4: the shoe factory's yearly books, converted from money to hours; one crate of 20 pairs on paper, read from the recipes for cutting, closing, lasting and finishing (its materials, the minutes of work at each step, and the longest chain of steps); and the same crate through the whole factory with two shoemakers, minute by minute from Monday 08:00, logging who starts and finishes each step and the hours of work building up on the crate. The shift ends at 16:00, and work in progress waits for the morning.
 
-Each run also writes its reports as Markdown, in a new folder under `runs/` in the folder it is run from: a `README.md` naming the scenario and the build, `crate.md` (the crate on paper) and `log.md` (the crate through cutting, with its work log). Run folders aren't committed.
+Each run also writes its reports as Markdown, in a new folder under `runs/` in the folder it is run from: a `README.md` naming the scenario and the build, `crate.md` (the crate on paper) and `log.md` (the crate through the factory, with its work log). Run folders aren't committed.
 
 It needs the [.NET 10 SDK](https://dotnet.microsoft.com/download) or later. From this folder:
 
@@ -16,8 +16,8 @@ It needs the [.NET 10 SDK](https://dotnet.microsoft.com/download) or later. From
 
 | Folder | What it holds |
 | --- | --- |
-| [scenarios/](scenarios/) | The figures a run starts from. Change a number in [book-factory.json](scenarios/book-factory.json) and run it again. The scenario also gives the start date and the time work starts, and the people, each with an id and a role. Products, roles, functions and steps are named by ids (`prod.upper-leather`, `fn.cutting`), which are also their keys in the language file; a step's name is its function's id and its number (`fn.cutting.1`) |
-| [Engine/](Engine/) | The model itself: [hours](Engine/Hours.cs), the [key number](Engine/KeyNumber.cs), a [unit's books](Engine/UnitBooks.cs), the [recipes](Engine/Function.cs) with the [catalogue](Engine/Definitions.cs) they draw on, the [clock and people](Engine/World.cs), and the [simulation](Engine/Simulation.cs) that runs a crate's steps a minute at a time and keeps the work log. It reads no files and prints nothing |
+| [scenarios/](scenarios/) | The figures a run starts from. Change a number in [book-factory.json](scenarios/book-factory.json) and run it again. The scenario also gives the start date and the working day, and the people, each with an id and a role. Products, roles, functions and steps are named by ids (`prod.upper-leather`, `fn.cutting`), which are also their keys in the language file; a step's name is its function's id and its number (`fn.cutting.1`) |
+| [Engine/](Engine/) | The model itself: [hours](Engine/Hours.cs), the [key number](Engine/KeyNumber.cs), a [unit's books](Engine/UnitBooks.cs), the [recipes](Engine/Function.cs) with the [catalogue](Engine/Definitions.cs) they draw on, the [clock and people](Engine/World.cs), and the [simulation](Engine/Simulation.cs) that runs a crate's steps a minute at a time, in the shift, passes it from function to function, and keeps the work log. It reads no files and prints nothing |
 | [Console/](Console/) | The app: reads the scenario, runs the engine, prints the result and writes the reports. A [page](Console/Page.cs) is laid out once and written both to the screen and as Markdown. All its text is in [en.json](Console/lang/en.json) |
 | [Tests/](Tests/) | The checks |
 
