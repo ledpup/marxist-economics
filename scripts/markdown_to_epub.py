@@ -122,6 +122,9 @@ Solidarity, 1972).*
     {"md": "Documents/On_the_Content_of_Socialism.md", "split": 2},
     {"md": "Documents/Eclipse_and_Re-emergence_of_the_Communist_Movement.md",
      "cover": "PDFs/ECLIPSE AND RE-EMERGENCE OF THE COMMUNIST MOVEMENT.pdf", "split": 1},
+    # An unpublished typescript, whose first page is text, so it has no
+    # cover. `# ` is the title only; each `## ` section starts a page.
+    {"md": "Documents/The_Time_of_Our_Lives.md", "split": 2},
 ]
 
 LANGUAGE = "en"
