@@ -53,7 +53,7 @@ From the brief. A kind of work.
 | --- | --- |
 | id, nameKey | `role.shoemaker`. In Spanish, named by the trade or activity, not the person: see [Internationalisation](internationalisation.md#job-titles) |
 | kind | `care` (child carer) or `study` (student), which the [rules](#scenario-and-rules) on who is paid need; empty for every other role. Whether work is productive or public follows from the unit of the [employment](#employment), so it isn't stored ([gap 70](gaps-decided.md#the-data)) |
-| work | `direct` (crews a function, so its minutes go on batches) or `support` (clerk, storeperson, maintenance fitter: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)). Cleaning and patrols are no role's: they are [duties](#duty), rostered among everyone, and their hours are pooled too ([gap 75](gaps-in-the-brief.md#the-economics)) |
+| work | `direct` (crews a function, so its minutes go on batches) or `support` (clerk, storeperson, maintenance fitter, and the cleaner and security guard the town inherits: its hours go to the unit's pooled time, [gap 55](gaps-decided.md#the-economics)). Cleaning and patrols are also [duties](#duty), which cleaners and guards cover on their usual shifts and the roster fills for the rest; their hours are pooled too ([gap 75](gaps-in-the-brief.md#the-economics)) |
 | apprenticeship | How long a trainee in the role trains before they are qualified, one to three years. Empty for a role learnt on the job ([gap 60](gaps-decided.md#the-economics)) |
 
 ### Branch
@@ -325,7 +325,7 @@ Their [skills](#skill), [employments](#employment) and [absences](#absence) (ret
 | place | The building where the work is done. Usually the unit's own; a child carer caring at home works in their own dwelling ([gap 8](gaps-decided.md#the-economics)) |
 | hoursPerWeek, shift | Full time is 32 hours ([gap 44](gaps-decided.md#the-economics)). Anyone of working age may choose part-time ([gap 9](gaps-decided.md#the-economics)). Shift: start time and days. A child carer who also works part-time in a productive unit has two employments |
 | from, to | Dates |
-| trainee | *Later* ([gap 60](gaps-decided.md#the-economics)). True for an apprentice, for the role's apprenticeship from `from`; then they are qualified. Their hours are credited as anyone's; their pace starts low and rises. False for everyone in phase 1 |
+| trainee | *Later* ([gap 60](gaps-decided.md#the-economics)); from phase 1d if [gap 75](gaps-in-the-brief.md#the-economics)'s proposal is taken, for cleaners and guards moving into another trade. True for an apprentice, for the role's apprenticeship from `from`; then they are qualified. Their hours are credited as anyone's; their pace starts low and rises (from phase 5; until then the scenario sets it). False for everyone in phases 1a to 1c |
 | endReason | `left`, `retired`, `unitShrank`, `dismissed`. A dismissal is decided by the unit's council ([gap 47](gaps-decided.md#the-economics)). How, and what follows, is [gap 48](out-of-scope.md#the-economics), out of scope for now |
 
 ### Absence
@@ -341,19 +341,19 @@ Their [skills](#skill), [employments](#employment) and [absences](#absence) (ret
 
 ### Duty
 
-*New, phase 1d. Proposed* ([gap 75](gaps-in-the-brief.md#the-economics)). A piece of rostered work: work that is nobody's role, taken in turn by everyone in the units. Set by the councils of the units it serves, and until phase 4 by the scenario.
+*New, phase 1d. Proposed* ([gap 75](gaps-in-the-brief.md#the-economics)). A piece of cleaning or patrol work. The units' cleaners (for cleaning) and security guards (for a patrol) cover its shifts as their usual work, where the units still have them; the roster fills the shifts they don't cover, in turn among everyone in the units. A unit that rosters everything from day one has nobody left in the role, and the roster fills every shift. Set by the councils of the units it serves, and until phase 4 by the scenario.
 
 | Field | Notes |
 | --- | --- |
 | id, nameKey | `duty.works-patrol` |
 | kind | `patrol`, `shopFloor` or `generalCleaning`. |
-| units | List of (unit, share). Their workers take the turns, and its hours are divided among their l by the shares, which add up to 1. A shop floor has one unit |
+| units | List of (unit, share). Their workers take the turns that no cleaner or guard covers, and its hours are divided among their l by the shares, which add up to 1. A shop floor has one unit |
 | buildings | Those it covers |
 | shifts | List of (days, start, length, people needed). Days are `unitsOpen`, `unitsClosed` or `all` |
 
 ### RosteredShift
 
-*New, phase 1d. Proposed* ([gap 75](gaps-in-the-brief.md#the-economics)). *Run.* One person's turn on a duty. The engine fills them from the duties' shifts, by a fixed rule.
+*New, phase 1d. Proposed* ([gap 75](gaps-in-the-brief.md#the-economics)). *Run.* One person's turn on a duty. The engine fills them from the duties' shifts that no cleaner or guard covers, by a fixed rule.
 
 | Field | Notes |
 | --- | --- |
