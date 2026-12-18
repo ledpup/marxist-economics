@@ -3,13 +3,12 @@
 Each book has its own converter, which knows that PDF's layout:
   pdf_to_markdown_wsc.py  Dalla Costa and James's "Women and the Subversion
                           of the Community" (Pétroleuse Press reprint)
-  pdf_to_markdown_tol.py  Anthony Paul Hayes's "The Time of Our Lives"
-                          (typescript)
 
 The converters for the GIC's "Fundamental Principles" (gic), "Towards a New
-Socialism" (tns) and "The Imaginary Institution of Society" (iis) were
-removed once their texts were corrected by hand; they are in the git
-history, and raw_lines() and join_lines() were written for them.
+Socialism" (tns), "The Imaginary Institution of Society" (iis) and "The Time
+of Our Lives" (tol) were removed once their texts were corrected by hand;
+they are in the git history, and raw_lines() and join_lines() were written
+for the first three.
 
 This module holds what they share: reading a page into visual lines of
 styled characters, turning lines into tokens, joining words hyphenated
