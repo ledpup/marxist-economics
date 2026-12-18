@@ -14,7 +14,7 @@ What happens when a unit's production time runs well above its branch's social a
 2. **The branch asks why.** The branch's units hold the lagging unit accountable, and the unit explains (GIC).
 3. **The branch helps.** Councils of the same branch share their best methods; councils up and down the chain work out better equipment with it (Castoriadis, GIC).
 4. **The plan shows what could be done.** The unit's proposals for improvement go into the plan, with their cost in hours, and the general assemblies vote on the plan (Castoriadis, GIC).
-5. **If the unit still lags, it decides whether to carry on.** *ledpup's position:* dissolving a unit is a management decision, and under self-management it is the unit's own, taken by its general assembly. The plan and the branch can show it the case; they cannot close it.
+5. **If the unit still lags, the plan can shrink it, and the unit decides whether to carry on.** *ledpup's position:* the plan can give the unit a smaller production budget, but dissolving a unit is a management decision, and under self-management it is the unit's own, taken by its general assembly. The plan and the branch can show it the case; they cannot close it.
 
 ## What the books say
 
@@ -64,13 +64,12 @@ What the others can do:
 
 - **The branch** can keep asking, offer methods, workers on rotation, and its expansion rights, and put the comparison before the unit's assembly.
 - **The plan** can set out the options side by side with their cost in hours: re-equip, merge with another unit of the branch, change product, or dissolve. Where the branch already meets demand without the unit, the plan can show that its workers' hours would shorten everyone's week or go where demand isn't met.
-- **The general assemblies**, voting on the plan, decide what the social product pays for. They can decline to fund a unit's expansion. They do not close it.
+- **The general assemblies**, voting on the plan, decide what the social product pays for. They can decline to fund a unit's expansion, and they can give it a smaller production budget (2026-12-18), moving its share of the branch's output to units that make it in fewer hours. The GIC's budgets are set by the plan ([14b b](../../Documents/fundamental_principles/14b_The_Control_of_Operational_Life_II.md#b-control-under-communism)). Shrinking a unit by plan is as far as the plan goes: the assemblies do not close it.
 
 If the unit dissolves, its people are covered by [gap 48](out-of-scope.md#the-economics): credited their usual hours for 8 weeks while they look, with units posting vacancies. Its machines and buildings carry hours and wear and pass to other units.
 
 ## Open questions
 
-- **What a lagging unit that won't improve or dissolve still gets.** The branch carries its deficit through the social average. Does the plan go on giving it orders and inputs at the same level, or can the general assemblies vote it a smaller production budget (the GIC's budgets are set by the plan, [14b b](../../Documents/fundamental_principles/14b_The_Control_of_Operational_Life_II.md#b-control-under-communism))? A smaller budget would be shrinking by plan, short of closing.
 - **The branch body.** The GIC has the "operational organizations of the whole industrial sector"; Castoriadis, committees of factory council representatives. Is it one body, and is it a standing assembly of the branch's units or delegates?
 - **A threshold.** "Well above the average" needs a number for the simulation: so many per cent above the average, for so many periods. Without a fixed margin, each improvement lowers the average and makes another unit the laggard.
 - **Merging.** Two units of a branch merging is a decision of both assemblies. Who holds the books afterwards?
