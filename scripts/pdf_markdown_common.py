@@ -3,6 +3,8 @@
 Each book has its own converter, which knows that PDF's layout:
   pdf_to_markdown_wsc.py  Dalla Costa and James's "Women and the Subversion
                           of the Community" (Pétroleuse Press reprint)
+  pdf_to_markdown_tol.py  Anthony Paul Hayes's "The Time of Our Lives"
+                          (typescript)
 
 The converters for the GIC's "Fundamental Principles" (gic), "Towards a New
 Socialism" (tns) and "The Imaginary Institution of Society" (iis) were
