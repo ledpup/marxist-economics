@@ -19,7 +19,12 @@ What it does with MIA markup:
                <sup>/<sub> kept as HTML, <blockquote> and
                <p class="quoteb"> -> "> ", <ul>/<ol> -> "- " / "1. ",
                <br> -> hard line break (two trailing spaces); links to
-               other pages are kept as absolute URLs, anchors are dropped
+               other pages are kept as absolute URLs, anchors are dropped.
+               Spaces just inside <em>/<strong> go outside the markers
+               ("*Title,* 1910"), since "*Title, *1910" isn't emphasis
+  tables       a <table> of text -> a GFM table, its first row the header,
+               <br> in a cell kept as <br>; a table holding an <img> is a
+               figure (below), not data
   notes        an internal link whose text is a number ("[12]", "12") is a
                note marker -> [^12]; a paragraph that starts with one is
                the note itself -> "[^12]: ..."; the endnote paragraphs that
@@ -72,9 +77,12 @@ def title_case(text):
     return " ".join(out)
 
 
-def escape(text):
-    """Escape what Markdown would read as syntax in running text."""
+def escape(text, line_start=True):
+    """Escape what Markdown would read as syntax in running text: "#", ">",
+    "+", "-" or "1." only where the text starts a line."""
     text = re.sub(r"([*_\\`])", r"\\\1", text)
+    if not line_start:
+        return text
     text = re.sub(r"^(\s*)([#>+-])(\s)", r"\1\\\2\3", text)
     return re.sub(r"^(\s*\d+)\.(\s)", r"\1\\.\2", text)
 
@@ -99,11 +107,36 @@ class Converter(HTMLParser):
         self.para_classes = set() # classes of the <p> being built
         self.caption = None       # text of a <th> figure caption
         self.images = []          # (url, local path) of figures to download
+        self.table = None         # open <table>: {"rows": [...], "figure": bool}
+        self.marks = []           # open emphasis: (marker, index in buf)
 
     # ------------------------------------------------------------ helpers
     def start_block(self, kind):
+        old = self.buf
         self.end_block()
         self.buf, self.kind = [], kind
+        for m in self.marks:                   # <em><p>...: the emphasis moves in
+            if m[1] is old and not "".join(old[m[2]:]).strip():
+                m[1], m[2] = self.buf, 0
+
+    def close_mark(self, tag):
+        """Wrap the text since the matching <em>/<strong> in * or **,
+        keeping spaces outside the markers: "*title,* 1910", not
+        "*title, *1910", which Markdown doesn't read as emphasis."""
+        group = ("em", "i") if tag in ("em", "i") else ("strong", "b")
+        for i in range(len(self.marks) - 1, -1, -1):
+            if self.marks[i][0] in group:
+                _, buf, start = self.marks.pop(i)
+                break
+        else:
+            return
+        if buf is not self.buf or start > len(buf):
+            return                             # the block ended inside it
+        content = "".join(buf[start:])
+        del buf[start:]
+        lead, core, trail = re.match(r"(\s*)(.*?)(\s*)$", content, re.S).groups()
+        mark = "*" if tag in ("em", "i") else "**"
+        buf.append(lead + mark + core + mark + trail if core else content)
 
     def end_block(self):
         if self.buf is None:
@@ -111,6 +144,13 @@ class Converter(HTMLParser):
         text = re.sub(r"[ \t\r\n]+", " ", "".join(self.buf))
         text = re.sub(r" *\n *", "\n", text.replace("\x00BR\x00", "\n")).strip()
         kind, self.buf, self.kind = self.kind, None, None
+        if kind in ("caption", "cell"):
+            cell = text.strip().replace("\n", "<br>").replace("|", "\\|")
+            if kind == "caption" and cell:     # a <th>: perhaps a figure's caption
+                self.caption = cell
+            if self.table is not None and self.table["rows"]:
+                self.table["rows"][-1].append(cell)
+            return
         if not text.strip():
             return
         if kind.startswith("h"):
@@ -125,9 +165,6 @@ class Converter(HTMLParser):
                 text = title_case(text)
             self.in_note = False
             self.blocks.append("#" * self.levels.get(kind, 2) + " " + text)
-            return
-        if kind == "caption":
-            self.caption = re.sub(r"\s+", " ", text)
             return
         if kind == "info":
             self.head.append(("info", text))
@@ -188,8 +225,16 @@ class Converter(HTMLParser):
                 self.quote += 1
             self.start_block("info" if "information" in classes else "p")
             self.para_classes = classes
+        elif tag == "table":
+            self.end_block()
+            self.table = {"rows": [], "figure": False}
+        elif tag == "tr" and self.table is not None:
+            self.end_block()
+            self.table["rows"].append([])
         elif tag == "th":
             self.start_block("caption")
+        elif tag == "td" and self.table is not None:
+            self.start_block("cell")
         elif re.fullmatch(r"h[1-6]", tag):
             self.start_block(tag)
         elif tag == "blockquote":
@@ -201,10 +246,10 @@ class Converter(HTMLParser):
             self.drop_next_list = False
         elif tag == "li":
             self.start_block("li")
-        elif tag in ("em", "i"):
-            self.emit("*")
-        elif tag in ("strong", "b"):
-            self.emit("**")
+        elif tag in ("em", "i", "strong", "b"):
+            if self.buf is None:
+                self.start_block("p")          # loose text outside any block
+            self.marks.append([tag, self.buf, len(self.buf)])
         elif tag == "u":
             self.emit("<ins>")
         elif tag in ("sup", "sub"):
@@ -231,9 +276,16 @@ class Converter(HTMLParser):
             self.end_block()
             self.quote -= 1
             self.para_classes = set()
-        elif tag in ("p", "th") or re.fullmatch(r"h[1-6]", tag) or tag == "li":
+        elif tag in ("p", "th", "td") or re.fullmatch(r"h[1-6]", tag) or tag == "li":
             self.end_block()
             self.para_classes = set()
+        elif tag == "table" and self.table is not None:
+            self.end_block()
+            table, self.table = self.table, None
+            rows = [r for r in table["rows"] if any(r)]
+            if rows and not table["figure"]:
+                self.in_note = False
+                self.blocks.append(self.gfm_table(rows))
         elif tag == "blockquote":
             self.end_block()
             self.quote -= 1
@@ -247,10 +299,8 @@ class Converter(HTMLParser):
             if items and not toc and not self._list_is_toc:
                 self.blocks.append("\n".join(items))
             self._list_is_toc = False
-        elif tag in ("em", "i"):
-            self.emit("*")
-        elif tag in ("strong", "b"):
-            self.emit("**")
+        elif tag in ("em", "i", "strong", "b"):
+            self.close_mark(tag)
         elif tag == "u":
             self.emit("</ins>")
         elif tag in ("sup", "sub"):
@@ -280,8 +330,19 @@ class Converter(HTMLParser):
 
     _list_is_toc = False
 
+    @staticmethod
+    def gfm_table(rows):
+        """A GFM table; the first row is its header."""
+        width = max(len(r) for r in rows)
+        rows = [r + [""] * (width - len(r)) for r in rows]
+        lines = ["| " + " | ".join(r) + " |" for r in rows]
+        lines.insert(1, "|" + " --- |" * width)
+        return "\n".join(lines)
+
     def figure(self, a):
         """An <img>: its own block, captioned by a preceding <th> or its alt."""
+        if self.table is not None:
+            self.table["figure"] = True        # an MIA figure table, not data
         self.end_block()
         url = urljoin(self.base, a["src"])
         caption = self.caption or a.get("alt") or ""
@@ -298,7 +359,12 @@ class Converter(HTMLParser):
             return
         if self.buf is None and not data.strip():
             return
-        self.emit(escape(data) if not (self.kind or "").startswith("h") else data)
+        if (self.kind or "").startswith("h"):
+            self.emit(data)
+            return
+        before = "".join(self.buf or [])
+        line_start = not before.strip() or before.rstrip(" \t\r\n").endswith("\x00BR\x00")
+        self.emit(escape(data, line_start))
 
     # ------------------------------------------------------------ result
     def markdown(self):
