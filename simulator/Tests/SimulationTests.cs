@@ -4,7 +4,8 @@ namespace Simulator.Tests;
 
 /// <summary>
 /// Build steps 3 and 4: the clock starts, and one crate goes through the shoe factory with two shoemakers.
-/// The shift ends at 16:00 and work in progress waits for the morning.
+/// The shift ends at 16:00 and work in progress waits for the morning. The scenario now has the factory's 36
+/// shoemakers; these steps' answers are for its first two, so the tests take only them.
 /// </summary>
 public class SimulationTests
 {
@@ -13,12 +14,15 @@ public class SimulationTests
 
     private static Scenario Scenario => Engine.Scenario.Parse(BookFactory);
 
+    /// <summary>Ana Ruiz and Ben Okafor, the two shoemakers of steps 3 and 4.</summary>
+    private static IEnumerable<Person> TwoShoemakers(Scenario scenario) => scenario.World.People.Where(p => p.Id <= 2);
+
     /// <summary>Runs one crate from the first function until it is through them all, or a week has gone by.</summary>
     private static (Simulation Simulation, List<SimEvent> Events) ThroughFactory(Clock? clock = null)
     {
         var scenario = Scenario;
         var functions = scenario.Definitions.Functions;
-        var simulation = new Simulation(functions, scenario.World.People, clock ?? scenario.Clock);
+        var simulation = new Simulation(functions, TwoShoemakers(scenario), clock ?? scenario.Clock);
         simulation.StartRun(functions[0]);
         var events = new List<SimEvent>();
         for (var t = 0; t < 7 * 24 * 60 && simulation.Runs.Count(r => r.Done) < functions.Count; t++)
@@ -127,7 +131,7 @@ public class SimulationTests
     {
         // A crate that comes in at 15:30: cutting's steps 1 and 2 get 30 minutes on Monday, and the rest on Tuesday.
         var scenario = Scenario;
-        var simulation = new Simulation(scenario.Definitions.Functions, scenario.World.People, scenario.Clock);
+        var simulation = new Simulation(scenario.Definitions.Functions, TwoShoemakers(scenario), scenario.Clock);
         simulation.Step(7 * 60 + 30);
         var cutting = simulation.StartRun(scenario.Definitions.Functions[0]);
         var events = new List<SimEvent>();

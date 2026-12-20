@@ -5,9 +5,10 @@ namespace Simulator.Engine;
 
 /// <summary>
 /// What a scenario file holds. For now: one unit's yearly books in money, the recipes of its functions,
-/// when the clock starts and the working day, and the people who work.
+/// when the clock starts and the working day, the people who work, and how many batches to start each day.
 /// </summary>
-public sealed record Scenario(decimal MoneyPerHour, MoneyBooks Unit, Definitions Definitions, Clock Clock, World World)
+public sealed record Scenario(
+    decimal MoneyPerHour, MoneyBooks Unit, Definitions Definitions, Clock Clock, World World, ProductionOrder Production)
 {
     private static readonly JsonSerializerOptions Options = new(JsonSerializerDefaults.Web)
     {
@@ -25,6 +26,7 @@ public sealed record Scenario(decimal MoneyPerHour, MoneyBooks Unit, Definitions
         scenario.Definitions.Check();
         scenario.World.Check(scenario.Definitions);
         scenario.Clock.Check();
+        scenario.Production.Check(scenario.Definitions);
         return scenario;
     }
 }
@@ -36,3 +38,18 @@ public sealed record MoneyBooks(
     decimal CirculatingMeans,
     decimal HoursWorked,
     long Output);
+
+/// <summary>
+/// How many batches of a function the unit is to start each working day (plans: data model, ProductionOrder).
+/// Given by the scenario for now; a plan policy issues these later. The batches start when the shift does.
+/// </summary>
+public sealed record ProductionOrder(string Function, int BatchesPerDay)
+{
+    public void Check(Definitions definitions)
+    {
+        if (definitions.Functions.All(f => f.Id != Function))
+            throw new ScenarioException($"Production order: no function {Function}.");
+        if (BatchesPerDay < 0)
+            throw new ScenarioException("Production order: fewer than no batches a day.");
+    }
+}

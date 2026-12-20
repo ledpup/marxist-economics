@@ -5,6 +5,7 @@ namespace Simulator.Engine;
 /// steps that can start do, everyone on a step works a minute, and steps whose minutes are worked finish.
 /// When a run is done, its crate goes straight on to the function that takes its main output.
 /// Steps with a crew work only in the shift; a step left unfinished at the end of it waits for the morning.
+/// With a production order, its batches start at the function it names each time the shift starts.
 /// For now there are no machines or stock: a run's steps wait only for each other, a crew and the shift.
 /// </summary>
 public sealed class Simulation
@@ -16,13 +17,15 @@ public sealed class Simulation
     private readonly List<Run> runs = [];
     private readonly List<WorkLogEntry> workLog = [];
     private readonly List<SimEvent> pending = [];
+    private readonly ProductionOrder? order;
     private int crates;
 
-    public Simulation(IReadOnlyList<Function> functions, IEnumerable<Person> people, Clock clock)
+    public Simulation(IReadOnlyList<Function> functions, IEnumerable<Person> people, Clock clock, ProductionOrder? order = null)
     {
         this.functions = functions;
         this.people = people.OrderBy(p => p.Id).ToList();
         this.clock = clock;
+        this.order = order;
         Now = clock.FirstTick;
     }
 
@@ -75,7 +78,10 @@ public sealed class Simulation
     private static IEnumerable<StepState> Running(Run run, bool crewed) =>
         run.Steps.Where(s => s.Phase == StepPhase.Running && (s.Step.Crew.Count > 0) == crewed);
 
-    /// <summary>At the start of the shift, paused steps resume; at its end, steps with a crew pause and runs wait.</summary>
+    /// <summary>
+    /// At the start of the shift, paused steps resume and the day's batches start; at its end, steps with a crew
+    /// pause and runs wait.
+    /// </summary>
     private void ShiftChanges(List<SimEvent> events)
     {
         if (clock.IsDayStart(Now))
@@ -87,6 +93,12 @@ public sealed class Simulation
                     state.SegmentStart = Now;
                     events.Add(new StepResumed(Now, run.Crate, run.Function.Id, state.Step.Id, state.Crew, run.L));
                 }
+            if (order is not null)
+            {
+                var function = functions.Single(f => f.Id == order.Function);
+                for (var i = 0; i < order.BatchesPerDay; i++)
+                    StartRun(function);
+            }
         }
         else if (clock.IsDayEnd(Now))
         {
