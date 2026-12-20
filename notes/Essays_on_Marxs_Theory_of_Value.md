@@ -7,16 +7,19 @@ Notes on the conversion of [Essays on Marx's Theory of Value](../Documents/Essay
 | Copy | What it is | Used for |
 | --- | --- | --- |
 | [marxists.org](https://www.marxists.org/archive/rubin/value/index.htm) | The Samardžija and Perlman translation, transcribed from the Black and Red edition (Detroit, 1972) by Sally Ryan (1999) and J.L.W. (2008), proofed by Chris Clayton (chapters 1–16) and J.L.W. (chapters 17–19). 22 pages: the Introduction, the introductions to Parts I and II, and the nineteen chapters. It does not include Perlman's introduction. | The text, joined with [scripts/mia_book_to_markdown.py](../scripts/mia_book_to_markdown.py) |
-| [PDFs/ESSAYS ON MARX'S THEORY OF VALUE.pdf](../PDFs/ESSAYS%20ON%20MARX'S%20THEORY%20OF%20VALUE.pdf), from [libcom](https://libcom.org/article/essays-marxs-theory-value-isaak-rubin) | A scan of the Black Rose Books printing (Montreal, D13; first printing 1973, this the fourth, 1990), with an OCR text layer. 301 pages: cover, front matter, Perlman's "Introduction: Commodity Fetishism" (pp. ix–xl), and Rubin's text (pp. 1–275). Blank pages are left out of the scan. | The authority for the text: compared with the transcription word by word |
+| [PDFs/ESSAYS ON MARX'S THEORY OF VALUE.pdf](../PDFs/ESSAYS%20ON%20MARX'S%20THEORY%20OF%20VALUE.pdf), from [libcom](https://libcom.org/article/essays-marxs-theory-value-isaak-rubin) | A scan of the Black Rose Books printing (Montreal, D13; first printing 1973, this the fourth, 1990), with an OCR text layer. 301 pages: cover, front matter, Perlman's "Introduction: Commodity Fetishism" (pp. ix–xxxviii), a note "About the Author" (p. xxxix), the title page of the 1928 Russian edition (p. xl), and Rubin's text (pp. 1–275). Blank pages are left out of the scan. | The authority for the text: compared with the transcription word by word |
 | [archive.org](https://archive.org/details/essaysonmarxsthe0000isaa) | A scan of the Black and Red edition, 1972. Lending only. | Not used |
+| [libcom](https://libcom.org/article/commodity-fetishism-fredy-perlman) | Perlman's introduction, posted in 2006 as from the Black Rose edition: an OCR text with its italics, notes and signature ("Fredy Perlman, Kalamazoo, 1968"). libcom's PDF of it is a Word document made from the same text. | Perlman's introduction |
+| [marxists.org, Fredy Perlman Archive](https://www.marxists.org/reference/archive/perlman-fredy/1968/commodity-fetishism.html) | Perlman's introduction, from RevoltLib (2021). Italics and the signature are lost; misreadings such as "Fconornics". | Compared, not used |
+| [The Anarchist Library](https://theanarchistlibrary.org/library/fredy-perlman-commodity-fetishism-an-introduction-to-i-i-rubin-s-essay-on-marx-s-theory-of-valu) | Perlman's introduction, taken in 2010 from a page at San Diego State University (www-rohan.sdsu.edu/~rgibson). The same text as RevoltLib's, with editorial additions such as "Anarchy [sic]" and misreadings such as "Robin's italics". | Compared, not used |
 
-The Black Rose printing is taken to have the Black and Red text: the transcription, made from Black and Red, differs from it only in the transcription's own errors listed below.
+All three copies of Perlman's introduction were made by OCR from the printed book, each with its own misreadings; libcom's is used because it alone keeps the italics. The Black Rose printing is taken to have the Black and Red text: the transcription, made from Black and Red, differs from it only in the transcription's own errors listed below.
 
 ## How it was checked
 
 [scripts/compare_with_pdf.py](../scripts/compare_with_pdf.py) aligned the transcription's words with the scan's text layer, chapter by chapter, first the body and then the notes (which the book prints at the foot of each page). It compared words only, in lower case and without accents, hyphens or apostrophes. Of about 1,100 differences, most were the scan's misreadings ("die" or "tire" for "the", "011" for "on", "tilings" for "things"). The script sorted out those the rest of the book's usage favours, and those where one real word stands for another; every one of these was read, and those still in doubt (about 60) were checked against the page images. A second pass listed words where the scan has an accent the transcription lacks.
 
-Not checked: punctuation and emphasis (italics), which the comparison ignores, and readings where the scan's text layer and the transcription happen to share an error. The book has not been read through for its own misprints; the four below were found during the comparison.
+Not checked: punctuation and emphasis (italics), which the comparison ignores, and readings where the scan's text layer and the transcription happen to share an error. The book has not been read through for its own misprints; the six below were found during the comparison.
 
 ## Errors in the marxists.org transcription, corrected
 
@@ -30,7 +33,7 @@ The printed reading is restored. "Note" marks a footnote on that page.
 | to the fuller partial restoration | to the full or partial restoration | 36 |
 | *Formbestimmrheit* … *Bestimmrheit* | *Formbestimmtheit* … *Bestimmtheit* | 37, note |
 | No at all. | Not at all. | 40 |
-| Duncker and Humbtot | Duncker and Humblot | 54, note |
+| Duncker and Humbtot | Duncker and Humblot | 53, note |
 | *Theorien uber den Mehwert* | *Theorien über den Mehrwert* | 55; 113, note |
 | (Literatunoye nasledie, Literacy Legacy, Vol. II, Russian translation, 1908, pp. 163-4). | *(Literaturnoye nasledie, Literary Legacy, Vol. II; Russian translation, 1908, pp. 163-4).* | 56 |
 | is erroneous. The equilibrium of labor [allocation] | is erroneous. The aim of this theory is to discover the laws of equilibrium of labor [allocation] | 67 |
@@ -38,7 +41,7 @@ The printed reading is restored. "Note" marks a footnote on that page.
 | (C., I, p. 801 italics by I.R.) | (C., I, p. 80; italics by I.R.) | 82 |
 | Duncker Br Humblot | Duncker & Humblot | 85, note |
 | *Teoriya tsennosli i Rikardo* | *Teoriya tsennosti i Rikardo* | 103, note |
-| the quantitive, but above all the qualitive (social) | the quantitative, but above all the qualitative (social) | 106 |
+| the quantitive, but above all the qualitive (social) | the quantitative, but above all the qualitative (social) | 105 |
 | obshcheslvennykh | obshchestvennykh | 114, note |
 | the dearest definitions | the clearest definitions | 115 |
 | nor ill the labor of the tailor | nor in the labor of the tailor | 127 |
@@ -81,6 +84,50 @@ The printed reading is restored. "Note" marks a footnote on that page.
 
 **Markup.** *Kritik der Politischen Oekonomi*e (p. 39, note): the italics are closed after the word.
 
+## Perlman's introduction: errors in libcom's text, corrected
+
+libcom's text was compared with the scan's pages ix–xxxviii in the same way, by `compare_with_pdf.py`; every word the two disagree on that was not plainly the scan's misreading was checked against the page images. A second pass listed the places where libcom and the scan's text layer differ in capitals or in the punctuation after a word; the plausible ones were checked against the images too. The printed reading is restored. "Note" marks a footnote on that page.
+
+| libcom | Printed (restored) | Page |
+| --- | --- | --- |
+| economy ties precisely | economy lies precisely | xi |
+| after a"disciplined study" | after a "disciplined study" | xi |
+| a historically sperific mode | a historically specific mode | xii |
+| state power, liege confirms … and lie explains | state power, Hegel confirms … and he explains | xiii |
+| my *self loss* | my *self-loss* | xv |
+| p. 28 1. (italics in original) | p. 281. (Italics in original) | xv, note 17 |
+| *lbid.*, p. 3 | *Ibid.*, p. 3 | xvi, note 20 |
+| his own mind ." | his own mind." | xx |
+| to the philosophers ", | to the philosophers", | xxii |
+| relations among people lake the form | relations among people take the form | xxiii |
+| Thus When Marx | Thus when Marx | xxv |
+| surplus labor: the capitalist | surplus labor; the capitalist | xxv |
+| labor-lower; the labour-power | labor-power; the labor-power | xxv |
+| KarI Marx | Karl Marx | xxvi, note 50 |
+| Ihe means of production | the means of production | xxvii |
+| into idiocy ", | into idiocy", | xxvii |
+| Random Housc | Random House | xxviii, note 57 |
+| the material rnvnonmcnt | the material environment | xxix |
+| it is the fact that most critics | it is this fact that most critics | xxix |
+| Scott. Foresman | Scott, Foresman | xxx, note 63 |
+| *Traite d'Economie politique* … mathematiques de la theorie | *Traité d'Économie politique* … mathématiques de la théorie | xxx, note 64 |
+| drawn front; i.e. fiat it assumes; a determine social-economic context | drawn from; i.e. that it assumes; a determined social-economic context | xxxi |
+| whereas. of course | whereas, of course | xxxiv |
+| the epochs | the epoch | xxxiv |
+| labor-tune | labor-time | xxxiv |
+| *Economics*. Vol: XX, Aug., 1906 , reprinted | *Economics*, Vol: XX, Aug., 1906; reprinted | xxxiv, note 80 |
+| probably he compared; labor theory of valor'; I867; assumptions arc relaxed | probably be compared; labor theory of value'; 1867; assumptions are relaxed | xxxv |
+| become scarce ... the labor theory | become scarce ... The labor theory | xxxv |
+| the third Volume of *Capital* | the third volume of *Capital* | xxxvii, note 91 |
+| capilals; Ruhin's conclusion | capitals; Rubin's conclusion | xxxviii |
+| *Fredy Perlman* / Kalamazoo / 1968 | *Fredy Perlman* / *Kalamazoo* / *1968*, all in italics | xxxviii |
+
+Also: libcom reads the ligature in "of" before some words as an apostrophe ("of' the producer"); the 15 are corrected. Three page references had a space before the closing bracket ("(Rubin, p. 3 )").
+
+In libcom's copy the marker of note 29 (p. xviii, after "*human title* …") is plain text, "29"; it is restored as a footnote. The text's own enumerations, "(1) … (2)", stay as they are.
+
+**Not checked** in the introduction: emphasis, and punctuation where libcom and the scan's text layer agree. libcom writes ellipses "..." where the book prints spaced points ". . .", as the Rubin text from marxists.org mostly does; they are kept.
+
 ## Misprints in the book, corrected
 
 | Printed | Corrected | Page | Confirmed by |
@@ -89,6 +136,8 @@ The printed reading is restored. "Note" marks a footnote on that page.
 | Grunberg's *Arhiv fur die Geschichte* | Grunberg's *Archiv fur die Geschichte* | 134, note | The journal's title |
 | *Sozialwissenschaftliche erläuterungen* | *Sozialwissenschaftliche Erläuterungen* | 185, note | Diehl's title; a German noun |
 | *Die Wertlehre bei Marx und Lasalle* | *Die Wertlehre bei Marx und Lassalle* | 185, note | Grigorovici's title |
+| Bottomore and Rubell, *op. cit.* | Bottomore and Rubel, *op. cit.* | xxix, note 62 (Perlman) | Perlman's notes 14, 23 and 28, which name the same editor Rubel |
+| rents and royalities | rents and royalties | xxxvi (Perlman) | The sense alone; the passage quotes Samuelson's *Economics*, which was not checked |
 
 ## Readings kept as printed
 

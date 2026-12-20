@@ -25,8 +25,11 @@ How it works:
                left over (the footnotes, set at the foot of each page) is
                then aligned with the chapter's notes.  What is left after
                both is PDF text the Markdown lacks
-  page numbers the printed page is read from the running head; a page
-               without one (a chapter opening) is numbered from the next
+  page numbers the printed page is read from the running head, in arabic
+               or (front matter) roman numerals; each page takes the
+               numbering most pages around it agree on, so a misread head
+               is outvoted, and a page without one (a chapter opening) is
+               numbered from its neighbours
   sorting      a difference is "likely real" when the PDF's word is a word
                (in the spelling dictionary, or found elsewhere in the
                Markdown) and differs from the Markdown's, or when the
@@ -158,28 +161,67 @@ def page_lines(page, head):
     return lines
 
 
+ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50, "c": 100}
+
+
+def from_roman(s):
+    values = [ROMAN[c] for c in s.lower()]
+    return sum(-v if k + 1 < len(values) and v < values[k + 1] else v
+               for k, v in enumerate(values))
+
+
+def to_roman(n):
+    out = ""
+    for value, letters in ((100, "c"), (90, "xc"), (50, "l"), (40, "xl"), (10, "x"),
+                           (9, "ix"), (5, "v"), (4, "iv"), (1, "i")):
+        while n >= value:
+            out, n = out + letters, n - value
+    return out
+
+
 def page_number(page):
-    """The printed page number in the running head, or None."""
-    lines = [l for l in page.get_text().split("\n") if l.strip()][:3]
+    """The printed page number in the running head, as (number, roman), or
+    None.  Front matter is numbered in roman numerals (xii)."""
+    lines = [re.sub(r"(?<=\d) (?=\d)", "", l) for l in page.get_text().split("\n")
+             if l.strip()][:3]
     for l in lines:
-        for n in re.findall(r"\b\d{1,3}\b", re.sub(r"(?<=\d) (?=\d)", "", l)):
-            return int(n)
+        if len(l.strip()) > 40:
+            continue                           # a line of text, not a head
+        for n in re.findall(r"\b\d{1,3}\b", l):
+            return int(n), False
+        for n in re.findall(r"\b[ivxlc]{2,}\b", l, flags=re.I):
+            if to_roman(from_roman(n)) == n.lower():
+                return from_roman(n), True
+    for l in lines:
+        for n in re.findall(r"\b\d{1,3}\b", l):
+            return int(n), False
     return None
 
 
 def read_pdf(path, first, last, head):
-    """The PDF's words, each with its printed page number."""
+    """The PDF's words, each with its printed page number (an int, or a
+    string of roman numerals)."""
     doc = pymupdf.open(path)
     numbers = {}
     for i in range(first - 1, last):
         numbers[i] = page_number(doc[i])
     # trust a number only if it agrees with its neighbours' offset
-    offsets = {i: n - i for i, n in numbers.items() if n is not None}
+    offsets = {i: (n - i, roman) for i, (n, roman) in
+               ((i, v) for i, v in numbers.items() if v is not None)}
     printed = {}
     for i in range(first - 1, last):
+        # the offset most pages around it agree on; a tie goes to the page's
+        # own reading, then to the later pages' (a chapter opening has none)
+        near = Counter(offsets[j] for j in range(max(first - 1, i - 3), min(i + 4, last))
+                       if j in offsets)
         later = [offsets[j] for j in range(i, min(i + 4, last)) if j in offsets]
-        off = Counter(later).most_common(1)[0][0] if later else None
-        printed[i] = i + off if off is not None else None
+        best = max(near.values()) if near else 0
+        tied = [o for o in later if near[o] == best] or [o for o in near if near[o] == best]
+        off = tied[0] if tied else None
+        if off is None:
+            printed[i] = None
+        else:
+            printed[i] = to_roman(i + off[0]) if off[1] else i + off[0]
     out = []
     for i in range(first - 1, last):
         text = ""
