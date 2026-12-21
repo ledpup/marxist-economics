@@ -16,8 +16,8 @@ No published version of the essay was found (a web search in December 2026 for i
 - **Headings.** The section headings (16pt, "1. INTRODUCTION") keep their capitals; the subsections (14pt, "3.1. The two definitions of labour in Dauvé") are set in sentence case in the typescript and are kept so. Subsection 5.2 is numbered "5.2" without the full stop the others have; that is kept.
 - **Block quotes.** The typescript indents block quotations and the two epigraphs (to sections 1 and 4). Both are written as `>` quotes.
 - **Paragraphs across pages.** The typescript is justified, and has no first-line indents, so a page that ends with a full stop could end a paragraph or carry one over. The conversion read the spacing: Word widens the gaps between the words of a justified line, but sets the last line of a paragraph at natural spacing. Where the last line on a page is widened, the paragraph runs on (as from page 38 to 39). A last line can also be *squeezed* to fit its last word, and that happens to the last lines of paragraphs too (pages 45 and 47), so a squeezed line counts as a paragraph's end.
-- **Line ends.** Word does not hyphenate the text: every hyphen at a line end is the author's own ("time-counting", a dash written "--", a broken URL), and is kept, joined to the next line without a space.
-- **Dashes.** The author writes dashes as two hyphens without spaces ("productive activity--i.e., the"). They are kept as printed.
+- **Line ends.** Word does not hyphenate the text: every hyphen at a line end is the author's own ("time-counting", a dash written "--", a broken URL), and is joined to the next line without a space.
+- **Dashes.** The author writes dashes as two hyphens without spaces ("productive activity--i.e., the"). They are written as em dashes with a space either side ("productive activity — i.e., the"), in 261 places. The one em dash the typescript does print, closed up ("exists as an idea—as something a worker imagines"), is spaced to match. The readings quoted below keep the typescript's hyphens where they give what is printed.
 - **Notes.** The typescript prints each note at the foot of its page, numbered 1–122 straight through the essay; note 31 runs on from page 10 to the foot of page 11. They keep the typescript's numbering and are collected at the end.
 - **URLs.** The notes print URLs in angle brackets (`<https://www.troploin.fr/node/5>`). They are written as Markdown autolinks, which show the URL without the brackets.
 - **Break.** The "***" before the acknowledgements is written `---`.
@@ -35,8 +35,8 @@ The typescript's misprints are corrected in the file itself, which is now correc
 | by the end of1964 | end of 1964 | 21 | sense (a space) |
 | Vaneigem’s grounds this position | Vaneigem grounds | 21 | sense |
 | the French far-and ultra-lefts | far- and ultra-lefts | 28 | sense (a space) |
-| ‘Leninism and the Ultra-Left’ (1969) --he | (1969)--he | 35 | sense (a stray space; the author's dashes have none) |
-| labour-- purposeful, aim oriented activity | labour--purposeful | 36 | sense (a stray space) |
+| ‘Leninism and the Ultra-Left’ (1969) --he | (1969) — he | 35 | sense (a stray space on one side; the author's dashes have none) |
+| labour-- purposeful, aim oriented activity | labour — purposeful | 36 | sense (a stray space on one side) |
 | Borges short story, ‘Funes, His Memory. | ‘Funes, His Memory’. | 37 | note 101, which gives the title as ‘Funes, His Memory (1944)’ |
 | Funes possess a perfect memory | Funes possesses | 37 | sense |
 | Jorge Luis Borges short story | Borges’ short story | 37 | sense (the essay writes such possessives with an apostrophe alone: "Engels’ drive", "Castoriadis’ insistence") |
