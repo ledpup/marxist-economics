@@ -75,7 +75,7 @@ Under capitalism, private labour counts as social labour only indirectly, when i
 
 ## Labour certificates (I, 3)
 
-> What we have to deal with here is a communist society, not as it has *developed* on its own foundations, but, on the contrary, just as it *emerges* from capitalist society; which is thus in every respect, economically, morally, and intellectually, still stamped with the birthmarks of the old society from whose womb it emerges. Accordingly, the individual producer receives back from society – after the deductions have been made – exactly what he gives to it. What he has given to it is his individual quantum of labor. For example, the social working day consists of the sum of the individual hours of work; the individual labor time of the individual producer is the part of the social working day contributed by him, his share in it. He receives a certificate from society that he has furnished such-and-such an amount of labor (after deducting his labor for the common funds); and with this certificate, he draws from the social stock of means of consumption as much as the same amount of labor cost. The same amount of labor which he has given to society in one form, he receives back in another.
+> What we have to deal with here is a communist society, not as it has *developed* on its own foundations, but, on the contrary, just as it *emerges* from capitalist society; which is thus in every respect, economically, morally, and intellectually, still stamped with the birthmarks of the old society from whose womb it emerges. Accordingly, the individual producer receives back from society — after the deductions have been made — exactly what he gives to it. What he has given to it is his individual quantum of labor. For example, the social working day consists of the sum of the individual hours of work; the individual labor time of the individual producer is the part of the social working day contributed by him, his share in it. He receives a certificate from society that he has furnished such-and-such an amount of labor (after deducting his labor for the common funds); and with this certificate, he draws from the social stock of means of consumption as much as the same amount of labor cost. The same amount of labor which he has given to society in one form, he receives back in another.
 
 The scheme, step by step:
 
@@ -93,7 +93,7 @@ What Marx leaves open (*my reading*):
 
 ## Equal right and its defects (I, 3)
 
-The exchange of certificates for goods follows "the same principle … as that which regulates the exchange of commodities, as far as this is exchange of equal values". Hence "*equal right* here is still in principle – *bourgeois right*", though now "principle and practice are no longer at loggerheads": every exchange, not just the average, is of equal amounts of labour.
+The exchange of certificates for goods follows "the same principle … as that which regulates the exchange of commodities, as far as this is exchange of equal values". Hence "*equal right* here is still in principle — *bourgeois right*", though now "principle and practice are no longer at loggerheads": every exchange, not just the average, is of equal amounts of labour.
 
 The equal standard, applied to unequal people, gives unequal results:
 
@@ -105,7 +105,7 @@ The equal standard, applied to unequal people, gives unequal results:
 
 ## The higher phase (I, 3)
 
-> In a higher phase of communist society, after the enslaving subordination of the individual to the division of labor, and therewith also the antithesis between mental and physical labor, has vanished; after labor has become not only a means of life but life's prime want; after the productive forces have also increased with the all-around development of the individual, and all the springs of co-operative wealth flow more abundantly – only then can the narrow horizon of bourgeois right be crossed in its entirety and society inscribe on its banners: From each according to his ability, to each according to his needs!
+> In a higher phase of communist society, after the enslaving subordination of the individual to the division of labor, and therewith also the antithesis between mental and physical labor, has vanished; after labor has become not only a means of life but life's prime want; after the productive forces have also increased with the all-around development of the individual, and all the springs of co-operative wealth flow more abundantly — only then can the narrow horizon of bourgeois right be crossed in its entirety and society inscribe on its banners: From each according to his ability, to each according to his needs!
 
 Four conditions: the division of labour no longer enslaves, and mental and physical labour are no longer opposed; labour has become "life's prime want"; the productive forces have grown; wealth flows "more abundantly". Marx gives no date and no mechanism for the passage. *My reading:* the one mechanism the text implies is the growth of deduction 5, common provision, at the expense of what is paid out in certificates; the GIC makes it explicit as the growth of free distribution ([ch. 10 h](../Documents/fundamental_principles/10_The_General_Social_Work.md#h-the-growth-process-of-communism)).
 

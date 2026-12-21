@@ -57,7 +57,7 @@ On 2026-12-07 the whole of Part One (vol. 1, pp. 290–308) was compared word by
 | p. 292 | The reforming of the socialists | The reformism of the socialists |
 | p. 292 | Whereas the problem of reforming | Whereas the problem of reformism |
 | p. 292 | “reality of its own” historically speaking; … an “accident” the product | “reality of its own,” … an “accident,” the product |
-| p. 292 | the bureaucracy and would give rise | the bureaucracy – and would give rise |
+| p. 292 | the bureaucracy and would give rise | the bureaucracy — and would give rise |
 | p. 293 | “extremist” adventuress and opportunism | “extremist” adventurism and opportunism |
 | p. 293 | more and more like the reforming parties | … like the reformist parties |
 | p. 293 | allied to the USSR, and adversaries | allied to the USSR, adversaries |
@@ -109,7 +109,7 @@ On 2026-12-07 the whole of Part One (vol. 1, pp. 290–308) was compared word by
 
 **Headings.** The book prints no heading before the first paragraph, only the subtitle, "From the Critique of Bureaucracy to the Idea of the Proletariat's Autonomy" (p. 290), so the online copy's "[Introduction]" is removed, as in Part Three. Part Two's "[Introduction]" is in the book (vol. 2, p. 90): it is one of Brinton's headings, which Curtis prints in brackets ("In editing Brinton's translation, we have retained the headings he has added to the text, placing them in brackets", note on p. 90).
 
-Left as the online copies have them: "step-by-step", "trade union", "ever-extending" and "Bee-hive", because the book breaks each of these at the end of a line and doesn't show whether the hyphen belongs to the word; the dash style (spaced en dashes for the book's em dashes); and the curly quotation marks.
+Left as the online copies have them: "step-by-step", "trade union", "ever-extending" and "Bee-hive", because the book breaks each of these at the end of a line and doesn't show whether the hyphen belongs to the word; and the curly quotation marks. The online copy's 34 spaced en dashes, which stood for the book's em dashes, are em dashes with a space either side, as in Parts Two and Three (changed December 2026, by ledpup's decision).
 
 ### Misprints in the printed edition
 

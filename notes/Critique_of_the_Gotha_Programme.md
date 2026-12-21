@@ -39,4 +39,7 @@ Engels's letter to Bebel of 18–28 March 1875, which marxists.org lists in the 
 - Part I, 1: "First comes the claims of the government … then comes the claims of the various kinds of private property". The verb does not agree, but this may be how the translation prints it.
 - Part IV, B: "Everyone should be able to attend his religious as well as his bodily needs". The German is "seine religiöse wie seine leibliche Notdurft verrichten" (relieve); the English may have read "attend to".
 - Part IV, note 4-1: "Epitaph used by the Eisenachers". "Epithet" is probably meant; it is marxists.org's own note.
-- Engels's "--" dashes in the foreword and Marx's "–" and "—" elsewhere are kept as transcribed.
+
+## Dashes
+
+marxists.org's transcription mixes four forms: "--" (Engels's foreword, and Parts II and III and the Appendix), spaced en dashes, em dashes closed up and em dashes with spaces. They are one form here, by ledpup's decision (December 2026): em dashes with a space either side, 50 in all. In Part II, "the free state—and—socialist society" and "the iron law of wages -- and—exploitation" are treated the same way.

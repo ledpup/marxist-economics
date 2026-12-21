@@ -18,7 +18,7 @@ In the first phase, the worker gets a certificate for the hours they worked (aft
 
 > Here, obviously, the same principle prevails as that which regulates the exchange of commodities, as far as this is exchange of equal values. Content and form are changed, because under the altered circumstances no one can give anything except his labor, and because, on the other hand, nothing can pass to the ownership of individuals, except individual means of consumption. But as far as the distribution of the latter among the individual producers is concerned, the same principle prevails as in the exchange of commodity equivalents: a given amount of labor in one form is exchanged for an equal amount of labor in another form.
 
-> Hence, *equal right* here is still in principle – *bourgeois right*, although principle and practice are no longer at loggerheads, while the exchange of equivalents in commodity exchange exists only on the average and not in the individual case.
+> Hence, *equal right* here is still in principle — *bourgeois right*, although principle and practice are no longer at loggerheads, while the exchange of equivalents in commodity exchange exists only on the average and not in the individual case.
 
 Two things have changed from capitalism:
 
@@ -57,7 +57,7 @@ The new society is "still stamped with the birthmarks of the old society from wh
 
 ## When it ends
 
-> In a higher phase of communist society, after the enslaving subordination of the individual to the division of labor, and therewith also the antithesis between mental and physical labor, has vanished; after labor has become not only a means of life but life's prime want; after the productive forces have also increased with the all-around development of the individual, and all the springs of co-operative wealth flow more abundantly – only then can the narrow horizon of bourgeois right be crossed in its entirety and society inscribe on its banners: From each according to his ability, to each according to his needs!
+> In a higher phase of communist society, after the enslaving subordination of the individual to the division of labor, and therewith also the antithesis between mental and physical labor, has vanished; after labor has become not only a means of life but life's prime want; after the productive forces have also increased with the all-around development of the individual, and all the springs of co-operative wealth flow more abundantly — only then can the narrow horizon of bourgeois right be crossed in its entirety and society inscribe on its banners: From each according to his ability, to each according to his needs!
 
 Four conditions: the division of labour gone, the split between mental and physical work gone, labour a need rather than a means, and abundance. Distribution by need does not apply an equal standard at all, so it is no longer a "right" in Marx's sense. *My reading:* "crossed in its entirety" suggests the first phase has already crossed part of it, which is how Lenin reads it (below).
 

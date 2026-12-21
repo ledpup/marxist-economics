@@ -15,7 +15,7 @@ Within each table, the best-checked text comes first.
 
 | Text | How it was checked | What may still be wrong |
 | --- | --- | --- |
-| [On the Content of Socialism](../Documents/On_the_Content_of_Socialism.md)<br>Castoriadis, trans. Curtis · [notes](On_the_Content_of_Socialism.md) | All three parts compared word by word with *Political and Social Writings* (the OCR text layer), every difference checked against the page image; italics, headings, section breaks and notes reset from the images. Hundreds of transcription errors corrected, including lost sentences. Part Two's disputed passages also checked against the French. | Compounds the book breaks at a line end keep the online copies' hyphen. Part One's dashes are spaced en dashes, not the book's em dashes. Only some of the passages where Brinton differs have been checked against the French. |
+| [On the Content of Socialism](../Documents/On_the_Content_of_Socialism.md)<br>Castoriadis, trans. Curtis · [notes](On_the_Content_of_Socialism.md) | All three parts compared word by word with *Political and Social Writings* (the OCR text layer), every difference checked against the page image; italics, headings, section breaks and notes reset from the images. Hundreds of transcription errors corrected, including lost sentences. Part Two's disputed passages also checked against the French. | Compounds the book breaks at a line end keep the online copies' hyphen. Only some of the passages where Brinton differs have been checked against the French. |
 | [The Imaginary Institution of Society](../Documents/The_Imaginary_Institution_of_Society.md)<br>Castoriadis, trans. Blamey · [notes](The_Imaginary_Institution_of_Society.md) | Converted from the scan's OCR, then the whole book read word for word against the page images, body and notes, chapter by chapter (about 900 errors found after the spelling check). The book's own misprints corrected and listed. | The en dash between paired terms ("social–historical") is a hyphen, by ledpup's decision. Five doubtful readings are listed and left. No second copy of Blamey's text exists to compare with. |
 | [History and Class Consciousness](../Documents/History_and_Class_Consciousness.md)<br>Lukács, trans. Livingstone · [notes](History_and_Class_Consciousness.md) | The marxists.org text compared word by word with the MIT scan by `compare_with_pdf.py`, every real difference checked against the images. Italics checked through the scan's fonts; stray punctuation, unclosed quotations and dashes searched for and checked. Missing parts transcribed from the scan. | Errors the scan's text layer shares with the transcription. Italics on short words ("a", "the") that the font check can't separate. The hand-transcribed Notes to the English Edition were not compared. Not read through for the book's own misprints. |
 | [Essays on Marx's Theory of Value](../Documents/Essays_on_Marxs_Theory_of_Value.md)<br>Rubin, trans. Samardžija and Perlman · [notes](Essays_on_Marxs_Theory_of_Value.md) | The marxists.org text (and libcom's copy of Perlman's introduction) compared word by word with the Black Rose scan by `compare_with_pdf.py`. Italics then checked through the scan's fonts, and punctuation, hyphens, dashes, paragraph breaks and note markers against two OCR readings of the scan, with every doubtful place looked at on the page images. Over 300 errors corrected, and 27 of the book's misprints. | Errors shared by the scan's text layer and the transcription (none found in a sample of 86 places). About 850 gaps between words, mostly in formulas and tables, that neither OCR reading covered. Not read through for the book's own misprints, though a spelling check was made. |
@@ -69,29 +69,29 @@ ledpup prefers em dashes with a space either side ("open"), because closed-up on
 | [Workers' Councils](../Documents/Pannekoek-Workers_Councils.md)<br>Pannekoek | 138 | 0 | One `--`, before "The Editor" | To space |
 | [Eclipse and Re-emergence of the Communist Movement](../Documents/Eclipse_and_Re-emergence_of_the_Communist_Movement.md) | 87 | 0 | 2 of the closed-up dashes have a space after them only | To space |
 | [Marx's critique of socialist labor-money schemes](../Documents/Marxs_Critique_of_Socialist_Labor-Money_Schemes.md) | 19 | 0 | None | To space |
-| [Critique of the Gotha Programme](../Documents/Critique_of_the_Gotha_Programme.md) | 6 | 12 | 22 spaced en dashes and 10 spaced `--` | Four styles in one text: to make one |
 | [The Anarchist Collectives (extract)](../Documents/The_Anarchist_Collectives-money.md) | 1 | 0 | The one dash is before a note's credit, "*Ed.*" | Probably leave |
-| [On the Content of Socialism](../Documents/On_the_Content_of_Socialism.md) | 0 | 246 | 34 spaced en dashes, all in Part One; Parts Two and Three have em dashes | Part One to match |
-| [Marx on labour certificates](../Documents/Marx_on_labour_certificates.md) | 0 | 5 | 6 spaced en dashes, in the *Gotha Programme* extract | To match |
-| [The Imaginary Institution of Society](../Documents/The_Imaginary_Institution_of_Society.md) | 0 | 0 | 1,384 spaced en dashes | Open already, as en dashes |
-| [Workers' Councils and the Economics of a Self-Managed Society](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md)<br>Castoriadis, trans. Brinton | 0 | 0 | 155 spaced en dashes | Open already, as en dashes |
-| [Women and the Subversion of the Community](../Documents/Women_and_the_Subversion_of_the_Community.md) | 0 | 0 | 24 spaced en dashes, and one before a note's credit, "Pétroleuse" | Open already, as en dashes |
-| [Trotsky and Council Communism](../Documents/Trotsky_and_Council_Communism.md) | 0 | 0 | 10 spaced en dashes | Open already, as en dashes |
 | [De la grève sauvage à l'autogestion généralisée](../Documents/De_la_greve_sauvage_a_l_autogestion_generalisee.md) | 0 | 3 | 37 spaced hyphens used as dashes. The 3 em dashes are in chapter headings | French; kept as evidence only |
 
-Whether to turn the open en dashes into em dashes is not decided. When a text is changed, change its chapter folder too (re-run its `scripts/split_chapters_*.py`, or edit by hand the folders of *Fundamental Principles* and the two *Workers' Councils*, which have no script), then rebuild its e-book if it has one.
+When a text is changed, change its chapter folder too (re-run its `scripts/split_chapters_*.py`, or edit by hand the folders of *Fundamental Principles* and the two *Workers' Councils*, which have no script), then rebuild its e-book if it has one.
 
 ### Done
 
-Every dash in the running text of these is an em dash with a space either side.
+Every dash in the running text of these has a space either side. Some texts have em dashes and some en dashes, but none mixes the two; open en dashes are left as they are.
 
-| Text | Dashes | Other forms | How |
-| --- | ---: | --- | --- |
-| [Fundamental Principles](../Documents/fundamental_principles_of_communist_production_and_distribution.md) | 93 | None. Ranges have en dashes ("1917–1927") | Changed, December 2026 |
-| [The Time of Our Lives](../Documents/The_Time_of_Our_Lives.md) | 262 | None | Changed, December 2026 |
-| [The Society of the Spectacle](../Documents/The_Society_of_the_Spectacle.md) | 185 | 11 em dashes before the name under a quotation or a preface ("—Feuerbach") | Needed no change |
-| [Essays on Marx's Theory of Value](../Documents/Essays_on_Marxs_Theory_of_Value.md) | 153 | 17 em dashes for empty values in tables, which stay | Changed, December 2026 |
-| [From Wildcat Strike to Total Self Management](../Documents/From_Wildcat_Strike_to_Total_Self-Management.md) | 45 | None | Needed no change |
+| Text | Em dashes | En dashes | Other forms | How |
+| --- | ---: | ---: | --- | --- |
+| [On the Content of Socialism](../Documents/On_the_Content_of_Socialism.md) | 280 | 0 | None | Changed, December 2026 (Part One) |
+| [The Time of Our Lives](../Documents/The_Time_of_Our_Lives.md) | 262 | 0 | None | Changed, December 2026 |
+| [Essays on Marx's Theory of Value](../Documents/Essays_on_Marxs_Theory_of_Value.md) | 153 | 0 | 17 em dashes for empty values in tables, which stay | Changed, December 2026 |
+| [Fundamental Principles](../Documents/fundamental_principles_of_communist_production_and_distribution.md) | 93 | 0 | None. Ranges have en dashes ("1917–1927") | Changed, December 2026 |
+| [Critique of the Gotha Programme](../Documents/Critique_of_the_Gotha_Programme.md) | 50 | 0 | None | Changed, December 2026 |
+| [Marx on labour certificates](../Documents/Marx_on_labour_certificates.md) | 11 | 0 | None | Changed, December 2026, with the *Critique* |
+| [The Imaginary Institution of Society](../Documents/The_Imaginary_Institution_of_Society.md) | 0 | 1,384 | None | Needed no change |
+| [The Society of the Spectacle](../Documents/The_Society_of_the_Spectacle.md) | 185 | 0 | 11 em dashes before the name under a quotation or a preface ("—Feuerbach") | Needed no change |
+| [Workers' Councils and the Economics of a Self-Managed Society](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md)<br>Castoriadis, trans. Brinton | 0 | 155 | None | Needed no change |
+| [From Wildcat Strike to Total Self Management](../Documents/From_Wildcat_Strike_to_Total_Self-Management.md) | 45 | 0 | None | Needed no change |
+| [Women and the Subversion of the Community](../Documents/Women_and_the_Subversion_of_the_Community.md) | 0 | 24 | One en dash before a note's credit, "Pétroleuse" | Needed no change |
+| [Trotsky and Council Communism](../Documents/Trotsky_and_Council_Communism.md) | 0 | 10 | None | Needed no change |
 
 ## What to check next
 
