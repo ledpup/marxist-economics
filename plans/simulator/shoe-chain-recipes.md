@@ -133,7 +133,7 @@ Outputs: closed uppers, 20 pairs (`main`).
 | 7. punch and set eyelets | hand | 30 | 1 shoemaker | 1 eyeleting machine | 6 |
 | 8. lace up for lasting and inspect | hand | 30 | 1 shoemaker | | 7 |
 
-Standard labour 600 person-minutes (30 a pair). This is the most labour-intensive part of shoemaking everywhere, as UNIDO's survey notes ([UNIDO 2000](#sources), p. 13). At 8 crates a day it keeps about 10 shoemakers busy; steps 4 and 5 need two sets of crews and machines to keep up.
+Standard labour 600 person-minutes (30 a pair). This is the most labour-intensive part of shoemaking everywhere, as UNIDO's survey notes ([UNIDO 2000](#sources), p. 13). At 8 crates a day it keeps about 10 shoemakers busy; steps 4 and 5 take 180 minutes a crate, or 1,440 a day, so they need four sets of two shoemakers and two machines to keep up, once breaks are taken out of the day (*corrected 2026-12-21: this said two sets*).
 
 ### Lasting
 

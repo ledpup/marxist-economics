@@ -4,7 +4,8 @@ namespace Simulator.Tests;
 
 /// <summary>
 /// Build step 5a: many crates at once. The factory's 36 shoemakers all work every day, and the production order
-/// starts 8 crates at cutting each morning. Machines are not yet a limit.
+/// starts 8 crates at cutting each morning. The scenario now has days off, breaks, the support workers and the
+/// factory's machines (step 5b, FactoryTests); this step's answers are without them, so the tests take them out.
 /// </summary>
 public class WeekTests
 {
@@ -13,13 +14,30 @@ public class WeekTests
     private static string BookFactory =>
         File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "scenarios", "book-factory.json"));
 
-    private static Scenario Scenario => Engine.Scenario.Parse(BookFactory);
+    /// <summary>The scenario with its shoemakers only, all at work every day, no breaks, and more machines than they can use.</summary>
+    private static Scenario Scenario
+    {
+        get
+        {
+            var scenario = Engine.Scenario.Parse(BookFactory);
+            return scenario with
+            {
+                Clock = scenario.Clock with { Breaks = [], Cleaning = null },
+                World = new World(
+                    scenario.World.People.Where(p => p.Role == "role.shoemaker")
+                        .Select(p => p with { DayOff = null, Starts = null, Ends = null }).ToList(),
+                    scenario.World.Equipment.Select(e => e with { Count = 10_000 }).ToList()),
+            };
+        }
+    }
+
+    private static IEnumerable<WorkLogEntry> OnCrates(Simulation simulation) => simulation.WorkLog.Where(w => w.Pooled is null);
 
     /// <summary>Monday 08:00 to Friday 16:00.</summary>
     private static (Scenario Scenario, Simulation Simulation, List<SimEvent> Events) Week()
     {
         var scenario = Scenario;
-        var simulation = new Simulation(scenario.Definitions.Functions, scenario.World.People, scenario.Clock, scenario.Production);
+        var simulation = new Simulation(scenario.Definitions, scenario.World, scenario.Clock, scenario.Production);
         var events = new List<SimEvent>();
         while (simulation.Now < scenario.Clock.FirstTick + 4 * Day + 8 * 60)
             events.AddRange(simulation.Step());
@@ -72,7 +90,7 @@ public class WeekTests
     public void Once_the_line_is_full_160_hours_a_day_go_on_crates()
     {
         var simulation = Week().Simulation;
-        long On(int d) => simulation.WorkLog.Where(w => w.Start >= d * Day && w.Start < (d + 1) * Day).Sum(w => (long)w.Minutes);
+        long On(int d) => OnCrates(simulation).Where(w => w.Start >= d * Day && w.Start < (d + 1) * Day).Sum(w => (long)w.Minutes);
 
         Assert.All(Enumerable.Range(1, 4), d => Assert.Equal(160 * 60, On(d)));
     }
@@ -83,7 +101,7 @@ public class WeekTests
         var simulation = Week().Simulation;
 
         Assert.Equal(
-            simulation.WorkLog.Sum(w => (long)w.Minutes) * 60,
+            OnCrates(simulation).Sum(w => (long)w.Minutes) * 60,
             simulation.Runs.Sum(r => r.WorkedHere.Seconds));
     }
 

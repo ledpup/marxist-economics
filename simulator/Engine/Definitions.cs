@@ -92,7 +92,10 @@ public sealed record Definitions(
 }
 
 /// <summary>A kind of work (plans: data model, Role).</summary>
-public sealed record Role(string Id);
+public sealed record Role(string Id, RoleWork Work);
+
+/// <summary>Whether a role crews the steps of the recipes, or its hours go to the unit's pooled time (gap 55).</summary>
+public enum RoleWork { Direct, Support }
 
 /// <summary>A kind of thing; its id is also its name's translation key (plans: data model, Product).</summary>
 public sealed record Product(string Id, Measure Unit);

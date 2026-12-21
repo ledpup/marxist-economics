@@ -8,7 +8,7 @@ The code, in small steps ([gap 73](gaps-decided.md#the-simulation)). Each step a
 
 These steps make up phase 1a of the [phases](README.md#phases). Phase 1b is broken down when 1a is finished.
 
-**Done: 1 to 5a. Next: 5b.**
+**Done: 1 to 5b. Next: 6.**
 
 | Step | What you see when you run it | The answer it must give |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ These steps make up phase 1a of the [phases](README.md#phases). Phase 1b is brok
 | **3. One crate through cutting.** *Done 2026-12-17* The clock starts, with two shoemakers | A log, line by line: who starts and finishes which step, and when. The crate's hours rise as they work | Starts Monday 08:00, finishes 10:00, with 3 hours of work in it |
 | **4. One crate through the whole factory.** *Done 2026-12-17* The shift ends at 16:00 and work in progress waits for the morning | The same log, over two days | Finishes Tuesday 15:05, with 20 hours of work in it |
 | **5a. Many crates at once.** *Done 2026-12-21* The factory's [36 shoemakers](shoe-chain.md#support-work), all at work every weekday, and 8 crates started each morning. Nobody has a day off yet, and machines are not yet a limit: a step waits only for people | One line a day over a week: people at work, crates started, finished and in progress, and the hours on crates. The log of step 4, now with many crates in it | 8 crates finish a day once the line is full, each with 20 hours of work in it: 160 hours on crates a day |
-| **5b. A week at the factory.** Everyone else who works there, each person's weekday off, and the machines, so a step can wait for a free machine as well as for people | The same line a day, now saying what held up the crates that didn't finish. Hours on crates, and hours pooled (waiting, breaks, support work) | Still 8 crates a day once the line is full. Hours on crates + hours pooled = hours worked |
+| **5b. A week at the factory.** *Done 2026-12-21* Everyone else who works there, each person's weekday off, and the [machines](shoe-chain.md#the-shoe-factorys-machines), so a step can wait for a free machine as well as for people | The same line a day, now saying what held up the crates that didn't finish. Hours on crates, and hours pooled (waiting, breaks, cleaning, support work) | Still 8 crates a day once the line is full. Hours on crates + hours pooled = hours worked |
 | **6. A year at the factory.** Materials, wear on machines, and paid leave. Everything the factory doesn't make comes in through the gate | The factory's books for the year, month by month, beside step 1's | 40,000 pairs. f and c as in step 1; l as near 62,500 as whole people allow |
 | **7. The tannery.** Drums that run overnight, and the by-product method for the split | One batch of 20 hides, followed through the week | Loaded Monday 08:00, it is wet blue on Friday at 09:00. All its hours are in the upper leather, none in the split |
 | **8. The components works.** Soles, thread and laces | One batch of each | Minutes of work: soles 120 + 40, thread 330, laces 455 |

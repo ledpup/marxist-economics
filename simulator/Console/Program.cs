@@ -46,7 +46,7 @@ AnsiConsole.WriteLine();
 var crate = CrateOnPaper.Build(scenario.Definitions, messages);
 crate.WriteToConsole();
 
-// Step 5a: the clock starts, and many crates go through the factory over a week.
+// Steps 3 to 5b: the clock starts, and many crates go through the factory over a week.
 var (week, weekLog) = WeekAtFactory.Build(scenario, messages);
 var factoryTitle = messages.Get("run.title", ("unit", messages.Get(scenario.Unit.NameKey)));
 var logTitle = messages.Get("week.log-title", ("unit", messages.Get(scenario.Unit.NameKey)));

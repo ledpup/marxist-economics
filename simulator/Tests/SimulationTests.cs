@@ -4,25 +4,41 @@ namespace Simulator.Tests;
 
 /// <summary>
 /// Build steps 3 and 4: the clock starts, and one crate goes through the shoe factory with two shoemakers.
-/// The shift ends at 16:00 and work in progress waits for the morning. The scenario now has the factory's 36
-/// shoemakers; these steps' answers are for its first two, so the tests take only them.
+/// The shift ends at 16:00 and work in progress waits for the morning. The scenario now has everyone in the factory,
+/// with days off, breaks and cleaning; these steps' answers are for its first two shoemakers, both at work every
+/// day, and a day without breaks, so the tests take only that. Its machines are more than one crate needs.
 /// </summary>
 public class SimulationTests
 {
     private static string BookFactory =>
         File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "scenarios", "book-factory.json"));
 
-    private static Scenario Scenario => Engine.Scenario.Parse(BookFactory);
+    /// <summary>The scenario with only Ana Ruiz and Ben Okafor, the two shoemakers of steps 3 and 4, and no breaks.</summary>
+    private static Scenario Scenario
+    {
+        get
+        {
+            var scenario = Engine.Scenario.Parse(BookFactory);
+            return scenario with
+            {
+                Clock = scenario.Clock with { Breaks = [], Cleaning = null },
+                World = scenario.World with
+                {
+                    People = scenario.World.People.Where(p => p.Id <= 2).Select(p => p with { DayOff = null }).ToList(),
+                },
+            };
+        }
+    }
 
-    /// <summary>Ana Ruiz and Ben Okafor, the two shoemakers of steps 3 and 4.</summary>
-    private static IEnumerable<Person> TwoShoemakers(Scenario scenario) => scenario.World.People.Where(p => p.Id <= 2);
+    /// <summary>The work on crates, without the time spent waiting.</summary>
+    private static IEnumerable<WorkLogEntry> OnCrates(Simulation simulation) => simulation.WorkLog.Where(w => w.Pooled is null);
 
     /// <summary>Runs one crate from the first function until it is through them all, or a week has gone by.</summary>
-    private static (Simulation Simulation, List<SimEvent> Events) ThroughFactory(Clock? clock = null)
+    private static (Simulation Simulation, List<SimEvent> Events) ThroughFactory()
     {
         var scenario = Scenario;
         var functions = scenario.Definitions.Functions;
-        var simulation = new Simulation(functions, TwoShoemakers(scenario), clock ?? scenario.Clock);
+        var simulation = new Simulation(scenario.Definitions, scenario.World, scenario.Clock);
         simulation.StartRun(functions[0]);
         var events = new List<SimEvent>();
         for (var t = 0; t < 7 * 24 * 60 && simulation.Runs.Count(r => r.Done) < functions.Count; t++)
@@ -123,7 +139,7 @@ public class SimulationTests
             Assert.True(clock.OnShift(w.Start));
             Assert.True(clock.OnShift(w.Start + w.Minutes - 1));
         });
-        Assert.Equal(Hours.FromMinutes(simulation.WorkLog.Sum(w => w.Minutes)), simulation.Runs[^1].L);
+        Assert.Equal(Hours.FromMinutes(OnCrates(simulation).Sum(w => w.Minutes)), simulation.Runs[^1].L);
     }
 
     [Fact]
@@ -131,7 +147,7 @@ public class SimulationTests
     {
         // A crate that comes in at 15:30: cutting's steps 1 and 2 get 30 minutes on Monday, and the rest on Tuesday.
         var scenario = Scenario;
-        var simulation = new Simulation(scenario.Definitions.Functions, TwoShoemakers(scenario), scenario.Clock);
+        var simulation = new Simulation(scenario.Definitions, scenario.World, scenario.Clock);
         simulation.Step(7 * 60 + 30);
         var cutting = simulation.StartRun(scenario.Definitions.Functions[0]);
         var events = new List<SimEvent>();
@@ -152,7 +168,7 @@ public class SimulationTests
             new WorkLogEntry(2, 1, 3, tuesday + 10, 20),
             new WorkLogEntry(1, 1, 1, tuesday, 70),
             new WorkLogEntry(1, 1, 4, tuesday + 70, 20),
-        ], simulation.WorkLog);
+        ], OnCrates(simulation));
         Assert.Equal(tuesday + 90, cutting.Finished);
         Assert.Equal(Hours.From(3), cutting.L);
     }
@@ -161,7 +177,7 @@ public class SimulationTests
     public void A_step_with_nobody_to_crew_it_waits()
     {
         var scenario = Scenario;
-        var simulation = new Simulation(scenario.Definitions.Functions, [], scenario.Clock);
+        var simulation = new Simulation(scenario.Definitions, scenario.World with { People = [] }, scenario.Clock);
         var run = simulation.StartRun(scenario.Definitions.Functions[0]);
         simulation.Step(24 * 60);
 
@@ -180,6 +196,11 @@ public class SimulationTests
     [InlineData("\"id\": 2, \"name\": \"Ben Okafor\", \"role\": \"role.shoemaker\"", "\"id\": 2, \"name\": \"Ben Okafor\", \"role\": \"role.shoemakr\"")] // a role that isn't there
     [InlineData("\"id\": 2, \"name\": \"Ben Okafor\"", "\"id\": 1, \"name\": \"Ben Okafor\"")]                                                       // two people with one id
     [InlineData("\"dayEnds\": \"16:00\"", "\"dayEnds\": \"07:00\"")]                                                                                 // a day that ends before it starts
+    [InlineData("\"starts\": \"15:48\"", "\"starts\": \"15:55\"")] // cleaning that goes on after the day ends
+    [InlineData("\"starts\": \"12:30\"", "\"starts\": \"10:10\"")] // two breaks at once
+    [InlineData("\"ends\": \"12:00\"", "\"ends\": \"17:00\"")]     // a shift that ends after the day does
+    [InlineData("\"product\": \"prod.sewing-machine\", \"count\": 8", "\"product\": \"prod.sewing-machine\", \"count\": 1")] // a step that needs more machines than there are
+    [InlineData("{ \"product\": \"prod.chiller\", \"count\": 1 }", "{ \"product\": \"prod.chillr\", \"count\": 1 }")]             // a machine that isn't there
     public void A_broken_world_stops_the_run(string from, string to)
     {
         var json = BookFactory;

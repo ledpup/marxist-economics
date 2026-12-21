@@ -161,6 +161,21 @@ To fill in, per function: inputs and outputs per batch; its [steps](data-model.m
 
 Drafts for the ten functions of the shoe chain, with their sources and what they imply for the figures above, are in [Recipes for the shoe chain](shoe-chain-recipes.md).
 
+### The shoe factory's machines
+
+How many of each machine and tool the factory has (*Claude's calculation*, 2026-12-21, from the [recipes](shoe-chain-recipes.md#shoe-factory) at 8 crates a day, and tried in the simulation). Breaks and cleaning leave 423 working minutes in a day.
+
+| Machine or tool | Number | Why |
+| --- | --- | --- |
+| Clicking press, with a set of cutting dies | 2 | 800 minutes a day |
+| Clicking board, with a knife | 2 | 480 minutes a day, more than one can do |
+| Skiving machine | 2 | 480 minutes a day, more than one can do |
+| Sewing machine | 8 | 2,880 minutes a day, just under 7 machines' worth, and a crate takes them in twos |
+| Lasts | 120 pairs | 6 sets of 20 ([gap 79](gaps-decided.md#the-data)) |
+| Every other machine in the recipes | 1 | At most 400 minutes a day: the activator and the sole press are the busiest |
+
+With one press, one board, one skiving machine or six sewing machines, fewer than 8 crates a day come out.
+
 ## Starting from money
 
 The figures above are in hours, as the book gives them. The scenario starts from money books, converted on day one at the key number ([gap 5](gaps-decided.md#the-economics)); [The key number](key-number.md) gives the dollar figures at $60 an hour, which are *estimates*. Converting them gives back the hours above.
@@ -235,6 +250,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 ## People and the day
 
 - Units run 08:00–16:00, Monday to Friday ([gap 44](gaps-decided.md#the-economics)). Each full-timer has one weekday off, and the days off are spread evenly over the week, so the factory runs at capacity every day; a few choose all five days. Everyone has 6 weeks of paid leave a year: two on the ten weekdays the units close, and four when they choose, agreed with their council, which spreads them over the year ([gap 74](gaps-decided.md#the-economics)). Part-time shifts are 08:00–12:00 or 12:00–16:00, and part-timers may add a fifth day. People travel from home to work; how they get there (on foot, by bike, bus or car) is not modelled ([gap 16](gaps-decided.md#the-economics)).
+- **Breaks and cleaning in the shoe factory** (*invented*, 2026-12-21). Everyone at work stops together, for a break at 10:00 (15 minutes) and lunch at 12:30 (30 minutes). At 15:48 they clean until 16:00: 12 minutes each comes to about 34 hours a week, the one full-time equivalent of cleaning in [Support work](#support-work), until it is rostered in phase 1d. All of it is worked time, and pooled.
 - Everyone has one pair of shoes, which lasts a year ([gap 18](gaps-decided.md#the-economics)). In the later version with three kinds of shoe, a leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months ([gap 51](gaps-decided.md#the-economics)). At the start, each pair has a random age, so pairs wear out on different days. When a pair is worn out, its owner goes to the store for a new one, paid from the household's certificates.
 - Most households are families; a few are sharehouses, and one is a commune ([gap 26](gaps-decided.md#the-data)). The mix is *invented*. Some people work for two units ([gap 25](gaps-decided.md#the-data)), like the child carers who also work in the shoe factory.
 - Each household draws its daily basket from the store.

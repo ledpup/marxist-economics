@@ -5,7 +5,8 @@ namespace Simulator.Engine;
 
 /// <summary>
 /// What a scenario file holds. For now: one unit's yearly books in money, the recipes of its functions,
-/// when the clock starts and the working day, the people who work, and how many batches to start each day.
+/// when the clock starts and the working day, the people who work, the machines and tools they work with,
+/// and how many batches to start each day.
 /// </summary>
 public sealed record Scenario(
     decimal MoneyPerHour, MoneyBooks Unit, Definitions Definitions, Clock Clock, World World, ProductionOrder Production)
@@ -24,8 +25,8 @@ public sealed record Scenario(
         var scenario = JsonSerializer.Deserialize<Scenario>(json, Options)
             ?? throw new JsonException("The scenario is empty.");
         scenario.Definitions.Check();
-        scenario.World.Check(scenario.Definitions);
         scenario.Clock.Check();
+        scenario.World.Check(scenario.Definitions, scenario.Clock);
         scenario.Production.Check(scenario.Definitions);
         return scenario;
     }
