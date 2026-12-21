@@ -22,7 +22,7 @@ This repository collects texts on the economics of the first phase of communism:
 
 ## Other documents
 
-These are documents found along the way. They may be of interest. We have either rejected them in part or in whole, or consider them interesting reading for historical reasons.
+These are documents found along the way. They may be of interest.
 
 | Text | Description |
 | --- | --- |
