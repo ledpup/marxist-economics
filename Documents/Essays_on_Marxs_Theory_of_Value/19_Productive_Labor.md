@@ -87,7 +87,7 @@ We do not ask whether or not Marx's definition of productive labor, based on the
 
 [^13]: *Kurs politicheskoi ekonomii* (Course of Political Economy), Vol. II, Part 4, pp. 12-13.
 
-[^14]: *Op. Cit., p.* 13.
+[^14]: *Op. Cit.,* p*.* 13.
 
 [^15]: *Op. Cit.,* p. 17.
 
