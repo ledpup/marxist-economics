@@ -34,7 +34,7 @@ So the passage is an argument against reforming wages into fairness, not against
 
 ## The counterpoint: the *Critique of the Gotha Programme*
 
-Ten years later Marx did describe distribution after capitalism, in the first phase of communism ([extract](../Documents/Critique_of_the_Gotha_Programme-certificates.md)):
+Ten years later Marx did describe distribution after capitalism, in the first phase of communism ([extract](../Documents/Marx_on_labour_certificates.md)):
 
 > He receives a certificate from society that he has furnished such-and-such an amount of labor (after deducting his labor for the common funds); and with this certificate, he draws from the social stock of means of consumption as much as the same amount of labor cost. The same amount of labor which he has given to society in one form, he receives back in another.
 
@@ -117,7 +117,7 @@ The GIC makes the same argument in the *Fundamental Principles*, [ch. 7 f–g](.
 ## Sources
 
 - Karl Marx, [*Value, Price and Profit*](https://www.marxists.org/archive/marx/works/1865/value-price-profit/index.htm) (written 1865, published 1898), sections [VII](https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch02.htm#c7) and [XIV](https://www.marxists.org/archive/marx/works/1865/value-price-profit/ch03.htm#c14)
-- Karl Marx, [*Critique of the Gotha Programme*, Part I](https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm) (1875); [extract in this repository](../Documents/Critique_of_the_Gotha_Programme-certificates.md)
+- Karl Marx, [*Critique of the Gotha Programme*, Part I](https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm) (1875); [extract in this repository](../Documents/Marx_on_labour_certificates.md)
 - Karl Marx, [*Capital*, vol. 1, ch. 21, "Piece-Wages"](https://www.marxists.org/archive/marx/works/1867-c1/ch21.htm) (1867)
 - Frederick Engels, [*Anti-Dühring*, Part II, ch. VI, "Simple and Compound Labour"](https://www.marxists.org/archive/marx/works/1877/anti-duhring/ch18.htm) (1878)
 - GIC, *Fundamental Principles*, [ch. 7](../Documents/fundamental_principles/07_The_Communist_Production.md) and [ch. 8](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md)
