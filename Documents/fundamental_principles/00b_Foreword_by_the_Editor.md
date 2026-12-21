@@ -31,7 +31,7 @@ The "Fundamental Principles of Communist Production and Distribution" are “*th
 
 February 2020, Hermann Lueer
 
-[^1]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918 - 1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985)
+[^1]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918 - 1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985
 
 [^2]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918 - 1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985
 

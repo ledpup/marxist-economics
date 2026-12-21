@@ -25,7 +25,7 @@ Concerning the distribution of "consumer goods" we, therefore, distinguish betwe
 
 ## b. The GSW budget
 
-It goes without saying that this difference in distribution brings with it complications in social operational life. "Services" such as health care, education, etc. consume all kinds of social goods, but they do not add a new product to the social stocks. The consequence is that the workers in the productive operational units cannot consume "the proceeds of their labor" on their own. They must also support the workers of the public enterprises, yes, they must also produce the means of production and raw materials for these "services".This is the particular challenge.
+It goes without saying that this difference in distribution brings with it complications in social operational life. "Services" such as health care, education, etc. consume all kinds of social goods, but they do not add a new product to the social stocks. The consequence is that the workers in the productive operational units cannot consume "the proceeds of their labor" on their own. They must also support the workers of the public enterprises, yes, they must also produce the means of production and raw materials for these "services". This is the particular challenge.
 
 For example, if the workers have worked 40 hours a week in their operational unit, they could not get 40 hours of pay, because then nothing would be available for the public service! So, they have to give a part of the proceeds of their work to these services. The question is, however, which part? How much work must they give to public services?
 
@@ -57,7 +57,7 @@ This is the practical solution.
 
 However, the theory knows two more solutions. First, the solution for the "General Cartel" of Hilferding. In this fantastic fantasy, the subject poses no problem at all. The central control of production determines where the means of production and raw materials should go and, at the same time, allocates to the consumers how much is available for individual consumption. It is true: this theory is rather poor, but we cannot change that.
 
-The second solution is that of calculating the "social cost of production", the so-called "principle solution" of Varga ". He wants to include the "social costs" in the price of the products. But this cannot be called "price policy", because he wants *every* social product to be increased by a fixed percentage. Therefore no "policy" regarding prices can be possible. Unfortunately, Varga does not elaborate on his "principle solution", so we must be satisfied with this feeble reference. However, this theory can easily be followed up with Leichter. We immediately have the advantage that this leads us to an author who knows exactly how to grasp the problem. Later, however, we will see that Leichter gives up his exact solution and again takes pleasure in the "price policy". Finally, we should mention Marx's solution (in the Critique of the Gotha Programme), which does not deal with "pricing policy", which does not include social costs in product prices but gives workers fewer assignments on the social product.
+The second solution is that of calculating the "social cost of production", the so-called "principle solution" of Varga. He wants to include the "social costs" in the price of the products. But this cannot be called "price policy", because he wants *every* social product to be increased by a fixed percentage. Therefore no "policy" regarding prices can be possible. Unfortunately, Varga does not elaborate on his "principle solution", so we must be satisfied with this feeble reference. However, this theory can easily be followed up with Leichter. We immediately have the advantage that this leads us to an author who knows exactly how to grasp the problem. Later, however, we will see that Leichter gives up his exact solution and again takes pleasure in the "price policy". Finally, we should mention Marx's solution (in the Critique of the Gotha Programme), which does not deal with "pricing policy", which does not include social costs in product prices but gives workers fewer assignments on the social product.
 
 If we summarize both the theoretical and practical solutions, there is a general consensus that costs should be added to the price of the products (except for Marx).
 
@@ -69,7 +69,7 @@ However, we cannot pay enough attention to the fact that this problem is one of 
 
 The privileged classes will retreat to the fortress of price policy as the last position to maintain their privileges.
 
-## d. Leichter’ solution
+## d. Leichter's solution
 
 The first one to bring forward the solution to this problem is Otto Leichter because he was the first to put the communist economy on the exact ground of "working time calculation".
 
@@ -129,7 +129,7 @@ This is the essence of *what* actually happens. But of course, *the way* the dis
 
 For the time being, we will leave these veils as they are, and we will use figures to illustrate once again the essential process as formulated above. To this end, we assume that the budget for the "productive" operational units is as follows:
 
-(F + P) + L = product mass
+(F + C) + L = product mass
 
 100 million + 600 million + 600 million = 1,300 million working hours
 
@@ -149,7 +149,7 @@ According to this budget, public operational units need 58 million working hours
 
 The question now is: How much is that for each worker? To answer this question, we have to determine *what part* of the product each worker receives. This will solve the problem.
 
-All workers together work 650 million hours. (600 million in "productive" operational units) and 50 million in "public" ones. But there are only 542 million working hours left for consumption. So, everyone gets only the 542 / 650 = 0.83 part.
+All workers together work 650 million hours. (600 million in "productive" operational units and 50 million in "public" ones.) But there are only 542 million working hours left for consumption. So, everyone gets only the 542 / 650 = 0.83 part.
 
 The figure obtained in this way, which indicates what part of their work the workers receive as labor money, we call, in short, the *payout factor*, although it would be better to speak of the "*factor of individual consumption*". In our example, it is 0.83, which means that a worker who has worked 40 hours receives only 0.83 x 40 = 33.2 working hours of compensation for consumption.
 
@@ -159,11 +159,11 @@ The problem is the distribution of L. We subtract from it (F<sub>p</sub> + C<sub
 
 The remainder is distributed over L + L<sub>p</sub> working hours, indicating that there are hours available for everyone:
 
-$$\frac{L - (F_p + C_p)}{L + L_p}$$
+(L − (F<sub>p</sub> + C<sub>p</sub>)) / (L + L<sub>p</sub>)
 
 If we now replace the letters of the formula for the sake of clarity with the concrete numbers of our example and call the payout factor the *Factor of Individual Consumption* (FIC), then it is:
 
-$$\text{FIC} = \frac{600 - 58}{600 + 50} = \frac{542}{650} = 0.83$$
+FIC = (600 − 58) / (600 + 50) = 542 / 650 = 0.83
 
 This very simple calculation is possible because all operational units keep accurate accounts of their consumption of means of production, raw materials, and living labor. The general social accounting, which registers the flow of products by simple "transfer", has in a simple way all the data necessary to determine the payout factor. They result from a simple summation in the Giro Office.
 
@@ -199,7 +199,7 @@ However, to avoid misunderstandings, it is necessary to point out a complication
 
 These operational units, which realize "take as needed" for individual consumption and on the other hand, consume their product as a means of production or as a raw material in the production process, are called *mixed operations*. It goes without saying that their number will increase with the increasing socialization of individual distribution.
 
-However, the question now is what complications this will entail for the payout factor since the "social costs do not fully cover consumption by mixed operational units", but only for the part that works "for free".
+However, the question now is what complications this will entail for the payout factor since the "social costs" do not fully cover consumption by mixed operational units, but only for the part that works "for free".
 
 As soon as the GSW budget also includes mixed companies, it contains, on the one hand, a statement on how many means of production and raw materials are withdrawn from the society and, on the other hand, how many means of production and raw materials are transferred by them in the production process. Through a simple deduction, we then determine how many means of production and raw materials are still covered by the "social costs".
 
@@ -211,11 +211,11 @@ If we look at the consumption of production resources and raw materials in the G
 
 Accordingly, the payout factor:
 
-$$\text{FIC} = \frac{L - \{(F_p + C_p) - (F'_p + C'_p)\}}{L + L_p}$$
+FIC = (L − {(F<sub>p</sub> + C<sub>p</sub>) − (F'<sub>p</sub> + C'<sub>p</sub>)}) / (L + L<sub>p</sub>)
 
-[^72]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft, S. 31
+[^72]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft, p. 31
 
-[^73]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft (The economic account in the socialist community), S. 65f. Highlighting by GIK
+[^73]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft (The economic account in the socialist community), p. 65f. Highlighting by GIK
 
 [^74]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft (The economic account in the socialist community), p. 66. Highlighting by GIC
 

@@ -87,7 +87,7 @@ But as we have already said, this is an academic question. After all, we are not
 
 For the bourgeois critics of communism, the "abolition of the market" is the central point of their struggle and also their strongest weapon. It is no coincidence that this is their strongest weapon. In the struggle against communism, they can only oppose the hitherto prevailing conception of communism, which is nothing other than the replacement of the market by a statistical apparatus. The critics rightly point out that these are hollow phrases that conceal the lack of clear concepts.
 
-The bourgeois critics all agree that the market, despite all it's negative aspects, is in any case a *measure of needs*. The market "playfully" solves the question of adapting the production apparatus to needs. The "market mechanism" ensures that a change in requirements is immediately transferred to the production system without the use of statistics. When the demand for a certain product increases, the demand on the market increases, prices rise, and the capitalists expand the production for this item. When the demand for a particular product decreases, the market immediately reduces production to match the reduced demand. From their point of view, the "market mechanism" can very well do what the consumption statistics cannot do.
+The bourgeois critics all agree that the market, despite all its negative aspects, is in any case a *measure of needs*. The market "playfully" solves the question of adapting the production apparatus to needs. The "market mechanism" ensures that a change in requirements is immediately transferred to the production system without the use of statistics. When the demand for a certain product increases, the demand on the market increases, prices rise, and the capitalists expand the production for this item. When the demand for a particular product decreases, the market immediately reduces production to match the reduced demand. From their point of view, the "market mechanism" can very well do what the consumption statistics cannot do.
 
 Therefore they declare communism to be impossible as long as it cannot be specified what is to replace this "mechanism".
 
@@ -109,7 +109,7 @@ The market, however, does *not only* provide for the distribution of goods but *
 
 Under communism, the market is simply abolished because –
 
-> »*under the altered circumstances , no one can give anything except his labor, and because, on the other hand, nothing can pass to the ownership of individuals, except individual means of consumption* .«[^84]
+> »*under the altered circumstances, no one can give anything except his labor, and because, on the other hand, nothing can pass to the ownership of individuals, except individual means of consumption*.«[^84]
 
 This is the famous suspension of the market! The abolition of the market is in the Marxist sense nothing more than the result of the *new legal relations*. It says nothing about the organization of production or consumption or how production is linked to needs. Bolshevism regards the abolition of the market as an organizational question: how can all operational units be united in one hand? With the abolition of the market, Marxism expresses *only* the change in social relations, the change in ownership.
 
@@ -147,13 +147,13 @@ This link between the production apparatus and needs is an issue that can only b
 
 Just as the liberation of the workers can only be the work of the workers themselves, it is also self-evident that the organizational connection between production and needs can only be the work of the producer-consumer.
 
-[^79]: G. Sinowiew, "Zwölf Tage in Deutschland", S. 74. Quoted by: F. Pollock "Planwirtschaftliche Versuche in der Sowjetunion 1917 – 1927 (The Planned Economy Trials in the Soviet Union 1917–1927), p. 73
+[^79]: G. Sinowiew, "Zwölf Tage in Deutschland", p. 74. Quoted by: F. Pollock "Planwirtschaftliche Versuche in der Sowjetunion 1917 – 1927" (The Planned Economy Trials in the Soviet Union 1917–1927), p. 73
 
 [^80]: L. Trotzki, Russische Korrespondenz 1920, No. 10, p. 12
 
 [^81]: L. Trotzki, Russische Korrespondenz, No. 8/9, p. 39
 
-[^82]: L. Trotzki , Russische Korrespondenz, 1920, No. 10, p. 12. The data on the militarization of labor comes from Pollock, p. 57 and 58
+[^82]: L. Trotzki, Russische Korrespondenz, 1920, No. 10, p. 12. The data on the militarization of labor comes from Pollock, p. 57 and 58
 
 [^83]: H. Block, Die Marx'sche Geldtheorie (The Marxist Theory of Money), p. 121-122
 

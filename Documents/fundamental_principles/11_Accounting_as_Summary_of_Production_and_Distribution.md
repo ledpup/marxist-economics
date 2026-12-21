@@ -47,7 +47,7 @@ After these preliminary remarks, we can take a closer look at the communist acco
 
 Even though a large part of these terms will continue to live on in the language of communism, it is necessary to understand that they took on *completely different content*.
 
-To recognize the character of the changes in terms, we must start from the new social relations, i.e., the *new legal order*. In other words, neither the operational unit nor the manufactured product is the property of the operational organization: they are <ins>common goods</ins> which it manages "in the name of the society". Therefore, the activities of the operational unit cannot be considered as a change in the assets and liabilities of the operational unit and are therefore not linked to actual "income" and "expenses". The operational unit can speak of the quantity of goods which it has taken *out* of the company and which it *transferred* to the society.
+To recognize the character of the changes in terms, we must start from the new social relations, i.e., the *new legal order*. In other words, neither the operational unit nor the manufactured product is the property of the operational organization: they are <ins>common goods</ins> which it manages "in the name of the society". Therefore, the activities of the operational unit cannot be considered as a change in the assets and liabilities of the operational unit and are therefore not linked to actual "income" and "expenses". The operational unit can speak of the quantity of goods which it has taken *out* of society and which it *transferred* to the society.
 
 Once an operational unit has delivered products, this is recorded in the operational accounting and this amount is transferred from the current account of the receiving operational unit to the account of the delivering operational unit. However, this only means that the society has registered this goods traffic. The amount thus appears in the accounts, but does not have the character of "income". It is a simple registration.
 
@@ -61,7 +61,7 @@ Transferred to the community
 
 The quantity of the delivered product.
 
-## d. Transformation of terms: No "gain" no "loss[^78]
+## d. Transformation of terms: No "gain" no "loss"[^78]
 
 Just as the operational unit does not have "income" or "expenditure", neither does it have "profits" or "losses". The operational organization only records how much social work it has taken from society in the form of f, c, and living labor and returns the *same amount* to society, but in a *different form*, in the form of the product it produces. *It cannot*, therefore, have "surpluses" or "deficits". We can also express the same phenomenon differently: We can also say that *profitability is unknown*!
 

@@ -17,7 +17,7 @@ next: 03_The_Unit_of_Account_in_Communism.md
 
 The radical social democracy (Bolsheviks) and the reformist have both revised the Marxist doctrine precisely in the decisive point of the "association of free and equal producers". In the Marxist sense, the socialization of the working process is nothing other than the fact that the "production of commodities" becomes the dominant mode of production in the course of development. More and more circles of producers work exclusively for the market. Everyone produces what he does not consume himself, and the manufactured product is for others; - everyone thereby does social work, everyone works for society. Capitalism itself is the great revolutionary who, in the course of development, tore producers away from their old mode of production and threw them into the service of capital in a working process that abolished the old patriarchal working conditions that broke every relationship with the person or family. Capitalism brought everyone into a state that everyone, stripped of all possessions, has nothing but his naked labor power to participate in the socialized labor process.
 
-Social democracy did (and does) something completely different about the process of the socialization of production. It saw the constant progress of social production in the continuous growth of trust, syndicate, and cartel formation. It saw socialization in the form in which the social mode of production *organizes itself*. In reality, this is nothing other than the form in which the private-capitalist (or collective-capitalist) *right of disposal* over the means of production, over social work and over the social product *is organized and concentrated*. <ins>Social democracy confuses the specific capitalist forms of organization of the</ins> *<ins>domination</ins>* <ins>of social work with social work itself</ins>!
+Social democracy did (and does) something completely different about the process of the socialization of production. It saw the constant progress of social production in the continuous growth of trust, syndicate, and cartel formation. It saw socialization in the form in which the capitalist mode of production *organizes itself*. In reality, this is nothing other than the form in which the private-capitalist (or collective-capitalist) *right of disposal* over the means of production, over social work and over the social product *is organized and concentrated*. <ins>Social democracy confuses the specific capitalist forms of organization of the</ins> *<ins>domination</ins>* <ins>of social work with social work itself</ins>!
 
 This confusion also occurs among the Bolsheviks, who see communism as a "national economy" modeled on modern state-owned enterprises such as railways and postal services.
 
@@ -49,7 +49,7 @@ A view which, according to reformist Cunow, Marx adopted from the liberal-anarch
 
 In the years 1880-90, this point of view was still shared by social democracy. So said, e.g., the old Liebknecht in a speech on the occasion of the attempts to bring the railways, coal mines and other large industries into state administration: »*The more bourgeois society realizes that in the long run, it cannot defend itself against the onslaught of socialist ideas, the closer we are to the moment when state socialism will be proclaimed in full earnestness, and the last struggle that social democracy will have to fight will be fought out under the battle cry: "Here social democracy-- There state socialism*".«
 
-Cunow remarks: »*Accordingly, the party congress declared itself against nationalization; for social democracy and state socialism are "irreconcilable opposites*«.[^8]
+Cunow remarks: »*Accordingly, the party congress declared itself against nationalization; for social democracy and state socialism are "irreconcilable opposites"*«.[^8]
 
 This position was abandoned at the turn of the century, while the nationalization or communal management of enterprises was presented as a gradual advancement towards socialism. In social democratic terminology, such enterprises are also called "public enterprises", although the producers have nothing to do with their administration and management.
 
@@ -99,7 +99,7 @@ This was just what the Bolsheviks wanted. In a commemorative document of the Rus
 
 This type of communism would then take such a form that the central economic council of the Soviet state would take control of the production and distribution of goods, eliminating money and trade. It would have to determine for all inhabitants how much bread, butter, clothes, etc. each individual can get, and assign them these goods in "Natura". This should be made possible by *conscientious production and consumption statistics*.
 
-> »*The proletarian economy is, in principle, a commodity economy, an economy in kind. With the expansion of the state economy, first of all, the money disappears from the traffic between public enterprises. The coal mines supply the railways and ironworks with coal without any price settlement. The ironworks deliver the iron to the machine factories; these deliver the machines to the state agricultural enterprises without the mediation of the money. The workers receive an ever-larger part of their wages in kind: housing, heating, bread, meat, etc ... Money also dies off as a means of circulation*.«[^12]
+> »*The proletarian economy is, in principle, a goods economy, an economy in kind. With the expansion of the state economy, first of all, the money disappears from the traffic between public enterprises. The coal mines supply the railways and ironworks with coal without any price settlement. The ironworks deliver the iron to the machine factories; these deliver the machines to the state agricultural enterprises without the mediation of the money. The workers receive an ever-larger part of their wages in kind: housing, heating, bread, meat, etc ... Money also dies off as a means of circulation*.«[^12]
 
 The production and distribution calculation would therefore not be done in money, or any other general measure, but only in sums of goods. One would calculate in kilograms, meters, tons, etc. or finally, only by the number of pieces of consumer goods. One would pass over with a word to the "natural economy", which is characterized by Otto Neurath as follows:
 
@@ -135,7 +135,7 @@ The Supreme Economic Council must buy the labor power on the market using the me
 
 Firstly, it is important to realize that production based on the value of the labor power, i.e., **wage labor**, can never lead to anything other than the disenfranchisement of workers. The reason for this lies not in the badness of the state administrators, but in the laws of movement of the system.
 
-The crucial point is that there is a contradiction between the value of the labor power and **the work** that the worker delivers daily to his boss. We are never paid for our **work**, but in exchange for our work, we get as much as is necessary to maintain the necessary livelihood.[^15]
+The crucial point is that there is a contradiction between the value of the labor power and **the work** that the worker delivers daily to his boss. We are never paid for our **work**, but in exchange for our labor power, we get as much as is necessary to maintain the necessary livelihood.[^15]
 
 With our wages, we take every week several goods from the market in which, for example, no more than 24 hours of social work is involved. In reality, we have worked 40, 50, 60, or more hours this week. **The work** that we give to society in this way more than we get from our wages is called **extra work**, which then represents **a surplus value** for the owners of the means of production or the state. The lower the wages and the longer the working day, the greater the surplus value that goes to the state or the capitalists.
 
@@ -189,7 +189,7 @@ Next, we want to illustrate how the struggle not to let wages fall below the val
 
 > »*While the communist in the capitalist countries must support the wage demands, he cannot do so under the proletarian dictatorship. ... Here the economic demands of the workers must be reconciled with the development of the productive forces and socialist accumulation. When the wage demands were raised in July (1926), none of the trade unions supported these demands. The Central Council of Trade Unions could not support them ... because there had been a price increase since spring. ... Under these circumstances, the demand for a wage increase meant that the actual wage had to be adjusted when the price rose. But that would mean official recognition of the decline in monetary value ... and we couldn't comment on that*.«[^18]
 
-In 1921 the calculation according to value was introduced. The prices of goods rose. In 1921 the index of retail prices was 139, and in 1922 – 98. Since the **work** of the worker has nothing to do with the wealth of the goods produced, wages lagged far behind price increases. As a result, there were major strikes to prevent the price of the labor power from falling too much below its value. These strikes were almost all "wild" strikes, and only in a few cases, to the great annoyance of the central unions, were supported by the local unions. The trade union organ "Voprocy Truda" 1924 No. 7/8 provides the following information on this subject, although the editorial staff notes that the statistics are not complete:
+In 1921 the calculation according to value was introduced. The prices of goods rose. In 1921 the index of retail prices was 139, and in 1922 – 198. Since the **work** of the worker has nothing to do with the wealth of the goods produced, wages lagged far behind price increases. As a result, there were major strikes to prevent the price of the labor power from falling too much below its value. These strikes were almost all "wild" strikes, and only in a few cases, to the great annoyance of the central unions, were supported by the local unions. The trade union organ "Voprocy Truda" 1924 No. 7/8 provides the following information on this subject, although the editorial staff notes that the statistics are not complete:
 
 In 1921, 477 strikes were carried out with 184,000 strikers.
 
@@ -239,7 +239,7 @@ January-March 1928 - 9.3%
 
 April-June 1928 - 10%.
 
-The number of accidents, therefore, rose by around 1% each quarter. In the metal industry, the number of accidents in the same period was 6.8%,**7**.1%, and 7.9%, respectively. Here, too, there was a regular increase.
+The number of accidents, therefore, rose by around 1% each quarter. In the metal industry, the number of accidents in the same period was 6.8%, 7.1%, and 7.9%, respectively. Here, too, there was a regular increase.
 
 <ins>This is the regulating function of value and surplus-value</ins>!
 
@@ -249,7 +249,7 @@ We want to leave it at that. For us, it is only a matter of seeing these things 
 
 [^4]: W. I. Lenin, State and Revolution, Works Vol. 25, p. 432
 
-[^5]: A, Parvus, Der Staat, die Industrie und der Sozialismus 1919 (The State, Industry and Socialism ), p. 112
+[^5]: A. Parvus, Der Staat, die Industrie und der Sozialismus 1919 (The State, Industry and Socialism), p. 112
 
 [^6]: Rudolf Hilferding, Die Aufgaben der Sozialdemokratie in der Republik, p. 6., Speech at the party conference in Kiel, May 1927
 
@@ -259,9 +259,9 @@ We want to leave it at that. For us, it is only a matter of seeing these things 
 
 [^9]: A. Goldschmidt, Die Wirtschaftsorganisation Sowjet-Russlands (Economic Organization in Soviet Russia), p. 42. Highlighting by GIC
 
-[^10]: See also Chapter 11 - The abolition of the market
+[^10]: See also Chapter 12 - The abolition of the market
 
-[^11]: A. Goldschmidt, Wirtschaftsorgnisation in Sowjet-Russland (Economic Organization in Soviet Russia), p. 138
+[^11]: A. Goldschmidt, Wirtschaftsorganisation in Sowjet-Russland (Economic Organization in Soviet Russia), p. 138
 
 [^12]: Eugen Varga, Die wirtschaftspolitischen Probleme der proletarischen Diktatur (The economic problems of the proletarian dictatorship), p. 138
 
@@ -271,15 +271,15 @@ We want to leave it at that. For us, it is only a matter of seeing these things 
 
 [^15]: See: chapter 7 g., The Value of Labor in Capitalism According to Marx
 
-[^16]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27. March 1922, in: Works, Vol. 33. P. 279 / 288
+[^16]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27, 1922, in: Works, Vol. 33. P. 279 / 288
 
-[^17]: Tomski - at the 7th Congress of Trade Unions. A closer look at the wage movement can be found in the brochure "De Beweging van het kapitalistisch Bedrijfsleven", second chapter "The Marixist wage laws". Edition of the G.I.C. (Holland)
+[^17]: Tomski - at the 7th Congress of Trade Unions. A closer look at the wage movement can be found in the brochure "De Beweging van het kapitalistisch Bedrijfsleven", second chapter "The Marxist wage laws". Edition of the G.I.C. (Holland)
 
 [^18]: Tomski - 7th Congress of Trade Unions, Protokol p. 49. translated from Dutch, English version unknown
 
 [^19]: The role and tasks of trade unions under the conditions of the New Economic Policy, Resolution of the XI Party Congress CPR March-April 1922 http://www.verlag-benariobaum.de/WebRoot/Store/Shops/es151175/MediaGallery/PDF-Dateien/Die\_KPdSU\_in\_Resolutionen\_und\_Beschluessen\_Band\_2.pdf
 
-[^20]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27. March 1922, in: works, vol. 33. P. 288
+[^20]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27, 1922, in: works, vol. 33. P. 288
 
 ---
 

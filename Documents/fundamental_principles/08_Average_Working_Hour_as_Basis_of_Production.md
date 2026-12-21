@@ -47,7 +47,7 @@ Even if Leichter fully agrees with Kautsky that a society without exploitation b
 >
 > »*The cartel magnates or - in a socialist economy - the leaders of the entire economy, will not have different companies produced with the same program according to different methods and with different costs. This is also often an incentive for weak entrepreneurs to let themselves be "swallowed" by a giant corporation in capitalism nolens volens since they hope that now also for "their" business the most appropriate organization within the cartel, the best manufacturing method, the most capable office employees will be used to increase the productivity of their business*.
 >
-> ***For this, however, it is necessary to record the results of all operations separately and to do so** - no matter whether in capitalist or socialist economy - **as if each operation had its own entrepreneur who wants to become clear about the economic result of production**. Therefore, there is very strict accounting within the cartel, **and it belongs to the amateurish idea of capitalism and also of socialism if one thinks that within the cartel goods can be moved without further accounting**, in short, that the individual group operations do not know very well how to differentiate between* "**mine and yours**.«[^58]
+> ***For this, however, it is necessary to record the results of all operations separately and to do so** - no matter whether in capitalist or socialist economy - **as if each operation had its own entrepreneur who wants to become clear about the economic result of production**. Therefore, there is very strict accounting within the cartel, **and it belongs to the amateurish idea of capitalism and also of socialism if one thinks that within the cartel goods can be moved without further accounting**, in short, that the individual group operations do not know very well how to differentiate between* "**mine and yours**".«[^58]
 
 There is thus a "settlement" between the different operations. Even within each individual operation, the books are kept according to the latest and most accurate methods. For reasons that cannot be examined here in more detail, capitalist management was forced to switch to rationalization around 1921, and around 1922 a completely new literature was produced, which developed the methods of calculating the exact cost price for each individual method, for each individual partial work. This is composed of many factors, as: Consumption of means of production, raw and auxiliary materials, a certain standard for social insurance, as well as for the office staff, etc. General formulas can, therefore, be used to calculate the "production costs" for each individual item.
 
@@ -73,9 +73,9 @@ Although it may be superfluous, after we have uncovered his fundamental mistakes
 
 For this purpose, we initially concentrate on the "prices" of the products. He points out that not all companies are equally productive. One company has a better location than another, or it has a better organization of production, or there are better machines: in short, the production costs differ slightly in all companies that produce the same product, perhaps even significantly. For example, one shoe factory can produce shoes in 3.125 hours, another in 3 1/2 hours, and another in 3 hours per pair. Thus, each company gets a different production time, and each company has its own *operational average*.
 
-The social production, however, is about determining the *social average*, i.e., how much work is invested in a pair of shoes, calculated over the entire social shoe production. It is, therefore, no different from the average of all shoe factories in the district. For example, in the examples we mentioned, it would be possible for the *social average* to be 3,3 hours per pair.
+The social production, however, is about determining the *social average*, i.e., how much work is invested in a pair of shoes, calculated over the entire social shoe production. It is, therefore, no different from the average of all shoe factories in the district. For example, in the examples we mentioned, it would be possible for the *social average* to be 3.3 hours per pair.
 
-It is, therefore, a remarkable fact. In our example, the social average could be 3,3 hours per pair, while no operation works according to this average! There is a contradiction between the actual labor input in each individual operation, the average of the operation, and the social average.
+It is, therefore, a remarkable fact. In our example, the social average could be 3.3 hours per pair, while no operation works according to this average! There is a contradiction between the actual labor input in each individual operation, the average of the operation, and the social average.
 
 This contradiction will *always* exist, even if the communist economic life is perfectly organized. Because two operational units will rarely be completely the same, technological progress alone means that there will always be differences, because if a new type of machine is introduced, it will not be put into operation simultaneously everywhere.
 
@@ -85,7 +85,7 @@ It is this contradiction that confronts Kautsky with insurmountable difficulties
 
 Kautsky rightly demands here that the "prices" of the products (we will use its terminology for a moment) must correspond to the socially necessary work. This is *not* the work that was actually spent on the product in each individual operational unit because the time actually spent is sometimes above and sometimes below the average.
 
-The solution to the problem, however, is once again that the producers *themselves*, i.e., their *accounting* department, calculate this social average and not Kautsky! What the leaders of Hilferding\`s "General Cartel" cannot do, *the producers themselves can do very well*!
+The solution to the problem, however, is once again that the producers *themselves*, i.e., their *accounting* department, calculate this social average and not Kautsky! What the leaders of Hilferding's "General Cartel" cannot do, *the producers themselves can do very well*!
 
 So, what is it all about?
 
@@ -145,7 +145,7 @@ Kautsky's objections to the working time calculation all result from his crazy v
 
 [^57]: As above p. 68
 
-[^58]: Otto Leichter, The economic account in the socialist community), p. 52f. Highlighting by GIK
+[^58]: Otto Leichter, The economic account in the socialist community, p. 52f. Highlighting by GIK
 
 [^59]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft (The economic account in the socialist community), p. 22f
 
@@ -153,7 +153,7 @@ Kautsky's objections to the working time calculation all result from his crazy v
 
 [^61]: Karl Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program), p. 319. Highlighting by GIC
 
-[^62]: Karl Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program) , p. 318f
+[^62]: Karl Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program), p. 318f
 
 ---
 

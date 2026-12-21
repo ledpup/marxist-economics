@@ -25,11 +25,11 @@ S. Faure, Het Universele Geluk (My Communism: Universal Happiness), Roode Biblio
 
 Groep van Int. Communisten, Ontwikkelingslijnen in het boerenbedrijf (Lines of development in farming). – In: De Nieuwe Weg, 1930.
 
-A. Goldschmidt, Wirtschaftorganisation Sowjet-Russlands (Economic Organization in Soviet Russia), Rohwoltverlag, Berlin, 1920.
+A. Goldschmidt, Wirtschaftsorganisation Sowjet-Russlands (Economic Organization in Soviet Russia), Rowohlt Verlag, Berlin, 1920.
 
 R. Hilferding, Das Finanzkapital (Finance Capital), 2. Auflage, Wien 1920
 
-E. Horn, Die ökonomische Grenzen der Gemeinwirtschaft (The economic limits of the communal economy), Halberstadt, 1928.
+E. Horn, Die ökonomischen Grenzen der Gemeinwirtschaft (The economic limits of the communal economy), Halberstadt, 1928.
 
 K. Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program), Dietz, 1922.
 
@@ -49,7 +49,7 @@ Critique of the Gotha Programme, www.marxists.org/archive/marx/works/1875/gotha/
 
 L. Mises, Die Gemeinwirtschaft, Untersuchungen über den Sozialismus (Socialism: An Economic and Sociological Analysis), 2. Auflage, Fischer, Jena, 1932
 
-A. Müller Lehning, Anarcho-Syndikalisme, Gem. Synd. Verb. 1927
+A. Müller Lehning, Anarcho-Syndicalisme, Gem. Synd. Verb. 1927
 
 O. Neurath, Wirtschaftsplan und Naturalrechnung (Economic Plan and Calculation in Kind), Berlin, 1925.
 
@@ -57,7 +57,7 @@ F. Pollock, Die planwirtschaftlichen Versuche in der Sowjetunion 1917-1927 (The 
 
 E. Varga, Die wirtschaftspolitischen Probleme der proletarischen Diktatur (The economic problems of the proletarian dictatorship), Carl Hoym.
 
-La Révolution proletarienne, Juli 1931.
+La Révolution prolétarienne, Juli 1931.
 
 ---
 

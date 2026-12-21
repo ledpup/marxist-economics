@@ -17,7 +17,7 @@ next: 05_Libertarian_Communism.md
 
 After this preliminary orientation on our topic, in which we have identified as characteristics of communist operational life the *self-management* by the operational organizations with an exact relationship from producer to product based on working time accounting, it is important to examine how the Bolsheviks developed their dream image of production without a "unit of account". It should be noted, however, that this was by no means a specific Bolshevik view, but dominated the entire working class, from the Social Democrats to the anarchists. Admittedly, they did not all talk openly about it, nor did it lead to a direct struggle against the position. In truth, this means that the workers' movement was not yet ready!
 
-Part of the English labor movement is an exception, as English trade unionists made attempts before 1914 in the direction of so-called "guild socialism." Judging by its name, it gives the impression that England, which had always lagged far behind in socialist theory, went far beyond the mainland movement on these issues. However, the explanation for the case lies in the fact that the English trade unions were already stuck before 1914 in their task of "improving working conditions". They took no further steps and had to look for "other means". Certainly, no one will expect English trade unionists to launch a revolutionary attack on the capitalist system. Guild socialism" is, therefore, nothing more than the English name for the cooperation of capital and labor, as it is understood here in the country under "worker participation".
+Part of the English labor movement is an exception, as English trade unionists made attempts before 1914 in the direction of so-called "guild socialism." Judging by its name, it gives the impression that England, which had always lagged far behind in socialist theory, went far beyond the mainland movement on these issues. However, the explanation for the case lies in the fact that the English trade unions were already stuck before 1914 in their task of "improving working conditions". They took no further steps and had to look for "other means". Certainly, no one will expect English trade unionists to launch a revolutionary attack on the capitalist system. "Guild socialism" is, therefore, nothing more than the English name for the cooperation of capital and labor, as it is understood here in the country under "worker participation".
 
 No matter how ridiculous it may be in retrospect, it is in any case explainable that it was believed that communism could be achieved without a unit of account. It was assumed that capitalism itself had to develop into such a state. And those who immediately saw the stupidity of such a view thought it completely superfluous to get lost in "utopias" because these things would, of course, find their solution by themselves.
 
@@ -51,7 +51,7 @@ This would also abolish the "prices" of products, not to mention the "market".
 
 When asked what the communist operational life would look like, the Marxist economists were able to give a very satisfactory answer to their feelings. However, this was in fact not an answer. They always said what it would not be like: **no money, no value, no market, no price**.
 
-The bourgeois writer Erich Horn, who would very much like to know what it will be like, therefore characterizes communism as «*a negative system*".[^31]
+The bourgeois writer Erich Horn, who would very much like to know what it will be like, therefore characterizes communism as »*a negative system*«.[^31]
 
 His curiosity was awakened because he concluded that he might also be a communist! He has no objection at all to the abolition of private ownership of the means of production, he is, if necessary, in favor of leaving them to "common ownership," but that in no way meant *the abolition of the capitalist mode of production*![^32]
 
@@ -89,7 +89,7 @@ Following this theoretical foundation of communism, where there would be no mone
 
 > »*How, where, how much, by what means, will new products be made from the available natural and artificial production conditions ... the communal, district and national commissioners of socialist society decide, overseeing social needs by all means of organized production and consumption statistics, consciously foreseeing the whole economic life according to the needs of their consciously represented and directed communities*.«[^35]
 
-The Russian Revolution has put an end to this beautiful dream! The factories were converted into "common property", the Hilferdings "General Cartel" was implemented in the state industry, but it did not abolish the movement laws of capital. The central trust administration must buy the labor power on the market at a price stipulated in the collective labor agreements with the state unions.
+The Russian Revolution has put an end to this beautiful dream! The factories were converted into "common property", Hilferding's "General Cartel" was implemented in the state industry, but it did not abolish the movement laws of capital. The central trust administration must buy the labor power on the market at a price stipulated in the collective labor agreements with the state unions.
 
 The Russian Revolution made a thick line through the blessings of the "General Cartel" and forced us to examine more closely the laws of movement of the communist economic world.
 
@@ -107,11 +107,11 @@ Weber and Mises had won the battle: Communism was defeated. But now they still h
 
 In fact, no part of the working time calculation remained intact, but only because they understood so much, or rather so little about this matter as Kautsky did: nothing at all!
 
-The first fruit of Weber's criticism was the outstanding work of Otto Leichter, The economic account in the socialist community (Die Wirtschaftrechnung in der Sozialistischen Gesellschaft, Vienna, 1923).
+The first fruit of Weber's criticism was the outstanding work of Otto Leichter, The economic account in the socialist community (Die Wirtschaftsrechnung in der Sozialistischen Gesellschaft, Vienna, 1923).
 
 Because he based production on the working time accounting, communism made a great leap forward here. He wants to place production in the hands of the producers, but because he cannot or does not want to implement the category of socially average production time, the matter nevertheless leads to state capitalism.
 
-We also learn from his writing that he was not the first to base production on working time accounting. This way of thinking was not only developed by Marx but around 1900 also by Maurice Bourquin, whose thoughts, according to Leichter\`s explanation, "almost exactly match" his own.
+We also learn from his writing that he was not the first to base production on working time accounting. This way of thinking was not only developed by Marx but around 1900 also by Maurice Bourguin, whose thoughts, according to Leichter's explanation, "almost exactly match" his own.
 
 Besides, several people make working time play an important role in the production, but since *none of them includes the means of production* in their calculations, they lead nowhere. Also, the explanation of Varga in Kommunismus, 2nd year no. 9/10 suffers from this lack. Therefore this also does not have to be considered with further investigation.
 
@@ -137,7 +137,7 @@ Our paper will continue to be dedicated to this topic. So, we are by no means co
 
 [^29]: Karl Marx, Capital Volume 2, p. 18
 
-[^30]: Karl Kautsky, Karl Marx\` Ökonomische Lehren, p. 20
+[^30]: Karl Kautsky, Karl Marx' Ökonomische Lehren, p. 20
 
 [^31]: E. Horn, Die ökonomische Grenzen der Gemeinwirtschaft, p. 3
 
@@ -147,7 +147,7 @@ Our paper will continue to be dedicated to this topic. So, we are by no means co
 
 [^34]: Das Akkumulations- und Zusammenbruchsgesetz des kapitalistischen Systems, Leipzig, 1929, p. 603
 
-[^35]: Rudolf Hilferding, Finance Capital, S. 1
+[^35]: Rudolf Hilferding, Finance Capital, p. 1
 
 [^36]: Karl Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program), p. 318
 

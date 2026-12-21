@@ -15,7 +15,7 @@ next: 08_Average_Working_Hour_as_Basis_of_Production.md
 
 ## a. The transfer of the goods
 
-Before we take a closer look at the general rules of production and distribution, for a good understanding, we must first understand why communism has no **exchange** and no **value**. We have seen that the explanation of the official text interpreters regarding the Hilferding\`s "General Cartel" in the Marxist sense cannot be correct. So, the question rightly arises: If it is *not* so, then *what* is it like?
+Before we take a closer look at the general rules of production and distribution, for a good understanding, we must first understand why communism has no **exchange** and no **value**. We have seen that the explanation of the official text interpreters regarding Hilferding's "General Cartel" in the Marxist sense cannot be correct. So, the question rightly arises: If it is *not* so, then *what* is it like?
 
 Despite all the learned books written on this subject, the abolition of these categories is still hidden in the deepest darkness. But it is especially important not to make things more difficult than they really are. The point is that you have *to own* something in order to exchange it. Those who have nothing, who own nothing, have nothing to trade. The exchange is, therefore, not only an economic act but rather a transfer *based on private property*. Exchange is, therefore, an economic act that expresses *the social relationship* that the products of labor are privately owned. The social revolution, the revolution in social relations, the revolution in the mutual relations of people in the social life of operational units, abolishes this *social relationship*: it brings the products of labor into common ownership. Exchange, which is a function of private property, is thus abolished,
 
@@ -37,7 +37,7 @@ It follows, then, that transfer of goods in capitalism comes about on the basis 
 
 But this is by no means the case. The contradiction of capitalist production is: *social production*, on the one hand, *private property* on the other.
 
-The movement of goods takes place because of private owners "*exchange*" **their** goods.
+The movement of goods takes place because private owners "*exchange*" **their** goods.
 
 The relationship in which the goods are exchanged is determined by their *value*, i.e., by the socially necessary labor needed for their production. However, through the private ownership of the means of production, social labor itself, as labor power, also becomes a commodity - i.e., it is exchanged by the wage laborers on the same basis as the commodities.
 
@@ -45,7 +45,7 @@ In the goods movement of capitalism, the antagonism of capitalist production is 
 
 In communism, the separation between producers and means of production was abolished. The means of production are no longer the property of a separate class; social production is administered collectively.
 
-The products are not *transferred* by private owners but *transferred* within the community. The goods are transported based on the working time required by society.
+The products are not *exchanged* by private owners but *transferred* within the community. The goods are transported based on the working time required by society.
 
 In communism, the contradiction between social production and private property is abolished.
 
@@ -63,7 +63,7 @@ From this we can see that communism by Marx is by no means a "negative system". 
 
 This connection is the very subject of *planned production*. Although the socialist economists go beyond their fantasies in this very area, in a later consideration of the "market", the planned production is treated only marginally by us. The reason for this is that it does not fall within the scope of this writing: it falls outside the *fundamental principles* of operational life. The planned production can only be built based on economic principles. Therefore, these principles must first be clarified. The planned production is, therefore, a completely different subject, but since the experiences of the Russian Revolution, it can also fall into the area of exact research. (See also:
 
-Friedrich Pollock, The Planned Economy Trials in the Soviet Union 1917–1927. This work does not provide any criticism of Russia but only wants to show how the struggle for market control has taken place over the last ten years and is still taking place.
+Friedrich Pollock, The Planned Economy Trials in the Soviet Union 1917–1927.) This work does not provide any criticism of Russia but only wants to show how the struggle for market control has taken place over the last ten years and is still taking place.
 
 ## c. The method of investigation
 
@@ -131,11 +131,11 @@ Surely it cannot be demonstrated more clearly that these gentlemen cannot imagin
 
 ## f. The Value of Labor Power in Life-Circumstances Communism
 
-The reason why the "communist" economists cannot get rid of the difference in the valuation of labor is, we think, their class feeling. An equal distribution of the social product completely contradicts this powerful bastion of conceptualization and therefore seems "impossible" to them. However, if not an old principle, it is certainly a correct one that the world of thought is mainly guided by the world of emotions, and that the mind will not find much else than that which corresponds to the world of emotions. From this, it can be explained that, e.g., Leichter wants to abolish the concept of value for objective production but cannot free himself from it concerning the labor power. The difference in the appreciation of the different types of labor power in capitalism is because the labor power is a "commodity" that can be bought just like other "commodities. The average price the entrepreneur pays for it is as high as it is necessary to reproduce the labor power. For the unskilled worker, the value is as high as the food cost for the lowest "existence minimum". The children of the unskilled generally cannot learn a profession because they have to earn as much as possible immediately. Thus, the unskilled have <ins>themselves</ins> reproduced the unskilled labor power again.
+The reason why the "communist" economists cannot get rid of the difference in the valuation of labor is, we think, their class feeling. An equal distribution of the social product completely contradicts this powerful bastion of conceptualization and therefore seems "impossible" to them. However, if not an old principle, it is certainly a correct one that the world of thought is mainly guided by the world of emotions, and that the mind will not find much else than that which corresponds to the world of emotions. From this, it can be explained that, e.g., Leichter wants to abolish the concept of value for objective production but cannot free himself from it concerning the labor power. The difference in the appreciation of the different types of labor power in capitalism is because the labor power is a "commodity" that can be bought just like other "commodities". The average price the entrepreneur pays for it is as high as it is necessary to reproduce the labor power. For the unskilled worker, the value is as high as the food cost for the lowest "existence minimum". The children of the unskilled generally cannot learn a profession because they have to earn as much as possible immediately. Thus, the unskilled have <ins>themselves</ins> reproduced the unskilled labor power again.
 
-More is needed to reproduce the skilled labor. Here the children learn a profession, and thus the learned have reproduced the learned labor power themselves. The same applies to intellectuals. For Leichter, this "commodity character of the labor power also applies to "socialism". He says:
+More is needed to reproduce the skilled labor. Here the children learn a profession, and thus the learned have reproduced the learned labor power themselves. The same applies to intellectuals. For Leichter, this "commodity character of the labor power" also applies to "socialism". He says:
 
-> »*Differently qualified workers (port workers, civil servants, engineers - GIC) need a different amount of effort to reproduce their labor power. Qualified workers need more to reproduce their labor power for the next day for the next year, i.e., their current expenses are greater. However, more effort is needed to rebuild a qualified labor power as a whole, i.e., a person with the same level of education and knowledge, if the former carrier of this labor power is no longer able to work. **All this must be included in the va rious assessments of the labor power***.«[^48]
+> »*Differently qualified workers (port workers, civil servants, engineers - GIC) need a different amount of effort to reproduce their labor power. Qualified workers need more to reproduce their labor power for the next day for the next year, i.e., their current expenses are greater. However, more effort is needed to rebuild a qualified labor power as a whole, i.e., a person with the same level of education and knowledge, if the former carrier of this labor power is no longer able to work. **All this must be included in the various assessments of the labor power***.«[^48]
 
 ## g. The value of labor in capitalism according to Marx
 

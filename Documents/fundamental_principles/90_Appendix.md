@@ -27,7 +27,7 @@ November 7, 1917
 
 30 November 1917
 
-**Creation of the Council for Labor and Distribution (STO**).
+**Creation of the Council for Labor and Distribution (STO)**.
 
 5 December 1917
 
@@ -169,7 +169,7 @@ December 1918
 
 March 1919
 
-**8th Party Congress. The policy of village poverty is abandoned**. The fellow farmer becomes the "central figure" (Lenin).
+**8th Party Congress. The policy of village poverty is abandoned**. The middle peasant becomes the "central figure" (Lenin).
 
 From 1919 to 1920
 
@@ -195,7 +195,7 @@ November 1920
 
 21 March 1921
 
-**Introduction of the New Economic Policy (NÖP**)
+**Introduction of the New Economic Policy (NEP)**
 
 ## Some notes on freight transport
 

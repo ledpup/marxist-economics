@@ -6,6 +6,9 @@ translator: "Hermann Lueer"
 first_published: "Grundprinzipien kommunistischer Produktion und Verteilung (Berlin: Neuer Arbeiter-Verlag, 1930). This is the second edition, Grondbeginselen der communistische productie en distributie (Amsterdam: GIC, 1935)"
 edition: "Hermann Lueer, 2020, ISBN 9798615430794"
 source: "../PDFs/FUNDAMENTAL PRINCIPLES OF COMMUNIST PRODUCTION AND DISTRIBUTION.pdf"
+original: "../PDFs/GRONDBEGINSELEN DER COMMUNISTISCHE PRODUCTIE EN DISTRIBUTIE (1935).pdf"
+corrections: "Compared word for word with the PDF and read against the 1935 Dutch: 82 misprints corrected, and six translation errors that changed the meaning. The translation's other errors are left as printed and listed. See ../notes/fundamental_principles_of_communist_production_and_distribution.md"
+conversion: "Letter-spaced emphasis is bold. The three fractions for the payout factor are written on one line, with /"
 ---
 
 # Fundamental Principles of Communist Production and Distribution
@@ -52,7 +55,7 @@ The "Fundamental Principles of Communist Production and Distribution" are “*th
 
 February 2020, Hermann Lueer
 
-[^1]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918 - 1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985)
+[^1]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918 - 1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985
 
 [^2]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918 - 1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985
 
@@ -78,9 +81,9 @@ In the coming period of the class struggle, the fighting conditions are complete
 
 So, this book can never replace this class struggle. It only wants to express economically what will happen politically. For this, it was necessary not to take the abolition of private property in means of production as a starting point, but the abolition of wage labor.
 
-All thoughts based on this. And our research leads us to the conclusion that the workers who came to power in mass movements can only hold this political power if they abolish wage labor in economic life by taking working time as the central axis around which economic life moves.
+All thoughts are based on this. And our research leads us to the conclusion that the workers who came to power in mass movements can only hold this political power if they abolish wage labor in economic life by taking working time as the central axis around which economic life moves.
 
-Finally, a few remarks. The German edition of this work, which was put on the market by the General Workers Union in 1930, was confiscated and destroyed. A summary of the book published in German in *Kampfsignal* - New York and in English in *Council Correspondence* - Chicago. With the reorientation of the revolutionary groups within the German working class, we find a group that, for the first time in the German worker's movement, combines the struggle for the worker's councils directly with the introduction of communism based on working hours. Work here is the central category that regulates the mutual relations of people in social life; it is the basis for the new legal relations.
+Finally, a few remarks. The German edition of this work, which was put on the market by the General Workers Union in 1930, was confiscated and destroyed. A summary of the book was published in German in *Kampfsignal* - New York and in English in *Council Correspondence* - Chicago. With the reorientation of the revolutionary groups within the German working class, we find a group that, for the first time in the German workers' movement, combines the struggle for the workers' councils directly with the introduction of communism based on working hours. Work here is the central category that regulates the mutual relations of people in social life; it is the basis for the new legal relations.
 
 No fundamental changes have been made to this second edition compared with the first. Some chapters have been slightly expanded. For example, "State Communism and Wage Labor", paying particular attention to the fact that the same right to consumer goods is practically an unequal right. A new chapter on production control has been added.
 
@@ -100,7 +103,7 @@ Between the organizational structure of a movement and the ideologies, the world
 
 In revolutionary periods, important ideological transformations take place at unprecedented speed.
 
-The goal of the workers becomes completely different, completely radicalized. One of the most important lessons that the revolutionary period of 1917-23 brought us is probably that the transformed ideologies have a different organizational expression than the old workers' movement. Most violently, even in a bloody struggle, the old workers' movement is opposed because it opposes the newly formed world of thought of the radicalized workers. The *factory organizations* and *worker's councils* are the organizational weapons with which the workers carry out the revolution.
+The goal of the workers becomes completely different, completely radicalized. One of the most important lessons that the revolutionary period of 1917-23 brought us is probably that the transformed ideologies have a different organizational expression than the old workers' movement. Most violently, even in a bloody struggle, the old workers' movement is opposed because it opposes the newly formed world of thought of the radicalized workers. The *factory organizations* and *workers' councils* are the organizational weapons with which the workers carry out the revolution.
 
 The importance attached to the idea of councils at the beginning of the revolutionary period can be seen, for example, from an overview by D.J. Struik in "De Nieuwe Tijd" (Vol. 1919, p. 466) from the resolution on the councils adopted by the K.P.H. at that time.
 
@@ -154,7 +157,7 @@ So, we see how the moral demand of equality that we put on communism, the demand
 
 The radical social democracy (Bolsheviks) and the reformist have both revised the Marxist doctrine precisely in the decisive point of the "association of free and equal producers". In the Marxist sense, the socialization of the working process is nothing other than the fact that the "production of commodities" becomes the dominant mode of production in the course of development. More and more circles of producers work exclusively for the market. Everyone produces what he does not consume himself, and the manufactured product is for others; - everyone thereby does social work, everyone works for society. Capitalism itself is the great revolutionary who, in the course of development, tore producers away from their old mode of production and threw them into the service of capital in a working process that abolished the old patriarchal working conditions that broke every relationship with the person or family. Capitalism brought everyone into a state that everyone, stripped of all possessions, has nothing but his naked labor power to participate in the socialized labor process.
 
-Social democracy did (and does) something completely different about the process of the socialization of production. It saw the constant progress of social production in the continuous growth of trust, syndicate, and cartel formation. It saw socialization in the form in which the social mode of production *organizes itself*. In reality, this is nothing other than the form in which the private-capitalist (or collective-capitalist) *right of disposal* over the means of production, over social work and over the social product *is organized and concentrated*. <ins>Social democracy confuses the specific capitalist forms of organization of the</ins> *<ins>domination</ins>* <ins>of social work with social work itself</ins>!
+Social democracy did (and does) something completely different about the process of the socialization of production. It saw the constant progress of social production in the continuous growth of trust, syndicate, and cartel formation. It saw socialization in the form in which the capitalist mode of production *organizes itself*. In reality, this is nothing other than the form in which the private-capitalist (or collective-capitalist) *right of disposal* over the means of production, over social work and over the social product *is organized and concentrated*. <ins>Social democracy confuses the specific capitalist forms of organization of the</ins> *<ins>domination</ins>* <ins>of social work with social work itself</ins>!
 
 This confusion also occurs among the Bolsheviks, who see communism as a "national economy" modeled on modern state-owned enterprises such as railways and postal services.
 
@@ -186,7 +189,7 @@ A view which, according to reformist Cunow, Marx adopted from the liberal-anarch
 
 In the years 1880-90, this point of view was still shared by social democracy. So said, e.g., the old Liebknecht in a speech on the occasion of the attempts to bring the railways, coal mines and other large industries into state administration: »*The more bourgeois society realizes that in the long run, it cannot defend itself against the onslaught of socialist ideas, the closer we are to the moment when state socialism will be proclaimed in full earnestness, and the last struggle that social democracy will have to fight will be fought out under the battle cry: "Here social democracy-- There state socialism*".«
 
-Cunow remarks: »*Accordingly, the party congress declared itself against nationalization; for social democracy and state socialism are "irreconcilable opposites*«.[^8]
+Cunow remarks: »*Accordingly, the party congress declared itself against nationalization; for social democracy and state socialism are "irreconcilable opposites"*«.[^8]
 
 This position was abandoned at the turn of the century, while the nationalization or communal management of enterprises was presented as a gradual advancement towards socialism. In social democratic terminology, such enterprises are also called "public enterprises", although the producers have nothing to do with their administration and management.
 
@@ -236,7 +239,7 @@ This was just what the Bolsheviks wanted. In a commemorative document of the Rus
 
 This type of communism would then take such a form that the central economic council of the Soviet state would take control of the production and distribution of goods, eliminating money and trade. It would have to determine for all inhabitants how much bread, butter, clothes, etc. each individual can get, and assign them these goods in "Natura". This should be made possible by *conscientious production and consumption statistics*.
 
-> »*The proletarian economy is, in principle, a commodity economy, an economy in kind. With the expansion of the state economy, first of all, the money disappears from the traffic between public enterprises. The coal mines supply the railways and ironworks with coal without any price settlement. The ironworks deliver the iron to the machine factories; these deliver the machines to the state agricultural enterprises without the mediation of the money. The workers receive an ever-larger part of their wages in kind: housing, heating, bread, meat, etc ... Money also dies off as a means of circulation*.«[^12]
+> »*The proletarian economy is, in principle, a goods economy, an economy in kind. With the expansion of the state economy, first of all, the money disappears from the traffic between public enterprises. The coal mines supply the railways and ironworks with coal without any price settlement. The ironworks deliver the iron to the machine factories; these deliver the machines to the state agricultural enterprises without the mediation of the money. The workers receive an ever-larger part of their wages in kind: housing, heating, bread, meat, etc ... Money also dies off as a means of circulation*.«[^12]
 
 The production and distribution calculation would therefore not be done in money, or any other general measure, but only in sums of goods. One would calculate in kilograms, meters, tons, etc. or finally, only by the number of pieces of consumer goods. One would pass over with a word to the "natural economy", which is characterized by Otto Neurath as follows:
 
@@ -272,7 +275,7 @@ The Supreme Economic Council must buy the labor power on the market using the me
 
 Firstly, it is important to realize that production based on the value of the labor power, i.e., **wage labor**, can never lead to anything other than the disenfranchisement of workers. The reason for this lies not in the badness of the state administrators, but in the laws of movement of the system.
 
-The crucial point is that there is a contradiction between the value of the labor power and **the work** that the worker delivers daily to his boss. We are never paid for our **work**, but in exchange for our work, we get as much as is necessary to maintain the necessary livelihood.[^15]
+The crucial point is that there is a contradiction between the value of the labor power and **the work** that the worker delivers daily to his boss. We are never paid for our **work**, but in exchange for our labor power, we get as much as is necessary to maintain the necessary livelihood.[^15]
 
 With our wages, we take every week several goods from the market in which, for example, no more than 24 hours of social work is involved. In reality, we have worked 40, 50, 60, or more hours this week. **The work** that we give to society in this way more than we get from our wages is called **extra work**, which then represents **a surplus value** for the owners of the means of production or the state. The lower the wages and the longer the working day, the greater the surplus value that goes to the state or the capitalists.
 
@@ -326,7 +329,7 @@ Next, we want to illustrate how the struggle not to let wages fall below the val
 
 > »*While the communist in the capitalist countries must support the wage demands, he cannot do so under the proletarian dictatorship. ... Here the economic demands of the workers must be reconciled with the development of the productive forces and socialist accumulation. When the wage demands were raised in July (1926), none of the trade unions supported these demands. The Central Council of Trade Unions could not support them ... because there had been a price increase since spring. ... Under these circumstances, the demand for a wage increase meant that the actual wage had to be adjusted when the price rose. But that would mean official recognition of the decline in monetary value ... and we couldn't comment on that*.«[^18]
 
-In 1921 the calculation according to value was introduced. The prices of goods rose. In 1921 the index of retail prices was 139, and in 1922 – 98. Since the **work** of the worker has nothing to do with the wealth of the goods produced, wages lagged far behind price increases. As a result, there were major strikes to prevent the price of the labor power from falling too much below its value. These strikes were almost all "wild" strikes, and only in a few cases, to the great annoyance of the central unions, were supported by the local unions. The trade union organ "Voprocy Truda" 1924 No. 7/8 provides the following information on this subject, although the editorial staff notes that the statistics are not complete:
+In 1921 the calculation according to value was introduced. The prices of goods rose. In 1921 the index of retail prices was 139, and in 1922 – 198. Since the **work** of the worker has nothing to do with the wealth of the goods produced, wages lagged far behind price increases. As a result, there were major strikes to prevent the price of the labor power from falling too much below its value. These strikes were almost all "wild" strikes, and only in a few cases, to the great annoyance of the central unions, were supported by the local unions. The trade union organ "Voprocy Truda" 1924 No. 7/8 provides the following information on this subject, although the editorial staff notes that the statistics are not complete:
 
 In 1921, 477 strikes were carried out with 184,000 strikers.
 
@@ -376,7 +379,7 @@ January-March 1928 - 9.3%
 
 April-June 1928 - 10%.
 
-The number of accidents, therefore, rose by around 1% each quarter. In the metal industry, the number of accidents in the same period was 6.8%,**7**.1%, and 7.9%, respectively. Here, too, there was a regular increase.
+The number of accidents, therefore, rose by around 1% each quarter. In the metal industry, the number of accidents in the same period was 6.8%, 7.1%, and 7.9%, respectively. Here, too, there was a regular increase.
 
 <ins>This is the regulating function of value and surplus-value</ins>!
 
@@ -386,7 +389,7 @@ We want to leave it at that. For us, it is only a matter of seeing these things 
 
 [^4]: W. I. Lenin, State and Revolution, Works Vol. 25, p. 432
 
-[^5]: A, Parvus, Der Staat, die Industrie und der Sozialismus 1919 (The State, Industry and Socialism ), p. 112
+[^5]: A. Parvus, Der Staat, die Industrie und der Sozialismus 1919 (The State, Industry and Socialism), p. 112
 
 [^6]: Rudolf Hilferding, Die Aufgaben der Sozialdemokratie in der Republik, p. 6., Speech at the party conference in Kiel, May 1927
 
@@ -396,9 +399,9 @@ We want to leave it at that. For us, it is only a matter of seeing these things 
 
 [^9]: A. Goldschmidt, Die Wirtschaftsorganisation Sowjet-Russlands (Economic Organization in Soviet Russia), p. 42. Highlighting by GIC
 
-[^10]: See also Chapter 11 - The abolition of the market
+[^10]: See also Chapter 12 - The abolition of the market
 
-[^11]: A. Goldschmidt, Wirtschaftsorgnisation in Sowjet-Russland (Economic Organization in Soviet Russia), p. 138
+[^11]: A. Goldschmidt, Wirtschaftsorganisation in Sowjet-Russland (Economic Organization in Soviet Russia), p. 138
 
 [^12]: Eugen Varga, Die wirtschaftspolitischen Probleme der proletarischen Diktatur (The economic problems of the proletarian dictatorship), p. 138
 
@@ -408,15 +411,15 @@ We want to leave it at that. For us, it is only a matter of seeing these things 
 
 [^15]: See: chapter 7 g., The Value of Labor in Capitalism According to Marx
 
-[^16]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27. March 1922, in: Works, Vol. 33. P. 279 / 288
+[^16]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27, 1922, in: Works, Vol. 33. P. 279 / 288
 
-[^17]: Tomski - at the 7th Congress of Trade Unions. A closer look at the wage movement can be found in the brochure "De Beweging van het kapitalistisch Bedrijfsleven", second chapter "The Marixist wage laws". Edition of the G.I.C. (Holland)
+[^17]: Tomski - at the 7th Congress of Trade Unions. A closer look at the wage movement can be found in the brochure "De Beweging van het kapitalistisch Bedrijfsleven", second chapter "The Marxist wage laws". Edition of the G.I.C. (Holland)
 
 [^18]: Tomski - 7th Congress of Trade Unions, Protokol p. 49. translated from Dutch, English version unknown
 
 [^19]: The role and tasks of trade unions under the conditions of the New Economic Policy, Resolution of the XI Party Congress CPR March-April 1922 http://www.verlag-benariobaum.de/WebRoot/Store/Shops/es151175/MediaGallery/PDF-Dateien/Die\_KPdSU\_in\_Resolutionen\_und\_Beschluessen\_Band\_2.pdf
 
-[^20]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27. March 1922, in: works, vol. 33. P. 288
+[^20]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27, 1922, in: works, vol. 33. P. 288
 
 # 3. The unit of account in communism
 
@@ -466,7 +469,7 @@ Marx also very clearly states the working hour as the arithmetic unit. At the di
 
 > »*The need itself forces him to distribute his time exactly between his different functions. Whether the one takes up more and the other less space in his overall activity depends on the greater or lesser difficulty to be overcome in order to achieve the intended effect. Experience teaches him this, and our Robinson, who rescued the clock, ledger, ink, and pen from the shipwreck, soon begins to keep a record of himself as a good Englishman. His inventory contains a list of all the utensils he possesses, the various tasks he has been called upon to perform in order to produce them, and, finally, the working time that certain Quanta of these various products cost him on average. All the relations between Robinson and the things that make up his self-created wealth are so simple and transparent here that even Mr. M. Wirth should be able to understand them without any particular mental effort*.«[^23]
 >
-> »*Let us finally, for a change, imagine an association of free people who work with social means of production and self-confidently spend their many individual labor power as a social labor power. All the provisions of Robinson's work are repeated here, only socially instead of individually*.«[^24]
+> »*Let us finally, for a change, imagine an association of free people who work with social means of production and self-confidently spend their many individual labor powers as a social labor power. All the provisions of Robinson's work are repeated here, only socially instead of individually*.«[^24]
 
 We see here that Marx also knows a production calculation for "an association of free people", and that *on the basis of the working hour*.
 
@@ -478,7 +481,7 @@ Marx accepts this bookkeeping of society *in general* for a production process w
 
 If we now come to the individual distribution of the social product, then as Marx, we also see working hours as a measure of individual consumption:
 
-> »*We will assume, but merely for the sake of a parallel with the production of commodities, that the share of each individual producer in the means of subsistence is determined by his labor time. Labor time would, in that case, play a double part. Its apportionment in accordance with a definite social plan maintains the proper proportion between the different kinds of work to be done and the various wants of the community. **On the other hand, it also serves as** a **measure of the portion of the common labor borne by each individual, and of his share in the part of the total product destined for individual consumption**. The social relations of the individual producers, with regard both to their labor and to its products, are in this case perfectly simple and intelligible, and that with regard not only to production but also to distribution*.«[^25]
+> »*We will assume, but merely for the sake of a parallel with the production of commodities, that the share of each individual producer in the means of subsistence is determined by his labor time. Labor time would, in that case, play a double part. Its apportionment in accordance with a definite social plan maintains the proper proportion between the different kinds of work to be done and the various wants of the community. **On the other hand, it also serves as a measure of the portion of the common labor borne by each individual, and of his share in the part of the total product destined for individual consumption**. The social relations of the individual producers, with regard both to their labor and to its products, are in this case perfectly simple and intelligible, and that with regard not only to production but also to distribution*.«[^25]
 
 Elsewhere, too, it can be seen that Marx sees working time as a basic category of the communist economy:
 
@@ -524,7 +527,7 @@ This also sheds light on the "Marxism" of those who see state capitalism as a fo
 
 After this preliminary orientation on our topic, in which we have identified as characteristics of communist operational life the *self-management* by the operational organizations with an exact relationship from producer to product based on working time accounting, it is important to examine how the Bolsheviks developed their dream image of production without a "unit of account". It should be noted, however, that this was by no means a specific Bolshevik view, but dominated the entire working class, from the Social Democrats to the anarchists. Admittedly, they did not all talk openly about it, nor did it lead to a direct struggle against the position. In truth, this means that the workers' movement was not yet ready!
 
-Part of the English labor movement is an exception, as English trade unionists made attempts before 1914 in the direction of so-called "guild socialism." Judging by its name, it gives the impression that England, which had always lagged far behind in socialist theory, went far beyond the mainland movement on these issues. However, the explanation for the case lies in the fact that the English trade unions were already stuck before 1914 in their task of "improving working conditions". They took no further steps and had to look for "other means". Certainly, no one will expect English trade unionists to launch a revolutionary attack on the capitalist system. Guild socialism" is, therefore, nothing more than the English name for the cooperation of capital and labor, as it is understood here in the country under "worker participation".
+Part of the English labor movement is an exception, as English trade unionists made attempts before 1914 in the direction of so-called "guild socialism." Judging by its name, it gives the impression that England, which had always lagged far behind in socialist theory, went far beyond the mainland movement on these issues. However, the explanation for the case lies in the fact that the English trade unions were already stuck before 1914 in their task of "improving working conditions". They took no further steps and had to look for "other means". Certainly, no one will expect English trade unionists to launch a revolutionary attack on the capitalist system. "Guild socialism" is, therefore, nothing more than the English name for the cooperation of capital and labor, as it is understood here in the country under "worker participation".
 
 No matter how ridiculous it may be in retrospect, it is in any case explainable that it was believed that communism could be achieved without a unit of account. It was assumed that capitalism itself had to develop into such a state. And those who immediately saw the stupidity of such a view thought it completely superfluous to get lost in "utopias" because these things would, of course, find their solution by themselves.
 
@@ -558,7 +561,7 @@ This would also abolish the "prices" of products, not to mention the "market".
 
 When asked what the communist operational life would look like, the Marxist economists were able to give a very satisfactory answer to their feelings. However, this was in fact not an answer. They always said what it would not be like: **no money, no value, no market, no price**.
 
-The bourgeois writer Erich Horn, who would very much like to know what it will be like, therefore characterizes communism as «*a negative system*".[^31]
+The bourgeois writer Erich Horn, who would very much like to know what it will be like, therefore characterizes communism as »*a negative system*«.[^31]
 
 His curiosity was awakened because he concluded that he might also be a communist! He has no objection at all to the abolition of private ownership of the means of production, he is, if necessary, in favor of leaving them to "common ownership," but that in no way meant *the abolition of the capitalist mode of production*![^32]
 
@@ -596,7 +599,7 @@ Following this theoretical foundation of communism, where there would be no mone
 
 > »*How, where, how much, by what means, will new products be made from the available natural and artificial production conditions ... the communal, district and national commissioners of socialist society decide, overseeing social needs by all means of organized production and consumption statistics, consciously foreseeing the whole economic life according to the needs of their consciously represented and directed communities*.«[^35]
 
-The Russian Revolution has put an end to this beautiful dream! The factories were converted into "common property", the Hilferdings "General Cartel" was implemented in the state industry, but it did not abolish the movement laws of capital. The central trust administration must buy the labor power on the market at a price stipulated in the collective labor agreements with the state unions.
+The Russian Revolution has put an end to this beautiful dream! The factories were converted into "common property", Hilferding's "General Cartel" was implemented in the state industry, but it did not abolish the movement laws of capital. The central trust administration must buy the labor power on the market at a price stipulated in the collective labor agreements with the state unions.
 
 The Russian Revolution made a thick line through the blessings of the "General Cartel" and forced us to examine more closely the laws of movement of the communist economic world.
 
@@ -614,11 +617,11 @@ Weber and Mises had won the battle: Communism was defeated. But now they still h
 
 In fact, no part of the working time calculation remained intact, but only because they understood so much, or rather so little about this matter as Kautsky did: nothing at all!
 
-The first fruit of Weber's criticism was the outstanding work of Otto Leichter, The economic account in the socialist community (Die Wirtschaftrechnung in der Sozialistischen Gesellschaft, Vienna, 1923).
+The first fruit of Weber's criticism was the outstanding work of Otto Leichter, The economic account in the socialist community (Die Wirtschaftsrechnung in der Sozialistischen Gesellschaft, Vienna, 1923).
 
 Because he based production on the working time accounting, communism made a great leap forward here. He wants to place production in the hands of the producers, but because he cannot or does not want to implement the category of socially average production time, the matter nevertheless leads to state capitalism.
 
-We also learn from his writing that he was not the first to base production on working time accounting. This way of thinking was not only developed by Marx but around 1900 also by Maurice Bourquin, whose thoughts, according to Leichter\`s explanation, "almost exactly match" his own.
+We also learn from his writing that he was not the first to base production on working time accounting. This way of thinking was not only developed by Marx but around 1900 also by Maurice Bourguin, whose thoughts, according to Leichter's explanation, "almost exactly match" his own.
 
 Besides, several people make working time play an important role in the production, but since *none of them includes the means of production* in their calculations, they lead nowhere. Also, the explanation of Varga in Kommunismus, 2nd year no. 9/10 suffers from this lack. Therefore this also does not have to be considered with further investigation.
 
@@ -644,7 +647,7 @@ Our paper will continue to be dedicated to this topic. So, we are by no means co
 
 [^29]: Karl Marx, Capital Volume 2, p. 18
 
-[^30]: Karl Kautsky, Karl Marx\` Ökonomische Lehren, p. 20
+[^30]: Karl Kautsky, Karl Marx' Ökonomische Lehren, p. 20
 
 [^31]: E. Horn, Die ökonomische Grenzen der Gemeinwirtschaft, p. 3
 
@@ -654,7 +657,7 @@ Our paper will continue to be dedicated to this topic. So, we are by no means co
 
 [^34]: Das Akkumulations- und Zusammenbruchsgesetz des kapitalistischen Systems, Leipzig, 1929, p. 603
 
-[^35]: Rudolf Hilferding, Finance Capital, S. 1
+[^35]: Rudolf Hilferding, Finance Capital, p. 1
 
 [^36]: Karl Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program), p. 318
 
@@ -670,7 +673,7 @@ It is sad to note it, but it is hardly worth the effort to look at the different
 
 In all currents, we find the *same economic principles*, which are represented only in different phrases. Social democracy, Bolshevism, syndicalism, the cross between "Marxism" and syndicalism, which we call guild socialism, anarchism: it's all from one mold.
 
-If we leave the social-democratic worker's movement for the time being to look more closely at "libertarian communism" (syndicalism and anarchism), the federalist structure of this movement immediately catches the eye. From this, it can be directly deduced that the communist economy is also understood here as a federal summary of producers and consumers. This direction is therefore strongly directed against the state, while *self*-management is one of its characteristic features.
+If we leave the social-democratic workers' movement for the time being to look more closely at "libertarian communism" (syndicalism and anarchism), the federalist structure of this movement immediately catches the eye. From this, it can be directly deduced that the communist economy is also understood here as a federal summary of producers and consumers. This direction is therefore strongly directed against the state, while *self*-management is one of its characteristic features.
 
 Although there is no well-founded economic theory of libertarian communism, the general way of thinking that exists among the workers can be summarized briefly.
 
@@ -704,7 +707,7 @@ For the mutual relationship of the producers, the relationships between the diff
 
 Everything is very pleasant and cozy.
 
-> »*People search, grope, summarize and try out the results of the various methods. The agreement appears, offers itself, pushes itself through its results and wins*.« (S. 334)
+> »*People search, grope, summarize and try out the results of the various methods. The agreement appears, offers itself, pushes itself through its results and wins*.« (p. 334)
 
 Faure finds this basis of "freedom for all by agreement among all" very "natural". Because he says, isn't it the same in nature?
 
@@ -726,11 +729,11 @@ The production will work for the demand, and
 
 This is done by each municipality reporting needs by population to the "<ins>main administration office of the nation</ins>", where officials get an overview of the total needs of the whole population. Then each municipality publishes a second list with the indication of how much it can produce, whereby the "<ins>main administration</ins>" now knows the productive forces of the "<ins>nation</ins>".
 
-The solution is very clear. The top officials should now determine what part of the production falls on each community, and »*what part of the production they can keep for themselves*.« (S. 216)
+The solution is very clear. The top officials should now determine what part of the production falls on each community, and »*what part of the production they can keep for themselves*.« (p. 216)
 
 This course is exactly the same as the state communists imagine it to be. Below are the masses, above are the officials who manage production and distribution. Thus, society is not grounded in economic realities, but dependent on the good or bad will or the ability of certain persons; to remove any doubt regarding the central right of disposal, he adds:
 
-> »*The main administration knows how large the total production and the total demand is and must, therefore, inform each district committee how much product it can dispose of and how much means of production it must procure*.« (S. 218).
+> »*The main administration knows how large the total production and the total demand is and must, therefore, inform each district committee how much product it can dispose of and how much means of production it must procure*.« (p. 218).
 
 Where the "libertarian-communist" part of the system now lies, we completely miss it. Perhaps our readers are smarter so that they can solve the mystery for us. To simplify this solution, let us once again reprint the social democratic position of Hilferding:
 
@@ -776,7 +779,7 @@ And Müller Lehning continues:
 
 > »*Without these practical realities, all propaganda remains negative, and all ideals remain utopias. This is the lesson anarchism has to learn from history, and it cannot be sufficiently repeated by the tragic development of the Russian revolution*.« (p. 11)
 
-And what alternative does anarchism syndicalism propose? What are the practical foundations for a society without a wage system?
+And what alternative does anarcho-syndicalism propose? What are the practical foundations for a society without a wage system?
 
 Anarcho-syndicalism is just as stubbornly silent about this as anarchism. The author develops a kind of program for the construction of anarcho-syndicalist operational life, but it does not contain a single word about the *economic foundations*!
 
@@ -794,7 +797,7 @@ In other words, the anarcho-syndicalist trade union movement sees itself as the 
 
 From this point of view, there can only be a proletarian revolution if the anarcho-syndicalist trade union movement is strong enough to run the factory life.
 
-This is why Muller Lehning writes:
+This is why Müller Lehning writes:
 
 > »*The purpose of economic organizations is to expropriate the state and capitalism*.«
 
@@ -868,7 +871,7 @@ It goes beyond the scope of our considerations to address the immense waste of s
 
 ## a. The transfer of the goods
 
-Before we take a closer look at the general rules of production and distribution, for a good understanding, we must first understand why communism has no **exchange** and no **value**. We have seen that the explanation of the official text interpreters regarding the Hilferding\`s "General Cartel" in the Marxist sense cannot be correct. So, the question rightly arises: If it is *not* so, then *what* is it like?
+Before we take a closer look at the general rules of production and distribution, for a good understanding, we must first understand why communism has no **exchange** and no **value**. We have seen that the explanation of the official text interpreters regarding Hilferding's "General Cartel" in the Marxist sense cannot be correct. So, the question rightly arises: If it is *not* so, then *what* is it like?
 
 Despite all the learned books written on this subject, the abolition of these categories is still hidden in the deepest darkness. But it is especially important not to make things more difficult than they really are. The point is that you have *to own* something in order to exchange it. Those who have nothing, who own nothing, have nothing to trade. The exchange is, therefore, not only an economic act but rather a transfer *based on private property*. Exchange is, therefore, an economic act that expresses *the social relationship* that the products of labor are privately owned. The social revolution, the revolution in social relations, the revolution in the mutual relations of people in the social life of operational units, abolishes this *social relationship*: it brings the products of labor into common ownership. Exchange, which is a function of private property, is thus abolished,
 
@@ -890,7 +893,7 @@ It follows, then, that transfer of goods in capitalism comes about on the basis 
 
 But this is by no means the case. The contradiction of capitalist production is: *social production*, on the one hand, *private property* on the other.
 
-The movement of goods takes place because of private owners "*exchange*" **their** goods.
+The movement of goods takes place because private owners "*exchange*" **their** goods.
 
 The relationship in which the goods are exchanged is determined by their *value*, i.e., by the socially necessary labor needed for their production. However, through the private ownership of the means of production, social labor itself, as labor power, also becomes a commodity - i.e., it is exchanged by the wage laborers on the same basis as the commodities.
 
@@ -898,7 +901,7 @@ In the goods movement of capitalism, the antagonism of capitalist production is 
 
 In communism, the separation between producers and means of production was abolished. The means of production are no longer the property of a separate class; social production is administered collectively.
 
-The products are not *transferred* by private owners but *transferred* within the community. The goods are transported based on the working time required by society.
+The products are not *exchanged* by private owners but *transferred* within the community. The goods are transported based on the working time required by society.
 
 In communism, the contradiction between social production and private property is abolished.
 
@@ -916,7 +919,7 @@ From this we can see that communism by Marx is by no means a "negative system". 
 
 This connection is the very subject of *planned production*. Although the socialist economists go beyond their fantasies in this very area, in a later consideration of the "market", the planned production is treated only marginally by us. The reason for this is that it does not fall within the scope of this writing: it falls outside the *fundamental principles* of operational life. The planned production can only be built based on economic principles. Therefore, these principles must first be clarified. The planned production is, therefore, a completely different subject, but since the experiences of the Russian Revolution, it can also fall into the area of exact research. (See also:
 
-Friedrich Pollock, The Planned Economy Trials in the Soviet Union 1917–1927. This work does not provide any criticism of Russia but only wants to show how the struggle for market control has taken place over the last ten years and is still taking place.
+Friedrich Pollock, The Planned Economy Trials in the Soviet Union 1917–1927.) This work does not provide any criticism of Russia but only wants to show how the struggle for market control has taken place over the last ten years and is still taking place.
 
 ## c. The method of investigation
 
@@ -984,11 +987,11 @@ Surely it cannot be demonstrated more clearly that these gentlemen cannot imagin
 
 ## f. The Value of Labor Power in Life-Circumstances Communism
 
-The reason why the "communist" economists cannot get rid of the difference in the valuation of labor is, we think, their class feeling. An equal distribution of the social product completely contradicts this powerful bastion of conceptualization and therefore seems "impossible" to them. However, if not an old principle, it is certainly a correct one that the world of thought is mainly guided by the world of emotions, and that the mind will not find much else than that which corresponds to the world of emotions. From this, it can be explained that, e.g., Leichter wants to abolish the concept of value for objective production but cannot free himself from it concerning the labor power. The difference in the appreciation of the different types of labor power in capitalism is because the labor power is a "commodity" that can be bought just like other "commodities. The average price the entrepreneur pays for it is as high as it is necessary to reproduce the labor power. For the unskilled worker, the value is as high as the food cost for the lowest "existence minimum". The children of the unskilled generally cannot learn a profession because they have to earn as much as possible immediately. Thus, the unskilled have <ins>themselves</ins> reproduced the unskilled labor power again.
+The reason why the "communist" economists cannot get rid of the difference in the valuation of labor is, we think, their class feeling. An equal distribution of the social product completely contradicts this powerful bastion of conceptualization and therefore seems "impossible" to them. However, if not an old principle, it is certainly a correct one that the world of thought is mainly guided by the world of emotions, and that the mind will not find much else than that which corresponds to the world of emotions. From this, it can be explained that, e.g., Leichter wants to abolish the concept of value for objective production but cannot free himself from it concerning the labor power. The difference in the appreciation of the different types of labor power in capitalism is because the labor power is a "commodity" that can be bought just like other "commodities". The average price the entrepreneur pays for it is as high as it is necessary to reproduce the labor power. For the unskilled worker, the value is as high as the food cost for the lowest "existence minimum". The children of the unskilled generally cannot learn a profession because they have to earn as much as possible immediately. Thus, the unskilled have <ins>themselves</ins> reproduced the unskilled labor power again.
 
-More is needed to reproduce the skilled labor. Here the children learn a profession, and thus the learned have reproduced the learned labor power themselves. The same applies to intellectuals. For Leichter, this "commodity character of the labor power also applies to "socialism". He says:
+More is needed to reproduce the skilled labor. Here the children learn a profession, and thus the learned have reproduced the learned labor power themselves. The same applies to intellectuals. For Leichter, this "commodity character of the labor power" also applies to "socialism". He says:
 
-> »*Differently qualified workers (port workers, civil servants, engineers - GIC) need a different amount of effort to reproduce their labor power. Qualified workers need more to reproduce their labor power for the next day for the next year, i.e., their current expenses are greater. However, more effort is needed to rebuild a qualified labor power as a whole, i.e., a person with the same level of education and knowledge, if the former carrier of this labor power is no longer able to work. **All this must be included in the va rious assessments of the labor power***.«[^48]
+> »*Differently qualified workers (port workers, civil servants, engineers - GIC) need a different amount of effort to reproduce their labor power. Qualified workers need more to reproduce their labor power for the next day for the next year, i.e., their current expenses are greater. However, more effort is needed to rebuild a qualified labor power as a whole, i.e., a person with the same level of education and knowledge, if the former carrier of this labor power is no longer able to work. **All this must be included in the various assessments of the labor power***.«[^48]
 
 ## g. The value of labor in capitalism according to Marx
 
@@ -1064,7 +1067,7 @@ Even if Leichter fully agrees with Kautsky that a society without exploitation b
 >
 > »*The cartel magnates or - in a socialist economy - the leaders of the entire economy, will not have different companies produced with the same program according to different methods and with different costs. This is also often an incentive for weak entrepreneurs to let themselves be "swallowed" by a giant corporation in capitalism nolens volens since they hope that now also for "their" business the most appropriate organization within the cartel, the best manufacturing method, the most capable office employees will be used to increase the productivity of their business*.
 >
-> ***For this, however, it is necessary to record the results of all operations separately and to do so** - no matter whether in capitalist or socialist economy - **as if each operation had its own entrepreneur who wants to become clear about the economic result of production**. Therefore, there is very strict accounting within the cartel, **and it belongs to the amateurish idea of capitalism and also of socialism if one thinks that within the cartel goods can be moved without further accounting**, in short, that the individual group operations do not know very well how to differentiate between* "**mine and yours**.«[^58]
+> ***For this, however, it is necessary to record the results of all operations separately and to do so** - no matter whether in capitalist or socialist economy - **as if each operation had its own entrepreneur who wants to become clear about the economic result of production**. Therefore, there is very strict accounting within the cartel, **and it belongs to the amateurish idea of capitalism and also of socialism if one thinks that within the cartel goods can be moved without further accounting**, in short, that the individual group operations do not know very well how to differentiate between* "**mine and yours**".«[^58]
 
 There is thus a "settlement" between the different operations. Even within each individual operation, the books are kept according to the latest and most accurate methods. For reasons that cannot be examined here in more detail, capitalist management was forced to switch to rationalization around 1921, and around 1922 a completely new literature was produced, which developed the methods of calculating the exact cost price for each individual method, for each individual partial work. This is composed of many factors, as: Consumption of means of production, raw and auxiliary materials, a certain standard for social insurance, as well as for the office staff, etc. General formulas can, therefore, be used to calculate the "production costs" for each individual item.
 
@@ -1090,9 +1093,9 @@ Although it may be superfluous, after we have uncovered his fundamental mistakes
 
 For this purpose, we initially concentrate on the "prices" of the products. He points out that not all companies are equally productive. One company has a better location than another, or it has a better organization of production, or there are better machines: in short, the production costs differ slightly in all companies that produce the same product, perhaps even significantly. For example, one shoe factory can produce shoes in 3.125 hours, another in 3 1/2 hours, and another in 3 hours per pair. Thus, each company gets a different production time, and each company has its own *operational average*.
 
-The social production, however, is about determining the *social average*, i.e., how much work is invested in a pair of shoes, calculated over the entire social shoe production. It is, therefore, no different from the average of all shoe factories in the district. For example, in the examples we mentioned, it would be possible for the *social average* to be 3,3 hours per pair.
+The social production, however, is about determining the *social average*, i.e., how much work is invested in a pair of shoes, calculated over the entire social shoe production. It is, therefore, no different from the average of all shoe factories in the district. For example, in the examples we mentioned, it would be possible for the *social average* to be 3.3 hours per pair.
 
-It is, therefore, a remarkable fact. In our example, the social average could be 3,3 hours per pair, while no operation works according to this average! There is a contradiction between the actual labor input in each individual operation, the average of the operation, and the social average.
+It is, therefore, a remarkable fact. In our example, the social average could be 3.3 hours per pair, while no operation works according to this average! There is a contradiction between the actual labor input in each individual operation, the average of the operation, and the social average.
 
 This contradiction will *always* exist, even if the communist economic life is perfectly organized. Because two operational units will rarely be completely the same, technological progress alone means that there will always be differences, because if a new type of machine is introduced, it will not be put into operation simultaneously everywhere.
 
@@ -1102,7 +1105,7 @@ It is this contradiction that confronts Kautsky with insurmountable difficulties
 
 Kautsky rightly demands here that the "prices" of the products (we will use its terminology for a moment) must correspond to the socially necessary work. This is *not* the work that was actually spent on the product in each individual operational unit because the time actually spent is sometimes above and sometimes below the average.
 
-The solution to the problem, however, is once again that the producers *themselves*, i.e., their *accounting* department, calculate this social average and not Kautsky! What the leaders of Hilferding\`s "General Cartel" cannot do, *the producers themselves can do very well*!
+The solution to the problem, however, is once again that the producers *themselves*, i.e., their *accounting* department, calculate this social average and not Kautsky! What the leaders of Hilferding's "General Cartel" cannot do, *the producers themselves can do very well*!
 
 So, what is it all about?
 
@@ -1162,7 +1165,7 @@ Kautsky's objections to the working time calculation all result from his crazy v
 
 [^57]: As above p. 68
 
-[^58]: Otto Leichter, The economic account in the socialist community), p. 52f. Highlighting by GIK
+[^58]: Otto Leichter, The economic account in the socialist community, p. 52f. Highlighting by GIK
 
 [^59]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft (The economic account in the socialist community), p. 22f
 
@@ -1170,7 +1173,7 @@ Kautsky's objections to the working time calculation all result from his crazy v
 
 [^61]: Karl Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program), p. 319. Highlighting by GIC
 
-[^62]: Karl Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program) , p. 318f
+[^62]: Karl Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program), p. 318f
 
 # 9. The social average working hour as the basis for consumption
 
@@ -1192,7 +1195,7 @@ Only – the transition to "common ownership of the means of production" – doe
 
 ## b. The task of the revolution
 
-This is typically expressed by the representatives of, let's say, state communism. They do not think of establishing a fixed relationship between producer and product. They do not want the worker to determine his relationship to the social product *directly* through his work, even if this would "exclude any exploitation" and prevent any guardianship of a government (see chapter 8a). Rather, they want it to depend on the masters who dispose of the production apparatus **and** the product, how much the worker receives from the social product. **They** will pursue a "pricing policy",**i**.e., **they** will set the prices for products, and **they** will also conclude collective agreements with the trade unions to fix wages.
+This is typically expressed by the representatives of, let's say, state communism. They do not think of establishing a fixed relationship between producer and product. They do not want the worker to determine his relationship to the social product *directly* through his work, even if this would "exclude any exploitation" and prevent any guardianship of a government (see chapter 8a). Rather, they want it to depend on the masters who dispose of the production apparatus **and** the product, how much the worker receives from the social product. **They** will pursue a "pricing policy", i.e., **they** will set the prices for products, and **they** will also conclude collective agreements with the trade unions to fix wages.
 
 How important it is that the workers become aware of the plans that are in the minds of the masters who hope to lead the "communist" economy tomorrow, may become clear from our following considerations. It shows how *absolutely necessary* it is to fight to make the exact relationship between producer and product the *demand of the revolution*.
 
@@ -1226,7 +1229,7 @@ It is clear that producers can never feel their company as a part of themselves 
 
 He says that
 
-> »*any appointed manager of the operational unit bears personal responsibility for him ; he can be removed without further ado, just like a capitalist manager who does not meet the demands placed on him. He will then only receive the minimum income guaranteed by society if he is "unemployed", or he will be used in a correspondingly lower and therefore, worse paid position. In this way, the so-called "private initiative" of capitalist managers and directors and their sense of responsibility, which is also based on their personal interests, can be replaced and preserved for the socialist economy*.«[^65]
+> »*any appointed manager of the operational unit bears personal responsibility for him; he can be removed without further ado, just like a capitalist manager who does not meet the demands placed on him. He will then only receive the minimum income guaranteed by society if he is "unemployed", or he will be used in a correspondingly lower and therefore, worse paid position. In this way, the so-called "private initiative" of capitalist managers and directors and their sense of responsibility, which is also based on their personal interests, can be replaced and preserved for the socialist economy*.«[^65]
 
 It speaks for Leichter to call it one of the most severe punishments when someone is brought to the subsistence level on a nutritional basis.
 
@@ -1288,7 +1291,7 @@ We are familiar with this ideology, which makes the skilled look contemptuously 
 
 For the distribution of the products the rations for each product were now fixed, which could then be purchased in the cooperatives. »*But since for the time being there are still wages and prices of money*«, we must now turn to the problem of »*the state fixing of prices*« (Varga, p. 147). Varga first states the "solution in principle", which, however, could not be applied. This is then formulated as follows:
 
-> »*How high should the price of state products be set? If the state-produced goods were sold at cost price, there would be no income left to maintain the above-mentioned unproductive strata of the population. (This refers to soldiers, civil servants, teachers, unemployed, sick, invalids - GIC). There would also be no possibility of a real accumulation of means of production, which is even more urgently needed in the proletarian state for the purpose of raising the standard of living of the inhabitants than in the capitalist state. In principle, therefore, all state goods must be sold at "social cost price". By this, we mean the cost price plus a supplement sufficient to cover the maintenance costs of the non -working people, plus a supplement to enable real accumulation* . (Highlighting by Varga) *In other words, the selling prices must be determined in such a way that not only does the state not have a deficit, but also a surplus to build new productive operations. This is the principal solution*.«[^69]
+> »*How high should the price of state products be set? If the state-produced goods were sold at cost price, there would be no income left to maintain the above-mentioned unproductive strata of the population. (This refers to soldiers, civil servants, teachers, unemployed, sick, invalids - GIC). There would also be no possibility of a real accumulation of means of production, which is even more urgently needed in the proletarian state for the purpose of raising the standard of living of the inhabitants than in the capitalist state. In principle, therefore, all state goods must be sold at "social cost price". By this, we mean the cost price plus a supplement sufficient to cover the maintenance costs of the non-working people, plus a supplement to enable real accumulation*. (Highlighting by Varga) *In other words, the selling prices must be determined in such a way that not only does the state not have a deficit, but also a surplus to build new productive operations. This is the principal solution*.«[^69]
 
 We will look at this "principle solution" later. We will only point out now that it was not possible to determine the "social production costs" so that a normal pricing policy was applied. In other words, an indirect tax was imposed on various products.
 
@@ -1364,7 +1367,7 @@ Concerning the distribution of "consumer goods" we, therefore, distinguish betwe
 
 ## b. The GSW budget
 
-It goes without saying that this difference in distribution brings with it complications in social operational life. "Services" such as health care, education, etc. consume all kinds of social goods, but they do not add a new product to the social stocks. The consequence is that the workers in the productive operational units cannot consume "the proceeds of their labor" on their own. They must also support the workers of the public enterprises, yes, they must also produce the means of production and raw materials for these "services".This is the particular challenge.
+It goes without saying that this difference in distribution brings with it complications in social operational life. "Services" such as health care, education, etc. consume all kinds of social goods, but they do not add a new product to the social stocks. The consequence is that the workers in the productive operational units cannot consume "the proceeds of their labor" on their own. They must also support the workers of the public enterprises, yes, they must also produce the means of production and raw materials for these "services". This is the particular challenge.
 
 For example, if the workers have worked 40 hours a week in their operational unit, they could not get 40 hours of pay, because then nothing would be available for the public service! So, they have to give a part of the proceeds of their work to these services. The question is, however, which part? How much work must they give to public services?
 
@@ -1396,7 +1399,7 @@ This is the practical solution.
 
 However, the theory knows two more solutions. First, the solution for the "General Cartel" of Hilferding. In this fantastic fantasy, the subject poses no problem at all. The central control of production determines where the means of production and raw materials should go and, at the same time, allocates to the consumers how much is available for individual consumption. It is true: this theory is rather poor, but we cannot change that.
 
-The second solution is that of calculating the "social cost of production", the so-called "principle solution" of Varga ". He wants to include the "social costs" in the price of the products. But this cannot be called "price policy", because he wants *every* social product to be increased by a fixed percentage. Therefore no "policy" regarding prices can be possible. Unfortunately, Varga does not elaborate on his "principle solution", so we must be satisfied with this feeble reference. However, this theory can easily be followed up with Leichter. We immediately have the advantage that this leads us to an author who knows exactly how to grasp the problem. Later, however, we will see that Leichter gives up his exact solution and again takes pleasure in the "price policy". Finally, we should mention Marx's solution (in the Critique of the Gotha Programme), which does not deal with "pricing policy", which does not include social costs in product prices but gives workers fewer assignments on the social product.
+The second solution is that of calculating the "social cost of production", the so-called "principle solution" of Varga. He wants to include the "social costs" in the price of the products. But this cannot be called "price policy", because he wants *every* social product to be increased by a fixed percentage. Therefore no "policy" regarding prices can be possible. Unfortunately, Varga does not elaborate on his "principle solution", so we must be satisfied with this feeble reference. However, this theory can easily be followed up with Leichter. We immediately have the advantage that this leads us to an author who knows exactly how to grasp the problem. Later, however, we will see that Leichter gives up his exact solution and again takes pleasure in the "price policy". Finally, we should mention Marx's solution (in the Critique of the Gotha Programme), which does not deal with "pricing policy", which does not include social costs in product prices but gives workers fewer assignments on the social product.
 
 If we summarize both the theoretical and practical solutions, there is a general consensus that costs should be added to the price of the products (except for Marx).
 
@@ -1408,7 +1411,7 @@ However, we cannot pay enough attention to the fact that this problem is one of 
 
 The privileged classes will retreat to the fortress of price policy as the last position to maintain their privileges.
 
-## d. Leichter’ solution
+## d. Leichter's solution
 
 The first one to bring forward the solution to this problem is Otto Leichter because he was the first to put the communist economy on the exact ground of "working time calculation".
 
@@ -1468,7 +1471,7 @@ This is the essence of *what* actually happens. But of course, *the way* the dis
 
 For the time being, we will leave these veils as they are, and we will use figures to illustrate once again the essential process as formulated above. To this end, we assume that the budget for the "productive" operational units is as follows:
 
-(F + P) + L = product mass
+(F + C) + L = product mass
 
 100 million + 600 million + 600 million = 1,300 million working hours
 
@@ -1488,7 +1491,7 @@ According to this budget, public operational units need 58 million working hours
 
 The question now is: How much is that for each worker? To answer this question, we have to determine *what part* of the product each worker receives. This will solve the problem.
 
-All workers together work 650 million hours. (600 million in "productive" operational units) and 50 million in "public" ones. But there are only 542 million working hours left for consumption. So, everyone gets only the 542 / 650 = 0.83 part.
+All workers together work 650 million hours. (600 million in "productive" operational units and 50 million in "public" ones.) But there are only 542 million working hours left for consumption. So, everyone gets only the 542 / 650 = 0.83 part.
 
 The figure obtained in this way, which indicates what part of their work the workers receive as labor money, we call, in short, the *payout factor*, although it would be better to speak of the "*factor of individual consumption*". In our example, it is 0.83, which means that a worker who has worked 40 hours receives only 0.83 x 40 = 33.2 working hours of compensation for consumption.
 
@@ -1498,11 +1501,11 @@ The problem is the distribution of L. We subtract from it (F<sub>p</sub> + C<sub
 
 The remainder is distributed over L + L<sub>p</sub> working hours, indicating that there are hours available for everyone:
 
-$$\frac{L - (F_p + C_p)}{L + L_p}$$
+(L − (F<sub>p</sub> + C<sub>p</sub>)) / (L + L<sub>p</sub>)
 
 If we now replace the letters of the formula for the sake of clarity with the concrete numbers of our example and call the payout factor the *Factor of Individual Consumption* (FIC), then it is:
 
-$$\text{FIC} = \frac{600 - 58}{600 + 50} = \frac{542}{650} = 0.83$$
+FIC = (600 − 58) / (600 + 50) = 542 / 650 = 0.83
 
 This very simple calculation is possible because all operational units keep accurate accounts of their consumption of means of production, raw materials, and living labor. The general social accounting, which registers the flow of products by simple "transfer", has in a simple way all the data necessary to determine the payout factor. They result from a simple summation in the Giro Office.
 
@@ -1538,7 +1541,7 @@ However, to avoid misunderstandings, it is necessary to point out a complication
 
 These operational units, which realize "take as needed" for individual consumption and on the other hand, consume their product as a means of production or as a raw material in the production process, are called *mixed operations*. It goes without saying that their number will increase with the increasing socialization of individual distribution.
 
-However, the question now is what complications this will entail for the payout factor since the "social costs do not fully cover consumption by mixed operational units", but only for the part that works "for free".
+However, the question now is what complications this will entail for the payout factor since the "social costs" do not fully cover consumption by mixed operational units, but only for the part that works "for free".
 
 As soon as the GSW budget also includes mixed companies, it contains, on the one hand, a statement on how many means of production and raw materials are withdrawn from the society and, on the other hand, how many means of production and raw materials are transferred by them in the production process. Through a simple deduction, we then determine how many means of production and raw materials are still covered by the "social costs".
 
@@ -1550,11 +1553,11 @@ If we look at the consumption of production resources and raw materials in the G
 
 Accordingly, the payout factor:
 
-$$\text{FIC} = \frac{L - \{(F_p + C_p) - (F'_p + C'_p)\}}{L + L_p}$$
+FIC = (L − {(F<sub>p</sub> + C<sub>p</sub>) − (F'<sub>p</sub> + C'<sub>p</sub>)}) / (L + L<sub>p</sub>)
 
-[^72]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft, S. 31
+[^72]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft, p. 31
 
-[^73]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft (The economic account in the socialist community), S. 65f. Highlighting by GIK
+[^73]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft (The economic account in the socialist community), p. 65f. Highlighting by GIK
 
 [^74]: Otto Leichter, Die Wirtschaftsrechnung in der sozialistischen Gesellschaft (The economic account in the socialist community), p. 66. Highlighting by GIC
 
@@ -1598,7 +1601,7 @@ After these preliminary remarks, we can take a closer look at the communist acco
 
 Even though a large part of these terms will continue to live on in the language of communism, it is necessary to understand that they took on *completely different content*.
 
-To recognize the character of the changes in terms, we must start from the new social relations, i.e., the *new legal order*. In other words, neither the operational unit nor the manufactured product is the property of the operational organization: they are <ins>common goods</ins> which it manages "in the name of the society". Therefore, the activities of the operational unit cannot be considered as a change in the assets and liabilities of the operational unit and are therefore not linked to actual "income" and "expenses". The operational unit can speak of the quantity of goods which it has taken *out* of the company and which it *transferred* to the society.
+To recognize the character of the changes in terms, we must start from the new social relations, i.e., the *new legal order*. In other words, neither the operational unit nor the manufactured product is the property of the operational organization: they are <ins>common goods</ins> which it manages "in the name of the society". Therefore, the activities of the operational unit cannot be considered as a change in the assets and liabilities of the operational unit and are therefore not linked to actual "income" and "expenses". The operational unit can speak of the quantity of goods which it has taken *out* of society and which it *transferred* to the society.
 
 Once an operational unit has delivered products, this is recorded in the operational accounting and this amount is transferred from the current account of the receiving operational unit to the account of the delivering operational unit. However, this only means that the society has registered this goods traffic. The amount thus appears in the accounts, but does not have the character of "income". It is a simple registration.
 
@@ -1612,7 +1615,7 @@ Transferred to the community
 
 The quantity of the delivered product.
 
-## d. Transformation of terms: No "gain" no "loss[^78]
+## d. Transformation of terms: No "gain" no "loss"[^78]
 
 Just as the operational unit does not have "income" or "expenditure", neither does it have "profits" or "losses". The operational organization only records how much social work it has taken from society in the form of f, c, and living labor and returns the *same amount* to society, but in a *different form*, in the form of the product it produces. *It cannot*, therefore, have "surpluses" or "deficits". We can also express the same phenomenon differently: We can also say that *profitability is unknown*!
 
@@ -1712,7 +1715,7 @@ But as we have already said, this is an academic question. After all, we are not
 
 For the bourgeois critics of communism, the "abolition of the market" is the central point of their struggle and also their strongest weapon. It is no coincidence that this is their strongest weapon. In the struggle against communism, they can only oppose the hitherto prevailing conception of communism, which is nothing other than the replacement of the market by a statistical apparatus. The critics rightly point out that these are hollow phrases that conceal the lack of clear concepts.
 
-The bourgeois critics all agree that the market, despite all it's negative aspects, is in any case a *measure of needs*. The market "playfully" solves the question of adapting the production apparatus to needs. The "market mechanism" ensures that a change in requirements is immediately transferred to the production system without the use of statistics. When the demand for a certain product increases, the demand on the market increases, prices rise, and the capitalists expand the production for this item. When the demand for a particular product decreases, the market immediately reduces production to match the reduced demand. From their point of view, the "market mechanism" can very well do what the consumption statistics cannot do.
+The bourgeois critics all agree that the market, despite all its negative aspects, is in any case a *measure of needs*. The market "playfully" solves the question of adapting the production apparatus to needs. The "market mechanism" ensures that a change in requirements is immediately transferred to the production system without the use of statistics. When the demand for a certain product increases, the demand on the market increases, prices rise, and the capitalists expand the production for this item. When the demand for a particular product decreases, the market immediately reduces production to match the reduced demand. From their point of view, the "market mechanism" can very well do what the consumption statistics cannot do.
 
 Therefore they declare communism to be impossible as long as it cannot be specified what is to replace this "mechanism".
 
@@ -1734,7 +1737,7 @@ The market, however, does *not only* provide for the distribution of goods but *
 
 Under communism, the market is simply abolished because –
 
-> »*under the altered circumstances , no one can give anything except his labor, and because, on the other hand, nothing can pass to the ownership of individuals, except individual means of consumption* .«[^84]
+> »*under the altered circumstances, no one can give anything except his labor, and because, on the other hand, nothing can pass to the ownership of individuals, except individual means of consumption*.«[^84]
 
 This is the famous suspension of the market! The abolition of the market is in the Marxist sense nothing more than the result of the *new legal relations*. It says nothing about the organization of production or consumption or how production is linked to needs. Bolshevism regards the abolition of the market as an organizational question: how can all operational units be united in one hand? With the abolition of the market, Marxism expresses *only* the change in social relations, the change in ownership.
 
@@ -1772,13 +1775,13 @@ This link between the production apparatus and needs is an issue that can only b
 
 Just as the liberation of the workers can only be the work of the workers themselves, it is also self-evident that the organizational connection between production and needs can only be the work of the producer-consumer.
 
-[^79]: G. Sinowiew, "Zwölf Tage in Deutschland", S. 74. Quoted by: F. Pollock "Planwirtschaftliche Versuche in der Sowjetunion 1917 – 1927 (The Planned Economy Trials in the Soviet Union 1917–1927), p. 73
+[^79]: G. Sinowiew, "Zwölf Tage in Deutschland", p. 74. Quoted by: F. Pollock "Planwirtschaftliche Versuche in der Sowjetunion 1917 – 1927" (The Planned Economy Trials in the Soviet Union 1917–1927), p. 73
 
 [^80]: L. Trotzki, Russische Korrespondenz 1920, No. 10, p. 12
 
 [^81]: L. Trotzki, Russische Korrespondenz, No. 8/9, p. 39
 
-[^82]: L. Trotzki , Russische Korrespondenz, 1920, No. 10, p. 12. The data on the militarization of labor comes from Pollock, p. 57 and 58
+[^82]: L. Trotzki, Russische Korrespondenz, 1920, No. 10, p. 12. The data on the militarization of labor comes from Pollock, p. 57 and 58
 
 [^83]: H. Block, Die Marx'sche Geldtheorie (The Marxist Theory of Money), p. 121-122
 
@@ -1892,7 +1895,7 @@ According to our calculation, the payout factor *without* operational expansion 
 
 ## f. Special accumulation
 
-In addition to the usual accumulation, we will also look at the special operational expansion. By this, we mean the realization of larger works that will take several years, such as the construction of bridges and railways, the completion of transport routes, the construction of sea walls, the reclamation of wasteland, etc. These works usually take several years. Such activities also reduce the quantity of the product for individual consumption. As long as, for example, a railway is being built, all kinds of tools and raw materials are used, but for the time being no new product will replace them. Moreover, the workers who work on it are taken out of normal production, so they too consume, but do not return any products during these years. This kind of expansion of production absorbs a significant proportion of the social product, from which it follows that an important part of the discussions at the economic congresses of the worker's counsels must deal with the questions *to what extent* these works should be initiated and which ones are the most urgent. The higher the productivity of the work process, the easier we can satisfy our needs respectively realize the special accumulation on a larger scale.
+In addition to the usual accumulation, we will also look at the special operational expansion. By this, we mean the realization of larger works that will take several years, such as the construction of bridges and railways, the completion of transport routes, the construction of sea walls, the reclamation of wasteland, etc. These works usually take several years. Such activities also reduce the quantity of the product for individual consumption. As long as, for example, a railway is being built, all kinds of tools and raw materials are used, but for the time being no new product will replace them. Moreover, the workers who work on it are taken out of normal production, so they too consume, but do not return any products during these years. This kind of expansion of production absorbs a significant proportion of the social product, from which it follows that an important part of the discussions at the economic congresses of the workers' councils must deal with the questions *to what extent* these works should be initiated and which ones are the most urgent. The higher the productivity of the work process, the easier we can satisfy our needs respectively realize the special accumulation on a larger scale.
 
 > »*If we conceive society as being not capitalistic but communistic, there will be no money-capital at all in the first place, not the disguises cloaking the transactions arising on account of it. The question then comes down to the need of society to calculate beforehand how much labor, means of production, and means of subsistence it can invest, without detriment, in such lines of business as for instance the building of railways, which do not furnish any means of production or subsistence, nor produce any useful effect for a long time, a year or more, while they extract labor, means of production and means of subsistence from the total annual production. In capitalist society, however … great disturbances may and must constantly occur. On the one hand pressure is brought to bear on the money-market, while on the other, an easy money-market calls such enterprises into being en masse, thus creating the very circumstances which later give rise to pressure on the money-market. Pressure is brought to bear on the money-market, since large advances of money-capital are constantly needed here for long periods of time. And this regardless of the fact that industrialists and merchants throw the money-capital necessary to carry on their business into speculative railway schemes; etc., and make it good by borrowing in the money-market*.«[^87]
 
@@ -1940,7 +1943,7 @@ What is this "smashing" of the state? The state is not a porcelain vase to be br
 
 The right of appointment and dismissal by the members of the commune itself placed *all* officials *under the control* of the masses: they became the real executive organs of the masses. The Commune
 
-> »*in this first place, it filled all posts – administrative, judicial, and educational – by election on the basis of universal suffrage of all concerned, with the right of the same electors to recall their delegate at any time. And in the second place, all officials, high or low, were paid only the wages received by other workers*..«[^91]
+> »*in the first place, it filled all posts – administrative, judicial, and educational – by election on the basis of universal suffrage of all concerned, with the right of the same electors to recall their delegate at any time. And in the second place, all officials, high or low, were paid only the wages received by other workers*.«[^91]
 
 The general introduction of the principle of "accountability downwards" is, in reality, nothing more than the fact that the *direct* management and direction of all social life has passed into the hands of the workers, without taking the detour via the state. The general implementation of this principle is also in direct contrast to the state-capitalist ideas of "nationalization" of "mature" enterprises. From this conception, it is clear that society *as a whole* is "mature" for communism in the Marxist way of thinking and therefore moves *as a whole* to the new mode of production.
 
@@ -1950,7 +1953,7 @@ However, in the highly developed capitalist countries, a real proletarian revolu
 
 ## c. Worker Control among the Bolsheviks
 
-The course of the Russian Revolution practically shows the incompatibility between the "Communist Manifesto" and the "Civil War in France". Or, in other words, the *practice* has shown that the principles of the Paris Commune, "responsibility downwards",**i**.e., the rule of the working class, are incompatible with state capitalism. The Bolsheviks wanted to unite the two, which proved impossible: they increasingly had to take the leadership of social life out of the hands of the workers to transfer it to the old bourgeoisie and the central government agencies.
+The course of the Russian Revolution practically shows the incompatibility between the "Communist Manifesto" and the "Civil War in France". Or, in other words, the *practice* has shown that the principles of the Paris Commune, "responsibility downwards", i.e., the rule of the working class, are incompatible with state capitalism. The Bolsheviks wanted to unite the two, which proved impossible: they increasingly had to take the leadership of social life out of the hands of the workers to transfer it to the old bourgeoisie and the central government agencies.
 
 When the Bolsheviks came to power, they implemented the measures outlined in the Communist Manifesto. Only the banks and the transport sector were to be taken over by the state, while industry was to remain in private hands.
 
@@ -1974,7 +1977,7 @@ In practice, however, nothing has come of this decree. In other words, the coope
 
 > »*The decree of the soviet power obliged the entrepreneurs to introduce workers' control in all areas. However, workers' control proved to be a half-measure and, therefore, not feasible. As a slogan, workers' control signified the growing and at the same time still insufficient power of the proletariat, that is, it was an expression of the movement's weakness, which has not yet been overcome*.«[^95]
 
-The Bolsheviks were thus faced with the choice of either abolishing workers' control or giving the workers the leadership of economic life by abandoning their state-capitalist plans. In reality, however, there was no choice: the working class was far too weak, ideologically and numerically to take over the leadership of economic life. There were only 2 million industrial workers with families, most of whom were still on the farm, compared with 120 million peasants (including families). And so, the Bolsheviks decided to abolish workers' control
+The Bolsheviks were thus faced with the choice of either abolishing workers' control or giving the workers the leadership of economic life by abandoning their state-capitalist plans. In reality, however, there was no choice: the working class was far too weak, ideologically and numerically to take over the leadership of economic life. There were only 2 million industrial workers with families, most of whom were still on the farm, compared with 120 million peasants (including families). And so, the Bolsheviks decided to abolish workers' control.
 
 **From state capitalism under revolutionary-democratic control, only state capitalism remained**!
 
@@ -1990,7 +1993,7 @@ However, this only lasted until the masses had helped the Bolsheviks gain govern
 
 The Bolsheviks now set out to lead the revolution in "orderly" ways, and in order to enforce their leadership policy, it was above all important to get rid of the unpleasant workers' councils. They did this in the same way as the German Social Democracy, and the trade union movement would do a year later in Germany: They took them into the central apparatus of the trade union movement! (Legal works councils in Germany). It was a painful but short operation.
 
-In January 1918 (when the Bolsheviks were in power for 2 months), they organized a joint congress of trade unions and works councils in order to achieve "cooperation" between the often-opposing movements. Because the Bolsheviks believed that the trade unions, together with the Supreme Economic Council, should take over the management of operational life, the trade unions had to be transformed into industrial unions on the one hand, and the works councils had to follow the central leadership on the other. The company organizations were to be the lowest "cells" of the industrial federations. This was the decision. However, this only happened after fierce resistance from the workers' councils. This was perfectly understandable. For every independent movement, the very principle of the life of the councils had been abandoned; all funds were placed in the hands of the central administrations. All independent funds in the factories (strike funds, support funds) were banned, which considerably restricted the workers' councils' own movement. In the opinion of the Bolsheviks, this self-movement was also completely superfluous, since, at the following trade union congress (20 April 1918), where they had the majority, they passed the following resolution
+In January 1918 (when the Bolsheviks were in power for 2 months), they organized a joint congress of trade unions and works councils in order to achieve "cooperation" between the often-opposing movements. Because the Bolsheviks believed that the trade unions, together with the Supreme Economic Council, should take over the management of operational life, the trade unions had to be transformed into industrial unions on the one hand, and the works councils had to follow the central leadership on the other. The company organizations were to be the lowest "cells" of the industrial federations. This was the decision. However, this only happened after fierce resistance from the workers' councils. This was perfectly understandable. For every independent movement, the very principle of the life of the councils had been abandoned; all funds were placed in the hands of the central administrations. All independent funds in the factories (strike funds, support funds) were banned, which considerably restricted the workers' councils' own movement. In the opinion of the Bolsheviks, this self-movement was also completely superfluous, since, at the following trade union congress (20 April 1918), where they had the majority, they passed the following resolution:
 
 > »*Conflicts between workers and management must be immediately submitted to the central administration of the Federation of Trade Unions for decision. If the workers refuse to submit to the decisions of the trade union bodies, they must be immediately expelled from the union and bear all the consequences resulting from it*.«[^96]
 
@@ -2008,9 +2011,9 @@ Under the aspect of the "smashing of the state", the destruction of the old bure
 
 > »**We took over the old machinery of state**, *and that was our misfortune. Very often, this machinery operates against us. In 1917, after we seized power, the government officials sabotaged us. This frightened us very much, and we pleaded*: “**Please come back**.” *They all came back, but that was our misfortune*.«[^99]
 
-[^88]: See here, for example, V. I. Lenin, How the Capitalists Conceal Their Profits. Concerning the issue of control” in Lenin Collected Works, Vol 25, pages 140-141, Marxists.org, https://www.marxists.org/archive/lenin/works/1917/jul/12a.htm
+[^88]: See here, for example, V. I. Lenin, “How the Capitalists Conceal Their Profits. Concerning the issue of control” in Lenin Collected Works, Vol 25, pages 140-141, Marxists.org, https://www.marxists.org/archive/lenin/works/1917/jul/12a.htm
 
-[^89]: Friedrich Pollock, *Die planwirtschaftlichen Versuche in der Sowjet-Union 1917-1927* (The Planned Economy Trials in the Soviet Union 1917–1927) , p. 25, Leipzig, 1929. \[This source is not mentioned in the original\]
+[^89]: Friedrich Pollock, *Die planwirtschaftlichen Versuche in der Sowjet-Union 1917-1927* (The Planned Economy Trials in the Soviet Union 1917–1927), p. 25, Leipzig, 1929. \[This source is not mentioned in the original\]
 
 [^90]: K. Marx, F. Engels, Manifesto of the Communist Party www.marxists.org/archive/marx/works/download/pdf/Manifesto.pdf, p. 26f
 
@@ -2020,9 +2023,9 @@ Under the aspect of the "smashing of the state", the destruction of the old bure
 
 [^93]: V. I. Lenin, The Impending Catastrophe and How to Combat It, collected works vol. 25
 
-[^94]: V. I. Lenin, Speech Made at the First Petrograd Conference of Shop Committees May 31 (June 13), 191, collected works vol. 24. Highlighted by Lenin
+[^94]: V. I. Lenin, Speech Made at the First Petrograd Conference of Shop Committees May 31 (June 13), 1917, collected works vol. 24. Highlighted by Lenin
 
-[^95]: Larin und Kritzmann - Wirtschaftsleben und die wirtschaftlicher Aufbau in Sowjet-Russland, 1917 bis 1920 (Economic life and the economic construction in Soviet Russia, 1917 to 1920), Quoted by: A. Rosenberg, Geschichte des Bolschewismus (History of Bolshevism), p. 114
+[^95]: Larin und Kritzmann - Wirtschaftsleben und wirtschaftlicher Aufbau in Sowjet-Russland, 1917 bis 1920 (Economic life and the economic construction in Soviet Russia, 1917 to 1920), Quoted by: A. Rosenberg, Geschichte des Bolschewismus (History of Bolshevism), p. 114
 
 [^96]: Courier of the Ministers of Labor, 1918 No. 5/7, Organ of the People's Commissariat for Labor. Since there was compulsory membership in the union, expulsion also meant dismissal from the operational unit. As the trade unions were responsible for the distribution of food, the dismissal immediately meant the withholding of the food ration cards. Thus the dictatorship of the proletariat was made the dictatorship of the trade union bureaucracy as early as January 1918, which was then further confirmed in April.
 
@@ -2040,7 +2043,7 @@ If we now turn our attention to the control of operating life from an accounting
 
 Varga describes control under state capitalism as follows:
 
-> »*The functional area of the organizational-central management includes the control of the administration and financial management of state property, a problem that has caused particularly serious difficulties in Russia ... The frivolous handling of state property, of the expropriated assets of the bourgeoisie, arises above all from the greedy capitalist tendency of the entire society, whose morale was particularly undermined by the long war. However, a certain ambiguity about the new ownership structures also plays a role here. The proletarians who administer the expropriated operational units fall too easily into the belief that the units are their property, not that of the whole society. This makes a well-functioning control particularly important since it is also an excellent means of education ... The problem of control was solved very well in Hungary . (Emphasis by Varga.) Auditors, who used to serve the capitalists, were increased in number by training lawyers and secondary school teachers for this profession. As employees of the state, they were combined into a special section of the National Economic Council. The section was divided into professional groups so that the same auditors constantly controlled the companies of certain industries. The inspection covered not only money and material fees but also the correct use of labor, the investigation of the causes of poor performance or of the unfavorable result in general. The auditor in charge checked the company and accounts on the spot at certain intervals and wrote a report which not only revealed the errors but also contained proposals for reforms. The auditors themselves had no right of disposal in the companies they audited; they only submitted their reports to the responsible organizational authorities. However, cooperation soon developed between the auditors, the production commissioner and the works council. The auditor's advice was often followed spontaneously. Also, a magazine called "Das Blatt der Revisoren" was founded, which was sent to all expropriated operations and did much to clarify the organizational questions of the management among the workers. The systematic control extended not only to the operations but also to the conduct of all People's Commissariats*.«[^100]
+> »*The functional area of the organizational-central management includes the control of the administration and financial management of state property, a problem that has caused particularly serious difficulties in Russia ... The frivolous handling of state property, of the expropriated assets of the bourgeoisie, arises above all from the greedy capitalist tendency of the entire society, whose morale was particularly undermined by the long war. However, a certain ambiguity about the new ownership structures also plays a role here. The proletarians who administer the expropriated operational units fall too easily into the belief that the units are their property, not that of the whole society. This makes a well-functioning control particularly important since it is also an excellent means of education ... The problem of control was solved very well in Hungary. (Emphasis by Varga.) Auditors, who used to serve the capitalists, were increased in number by training lawyers and secondary school teachers for this profession. As employees of the state, they were combined into a special section of the National Economic Council. The section was divided into professional groups so that the same auditors constantly controlled the companies of certain industries. The inspection covered not only money and material fees but also the correct use of labor, the investigation of the causes of poor performance or of the unfavorable result in general. The auditor in charge checked the company and accounts on the spot at certain intervals and wrote a report which not only revealed the errors but also contained proposals for reforms. The auditors themselves had no right of disposal in the companies they audited; they only submitted their reports to the responsible organizational authorities. However, cooperation soon developed between the auditors, the production commissioner and the works council. The auditor's advice was often followed spontaneously. Also, a magazine called "Das Blatt der Revisoren" was founded, which was sent to all expropriated operations and did much to clarify the organizational questions of the management among the workers. The systematic control extended not only to the operations but also to the conduct of all People's Commissariats*.«[^100]
 
 What Varga calls here the control of production is the confusion of two very different things. One is the control in the accounting sense - the control of the operational books; in other words, a question of income and expenditure. The other is technical control. It is a question of rationalizing production. The combination of these different functions is not a coincidence for state capitalism. They are an expression of the basis on which production stands: profitability. The control card system, stamp clocks, Taylor system, and assembly line are signposts of this rationalization, which is at the same time control, - but it is control of <ins>superior power</ins> over the work that is made to serve it. Control of production here means controlling the producers to see if they are profitable enough to produce enough surplus for the economic command. Control has the character of domination over the producers.
 
@@ -2072,9 +2075,9 @@ These companies operate according to the formula f + c + l = "service". The repr
 
 ## a. The development towards the production of commodities
 
-It is a well-known saying that every new society is born from the womb of the old. Capitalism, in its rapid development, creates an ever more powerful and concentrated production apparatus, which on the one hand, reduces the number of the bourgeois who have control over the apparatus and, on the other hand, increases the army of proletarians immeasurably. This development also creates conditions that bring down capitalism. The necessary condition of this growth of the proletariat is increasingly intensive exploitation, while the insecurity of existence keeps pace with it. (See Marx, Wage Labor, and Capital.) Under these conditions, there is only one way out for the proletariat: communism.
+It is a well-known saying that every new society is born from the womb of the old. Capitalism, in its rapid development, creates an ever more powerful and concentrated production apparatus, which on the one hand, reduces the number of the bourgeois who have control over the apparatus and, on the other hand, increases the army of proletarians immeasurably. This development also creates conditions that bring down capitalism. The necessary condition of this growth of the proletariat is increasingly intensive exploitation, while the insecurity of existence keeps pace with it. (See Marx, Wage Labor and Capital.) Under these conditions, there is only one way out for the proletariat: communism.
 
-If we look at the development of agriculture alongside this industrial development, we get a different picture. Notwithstanding all the prophecies that agriculture too must concentrate, that large agricultural syndicates will oust the small and middle peasant, little is to be noticed of this development. Not only the medium-sized farmer but also the small farmer has asserted himself, while there is no mention of development in a sense mentioned above. Yes, there have even been a sharp increase in small-scale farming.
+If we look at the development of agriculture alongside this industrial development, we get a different picture. Notwithstanding all the prophecies that agriculture too must concentrate, that large agricultural syndicates will oust the small and middle peasant, little is to be noticed of this development. Not only the medium-sized farmer but also the small farmer has asserted himself, while there is no mention of development in a sense mentioned above. Yes, there has even been a sharp increase in small-scale farming.
 
 In the eyes of the theorists of the state communism, this development is very disappointing. Work in the industry is taking on an increasingly social character, while that of the farmer, in their opinion, will remain isolated for some time to come. In industry, operational units are becoming more and more "mature" for communism, or what they understand by it. In agriculture, on the other hand, they do not want to "mature" for central state administration.
 
@@ -2108,7 +2111,9 @@ The fact that the peasant has become a commodity producer is of the utmost impor
 
 This is undoubtedly true. But the farmers today are also dependent on the city. If the farmers do not deliver their product to the cities, then they are as much at the mercy of hunger as the working class, paradoxical as this may sound. Despite everything, the peasant *must* sell his product. Otherwise, he would not be able to feed himself because he only produces what he does not consume and has to consume what he does not produce himself. One also often hears the remark that the farmer would rather feed his product to the animals than supply it to the revolutionary working class. This too is a misunderstanding, which is due to the outdated view of the closed domestic economy. The cattle farmer has only cattle (apart from the by-products) and nothing else. The arable farmer may have grain but no livestock, the chicken farmer several hundred chickens, the vegetable farmer only a certain number of vegetables. They are all specialists.
 
-Besides, one also hears the fear that the farmer will refuse to cultivate his land further, i.e., that he will try to return to the closed domestic economy. But he cannot do that either. Even a farmer cannot go back a century and make everything necessary himself, because he has neither the necessary skills nor the necessary tools. Once the socialization of work has been completed, no one can escape it any longer, and a return has become impossible. No matter how one turns or twists the matter, the peasants are on the social ship and must go with it. **c. The agricultural proletariat and the small and middle peasants in the German Revolution**
+Besides, one also hears the fear that the farmer will refuse to cultivate his land further, i.e., that he will try to return to the closed domestic economy. But he cannot do that either. Even a farmer cannot go back a century and make everything necessary himself, because he has neither the necessary skills nor the necessary tools. Once the socialization of work has been completed, no one can escape it any longer, and a return has become impossible. No matter how one turns or twists the matter, the peasants are on the social ship and must go with it.
+
+## c. The agricultural proletariat and the small and middle peasants in the German Revolution
 
 Let us now take a closer look at the attitude of the peasants in the German Revolution. For this purpose, however, it is necessary to describe briefly the general situation in November 1918.
 
@@ -2120,7 +2125,7 @@ The civil war that now followed was under the sign of socialism. On the one hand
 
 Although the occupation of the factories by the proletariat was generally carried out throughout the entire revolutionary period, nowhere did it come to "occupation in the name of society". The factories always remained the property of the old owners, even here and there under the very primitive control of the workers. The fact that it did not go further is due to the lack of self-confidence of the German working class. The workers listened to the German counter-revolution, which under the leadership of Social Democracy wanted to prevent the workers from "arbitrary" expropriation. On the other hand, the revolutionary part of the working class that wanted to move to direct expropriation was still far too weak. The proletariat itself seemed to be divided on the questions of communism, and consequently, the revolution was very weak. The revolutionary working class had to join all its forces to defend itself against counterrevolution and could not yet think of expropriating its owners. It goes without saying that this is why the large middle classes in society, who are forced to defect to the victor in the revolution, were driven into counterrevolution by themselves.
 
-This applies first and foremost to the peasants. If communism was so weak in the German proletariat, how much weaker should it be among the peasants? In fact, we see that the peasants were not an essential factor in the revolution. There was no independent organization with its own position, with the exception of Bavaria, when the dictatorship of the proletariat was declared there. Here the peasants had to speak out, and the same phenomenon was evident as with the proletariat, they did not appear as a closed unit. One part of the peasants choose the side of the revolution; another part opposed it. (As far as we know, there is no data on the character of the peasant farms which took the side of the revolution. There is also a lack of more precise numerical ratios).
+This applies first and foremost to the peasants. If communism was so weak in the German proletariat, how much weaker should it be among the peasants? In fact, we see that the peasants were not an essential factor in the revolution. There was no independent organization with its own position, with the exception of Bavaria, when the dictatorship of the proletariat was declared there. Here the peasants had to speak out, and the same phenomenon was evident as with the proletariat, they did not appear as a closed unit. One part of the peasants chose the side of the revolution; another part opposed it. (As far as we know, there is no data on the character of the peasant farms which took the side of the revolution. There is also a lack of more precise numerical ratios).
 
 Except in Bavaria, the farmers hardly took part in the revolution. There was no talk of direct support, and the general mood was clearly antipathetic. The slogan: "The land to the farmers" made no sense in Germany, because small and medium-sized operational units are strongly represented. Although there is still a great deal of large land ownership in Germany, the peasants have shown no willingness to divide these goods. While the primitive slogan "The land to the farmers" could unleash such enormous psychological forces in backward agricultural areas, this slogan proved to be without influence in Germany with its large agricultural enterprises based on scientific agriculture.
 
@@ -2136,7 +2141,7 @@ The peculiar thing now is that this semi-proletariat was a force that stopped at
 
 In summary, we can say that, in general, neither the German agricultural proletariat nor the German peasant participated in the revolution. Even though the agricultural proletariat may have had communist reflections, they were still extraordinarily weak, which meant that they could not yet express them. It seems that the peasants adopt a wait-and-see attitude in a proletarian revolution. This will generally be determined by the force of the revolution and by whether the large agricultural operational units intervene in communist production.
 
-[^101]: published in: De Niewe Weg – 1930, \[https://www.aaap.be/Pages/Pamphlets-GIC-1930-De-Ontwikkeling-Van-Het-Boerenbedrijf.html\].
+[^101]: published in: De Nieuwe Weg – 1930, \[https://www.aaap.be/Pages/Pamphlets-GIC-1930-De-Ontwikkeling-Van-Het-Boerenbedrijf.html\].
 
 # 16. The economic dictatorship of the proletariat
 
@@ -2148,7 +2153,7 @@ Once again, it was up to Russia to turn this dictatorship into a caricature, in 
 
 In addition to the social significance of the dictatorship, we also consider its economic content. In the economic sphere, the dictatorship works by making the new social rules to which operational life is subject generally applicable. The workers can bring *all* social activities themselves into communist operational life by accepting its principles, by carrying out production for the community under the responsibility of the community. All together carry out communist production.
 
-It is obvious that various parts of the agricule will not directly comply with the rules of communist operational life, i.e., will not join the communist community. It is also probable that some workers will interpret communism in such a way that they will want to run the operational units independently, but not under the control of society. Instead of the private capitalist of the past, the business organization acts as a "capitalist".
+It is obvious that various parts of the agriculture will not directly comply with the rules of communist operational life, i.e., will not join the communist community. It is also probable that some workers will interpret communism in such a way that they will want to run the operational units independently, but not under the control of society. Instead of the private capitalist of the past, the business organization acts as a "capitalist".
 
 Here the economic dictatorship has the special function of organizing the economy according to the general rules, in which the social accounting in the general giro office fulfills an important function. In social accounting, we find the recording of the flow of goods within the communist economy. This means nothing else than that those who are not members of the social accounting cannot receive raw materials. Because under communism, nothing is "bought" or "sold". Producers can only receive goods and raw materials from the community for further distribution or processing. However, those who do not want to include their work in the socially regulated work process exclude themselves from the communist community. In this way, the economic dictatorship leads to the *self-organization* of all producers, regardless of whether they are small or large scale operational units, whether they are industrial or agricultural. In fact, this dictatorship is immediately lifted as soon as the producers include their work in the social process and work according to the principles of abolishing wage labor and social control. It is, therefore, a dictatorship which "dies" of its own accord as soon as the whole of social life is placed on the new foundations of the abolition of wage labor. It is also a dictatorship which is not carried out by bayonet, but by the economic laws of movement of communism. It is not "the state" that carries out this economic dictatorship, but something more powerful than the state: the laws of economic movement.
 
@@ -2188,7 +2193,7 @@ As a result, the already disrupted operational life would come to a complete sta
 
 Of course, it is difficult to determine exactly how many working hours correspond to one guilder, for example. We cannot arbitrarily assume that one guilder corresponds to one hour or two hours of work. That is why this figure must be calculated as accurately as possible. It is, therefore, necessary to check how long the production time for a particular product has lasted. The best industries for such calculations are those that supply a mass product such as coal, electricity, iron, or potassium. From the operational books, it is possible to see how many **tons of product** were produced in a given time, what the <ins>actual cost price</ins> was. From this, if one omits interest on capital, etc., it is possible to determine how many **working hours** were used. From this data, the monetary value can be calculated for an iron hour, coal hour, or potash hour, after which the average of all these industries can be taken as a provisional general average.
 
-If this average turns out to be 0.80 Dollar 1 working hour, then each operational unit can calculate a provisional production time for its product. It is now possible in all operational units to convert the total stock into working hours by multiplying all monetary amounts expressed in marks by 1¼. This figure is the key figure.
+If this average turns out to be 0.80 Dollar per 1 working hour, then each operational unit can calculate a provisional production time for its product. It is now possible in all operational units to convert the total stock into working hours by multiplying all monetary amounts expressed in marks by 1¼. This figure is the key figure.
 
 The calculation of a shoe company would therefore read
 
@@ -2224,7 +2229,7 @@ The *assertion* of the operational organizations thus refers to independent admi
 
 Tearing away the public operational units from the state, their insertion into the economic whole requires the identification of that part of the social product, which still needs to be distributed individually, for which we found the factor of individual consumption (FIC).
 
-If we oppose this to state communism or state capitalism here, it becomes immediately clear that in the latter, there can be no exact relationship between the producer and the social product. The worker is a state worker and receives his wage from the state. The collective agreements with the unions determine the amount of this wage. The administration of production is in the hands of the state bureaucracy, whereby the producers are guaranteed "workers participation" by the unions. Democracy thus becomes the *cover* behind which the real control of millions is hidden, exactly as in capitalism.
+If we oppose this to state communism or state capitalism here, it becomes immediately clear that in the latter, there can be no exact relationship between the producer and the social product. The worker is a state worker and receives his wage from the state. The collective agreements with the unions determine the amount of this wage. The administration of production is in the hands of the state bureaucracy, whereby the producers are guaranteed "workers' participation" by the unions. Democracy thus becomes the *cover* behind which the real control of millions is hidden, exactly as in capitalism.
 
 ## f. Centralism - Federalism
 
@@ -2248,7 +2253,7 @@ November 7, 1917
 
 30 November 1917
 
-**Creation of the Council for Labor and Distribution (STO**).
+**Creation of the Council for Labor and Distribution (STO)**.
 
 5 December 1917
 
@@ -2390,7 +2395,7 @@ December 1918
 
 March 1919
 
-**8th Party Congress. The policy of village poverty is abandoned**. The fellow farmer becomes the "central figure" (Lenin).
+**8th Party Congress. The policy of village poverty is abandoned**. The middle peasant becomes the "central figure" (Lenin).
 
 From 1919 to 1920
 
@@ -2416,7 +2421,7 @@ November 1920
 
 21 March 1921
 
-**Introduction of the New Economic Policy (NÖP**)
+**Introduction of the New Economic Policy (NEP)**
 
 ## Some notes on freight transport
 
@@ -2458,11 +2463,11 @@ S. Faure, Het Universele Geluk (My Communism: Universal Happiness), Roode Biblio
 
 Groep van Int. Communisten, Ontwikkelingslijnen in het boerenbedrijf (Lines of development in farming). – In: De Nieuwe Weg, 1930.
 
-A. Goldschmidt, Wirtschaftorganisation Sowjet-Russlands (Economic Organization in Soviet Russia), Rohwoltverlag, Berlin, 1920.
+A. Goldschmidt, Wirtschaftsorganisation Sowjet-Russlands (Economic Organization in Soviet Russia), Rowohlt Verlag, Berlin, 1920.
 
 R. Hilferding, Das Finanzkapital (Finance Capital), 2. Auflage, Wien 1920
 
-E. Horn, Die ökonomische Grenzen der Gemeinwirtschaft (The economic limits of the communal economy), Halberstadt, 1928.
+E. Horn, Die ökonomischen Grenzen der Gemeinwirtschaft (The economic limits of the communal economy), Halberstadt, 1928.
 
 K. Kautsky, Die proletarische Revolution und ihr Programm (The proletarian revolution and its program), Dietz, 1922.
 
@@ -2482,7 +2487,7 @@ Critique of the Gotha Programme, www.marxists.org/archive/marx/works/1875/gotha/
 
 L. Mises, Die Gemeinwirtschaft, Untersuchungen über den Sozialismus (Socialism: An Economic and Sociological Analysis), 2. Auflage, Fischer, Jena, 1932
 
-A. Müller Lehning, Anarcho-Syndikalisme, Gem. Synd. Verb. 1927
+A. Müller Lehning, Anarcho-Syndicalisme, Gem. Synd. Verb. 1927
 
 O. Neurath, Wirtschaftsplan und Naturalrechnung (Economic Plan and Calculation in Kind), Berlin, 1925.
 
@@ -2490,4 +2495,4 @@ F. Pollock, Die planwirtschaftlichen Versuche in der Sowjetunion 1917-1927 (The 
 
 E. Varga, Die wirtschaftspolitischen Probleme der proletarischen Diktatur (The economic problems of the proletarian dictatorship), Carl Hoym.
 
-La Révolution proletarienne, Juli 1931.
+La Révolution prolétarienne, Juli 1931.

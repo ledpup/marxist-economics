@@ -47,7 +47,7 @@ As a result, the already disrupted operational life would come to a complete sta
 
 Of course, it is difficult to determine exactly how many working hours correspond to one guilder, for example. We cannot arbitrarily assume that one guilder corresponds to one hour or two hours of work. That is why this figure must be calculated as accurately as possible. It is, therefore, necessary to check how long the production time for a particular product has lasted. The best industries for such calculations are those that supply a mass product such as coal, electricity, iron, or potassium. From the operational books, it is possible to see how many **tons of product** were produced in a given time, what the <ins>actual cost price</ins> was. From this, if one omits interest on capital, etc., it is possible to determine how many **working hours** were used. From this data, the monetary value can be calculated for an iron hour, coal hour, or potash hour, after which the average of all these industries can be taken as a provisional general average.
 
-If this average turns out to be 0.80 Dollar 1 working hour, then each operational unit can calculate a provisional production time for its product. It is now possible in all operational units to convert the total stock into working hours by multiplying all monetary amounts expressed in marks by 1¼. This figure is the key figure.
+If this average turns out to be 0.80 Dollar per 1 working hour, then each operational unit can calculate a provisional production time for its product. It is now possible in all operational units to convert the total stock into working hours by multiplying all monetary amounts expressed in marks by 1¼. This figure is the key figure.
 
 The calculation of a shoe company would therefore read
 
@@ -83,7 +83,7 @@ The *assertion* of the operational organizations thus refers to independent admi
 
 Tearing away the public operational units from the state, their insertion into the economic whole requires the identification of that part of the social product, which still needs to be distributed individually, for which we found the factor of individual consumption (FIC).
 
-If we oppose this to state communism or state capitalism here, it becomes immediately clear that in the latter, there can be no exact relationship between the producer and the social product. The worker is a state worker and receives his wage from the state. The collective agreements with the unions determine the amount of this wage. The administration of production is in the hands of the state bureaucracy, whereby the producers are guaranteed "workers participation" by the unions. Democracy thus becomes the *cover* behind which the real control of millions is hidden, exactly as in capitalism.
+If we oppose this to state communism or state capitalism here, it becomes immediately clear that in the latter, there can be no exact relationship between the producer and the social product. The worker is a state worker and receives his wage from the state. The collective agreements with the unions determine the amount of this wage. The administration of production is in the hands of the state bureaucracy, whereby the producers are guaranteed "workers' participation" by the unions. Democracy thus becomes the *cover* behind which the real control of millions is hidden, exactly as in capitalism.
 
 ## f. Centralism - Federalism
 

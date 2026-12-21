@@ -25,7 +25,7 @@ Between the organizational structure of a movement and the ideologies, the world
 
 In revolutionary periods, important ideological transformations take place at unprecedented speed.
 
-The goal of the workers becomes completely different, completely radicalized. One of the most important lessons that the revolutionary period of 1917-23 brought us is probably that the transformed ideologies have a different organizational expression than the old workers' movement. Most violently, even in a bloody struggle, the old workers' movement is opposed because it opposes the newly formed world of thought of the radicalized workers. The *factory organizations* and *worker's councils* are the organizational weapons with which the workers carry out the revolution.
+The goal of the workers becomes completely different, completely radicalized. One of the most important lessons that the revolutionary period of 1917-23 brought us is probably that the transformed ideologies have a different organizational expression than the old workers' movement. Most violently, even in a bloody struggle, the old workers' movement is opposed because it opposes the newly formed world of thought of the radicalized workers. The *factory organizations* and *workers' councils* are the organizational weapons with which the workers carry out the revolution.
 
 The importance attached to the idea of councils at the beginning of the revolutionary period can be seen, for example, from an overview by D.J. Struik in "De Nieuwe Tijd" (Vol. 1919, p. 466) from the resolution on the councils adopted by the K.P.H. at that time.
 

@@ -47,7 +47,7 @@ What is this "smashing" of the state? The state is not a porcelain vase to be br
 
 The right of appointment and dismissal by the members of the commune itself placed *all* officials *under the control* of the masses: they became the real executive organs of the masses. The Commune
 
-> »*in this first place, it filled all posts – administrative, judicial, and educational – by election on the basis of universal suffrage of all concerned, with the right of the same electors to recall their delegate at any time. And in the second place, all officials, high or low, were paid only the wages received by other workers*..«[^91]
+> »*in the first place, it filled all posts – administrative, judicial, and educational – by election on the basis of universal suffrage of all concerned, with the right of the same electors to recall their delegate at any time. And in the second place, all officials, high or low, were paid only the wages received by other workers*.«[^91]
 
 The general introduction of the principle of "accountability downwards" is, in reality, nothing more than the fact that the *direct* management and direction of all social life has passed into the hands of the workers, without taking the detour via the state. The general implementation of this principle is also in direct contrast to the state-capitalist ideas of "nationalization" of "mature" enterprises. From this conception, it is clear that society *as a whole* is "mature" for communism in the Marxist way of thinking and therefore moves *as a whole* to the new mode of production.
 
@@ -57,7 +57,7 @@ However, in the highly developed capitalist countries, a real proletarian revolu
 
 ## c. Worker Control among the Bolsheviks
 
-The course of the Russian Revolution practically shows the incompatibility between the "Communist Manifesto" and the "Civil War in France". Or, in other words, the *practice* has shown that the principles of the Paris Commune, "responsibility downwards",**i**.e., the rule of the working class, are incompatible with state capitalism. The Bolsheviks wanted to unite the two, which proved impossible: they increasingly had to take the leadership of social life out of the hands of the workers to transfer it to the old bourgeoisie and the central government agencies.
+The course of the Russian Revolution practically shows the incompatibility between the "Communist Manifesto" and the "Civil War in France". Or, in other words, the *practice* has shown that the principles of the Paris Commune, "responsibility downwards", i.e., the rule of the working class, are incompatible with state capitalism. The Bolsheviks wanted to unite the two, which proved impossible: they increasingly had to take the leadership of social life out of the hands of the workers to transfer it to the old bourgeoisie and the central government agencies.
 
 When the Bolsheviks came to power, they implemented the measures outlined in the Communist Manifesto. Only the banks and the transport sector were to be taken over by the state, while industry was to remain in private hands.
 
@@ -81,7 +81,7 @@ In practice, however, nothing has come of this decree. In other words, the coope
 
 > »*The decree of the soviet power obliged the entrepreneurs to introduce workers' control in all areas. However, workers' control proved to be a half-measure and, therefore, not feasible. As a slogan, workers' control signified the growing and at the same time still insufficient power of the proletariat, that is, it was an expression of the movement's weakness, which has not yet been overcome*.«[^95]
 
-The Bolsheviks were thus faced with the choice of either abolishing workers' control or giving the workers the leadership of economic life by abandoning their state-capitalist plans. In reality, however, there was no choice: the working class was far too weak, ideologically and numerically to take over the leadership of economic life. There were only 2 million industrial workers with families, most of whom were still on the farm, compared with 120 million peasants (including families). And so, the Bolsheviks decided to abolish workers' control
+The Bolsheviks were thus faced with the choice of either abolishing workers' control or giving the workers the leadership of economic life by abandoning their state-capitalist plans. In reality, however, there was no choice: the working class was far too weak, ideologically and numerically to take over the leadership of economic life. There were only 2 million industrial workers with families, most of whom were still on the farm, compared with 120 million peasants (including families). And so, the Bolsheviks decided to abolish workers' control.
 
 **From state capitalism under revolutionary-democratic control, only state capitalism remained**!
 
@@ -97,7 +97,7 @@ However, this only lasted until the masses had helped the Bolsheviks gain govern
 
 The Bolsheviks now set out to lead the revolution in "orderly" ways, and in order to enforce their leadership policy, it was above all important to get rid of the unpleasant workers' councils. They did this in the same way as the German Social Democracy, and the trade union movement would do a year later in Germany: They took them into the central apparatus of the trade union movement! (Legal works councils in Germany). It was a painful but short operation.
 
-In January 1918 (when the Bolsheviks were in power for 2 months), they organized a joint congress of trade unions and works councils in order to achieve "cooperation" between the often-opposing movements. Because the Bolsheviks believed that the trade unions, together with the Supreme Economic Council, should take over the management of operational life, the trade unions had to be transformed into industrial unions on the one hand, and the works councils had to follow the central leadership on the other. The company organizations were to be the lowest "cells" of the industrial federations. This was the decision. However, this only happened after fierce resistance from the workers' councils. This was perfectly understandable. For every independent movement, the very principle of the life of the councils had been abandoned; all funds were placed in the hands of the central administrations. All independent funds in the factories (strike funds, support funds) were banned, which considerably restricted the workers' councils' own movement. In the opinion of the Bolsheviks, this self-movement was also completely superfluous, since, at the following trade union congress (20 April 1918), where they had the majority, they passed the following resolution
+In January 1918 (when the Bolsheviks were in power for 2 months), they organized a joint congress of trade unions and works councils in order to achieve "cooperation" between the often-opposing movements. Because the Bolsheviks believed that the trade unions, together with the Supreme Economic Council, should take over the management of operational life, the trade unions had to be transformed into industrial unions on the one hand, and the works councils had to follow the central leadership on the other. The company organizations were to be the lowest "cells" of the industrial federations. This was the decision. However, this only happened after fierce resistance from the workers' councils. This was perfectly understandable. For every independent movement, the very principle of the life of the councils had been abandoned; all funds were placed in the hands of the central administrations. All independent funds in the factories (strike funds, support funds) were banned, which considerably restricted the workers' councils' own movement. In the opinion of the Bolsheviks, this self-movement was also completely superfluous, since, at the following trade union congress (20 April 1918), where they had the majority, they passed the following resolution:
 
 > »*Conflicts between workers and management must be immediately submitted to the central administration of the Federation of Trade Unions for decision. If the workers refuse to submit to the decisions of the trade union bodies, they must be immediately expelled from the union and bear all the consequences resulting from it*.«[^96]
 
@@ -115,9 +115,9 @@ Under the aspect of the "smashing of the state", the destruction of the old bure
 
 > »**We took over the old machinery of state**, *and that was our misfortune. Very often, this machinery operates against us. In 1917, after we seized power, the government officials sabotaged us. This frightened us very much, and we pleaded*: “**Please come back**.” *They all came back, but that was our misfortune*.«[^99]
 
-[^88]: See here, for example, V. I. Lenin, How the Capitalists Conceal Their Profits. Concerning the issue of control” in Lenin Collected Works, Vol 25, pages 140-141, Marxists.org, https://www.marxists.org/archive/lenin/works/1917/jul/12a.htm
+[^88]: See here, for example, V. I. Lenin, “How the Capitalists Conceal Their Profits. Concerning the issue of control” in Lenin Collected Works, Vol 25, pages 140-141, Marxists.org, https://www.marxists.org/archive/lenin/works/1917/jul/12a.htm
 
-[^89]: Friedrich Pollock, *Die planwirtschaftlichen Versuche in der Sowjet-Union 1917-1927* (The Planned Economy Trials in the Soviet Union 1917–1927) , p. 25, Leipzig, 1929. \[This source is not mentioned in the original\]
+[^89]: Friedrich Pollock, *Die planwirtschaftlichen Versuche in der Sowjet-Union 1917-1927* (The Planned Economy Trials in the Soviet Union 1917–1927), p. 25, Leipzig, 1929. \[This source is not mentioned in the original\]
 
 [^90]: K. Marx, F. Engels, Manifesto of the Communist Party www.marxists.org/archive/marx/works/download/pdf/Manifesto.pdf, p. 26f
 
@@ -127,9 +127,9 @@ Under the aspect of the "smashing of the state", the destruction of the old bure
 
 [^93]: V. I. Lenin, The Impending Catastrophe and How to Combat It, collected works vol. 25
 
-[^94]: V. I. Lenin, Speech Made at the First Petrograd Conference of Shop Committees May 31 (June 13), 191, collected works vol. 24. Highlighted by Lenin
+[^94]: V. I. Lenin, Speech Made at the First Petrograd Conference of Shop Committees May 31 (June 13), 1917, collected works vol. 24. Highlighted by Lenin
 
-[^95]: Larin und Kritzmann - Wirtschaftsleben und die wirtschaftlicher Aufbau in Sowjet-Russland, 1917 bis 1920 (Economic life and the economic construction in Soviet Russia, 1917 to 1920), Quoted by: A. Rosenberg, Geschichte des Bolschewismus (History of Bolshevism), p. 114
+[^95]: Larin und Kritzmann - Wirtschaftsleben und wirtschaftlicher Aufbau in Sowjet-Russland, 1917 bis 1920 (Economic life and the economic construction in Soviet Russia, 1917 to 1920), Quoted by: A. Rosenberg, Geschichte des Bolschewismus (History of Bolshevism), p. 114
 
 [^96]: Courier of the Ministers of Labor, 1918 No. 5/7, Organ of the People's Commissariat for Labor. Since there was compulsory membership in the union, expulsion also meant dismissal from the operational unit. As the trade unions were responsible for the distribution of food, the dismissal immediately meant the withholding of the food ration cards. Thus the dictatorship of the proletariat was made the dictatorship of the trade union bureaucracy as early as January 1918, which was then further confirmed in April.
 

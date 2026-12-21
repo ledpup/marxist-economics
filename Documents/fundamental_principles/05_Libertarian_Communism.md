@@ -19,7 +19,7 @@ It is sad to note it, but it is hardly worth the effort to look at the different
 
 In all currents, we find the *same economic principles*, which are represented only in different phrases. Social democracy, Bolshevism, syndicalism, the cross between "Marxism" and syndicalism, which we call guild socialism, anarchism: it's all from one mold.
 
-If we leave the social-democratic worker's movement for the time being to look more closely at "libertarian communism" (syndicalism and anarchism), the federalist structure of this movement immediately catches the eye. From this, it can be directly deduced that the communist economy is also understood here as a federal summary of producers and consumers. This direction is therefore strongly directed against the state, while *self*-management is one of its characteristic features.
+If we leave the social-democratic workers' movement for the time being to look more closely at "libertarian communism" (syndicalism and anarchism), the federalist structure of this movement immediately catches the eye. From this, it can be directly deduced that the communist economy is also understood here as a federal summary of producers and consumers. This direction is therefore strongly directed against the state, while *self*-management is one of its characteristic features.
 
 Although there is no well-founded economic theory of libertarian communism, the general way of thinking that exists among the workers can be summarized briefly.
 
@@ -53,7 +53,7 @@ For the mutual relationship of the producers, the relationships between the diff
 
 Everything is very pleasant and cozy.
 
-> »*People search, grope, summarize and try out the results of the various methods. The agreement appears, offers itself, pushes itself through its results and wins*.« (S. 334)
+> »*People search, grope, summarize and try out the results of the various methods. The agreement appears, offers itself, pushes itself through its results and wins*.« (p. 334)
 
 Faure finds this basis of "freedom for all by agreement among all" very "natural". Because he says, isn't it the same in nature?
 
@@ -75,11 +75,11 @@ The production will work for the demand, and
 
 This is done by each municipality reporting needs by population to the "<ins>main administration office of the nation</ins>", where officials get an overview of the total needs of the whole population. Then each municipality publishes a second list with the indication of how much it can produce, whereby the "<ins>main administration</ins>" now knows the productive forces of the "<ins>nation</ins>".
 
-The solution is very clear. The top officials should now determine what part of the production falls on each community, and »*what part of the production they can keep for themselves*.« (S. 216)
+The solution is very clear. The top officials should now determine what part of the production falls on each community, and »*what part of the production they can keep for themselves*.« (p. 216)
 
 This course is exactly the same as the state communists imagine it to be. Below are the masses, above are the officials who manage production and distribution. Thus, society is not grounded in economic realities, but dependent on the good or bad will or the ability of certain persons; to remove any doubt regarding the central right of disposal, he adds:
 
-> »*The main administration knows how large the total production and the total demand is and must, therefore, inform each district committee how much product it can dispose of and how much means of production it must procure*.« (S. 218).
+> »*The main administration knows how large the total production and the total demand is and must, therefore, inform each district committee how much product it can dispose of and how much means of production it must procure*.« (p. 218).
 
 Where the "libertarian-communist" part of the system now lies, we completely miss it. Perhaps our readers are smarter so that they can solve the mystery for us. To simplify this solution, let us once again reprint the social democratic position of Hilferding:
 
@@ -125,7 +125,7 @@ And Müller Lehning continues:
 
 > »*Without these practical realities, all propaganda remains negative, and all ideals remain utopias. This is the lesson anarchism has to learn from history, and it cannot be sufficiently repeated by the tragic development of the Russian revolution*.« (p. 11)
 
-And what alternative does anarchism syndicalism propose? What are the practical foundations for a society without a wage system?
+And what alternative does anarcho-syndicalism propose? What are the practical foundations for a society without a wage system?
 
 Anarcho-syndicalism is just as stubbornly silent about this as anarchism. The author develops a kind of program for the construction of anarcho-syndicalist operational life, but it does not contain a single word about the *economic foundations*!
 
@@ -143,7 +143,7 @@ In other words, the anarcho-syndicalist trade union movement sees itself as the 
 
 From this point of view, there can only be a proletarian revolution if the anarcho-syndicalist trade union movement is strong enough to run the factory life.
 
-This is why Muller Lehning writes:
+This is why Müller Lehning writes:
 
 > »*The purpose of economic organizations is to expropriate the state and capitalism*.«
 

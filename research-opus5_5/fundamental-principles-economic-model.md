@@ -182,7 +182,7 @@ Every pair passes on at 3.18 hours, whichever plant made it. Plants 1 and 3 show
 > 1,250 + 61,250 + (62,500 × 1.166) = 135,375
 > This is an average of 3.384 hours per pair.
 
-[10 d](../Documents/fundamental_principles/10_The_General_Social_Work.md#d-leichter-solution). Otto Leichter's way of funding public services: GSW budget ÷ all hours worked = 108 / 650 = 0.166, added to the labour of every product. The GIC rejects it because the price no longer shows "how much work each product requires", and because a surcharge invites "price policy". It also says the calculation would raise more than the social costs, without showing the arithmetic.
+[10 d](../Documents/fundamental_principles/10_The_General_Social_Work.md#d-leichters-solution). Otto Leichter's way of funding public services: GSW budget ÷ all hours worked = 108 / 650 = 0.166, added to the labour of every product. The GIC rejects it because the price no longer shows "how much work each product requires", and because a surcharge invites "price policy". It also says the calculation would raise more than the social costs, without showing the arithmetic.
 
 ### E5. The GSW budget
 
@@ -266,7 +266,7 @@ There is no v or s because there is no wage and no surplus value: all of l is th
 | [7 d](../Documents/fundamental_principles/07_The_Communist_Production.md#d-communist-reproduction) | The production equation: 1,250 + 61,250 + 62,500 = 125,000 hours for 40,000 pairs; 3.125 hours per pair. |
 | [8 a](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#a-kautskyan-problems) | Kautsky's "riddle": how many hours are in a pair of shoes, counting everything before it? |
 | [8 d](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity) | Three shoe factories; social average 3.18 hours per pair. |
-| [10 d](../Documents/fundamental_principles/10_The_General_Social_Work.md#d-leichter-solution) | Leichter's surcharge: 135,375 hours, 3.384 per pair. |
+| [10 d](../Documents/fundamental_principles/10_The_General_Social_Work.md#d-leichters-solution) | Leichter's surcharge: 135,375 hours, 3.384 per pair. |
 | [11 a](../Documents/fundamental_principles/11_Accounting_as_Summary_of_Production_and_Distribution.md#a-the-importance-of-bookkeeping-in-general) | The same equation as the unit's books. |
 | [13 c](../Documents/fundamental_principles/13_The_Expansion_of_Production.md#c-the-general-rule-for-the-expansion-of-the-operational-unit) | 10 % expansion: 6,250 more hours of f + c. |
 | [17 c](../Documents/fundamental_principles/17_Final_Considerations.md#c-the-key-number) | Converting the factory's money accounts to hours; c is named as "leather and so on". |
@@ -553,7 +553,7 @@ An average can only be computed once every unit in the branch has reported, and 
 - **Each unit's actual hours are never lost.** They stay in its books, set against what it passed on. The difference, its "over" or "under", is public: the signal that a unit is faster or slower than its branch ([11 d](../Documents/fundamental_principles/11_Accounting_as_Summary_of_Production_and_Distribution.md#d-transformation-of-terms-no-gain-no-loss78)).
 - **The average is applied at every branch, not only to the finished shoe.** Leather passes on at the tanning branch's average, and the shoes at the footwear branch's ([8 e](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#e-the-progress-of-technology)). If each unit passed on its own actual figure instead, a factory with a slow tannery behind it would show "under" for its supplier's hours, not its own. Averaging at each step keeps every unit's over or under to its own step.
 - **The averaging is done in the books, not in a warehouse.** Pairs from three factories can sit in one distribution centre, but the average is a sum over the branch's accounts, done by the producers' own accounting and the giro office ([8 d](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity)). Nothing about the shoe has to be re-labelled when it passes through.
-- **The FIC never touches prices.** The consumer pays the production time; the FIC reduces the certificates issued instead. Adding social costs to prices is Leichter's surcharge, which the book rejects (E4, [10 d](../Documents/fundamental_principles/10_The_General_Social_Work.md#d-leichter-solution)).
+- **The FIC never touches prices.** The consumer pays the production time; the FIC reduces the certificates issued instead. Adding social costs to prices is Leichter's surcharge, which the book rejects (E4, [10 d](../Documents/fundamental_principles/10_The_General_Social_Work.md#d-leichters-solution)).
 - **One alternative** (*my reading*): let each batch carry its unit's actual figure during the period, and re-charge the receivers once the average is known. That is what the simulator plans leave open as "charged back to the receivers" ([accounting](../plans/simulator/accounting.md#the-social-average)). It reaches the same figures at the close, at the cost of revising every downstream unit's books.
 
 ### Control

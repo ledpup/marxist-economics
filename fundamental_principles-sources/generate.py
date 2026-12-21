@@ -803,7 +803,7 @@ MENTIONED = [
     ("Maurice Bourguin", "1856–1910",
      "French professor of law at Douai and Lille. [Wikipedia](https://en.wikipedia.org/wiki/Maurice_Bourguin)",
      "*Les systèmes socialistes et l'évolution économique*, 1904", "4c",
-     "Named (as “Bourquin”) as working out labour-time accounting around 1900, according to Leichter."),
+     "Named (printed “Bourquin” in the translation) as working out labour-time accounting around 1900, according to Leichter."),
     ("G. D. H. Cole", "1889–1959",
      "English political theorist, economist and historian who developed guild socialism. [Wikipedia](https://en.wikipedia.org/wiki/G._D._H._Cole)",
      "*Self-Government in Industry*, 1917 (German ed. Berlin 1921); *Guild Socialism Restated*, 1920", "17d, Literature",
