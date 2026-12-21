@@ -40,6 +40,16 @@ The GIC wrote the first edition in German (1930) and the second in Dutch (1935).
 | Bold ending inside the brackets of "(STO)" and "(NÖP)" | Bold to the end of the brackets | 290, 299 |
 | Three formulas for the payout factor, in LaTeX | Plain text with `<sub>`; each fraction is written on one line with `/` | 176 (two), 183 |
 
+## Dashes, made consistent
+
+The PDF mixes its dashes with no pattern: about 30 spaced en dashes ("labor – and put new ones"), about 80 spaced hyphens ("worldwide attention - from those"; some of these are minus signs or stand in a range of years) and one double hyphen ("democracy-- There"). Two styles can stand in one paragraph. This looks like Word turning some typed hyphens into dashes and not others, not a choice of Lueer's. In December 2026 they were made consistent, by ledpup's decision, in the single file and the chapter folder:
+
+- **Dashes** (93 places) are em dashes with a space either side. A comma, semicolon or full stop printed beside a dash is kept ("for others; — everyone").
+- **Ranges** (17 places) have an en dash without spaces, as the PDF already has in "1917–1927": "1917–23", "pages 140–141", "October–December 1927".
+- **Minus signs** (3 places) are "−", as in the book's other formulas.
+
+Hyphens that belong to a word are kept, as in "both under- and over-productive" and the German "Geschichts-, Gesellschafts- und Staatstheorie". So is the hyphen for May in the table in chapter 14, where there is no figure. Three section headings changed (11 c, 14 e and 17 f), and with them their anchors; the links to them were updated. The tables below quote the PDF with the dashes it prints.
+
 ## Misprints in the PDF, corrected
 
 Corrected in the single file and the chapter folder. "Dutch" is the 1935 edition and "German" is Lueer's. "Sense" means a spacing, a quotation mark or a spelling that the sentence settles.
@@ -55,7 +65,7 @@ Corrected in the single file and the chapter folder. "Dutch" is the 1935 edition
 | A, Parvus | A. Parvus | 29 | sense |
 | Socialism ) | Socialism) | 29 | sense |
 | irreconcilable opposites« | irreconcilable opposites"« | 32 | German |
-| Chapter 11 - The abolition | Chapter 12 - The abolition | 38 | the book's own chapter 12, which has this title. The Dutch and German have the same slip (XI) |
+| Chapter 11 - The abolition | Chapter 12 — The abolition | 38 | the book's own chapter 12, which has this title. The Dutch and German have the same slip (XI) |
 | Wirtschaftsorgnisation | Wirtschaftsorganisation | 38 | German |
 | Marixist | Marxist | 49 | sense |
 | in 1922 – 98. | in 1922 – 198. | 50 | German, Dutch |

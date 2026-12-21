@@ -23,7 +23,7 @@ M. Dobb, Russian economic development, G. Routledge, London, 1929.
 
 S. Faure, Het Universele Geluk (My Communism: Universal Happiness), Roode Bibliotheek, Zandvoort, 1927.
 
-Groep van Int. Communisten, Ontwikkelingslijnen in het boerenbedrijf (Lines of development in farming). – In: De Nieuwe Weg, 1930.
+Groep van Int. Communisten, Ontwikkelingslijnen in het boerenbedrijf (Lines of development in farming). — In: De Nieuwe Weg, 1930.
 
 A. Goldschmidt, Wirtschaftsorganisation Sowjet-Russlands (Economic Organization in Soviet Russia), Rowohlt Verlag, Berlin, 1920.
 
@@ -53,7 +53,7 @@ A. Müller Lehning, Anarcho-Syndicalisme, Gem. Synd. Verb. 1927
 
 O. Neurath, Wirtschaftsplan und Naturalrechnung (Economic Plan and Calculation in Kind), Berlin, 1925.
 
-F. Pollock, Die planwirtschaftlichen Versuche in der Sowjetunion 1917-1927 (The Planned Economy Trials in the Soviet Union 1917–1927), Hirschfeld, 1929.
+F. Pollock, Die planwirtschaftlichen Versuche in der Sowjetunion 1917–1927 (The Planned Economy Trials in the Soviet Union 1917–1927), Hirschfeld, 1929.
 
 E. Varga, Die wirtschaftspolitischen Probleme der proletarischen Diktatur (The economic problems of the proletarian dictatorship), Carl Hoym.
 

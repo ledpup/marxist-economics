@@ -187,7 +187,7 @@ q(me, "07", "a", "… because under the altered circumstances no one can give an
 q(me, "07", "b", "to know how much labor each article of consumption requires for its production",
   "antid", "", "43", "Repeats ch. 4d.", by="Engels")
 q(me, "07", "b", "Within the co-operative society based on common ownership of the means of production, the producers do not exchange their products; just as little does the labor employed on the products appear here as the value of these products, as a material quality possessed by them, since now, in contrast to capitalist society, individual labor no longer exists in an indirect fashion […] but directly as a component part of total labor.",
-  "gotha", "", "44", "The GIC emphasises “co-operative” and inserts the gloss “(the detour of private property - GIC)”.", by="Marx")
+  "gotha", "", "44", "The GIC emphasises “co-operative” and inserts the gloss “(the detour of private property — GIC)”.", by="Marx")
 q(me, "07", "b", "Here, obviously, the same principle prevails as that which regulates the exchange of commodities, as far as this is exchange of equal values. Content and form are changed, because under the altered circumstances no one can give anything except his labor, and because, on the other hand, nothing can pass to the ownership of individuals, except individual means of consumption.",
   "gotha", "", "45", by="Marx")
 q(me, "07", "g", "What, then, is the cost of production of labor-power? […] Thus, the cost of production of simple labor-power amounts to the cost of the existence and propagation of the worker.",
@@ -215,7 +215,7 @@ q(me, "14a", "b", "“gradually snatches all capital” … “heavy progressive
   "manifesto", "26f", "90", "Phrases inside the GIC's summary of the Manifesto's ten measures, which it reads as a programme of state capitalism.", by="Marx & Engels")
 q(me, "14a", "b", "“destroy”, “smash” [the state]",
   "cwf", "", "", "The GIC's summary of Marx's lesson from the Paris Commune. “Smash” is the word Marx used in his letter to Kugelmann of 12 April 1871, as Lenin quotes it in *State and Revolution*.", by="Marx")
-q(me, "14a", "b", "in this first place, it filled all posts – administrative, judicial, and educational – by election on the basis of universal suffrage of all concerned, with the right of the same electors to recall their delegate at any time. And in the second place, all officials, high or low, were paid only the wages received by other workers..",
+q(me, "14a", "b", "in this first place, it filled all posts — administrative, judicial, and educational — by election on the basis of universal suffrage of all concerned, with the right of the same electors to recall their delegate at any time. And in the second place, all officials, high or low, were paid only the wages received by other workers..",
   "cwfintro", "", "91", "Engels's 1891 introduction, not Marx's text.", by="Engels")
 q(me, "14a", "e", "The right to appoint and dismiss the members of the commune themselves placed all the officials under the control of the masses, they became the real executive organs of the masses...",
   "cwf", "40", "98", "Used as the section heading. The editor notes it cannot be found in the MEW and points to a fragment in MEW vol. 17, p. 339 (Marx's drafts for The Civil War in France).", by="Marx")
@@ -417,7 +417,7 @@ hilf = author(
 q(hilf, "02", "a", "That means nothing other than that our generation is faced with the problem of transforming, with the help of the state, with the help of conscious social regulation, this economy organized and led by the capitalists into an economy led by the democratic state.",
   "kiel", "6", "6")
 q(hilf, "04", "b", "All capitalist production is consciously regulated by an authority that determines the extent of production in all spheres. […] The cartel distributes the product.",
-  "fincap", "314", "33", "The “General Cartel”. The GIC inserts “(here: arbitrary - G.I.C.)”.", MIA + "hilferding/1910/finkap/ch15.htm")
+  "fincap", "314", "33", "The “General Cartel”. The GIC inserts “(here: arbitrary — G.I.C.)”.", MIA + "hilferding/1910/finkap/ch15.htm")
 q(hilf, "04", "b", "How, where, how much, by what means, will new products be made from the available natural and artificial production conditions ... the communal, district and national commissioners of socialist society decide […].",
   "fincap", "1", "35", "Quoted again in ch. 5d in another translation.", MIA + "hilferding/1910/finkap/ch01.htm")
 q(hilf, "05", "d", "… all decisions as to method, place, quantity, and available tools involved in the production of new goods are made by … the local regional or national commissars of the socialist society. […]",
@@ -456,7 +456,7 @@ lieb = author(
                        orig="", first="1880s–1890s (date not given)", cited="via Cunow (see that note)", url=""),
     },
 )
-q(lieb, "02", "b", "The more bourgeois society realizes that in the long run, it cannot defend itself against the onslaught of socialist ideas, the closer we are to the moment when state socialism will be proclaimed in full earnestness, and the last struggle that social democracy will have to fight will be fought out under the battle cry: “Here social democracy-- There state socialism”.",
+q(lieb, "02", "b", "The more bourgeois society realizes that in the long run, it cannot defend itself against the onslaught of socialist ideas, the closer we are to the moment when state socialism will be proclaimed in full earnestness, and the last struggle that social democracy will have to fight will be fought out under the battle cry: “Here social democracy — There state socialism”.",
   "speech", "", "", "No footnote of its own; the next footnote (8) cites Cunow, p. 340. See [Cunow](cunow.md).")
 
 # ---------------- Parvus
@@ -556,7 +556,7 @@ neurath = author(
                      cited="Berlin 1925, p. 84", url="", refs=["4c", "7e (“life circumstances”)"]),
     },
 )
-q(neurath, "02", "d", "The doctrine of the socialist economy knows only one single producer-distributor-society - who, without profit or loss account, without circulation of money - be it metal money or labor money - organizes production based on an economic plan, and distributes the standard of living according to socialist rules, without foundation of any unit of account.",
+q(neurath, "02", "d", "The doctrine of the socialist economy knows only one single producer-distributor-society — who, without profit or loss account, without circulation of money — be it metal money or labor money — organizes production based on an economic plan, and distributes the standard of living according to socialist rules, without foundation of any unit of account.",
   "wpnr", "84", "13", "Emphasis on “without … any unit of account” in the book.")
 
 # ---------------- Leichter
@@ -580,12 +580,12 @@ q(leichter, "04", "c", "almost exactly match", "wr", "", "", "Leichter's words o
 q(leichter, "07", "e", "All that remains is the purely technical difficulty, also present in capitalism, of setting the wages for the individual jobs, but that does not mean any complication in comparison with the capitalist method.",
   "wr", "76", "47")
 q(leichter, "07", "f", "Differently qualified workers […] need a different amount of effort to reproduce their labor power. […] All this must be included in the various assessments of the labor power.",
-  "wr", "61", "48", "Emphasis and the gloss “(port workers, civil servants, engineers - GIC)” by the GIC.")
+  "wr", "61", "48", "Emphasis and the gloss “(port workers, civil servants, engineers — GIC)” by the GIC.")
 q(leichter, "08", "b", "... there are relations between the individual production sites, and this relationship will continue to exist in the world as long as there is a division of labor, and the division of labor in this higher sense will continue to develop with the progress of technology.",
   "wr", "54", "56")
 q(leichter, "08", "b", "All material conditions of production, all semi-finished materials, all raw materials, all auxiliary materials, which are delivered from other production sites to the processing plant, will be debited, invoiced to it.",
   "wr", "68", "57", "Quoted again in ch. 11b.")
-q(leichter, "08", "b", "For this, however, it is necessary to record the results of all operations separately and to do so - no matter whether in capitalist or socialist economy - as if each operation had its own entrepreneur who wants to become clear about the economic result of production. Therefore, there is very strict accounting within the cartel […].",
+q(leichter, "08", "b", "For this, however, it is necessary to record the results of all operations separately and to do so — no matter whether in capitalist or socialist economy — as if each operation had its own entrepreneur who wants to become clear about the economic result of production. Therefore, there is very strict accounting within the cartel […].",
   "wr", "52f", "58", "Emphasis by the GIC.")
 q(leichter, "08", "b", "Capitalist accounting, when carried out perfectly and smoothly in a factory, can at any time accurately determine the value of a semi-finished product, a piece of work in production, the costs of each individual operation. […] It is also one of the great achievements of the capitalist accounting method to have made possible these subtleties in the economic accounts.",
   "wr", "22f", "59")
@@ -598,9 +598,9 @@ q(leichter, "09", "d", "in a way represent the subsistence minimum […] the nor
   "wr", "64", "", "Two phrases quoted inline, on the “nutrition physiologists”.")
 q(leichter, "09", "d", "any appointed manager of the operational unit bears personal responsibility for him ; he can be removed without further ado, just like a capitalist manager who does not meet the demands placed on him. He will then only receive the minimum income guaranteed by society if he is “unemployed”, or he will be used in a correspondingly lower and therefore, worse paid position. […]",
   "wr", "101", "65")
-q(leichter, "10", "d", "They will then make a differential rent - or, capitalistically speaking, a surplus profit, which of course cannot be given to this factory alone, but - again, capitalistically speaking - must be taxed away.",
+q(leichter, "10", "d", "They will then make a differential rent — or, capitalistically speaking, a surplus profit, which of course cannot be given to this factory alone, but — again, capitalistically speaking — must be taxed away.",
   "wr", "31", "72")
-q(leichter, "10", "d", "Each production plant will, therefore, have to reckon with a rate for general administrative costs of the entire factory, to be determined annually when the overall balance sheet, or - in socialist terms - the business plan, is drawn up. ... The total sum of the administrative costs […] will be related to some variable, probably best of all to the total number of hours worked in production and distribution, and the resulting ratio will be added to the wage totals spent when calculating the production costs so that the cost price of the commodity also includes the costs of society.",
+q(leichter, "10", "d", "Each production plant will, therefore, have to reckon with a rate for general administrative costs of the entire factory, to be determined annually when the overall balance sheet, or — in socialist terms — the business plan, is drawn up. ... The total sum of the administrative costs […] will be related to some variable, probably best of all to the total number of hours worked in production and distribution, and the resulting ratio will be added to the wage totals spent when calculating the production costs so that the cost price of the commodity also includes the costs of society.",
   "wr", "65f", "73", "Emphasis by the GIC.")
 q(leichter, "10", "e", "It would, of course, be an injustice and would have almost the effect of an indirect tax if one wanted to add the same general expense rate to all goods […]. It will be one of the most important tasks of the economic parliament or the supreme economic management to set the general rate of expenses for each industry or product, but always in such a way that the entire expenses of society are brought in.",
   "wr", "66", "74")

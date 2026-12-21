@@ -111,7 +111,7 @@ For the total production, we had assumed
 
 The cost of the plant expansion is now 10 % of (F<sub>t</sub> and C<sub>t</sub>) 10 % of 758 million working hours equal to 75.8 million working hours. This amount must be paid by all employees together so that 75.8 / 650 = 0.12 of their consumption.
 
-According to our calculation, the payout factor *without* operational expansion was 0.83 (see chapter 10g). This is now 0.83 - 0.12 = 0.71 *with* operational expansion. For a working week of 40 hours, everyone receives 0.71 x 40 = 28.4 hours of consumption.
+According to our calculation, the payout factor *without* operational expansion was 0.83 (see chapter 10g). This is now 0.83 − 0.12 = 0.71 *with* operational expansion. For a working week of 40 hours, everyone receives 0.71 x 40 = 28.4 hours of consumption.
 
 ## f. Special accumulation
 

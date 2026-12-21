@@ -39,7 +39,7 @@ However, the practice has already shown that in such a system, there can be no p
 
 ## b. The Supreme Economic Council "distributes" the labor power
 
-However, this practical experience may not be of convincing importance for the workers. Therefore, we will now let the practice speak from a completely different perspective! The practice has already shown that the producers in this system are nothing other than the toy of those who dispose of the means of production and the social product. The Supreme Economic Council is responsible for the distribution of the "national income". It decides which part of the product is intended for the consumer, how much is used to expand the production apparatus – and with which part it strengthens its dominant position in the state apparatus.
+However, this practical experience may not be of convincing importance for the workers. Therefore, we will now let the practice speak from a completely different perspective! The practice has already shown that the producers in this system are nothing other than the toy of those who dispose of the means of production and the social product. The Supreme Economic Council is responsible for the distribution of the "national income". It decides which part of the product is intended for the consumer, how much is used to expand the production apparatus — and with which part it strengthens its dominant position in the state apparatus.
 
 Therefore, if it may not yet be convincing to the workers that such production is impossible, the political significance is much more important.
 
@@ -77,7 +77,7 @@ Before we take a closer look at this, let us take a closer look at the Bolshevik
 
 ## c. The consumption statistics
 
-The real intention of the Bolsheviks, as we know, was to produce for the needs of the workers. Now that is easier said than done. For how will the Supreme Economic Council learn about the needs of the workers? What is its *measure* of need? Surely, it can more or less determine how much bread, meat, etc. is needed by all workers together, so it is relatively easy to produce production and consumption statistics for these matters. However, this has its shortcomings, because it is very complicated to consider the shades of needs in statistics. This makes it even more difficult to go beyond the uniform bread, uniform clothes, and the uniform sausage. The objections become even more serious, however, if we look at the products that are not used by everyone, but which are due to the special nature of different people. How great is the demand for these goods? Surely the statistician can try – but that is precisely not to gear production to the needs of people. And last but not least, there is the major objection that if you produce according to statistics, you make economic life freeze. If operational units have produced according to consumption statistics, it is very likely that demand has already changed again, and therefore the apparatus is *not* geared to demand.
+The real intention of the Bolsheviks, as we know, was to produce for the needs of the workers. Now that is easier said than done. For how will the Supreme Economic Council learn about the needs of the workers? What is its *measure* of need? Surely, it can more or less determine how much bread, meat, etc. is needed by all workers together, so it is relatively easy to produce production and consumption statistics for these matters. However, this has its shortcomings, because it is very complicated to consider the shades of needs in statistics. This makes it even more difficult to go beyond the uniform bread, uniform clothes, and the uniform sausage. The objections become even more serious, however, if we look at the products that are not used by everyone, but which are due to the special nature of different people. How great is the demand for these goods? Surely the statistician can try — but that is precisely not to gear production to the needs of people. And last but not least, there is the major objection that if you produce according to statistics, you make economic life freeze. If operational units have produced according to consumption statistics, it is very likely that demand has already changed again, and therefore the apparatus is *not* geared to demand.
 
 The thing is, therefore, that it is not possible to squeeze the flow of life into the formulas of the consumption statistics, and it, therefore, makes no sense to want to determine demand statistically. Statistics do not go beyond the very general: they cannot grasp the particular. We can, therefore, say that production according to consumption statistics is by no means production according to needs, but rather production according to certain standards, which for us are determined by the central management body of operational life.
 
@@ -95,7 +95,7 @@ The economist H. Block formulates this as follows:
 
 > »*If the individual exchange is abolished, the production is necessarily social, so the products are necessarily social as well. Marx did not continue to rack his brains over the methods of achieving and determining social necessity. ... As long as it cannot be shown how the market mechanism is to be replaced, an economic calculation in the common economy, i.e., rational socialism, is unthinkable*.«[^83]
 
-Before we deal with this topic, we must consider the difference in character between capitalist and communist distribution. It is true that the market is an indicator of needs – but only in the capitalist sense. The thing is that labor power is a "commodity" that can be bought on the market, while the price is about the minimum subsistence level. The national product can grow immensely, but the worker receives no more than the quantity determined by the value of his labor power. Without a doubt, his needs are much greater; they are just awakened by the great mass of product that is unattainable for him.
+Before we deal with this topic, we must consider the difference in character between capitalist and communist distribution. It is true that the market is an indicator of needs — but only in the capitalist sense. The thing is that labor power is a "commodity" that can be bought on the market, while the price is about the minimum subsistence level. The national product can grow immensely, but the worker receives no more than the quantity determined by the value of his labor power. Without a doubt, his needs are much greater; they are just awakened by the great mass of product that is unattainable for him.
 
 Let capitalism, with a beautiful gesture, point to its market mechanism, which is supposed to be an indicator of need; *in reality, it does not know needs*, or even less so than those who want to replace the market with a statistical apparatus. It is not even necessary for capitalism to know needs, precisely *because it does not create for needs but profit*. Capitalism works best, and it is "healthiest" when real big profits are made, that is when the workers are given as little as possible. For the proletariat, the whole splendid market mechanism moves only within the narrow limits that capitalist profit production leaves to the "commodity" labor power. At the same time, there is no question of knowing the needs in the communist sense.
 
@@ -107,7 +107,7 @@ The market is the place where the owners of the products meet to exchange their 
 
 The market, however, does *not only* provide for the distribution of goods but *at the same time*, expresses the social conditions in which we live. It expresses the fact that the *goods* are privately owned. The market is also an expression of ownership. **That** is the essence of the market.
 
-Under communism, the market is simply abolished because –
+Under communism, the market is simply abolished because —
 
 > »*under the altered circumstances, no one can give anything except his labor, and because, on the other hand, nothing can pass to the ownership of individuals, except individual means of consumption*.«[^84]
 
@@ -147,7 +147,7 @@ This link between the production apparatus and needs is an issue that can only b
 
 Just as the liberation of the workers can only be the work of the workers themselves, it is also self-evident that the organizational connection between production and needs can only be the work of the producer-consumer.
 
-[^79]: G. Sinowiew, "Zwölf Tage in Deutschland", p. 74. Quoted by: F. Pollock "Planwirtschaftliche Versuche in der Sowjetunion 1917 – 1927" (The Planned Economy Trials in the Soviet Union 1917–1927), p. 73
+[^79]: G. Sinowiew, "Zwölf Tage in Deutschland", p. 74. Quoted by: F. Pollock "Planwirtschaftliche Versuche in der Sowjetunion 1917–1927" (The Planned Economy Trials in the Soviet Union 1917–1927), p. 73
 
 [^80]: L. Trotzki, Russische Korrespondenz 1920, No. 10, p. 12
 
@@ -155,7 +155,7 @@ Just as the liberation of the workers can only be the work of the workers themse
 
 [^82]: L. Trotzki, Russische Korrespondenz, 1920, No. 10, p. 12. The data on the militarization of labor comes from Pollock, p. 57 and 58
 
-[^83]: H. Block, Die Marx'sche Geldtheorie (The Marxist Theory of Money), p. 121-122
+[^83]: H. Block, Die Marx'sche Geldtheorie (The Marxist Theory of Money), p. 121–122
 
 [^84]: Karl Marx, Critique of the Gotha Programme, part I
 

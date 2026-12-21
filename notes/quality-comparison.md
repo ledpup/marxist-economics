@@ -58,7 +58,9 @@ For the five books in ranks 1 and 2 that have chapter folders, a correction from
 
 ## Dashes
 
-ledpup prefers em dashes with a space either side ("open"), because closed-up ones ("people—the role") are hard to read. This holds even where the printed book closes them up; the text's `conversion` field and its `notes/` file then say so. The table counts the dashes in each single-file text on 21 December 2026, front matter left out. The texts with closed-up dashes come first.
+ledpup prefers em dashes with a space either side ("open"), because closed-up ones ("people—the role") are hard to read. This holds even where the printed book closes them up; the text's `conversion` field and its `notes/` file then say so. The tables count the dashes in each single-file text on 21 December 2026, front matter left out.
+
+### Still to do
 
 | Text | Closed up | Open | Other forms | Status |
 | --- | ---: | ---: | --- | --- |
@@ -71,18 +73,25 @@ ledpup prefers em dashes with a space either side ("open"), because closed-up on
 | [The Anarchist Collectives (extract)](../Documents/The_Anarchist_Collectives-money.md) | 1 | 0 | The one dash is before a note's credit, "*Ed.*" | Probably leave |
 | [On the Content of Socialism](../Documents/On_the_Content_of_Socialism.md) | 0 | 246 | 34 spaced en dashes, all in Part One; Parts Two and Three have em dashes | Part One to match |
 | [Marx on labour certificates](../Documents/Marx_on_labour_certificates.md) | 0 | 5 | 6 spaced en dashes, in the *Gotha Programme* extract | To match |
-| [Fundamental Principles](../Documents/fundamental_principles_of_communist_production_and_distribution.md) | 0 | 0 | 28 spaced en dashes, 68 spaced hyphens and one `--`. Some of the hyphens are minus signs, dates or references, not dashes | To sort by hand |
 | [The Imaginary Institution of Society](../Documents/The_Imaginary_Institution_of_Society.md) | 0 | 0 | 1,384 spaced en dashes | Open already, as en dashes |
 | [Workers' Councils and the Economics of a Self-Managed Society](../Documents/Workers_Councils_and_the_Economics_of_a_Self-Managed_Society.md)<br>Castoriadis, trans. Brinton | 0 | 0 | 155 spaced en dashes | Open already, as en dashes |
 | [Women and the Subversion of the Community](../Documents/Women_and_the_Subversion_of_the_Community.md) | 0 | 0 | 24 spaced en dashes, and one before a note's credit, "Pétroleuse" | Open already, as en dashes |
 | [Trotsky and Council Communism](../Documents/Trotsky_and_Council_Communism.md) | 0 | 0 | 10 spaced en dashes | Open already, as en dashes |
 | [De la grève sauvage à l'autogestion généralisée](../Documents/De_la_greve_sauvage_a_l_autogestion_generalisee.md) | 0 | 3 | 37 spaced hyphens used as dashes. The 3 em dashes are in chapter headings | French; kept as evidence only |
-| [The Time of Our Lives](../Documents/The_Time_of_Our_Lives.md) | 0 | 262 | None | Done (December 2026) |
-| [The Society of the Spectacle](../Documents/The_Society_of_the_Spectacle.md) | 0 | 185 | 11 em dashes before the name under a quotation or a preface ("—Feuerbach") | Open already |
-| [Essays on Marx's Theory of Value](../Documents/Essays_on_Marxs_Theory_of_Value.md) | 0 | 153 | 17 em dashes for empty values in tables, which stay | Done (December 2026) |
-| [From Wildcat Strike to Total Self Management](../Documents/From_Wildcat_Strike_to_Total_Self-Management.md) | 0 | 45 | None | Open already |
 
 Whether to turn the open en dashes into em dashes is not decided. When a text is changed, change its chapter folder too (re-run its `scripts/split_chapters_*.py`, or edit by hand the folders of *Fundamental Principles* and the two *Workers' Councils*, which have no script), then rebuild its e-book if it has one.
+
+### Done
+
+Every dash in the running text of these is an em dash with a space either side.
+
+| Text | Dashes | Other forms | How |
+| --- | ---: | --- | --- |
+| [Fundamental Principles](../Documents/fundamental_principles_of_communist_production_and_distribution.md) | 93 | None. Ranges have en dashes ("1917–1927") | Changed, December 2026 |
+| [The Time of Our Lives](../Documents/The_Time_of_Our_Lives.md) | 262 | None | Changed, December 2026 |
+| [The Society of the Spectacle](../Documents/The_Society_of_the_Spectacle.md) | 185 | 11 em dashes before the name under a quotation or a preface ("—Feuerbach") | Needed no change |
+| [Essays on Marx's Theory of Value](../Documents/Essays_on_Marxs_Theory_of_Value.md) | 153 | 17 em dashes for empty values in tables, which stay | Changed, December 2026 |
+| [From Wildcat Strike to Total Self Management](../Documents/From_Wildcat_Strike_to_Total_Self-Management.md) | 45 | None | Needed no change |
 
 ## What to check next
 
@@ -94,4 +103,4 @@ In order of what it would gain:
 4. **The *Critique of the Gotha Programme*:** compare with a printed copy of the Progress translation, if one can be reached.
 5. ***The Anarchist Collectives* extract:** read against the page images (short).
 6. ***From Wildcat Strike*** and ***The Society of the Spectacle***: compare with the printed editions (Bratach Dubh 1981; PM Press 2024) if copies can be found.
-7. **Dashes:** space the closed-up ones, as the table under "Dashes" lists.
+7. **Dashes:** space the closed-up ones, as the first table under "Dashes" lists.

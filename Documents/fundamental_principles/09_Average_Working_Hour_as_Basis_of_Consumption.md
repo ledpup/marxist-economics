@@ -25,7 +25,7 @@ Then, however, the laws of motion for individual consumption must absolutely *ne
 
 *In fact, this is absolutely right*!
 
-Only – the transition to "common ownership of the means of production" – does not necessarily lead to the communist operational life!
+Only — the transition to "common ownership of the means of production" — does not necessarily lead to the communist operational life!
 
 <ins>There is an undeniable urge to state capitalism, and with its implementation, consumption is regulated by the laws of movement of state capitalism</ins>!
 
@@ -49,7 +49,7 @@ The technical organization of consumption, therefore, requires that workers in t
 
 ## d. The consumption-money by Leichter
 
-But – if two people say the same thing, it's far from the same. Leichter reaffirms this old wisdom. In his production apparatus with working time calculation, he also introduces the "labor money" for individual consumption, thus creating the impression that work would be the yardstick for this consumption. But this is by no means the case. In his "image of society", as in capitalism, workers are paid according to the value of the labor power. He uses the word "labor money" only to disguise capitalist wage relations. He says:
+But — if two people say the same thing, it's far from the same. Leichter reaffirms this old wisdom. In his production apparatus with working time calculation, he also introduces the "labor money" for individual consumption, thus creating the impression that work would be the yardstick for this consumption. But this is by no means the case. In his "image of society", as in capitalism, workers are paid according to the value of the labor power. He uses the word "labor money" only to disguise capitalist wage relations. He says:
 
 > »*In truth... the image of society presented here is based on the idea of the allocation of goods "in natura*" **in proportion to the work done by each individual**. *Labor money is only a form of assignment of the share of the national product chosen for economic-technical reasons*.«[^64]
 
@@ -127,7 +127,7 @@ We are familiar with this ideology, which makes the skilled look contemptuously 
 
 For the distribution of the products the rations for each product were now fixed, which could then be purchased in the cooperatives. »*But since for the time being there are still wages and prices of money*«, we must now turn to the problem of »*the state fixing of prices*« (Varga, p. 147). Varga first states the "solution in principle", which, however, could not be applied. This is then formulated as follows:
 
-> »*How high should the price of state products be set? If the state-produced goods were sold at cost price, there would be no income left to maintain the above-mentioned unproductive strata of the population. (This refers to soldiers, civil servants, teachers, unemployed, sick, invalids - GIC). There would also be no possibility of a real accumulation of means of production, which is even more urgently needed in the proletarian state for the purpose of raising the standard of living of the inhabitants than in the capitalist state. In principle, therefore, all state goods must be sold at "social cost price". By this, we mean the cost price plus a supplement sufficient to cover the maintenance costs of the non-working people, plus a supplement to enable real accumulation*. (Highlighting by Varga) *In other words, the selling prices must be determined in such a way that not only does the state not have a deficit, but also a surplus to build new productive operations. This is the principal solution*.«[^69]
+> »*How high should the price of state products be set? If the state-produced goods were sold at cost price, there would be no income left to maintain the above-mentioned unproductive strata of the population. (This refers to soldiers, civil servants, teachers, unemployed, sick, invalids — GIC). There would also be no possibility of a real accumulation of means of production, which is even more urgently needed in the proletarian state for the purpose of raising the standard of living of the inhabitants than in the capitalist state. In principle, therefore, all state goods must be sold at "social cost price". By this, we mean the cost price plus a supplement sufficient to cover the maintenance costs of the non-working people, plus a supplement to enable real accumulation*. (Highlighting by Varga) *In other words, the selling prices must be determined in such a way that not only does the state not have a deficit, but also a surplus to build new productive operations. This is the principal solution*.«[^69]
 
 We will look at this "principle solution" later. We will only point out now that it was not possible to determine the "social production costs" so that a normal pricing policy was applied. In other words, an indirect tax was imposed on various products.
 

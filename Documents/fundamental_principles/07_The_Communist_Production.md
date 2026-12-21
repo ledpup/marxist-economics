@@ -33,15 +33,15 @@ The same conceptual transformation takes place in relation to the **value**. The
 
 It is immediately noticeable, however, that it is precisely a demand of the communist economy that we need »to know how much labor each article of consumption requires for its production«.[^43] (Engels)
 
-It follows, then, that transfer of goods in capitalism comes about on the basis of the social work contained in the products – and also in communism! Just as the transfer of goods in capitalism comes about on the basis of value, so it also *seems* to be in communism.
+It follows, then, that transfer of goods in capitalism comes about on the basis of the social work contained in the products — and also in communism! Just as the transfer of goods in capitalism comes about on the basis of value, so it also *seems* to be in communism.
 
 But this is by no means the case. The contradiction of capitalist production is: *social production*, on the one hand, *private property* on the other.
 
 The movement of goods takes place because private owners "*exchange*" **their** goods.
 
-The relationship in which the goods are exchanged is determined by their *value*, i.e., by the socially necessary labor needed for their production. However, through the private ownership of the means of production, social labor itself, as labor power, also becomes a commodity - i.e., it is exchanged by the wage laborers on the same basis as the commodities.
+The relationship in which the goods are exchanged is determined by their *value*, i.e., by the socially necessary labor needed for their production. However, through the private ownership of the means of production, social labor itself, as labor power, also becomes a commodity — i.e., it is exchanged by the wage laborers on the same basis as the commodities.
 
-In the goods movement of capitalism, the antagonism of capitalist production is thus expressed once again: Exchange of values - i.e., social work as private property.
+In the goods movement of capitalism, the antagonism of capitalist production is thus expressed once again: Exchange of values — i.e., social work as private property.
 
 In communism, the separation between producers and means of production was abolished. The means of production are no longer the property of a separate class; social production is administered collectively.
 
@@ -49,17 +49,17 @@ The products are not *exchanged* by private owners but *transferred* within the 
 
 In communism, the contradiction between social production and private property is abolished.
 
-In the movement of goods under communism - the distribution of goods - the unity of common management and social production is expressed.
+In the movement of goods under communism — the distribution of goods — the unity of common management and social production is expressed.
 
 From this, we can see that in communist operational life, the amount of work required for the production of individual objects of daily use means something quite different than "value". And now it is quite possible again that in common usage, the "value" of goods in communism is spoken of, although the term has acquired a completely different meaning. Here, too, we do not want to set a bad example by using an old word for a new term, so that we speak of the **production time** of the goods.
 
 Instead of saying that the flow of goods through *exchange* moves on the basis of *value*, we, therefore, say that the flow of goods is *transferred on the basis of production time*. Although the movement is externally the same as in capitalism, the form of movement has been completely changed by the elimination of the value-form of money and the *content* of the term through the transition to common ownership. Or as Marx puts it:
 
-> »*Within the **co-operative** (highlighting GIC) society based on common ownership of the means of production, the producers do not exchange their products; just as little does the labor employed on the products appear here as the* **value** *of these products, as a material quality possessed by them, since now, in contrast to capitalist society, individual labor no longer exists in an indirect fashion (the detour of private property - GIC) but directly as a component part of total labor*.«[^44]
+> »*Within the **co-operative** (highlighting GIC) society based on common ownership of the means of production, the producers do not exchange their products; just as little does the labor employed on the products appear here as the* **value** *of these products, as a material quality possessed by them, since now, in contrast to capitalist society, individual labor no longer exists in an indirect fashion (the detour of private property — GIC) but directly as a component part of total labor*.«[^44]
 >
 > »*Here, obviously, the same principle prevails as that which regulates the exchange of commodities, as far as this is exchange of equal values. Content and form are changed, because under the altered circumstances no one can give anything except his labor, and because, on the other hand, nothing can pass to the ownership of individuals, except individual means of consumption*.«[^45]
 
-From this we can see that communism by Marx is by no means a "negative system". Instead of the regulating functions of money, there is the registration of the flow of goods, the social accounting, based on the average social working time and thus based on the average social production time, which is carried out in the *cooperative context* of producers and consumers. The market, which is a measure of needs for capitalists, is completely abolished - it is abolished by the direct connection between consumer organizations and production.
+From this we can see that communism by Marx is by no means a "negative system". Instead of the regulating functions of money, there is the registration of the flow of goods, the social accounting, based on the average social working time and thus based on the average social production time, which is carried out in the *cooperative context* of producers and consumers. The market, which is a measure of needs for capitalists, is completely abolished — it is abolished by the direct connection between consumer organizations and production.
 
 This connection is the very subject of *planned production*. Although the socialist economists go beyond their fantasies in this very area, in a later consideration of the "market", the planned production is treated only marginally by us. The reason for this is that it does not fall within the scope of this writing: it falls outside the *fundamental principles* of operational life. The planned production can only be built based on economic principles. Therefore, these principles must first be clarified. The planned production is, therefore, a completely different subject, but since the experiences of the Russian Revolution, it can also fall into the area of exact research. (See also:
 
@@ -135,7 +135,7 @@ The reason why the "communist" economists cannot get rid of the difference in th
 
 More is needed to reproduce the skilled labor. Here the children learn a profession, and thus the learned have reproduced the learned labor power themselves. The same applies to intellectuals. For Leichter, this "commodity character of the labor power" also applies to "socialism". He says:
 
-> »*Differently qualified workers (port workers, civil servants, engineers - GIC) need a different amount of effort to reproduce their labor power. Qualified workers need more to reproduce their labor power for the next day for the next year, i.e., their current expenses are greater. However, more effort is needed to rebuild a qualified labor power as a whole, i.e., a person with the same level of education and knowledge, if the former carrier of this labor power is no longer able to work. **All this must be included in the various assessments of the labor power***.«[^48]
+> »*Differently qualified workers (port workers, civil servants, engineers — GIC) need a different amount of effort to reproduce their labor power. Qualified workers need more to reproduce their labor power for the next day for the next year, i.e., their current expenses are greater. However, more effort is needed to rebuild a qualified labor power as a whole, i.e., a person with the same level of education and knowledge, if the former carrier of this labor power is no longer able to work. **All this must be included in the various assessments of the labor power***.«[^48]
 
 ## g. The value of labor in capitalism according to Marx
 

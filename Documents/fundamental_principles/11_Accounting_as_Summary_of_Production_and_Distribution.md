@@ -41,9 +41,9 @@ Indeed, practice will have a decisive say. In principle, however, a payment with
 
 This is one of the reasons why communism must reject direct charging in working hour money, and that is why we do not use the term working money but speak of *consumption money*. This is to express that these "instructions on products" can only be used for the purchase of individual consumer goods and *not* for the settlement between operational units.
 
-## c. Transformation of terms: No "income" - no "expenditure"
+## c. Transformation of terms: No "income" — no "expenditure"
 
-After these preliminary remarks, we can take a closer look at the communist accounting of the individual operational units. Although it may seem like "hair-splitting" to many, we want to do it because it deepens our understanding of *the essence* of communism. We will see that the accounting terms - profit and loss, income and expenditure, assets, and liabilities - lose their validity under communism.
+After these preliminary remarks, we can take a closer look at the communist accounting of the individual operational units. Although it may seem like "hair-splitting" to many, we want to do it because it deepens our understanding of *the essence* of communism. We will see that the accounting terms — profit and loss, income and expenditure, assets, and liabilities — lose their validity under communism.
 
 Even though a large part of these terms will continue to live on in the language of communism, it is necessary to understand that they took on *completely different content*.
 

@@ -17,7 +17,7 @@ next: 11_Accounting_as_Summary_of_Production_and_Distribution.md
 
 In the previous chapters, we have already dealt with the general basis of distribution. As long as goods are still in the production cycle, they are therefore *transferred*, "distributed" based on the socially average production time. When they leave this cycle to move on to individual consumption, distribution takes place on the same basis, with working time being the measure of individual consumption. A single economic law, therefore, regulates the entire operational life, both production and consumption. The same economic law regulates each part of the operational life as well as the whole. Or, as we can also say:
 
-**The one general law which governs the whole of operational life – is expressed in every single manifestation of the social metabolic process**.
+**The one general law which governs the whole of operational life — is expressed in every single manifestation of the social metabolic process**.
 
 Now, however, we must draw attention to a group of operations which seem to be violating this general law. First and foremost, we are talking about those operations which do not fall within the scope of production but which are nevertheless indispensable to social life. These include, for example, all types of economic and political councils, the economic organizations for general social accounting, health care, education, the creation and maintenance of parks, all types of cultural and social institutions, and so on. The special feature of these operational units is that they do not produce a product, but provide a "service" to society. All these economic organizations consume means of production, raw materials, and food for the workers concerned. Still, for some, it is impossible and for others undesirable to pass on this "service" to the consumer in exchange for work certificates. The nature of these operational units means that they put their "product", their "service", into consumption *without* economic measure. In this way, they work "free of charge" for the consumers, **while at the same time the product is taken according to the needs**. So, we have a group of operational units whose "product" does *not* consider working time as a measure of consumption.
 
@@ -75,11 +75,11 @@ The first one to bring forward the solution to this problem is Otto Leichter bec
 
 The first "source of income" for the social costs lies in the "profits" of companies. This is actually a strange thing with Leichter. Although it is "most obvious" for him to lead the product flow along the path of the "social working time spent on it" (Leichter, p. 38), he does <ins>not</ins> implement this. Although he groups similar companies to form a "guild", he does not use this to resolve the contradiction between the different operational averages and the social average. (See chapter 8a. Kautskyan Problems.) The production time of the worst, i.e., the "most expensive" enterprise is considered to be the "price" of the product, so that the better-equipped operational units can make an "additional profit", as under capitalism. Of these "profitable" operational units, he says:
 
-> »*They will then make a differential rent - or, capitalistically speaking, a surplus profit, which of course cannot be given to this factory alone, but - again, capitalistically speaking - must be taxed away*.«[^72]
+> »*They will then make a differential rent — or, capitalistically speaking, a surplus profit, which of course cannot be given to this factory alone, but — again, capitalistically speaking — must be taxed away*.«[^72]
 
-Of course, these "revenues" are not sufficient, and for Leichter are also not decisive. When he continues to study the subject, he will try to grasp it more precisely, - which is a significant advance over everything we have in this field. Firstly, he wants to add up all general expenses, as we did in our fictitious GSW budget, and then he also wants to determine how many working hours per year are worked together by *all* the workers. (It goes without saying that general social accounting is necessary for this). By comparing these two figures, Leichter believes he has found a figure that indicates how much working time each worker must give to society per hour to cover all social costs. He then creates this "deduction" by increasing the production time of the products according to the number of hours spent on them. Before we explain this in more detail, we will first explain literally what he said about this:
+Of course, these "revenues" are not sufficient, and for Leichter are also not decisive. When he continues to study the subject, he will try to grasp it more precisely, — which is a significant advance over everything we have in this field. Firstly, he wants to add up all general expenses, as we did in our fictitious GSW budget, and then he also wants to determine how many working hours per year are worked together by *all* the workers. (It goes without saying that general social accounting is necessary for this). By comparing these two figures, Leichter believes he has found a figure that indicates how much working time each worker must give to society per hour to cover all social costs. He then creates this "deduction" by increasing the production time of the products according to the number of hours spent on them. Before we explain this in more detail, we will first explain literally what he said about this:
 
-> »*Each production plant will, therefore, have to reckon with a rate for general administrative costs of the entire factory, to be determined annually when the overall balance sheet, or - in socialist terms - the business plan, is drawn up. ... The total sum of the administrative costs which thus weigh on the entire production will be related to some variable, probably best of all to the total number of hours worked in production and distribution, and the resulting ratio will be added to the wage totals spent when calculating the production costs* **so that the cost price of the commodity also includes the costs of society**.«[^73]
+> »*Each production plant will, therefore, have to reckon with a rate for general administrative costs of the entire factory, to be determined annually when the overall balance sheet, or — in socialist terms — the business plan, is drawn up. ... The total sum of the administrative costs which thus weigh on the entire production will be related to some variable, probably best of all to the total number of hours worked in production and distribution, and the resulting ratio will be added to the wage totals spent when calculating the production costs* **so that the cost price of the commodity also includes the costs of society**.«[^73]
 
 Because numbers always speak better than words, we want to express Leichter's intention in fictitious numbers.
 
@@ -155,7 +155,7 @@ The figure obtained in this way, which indicates what part of their work the wor
 
 This is the third time we will be dealing with the same subject. First, we gave the "principle solution", then this solution in numbers, and now we will put it into a <ins>general form</ins>. So, it is always exactly the same but expressed differently. What is the general form of the payout factor?
 
-The problem is the distribution of L. We subtract from it (F<sub>p</sub> + C<sub>p</sub>) so that L - (F<sub>p</sub> + C<sub>p</sub>) remains.
+The problem is the distribution of L. We subtract from it (F<sub>p</sub> + C<sub>p</sub>) so that L − (F<sub>p</sub> + C<sub>p</sub>) remains.
 
 The remainder is distributed over L + L<sub>p</sub> working hours, indicating that there are hours available for everyone:
 
@@ -207,7 +207,7 @@ For those who love formulas, we would like to express those mentioned above in t
 
 If we look at the consumption of production resources and raw materials in the GSW budget (F<sub>p</sub> + C<sub>p</sub>) and the amount transferred in production (F'<sub>p</sub> + C'<sub>p</sub>), the GSW budget is only debited with the following amounts
 
-(F<sub>p</sub> + C<sub>p</sub>) - (F'<sub>p</sub> + C'<sub>p</sub>)
+(F<sub>p</sub> + C<sub>p</sub>) − (F'<sub>p</sub> + C'<sub>p</sub>)
 
 Accordingly, the payout factor:
 

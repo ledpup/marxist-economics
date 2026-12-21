@@ -219,7 +219,7 @@ In the simulation an account is a number in memory ([Data model](../plans/simula
 | Where | How it works | For | Against |
 | --- | --- | --- | --- |
 | **One public accounting office** | Every account is an entry in one set of books. A card, phone or signature only proves who is spending; the balance is held centrally | Simple; one set of public books; nothing to lose but the card | A single point of failure and of power. A record of every purchase in one place is a tool of surveillance |
-| **Many offices, federated** | Each region or council keeps its members' accounts, and the offices settle with each other, as banks do through a clearing house | Closer to the GIC's federalism ([17 f](../Documents/fundamental_principles/17_Final_Considerations.md#f-centralism---federalism)); no single failure | The offices have to agree, and their books have to reconcile |
+| **Many offices, federated** | Each region or council keeps its members' accounts, and the offices settle with each other, as banks do through a clearing house | Closer to the GIC's federalism ([17 f](../Documents/fundamental_principles/17_Final_Considerations.md#f-centralism--federalism)); no single failure | The offices have to agree, and their books have to reconcile |
 | **Stored on a card** | The balance sits on a chip, and the till deducts from it offline | Works without a network; less is known centrally | The card *is* the certificate. If it can be handed over, it circulates, and it can be lost or forged |
 | **Paper certificates** | Marx's "theatre ticket"; Owen's labour notes | Needs no machines | Paper is a bearer instrument. Whoever holds it can spend it, so it passes from hand to hand and becomes money |
 

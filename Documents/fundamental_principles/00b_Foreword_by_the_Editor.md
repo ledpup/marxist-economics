@@ -13,7 +13,7 @@ next: 00c_Foreword_to_the_First_Edition.md
 
 # Foreword by the editor
 
-Karl Marx's critique of capitalism has received worldwide attention - from those who want to overcome capitalism, but also from bourgeois intellectuals who don't like the critique of capitalism.
+Karl Marx's critique of capitalism has received worldwide attention — from those who want to overcome capitalism, but also from bourgeois intellectuals who don't like the critique of capitalism.
 
 Understandably, the bourgeois intellectuals are not interested in the alternative to capitalism. But how can it be explained that the alternative to capitalism, which can be derived from Marx's critique of capitalism, has not received any attention from the critics of capitalism? Why is the "*Association of Free and Equal People*" that Marx and Engels sketched out in their critique of capitalism taken seriously, if at all, only as an idealistic picture of the future? Although Marx and Engels, with their reference to the calculation of working hours as the foundation for the relationship between producer and product, have themselves named the *economic basis* for the new production relationship and thus for the independent, direct construction of the "Association of Free and Equal People". So, how can it be explained that the first scientific elaboration of what Marx and Engels only hinted at in their critique of capitalism met with no interest among critics of capitalism?
 
@@ -31,9 +31,9 @@ The "Fundamental Principles of Communist Production and Distribution" are “*th
 
 February 2020, Hermann Lueer
 
-[^1]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918 - 1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985
+[^1]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918–1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985
 
-[^2]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918 - 1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985
+[^2]: Henk Canne Meijer, Die Arbeiterrätebewegung in Deutschland (1918–1933) (The Origins of the Movement for Workers' Councils in Germany), Edition Soziale Revolution 1985
 
 ---
 

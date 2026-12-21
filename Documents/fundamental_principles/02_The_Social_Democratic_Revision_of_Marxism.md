@@ -15,13 +15,13 @@ next: 03_The_Unit_of_Account_in_Communism.md
 
 ## a. The social work and the organizational forms in which the capital dominates this work are confused.
 
-The radical social democracy (Bolsheviks) and the reformist have both revised the Marxist doctrine precisely in the decisive point of the "association of free and equal producers". In the Marxist sense, the socialization of the working process is nothing other than the fact that the "production of commodities" becomes the dominant mode of production in the course of development. More and more circles of producers work exclusively for the market. Everyone produces what he does not consume himself, and the manufactured product is for others; - everyone thereby does social work, everyone works for society. Capitalism itself is the great revolutionary who, in the course of development, tore producers away from their old mode of production and threw them into the service of capital in a working process that abolished the old patriarchal working conditions that broke every relationship with the person or family. Capitalism brought everyone into a state that everyone, stripped of all possessions, has nothing but his naked labor power to participate in the socialized labor process.
+The radical social democracy (Bolsheviks) and the reformist have both revised the Marxist doctrine precisely in the decisive point of the "association of free and equal producers". In the Marxist sense, the socialization of the working process is nothing other than the fact that the "production of commodities" becomes the dominant mode of production in the course of development. More and more circles of producers work exclusively for the market. Everyone produces what he does not consume himself, and the manufactured product is for others; — everyone thereby does social work, everyone works for society. Capitalism itself is the great revolutionary who, in the course of development, tore producers away from their old mode of production and threw them into the service of capital in a working process that abolished the old patriarchal working conditions that broke every relationship with the person or family. Capitalism brought everyone into a state that everyone, stripped of all possessions, has nothing but his naked labor power to participate in the socialized labor process.
 
 Social democracy did (and does) something completely different about the process of the socialization of production. It saw the constant progress of social production in the continuous growth of trust, syndicate, and cartel formation. It saw socialization in the form in which the capitalist mode of production *organizes itself*. In reality, this is nothing other than the form in which the private-capitalist (or collective-capitalist) *right of disposal* over the means of production, over social work and over the social product *is organized and concentrated*. <ins>Social democracy confuses the specific capitalist forms of organization of the</ins> *<ins>domination</ins>* <ins>of social work with social work itself</ins>!
 
 This confusion also occurs among the Bolsheviks, who see communism as a "national economy" modeled on modern state-owned enterprises such as railways and postal services.
 
-It is no wonder that in this confusion of concepts, the view of socialism also takes a completely different direction from the Marxist view of social work. Both for radical social democracy and reformist democracy, the *vertical trust* - the capitalist form of the organization of the production process from the raw material to the finished product - thus becomes the ideal state of the communist mode of production. »*To organize the whole economy on the lines of the postal service … that is our immediate aim*.«[^4]
+It is no wonder that in this confusion of concepts, the view of socialism also takes a completely different direction from the Marxist view of social work. Both for radical social democracy and reformist democracy, the *vertical trust* — the capitalist form of the organization of the production process from the raw material to the finished product — thus becomes the ideal state of the communist mode of production. »*To organize the whole economy on the lines of the postal service … that is our immediate aim*.«[^4]
 
 It is obvious that the way to socialism is thus portrayed to the working class in the sense that it conquers political power, seizes the state, and at the same time has the central apparatus of production, created by capital itself, in its hands.
 
@@ -37,7 +37,7 @@ This is the general view of communist production that we find in all shades with
 
 The reformist social democracy wants it through universal suffrage, exploiting bourgeois democracy. It wants to "conquer" **this** bourgeois-capitalist state, and through it, subjugate the organizations of capital. However, the reality is that the state, with the social democrats in government, is subdued by the organization of capital.
 
-The radical Social Democracy (Bolsheviks) is resolutely fighting this policy. It propagates the annihilation of the bourgeois state in revolution and the formation of new political power by the political organization of the working class – the state of the proletarian dictatorship. Through this state, a central economic organization is to be created by revolutionary means - after the model of the capitalist trust (Lenin) - in which the enterprises and industries are taken up as far as they are "ripe" for it. In other words, the branches of industry that are sufficiently concentrated by capital to be accepted into state administration are to be "*nationalized*".
+The radical Social Democracy (Bolsheviks) is resolutely fighting this policy. It propagates the annihilation of the bourgeois state in revolution and the formation of new political power by the political organization of the working class — the state of the proletarian dictatorship. Through this state, a central economic organization is to be created by revolutionary means — after the model of the capitalist trust (Lenin) — in which the enterprises and industries are taken up as far as they are "ripe" for it. In other words, the branches of industry that are sufficiently concentrated by capital to be accepted into state administration are to be "*nationalized*".
 
 ## b. "Nationalizing" and "Socializing"
 
@@ -47,7 +47,7 @@ Although Marx did not give a "description" of communist economic life, there can
 
 A view which, according to reformist Cunow, Marx adopted from the liberal-anarchist movements of his time. Management and administration of production should fall directly to the *producers and consumers themselves* and not on the detour via the state. The equality of state and society is only an invention of the later years.
 
-In the years 1880-90, this point of view was still shared by social democracy. So said, e.g., the old Liebknecht in a speech on the occasion of the attempts to bring the railways, coal mines and other large industries into state administration: »*The more bourgeois society realizes that in the long run, it cannot defend itself against the onslaught of socialist ideas, the closer we are to the moment when state socialism will be proclaimed in full earnestness, and the last struggle that social democracy will have to fight will be fought out under the battle cry: "Here social democracy-- There state socialism*".«
+In the years 1880–90, this point of view was still shared by social democracy. So said, e.g., the old Liebknecht in a speech on the occasion of the attempts to bring the railways, coal mines and other large industries into state administration: »*The more bourgeois society realizes that in the long run, it cannot defend itself against the onslaught of socialist ideas, the closer we are to the moment when state socialism will be proclaimed in full earnestness, and the last struggle that social democracy will have to fight will be fought out under the battle cry: "Here social democracy — There state socialism*".«
 
 Cunow remarks: »*Accordingly, the party congress declared itself against nationalization; for social democracy and state socialism are "irreconcilable opposites"*«.[^8]
 
@@ -59,7 +59,7 @@ Instead of these rules, they were fobbed off with empty words: The Communist Par
 
 > »*In the field of production organization, a final nationalization is necessary. It is necessary to move from the nationalization of individual enterprises (so far 304) to the consequential nationalization of the industry. Nationalization may not be an "occasional" nationalization. It may only be carried out by the Supreme Economic Council or the Council of People's Representatives with the approval of the Supreme Economic Council*.«[^9]
 
-So, the Communist Party did not give guidelines according to which the workers *themselves* could integrate their enterprise into the communist economic life, and it did not give guidelines according to which management and administration actually passed to society. For them, the liberation of the workers was not the work of the workers themselves, but the implementation of communism was a function of the "men of science," the "intellectuals," the "statisticians," and so on. The Communist Party believed it only needed to chase away the old industrial leaders and take command of the work itself to direct everything to the safe haven of communism. The working class was just good enough to sweep away the old rulers of labor – and put new ones in their place. Their function did not go further, and it could not go further either, because generally established rules of production did not provide the basis for self-organization.
+So, the Communist Party did not give guidelines according to which the workers *themselves* could integrate their enterprise into the communist economic life, and it did not give guidelines according to which management and administration actually passed to society. For them, the liberation of the workers was not the work of the workers themselves, but the implementation of communism was a function of the "men of science," the "intellectuals," the "statisticians," and so on. The Communist Party believed it only needed to chase away the old industrial leaders and take command of the work itself to direct everything to the safe haven of communism. The working class was just good enough to sweep away the old rulers of labor — and put new ones in their place. Their function did not go further, and it could not go further either, because generally established rules of production did not provide the basis for self-organization.
 
 The Bolsheviks, who are forcefully proclaiming to the world that they are consistent followers of Marx, would do well to be a little less noisy. They are consistent in revising Marx, because the transformation of the *socialization of production* as Marx saw it, into the "nationalization" of the "ripe" enterprises, is nothing other than the abandonment of the proletarian revolution, the abandonment of communism itself. In the Marxist sense, there are no "ripe" or "not ripe" enterprises, but society **as a whole** is ripe for communism. Very rightly noted F. Oppenheimer in the anthology by H. Beck on "Wege und Ziel der Sozialisierung" on page 16/17:
 
@@ -79,7 +79,7 @@ Within this framework, the directions of the so-called "Marxist" workers' moveme
 
 The result is always an apparatus of power with the authority of command over the wage laborers.
 
-If the socialist production system is to function after these socialization projects, then the management must above all be concerned with securing the disposal of the production apparatus and thus the right of command over the workers. In theory, this is demanded in order to defend itself against counterrevolution; in practice, it is also directed against any undesirable interference on the part of the wage workers. If the workers themselves want to determine the course of production, this striving is presented as an outflow of bourgeois thinking, and – these workers are treated as counterrevolutionaries.
+If the socialist production system is to function after these socialization projects, then the management must above all be concerned with securing the disposal of the production apparatus and thus the right of command over the workers. In theory, this is demanded in order to defend itself against counterrevolution; in practice, it is also directed against any undesirable interference on the part of the wage workers. If the workers themselves want to determine the course of production, this striving is presented as an outflow of bourgeois thinking, and — these workers are treated as counterrevolutionaries.
 
 The development of Russian state communism is an instructive example of this!
 
@@ -103,7 +103,7 @@ This type of communism would then take such a form that the central economic cou
 
 The production and distribution calculation would therefore not be done in money, or any other general measure, but only in sums of goods. One would calculate in kilograms, meters, tons, etc. or finally, only by the number of pieces of consumer goods. One would pass over with a word to the "natural economy", which is characterized by Otto Neurath as follows:
 
-> »*The doctrine of the socialist economy knows only one single producer-distributor-society - who, without profit or loss account, without circulation of money - be it metal money or labor money - organizes production based on an economic plan, and distributes the standard of living according to socialist rules*, **without** *foundation of* **any unit of account**.«[^13]
+> »*The doctrine of the socialist economy knows only one single producer-distributor-society — who, without profit or loss account, without circulation of money — be it metal money or labor money — organizes production based on an economic plan, and distributes the standard of living according to socialist rules*, **without** *foundation of* **any unit of account**.«[^13]
 
 From 1917 to 21, the Bolsheviks tried to realize this principle, and the commemorative document mentioned above is still to be regarded as a final extension of these attempts: In 1921, the ruble was stabilized and "stable money" was returned.
 
@@ -113,7 +113,7 @@ It was by no means the absence of the world revolution, nor was the individual p
 
 When trying to redirect the Russian economy, it was right to start from a predetermined plan. The individual operations made their budget plans, which were then processed by the central trust management into a general trust plan. The compilation of all trust plans gave the Supreme National Economic Council an overview of the entire production apparatus combined in the state, from which a general production plan for the entire state industry could be composed.
 
-All these plans were <ins>based on the calculation in rubles</ins>. And why not on the calculation in "Natura"? Because you can't add up kilos of iron and tons of steel. However, the value of the ruble quickly decreased, and the prices of the products rose just as quickly. The budgets were, therefore, only on paper - they had no value for the real production process.
+All these plans were <ins>based on the calculation in rubles</ins>. And why not on the calculation in "Natura"? Because you can't add up kilos of iron and tons of steel. However, the value of the ruble quickly decreased, and the prices of the products rose just as quickly. The budgets were, therefore, only on paper — they had no value for the real production process.
 
 Varga, who acknowledges the merits of the "inflation method", finds its biggest downside in this. He says:
 
@@ -189,7 +189,7 @@ Next, we want to illustrate how the struggle not to let wages fall below the val
 
 > »*While the communist in the capitalist countries must support the wage demands, he cannot do so under the proletarian dictatorship. ... Here the economic demands of the workers must be reconciled with the development of the productive forces and socialist accumulation. When the wage demands were raised in July (1926), none of the trade unions supported these demands. The Central Council of Trade Unions could not support them ... because there had been a price increase since spring. ... Under these circumstances, the demand for a wage increase meant that the actual wage had to be adjusted when the price rose. But that would mean official recognition of the decline in monetary value ... and we couldn't comment on that*.«[^18]
 
-In 1921 the calculation according to value was introduced. The prices of goods rose. In 1921 the index of retail prices was 139, and in 1922 – 198. Since the **work** of the worker has nothing to do with the wealth of the goods produced, wages lagged far behind price increases. As a result, there were major strikes to prevent the price of the labor power from falling too much below its value. These strikes were almost all "wild" strikes, and only in a few cases, to the great annoyance of the central unions, were supported by the local unions. The trade union organ "Voprocy Truda" 1924 No. 7/8 provides the following information on this subject, although the editorial staff notes that the statistics are not complete:
+In 1921 the calculation according to value was introduced. The prices of goods rose. In 1921 the index of retail prices was 139, and in 1922 — 198. Since the **work** of the worker has nothing to do with the wealth of the goods produced, wages lagged far behind price increases. As a result, there were major strikes to prevent the price of the labor power from falling too much below its value. These strikes were almost all "wild" strikes, and only in a few cases, to the great annoyance of the central unions, were supported by the local unions. The trade union organ "Voprocy Truda" 1924 No. 7/8 provides the following information on this subject, although the editorial staff notes that the statistics are not complete:
 
 In 1921, 477 strikes were carried out with 184,000 strikers.
 
@@ -203,7 +203,7 @@ In 1925 there were 199 strikes, 99 of them in state-owned enterprises.
 
 The unions supported none of these strikes.
 
-The fact that the unions did not support these wage movements is, of course, because they were incorporated into the state apparatus. At the 11th Congress of the CPR (March-April 1922), trade unionist Andreyev acknowledged "the difficult material condition of the workers" but complained that the unions "make excessive wage demands on the state and demand from it as much as possible". Andreyev declared that various unions support the wage demands because former Mensheviks and Social Revolutionaries permeate the trade union apparatus. This was followed by a "cleansing" of the trade union apparatus.
+The fact that the unions did not support these wage movements is, of course, because they were incorporated into the state apparatus. At the 11th Congress of the CPR (March–April 1922), trade unionist Andreyev acknowledged "the difficult material condition of the workers" but complained that the unions "make excessive wage demands on the state and demand from it as much as possible". Andreyev declared that various unions support the wage demands because former Mensheviks and Social Revolutionaries permeate the trade union apparatus. This was followed by a "cleansing" of the trade union apparatus.
 
 Production based on the value of the labor power determines that workers have nothing to do with the administration and management of production.
 
@@ -211,15 +211,15 @@ From Russian experience:
 
 > »... *with the urgent necessity to increase labor productivity, to work lossless, and to achieve profitability of each enterprise ... inevitably leads to a certain contradiction of interests between the working masses and the directors, heads of state enterprises or authorities to which these enterprises are subordinate in questions of working conditions in the enterprise. Therefore, concerning socialized enterprises, trade unions have an unconditional duty to defend the interests of the workers* ...«.[^19]
 
-This was indeed necessary because the Central Council of Trade Unions stated that the Supreme National Economic Council was »*not guided by the interests of workers, but by the financial interests of industry*« in the area of occupational health and safety. ("Trud" - 1928, No. 31)
+This was indeed necessary because the Central Council of Trade Unions stated that the Supreme National Economic Council was »*not guided by the interests of workers, but by the financial interests of industry*« in the area of occupational health and safety. ("Trud" — 1928, No. 31)
 
-This meant that the Supreme Economic Council did not provide sufficient funds for occupational health and safety in enterprises. But the "red directors" made it even better. They used only a small part of the seemingly scarce funds for occupational safety. They probably put the rest into the company. For example, the "Trud" - 1928, No. 32 - gives the following figures:
+This meant that the Supreme Economic Council did not provide sufficient funds for occupational health and safety in enterprises. But the "red directors" made it even better. They used only a small part of the seemingly scarce funds for occupational safety. They probably put the rest into the company. For example, the "Trud" — 1928, No. 32 — gives the following figures:
 
 The Ukrainian state trust consumed 20 %. It is, therefore, likely that 80% of the funds earmarked for health and safety at work were invested in companies. The Urals Asbestos Trust consumed only 28%, the Donugol 18.7%, the Yugosteel 14.8%, and the Jushni-Rudnit Trust, only 4.9%. In fact, economic management!
 
 The consequences were inevitable: **Accidents at work** ("Trud", 1928, No. 159)
 
-In the Donugol Trust, 1925 - 18.7% of all workers had an accident; in 1926, it was 26.3% or 18,821 men. In 1927 it rose to 25,749 men.
+In the Donugol Trust, 1925 — 18.7% of all workers had an accident; in 1926, it was 26.3% or 18,821 men. In 1927 it rose to 25,749 men.
 
 The number of accidents in the coal and steel industry:
 
@@ -233,11 +233,11 @@ Finally, some data from the "Trud", 1928, No. 280.
 
 The number of accidents in mining 1927/1928:
 
-October-December 1927 - 8.3%.
+October–December 1927 — 8.3%.
 
-January-March 1928 - 9.3%
+January–March 1928 — 9.3%
 
-April-June 1928 - 10%.
+April–June 1928 — 10%.
 
 The number of accidents, therefore, rose by around 1% each quarter. In the metal industry, the number of accidents in the same period was 6.8%, 7.1%, and 7.9%, respectively. Here, too, there was a regular increase.
 
@@ -259,7 +259,7 @@ We want to leave it at that. For us, it is only a matter of seeing these things 
 
 [^9]: A. Goldschmidt, Die Wirtschaftsorganisation Sowjet-Russlands (Economic Organization in Soviet Russia), p. 42. Highlighting by GIC
 
-[^10]: See also Chapter 12 - The abolition of the market
+[^10]: See also Chapter 12 — The abolition of the market
 
 [^11]: A. Goldschmidt, Wirtschaftsorganisation in Sowjet-Russland (Economic Organization in Soviet Russia), p. 138
 
@@ -273,11 +273,11 @@ We want to leave it at that. For us, it is only a matter of seeing these things 
 
 [^16]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27, 1922, in: Works, Vol. 33. P. 279 / 288
 
-[^17]: Tomski - at the 7th Congress of Trade Unions. A closer look at the wage movement can be found in the brochure "De Beweging van het kapitalistisch Bedrijfsleven", second chapter "The Marxist wage laws". Edition of the G.I.C. (Holland)
+[^17]: Tomski — at the 7th Congress of Trade Unions. A closer look at the wage movement can be found in the brochure "De Beweging van het kapitalistisch Bedrijfsleven", second chapter "The Marxist wage laws". Edition of the G.I.C. (Holland)
 
-[^18]: Tomski - 7th Congress of Trade Unions, Protokol p. 49. translated from Dutch, English version unknown
+[^18]: Tomski — 7th Congress of Trade Unions, Protokol p. 49. translated from Dutch, English version unknown
 
-[^19]: The role and tasks of trade unions under the conditions of the New Economic Policy, Resolution of the XI Party Congress CPR March-April 1922 http://www.verlag-benariobaum.de/WebRoot/Store/Shops/es151175/MediaGallery/PDF-Dateien/Die\_KPdSU\_in\_Resolutionen\_und\_Beschluessen\_Band\_2.pdf
+[^19]: The role and tasks of trade unions under the conditions of the New Economic Policy, Resolution of the XI Party Congress CPR March–April 1922 http://www.verlag-benariobaum.de/WebRoot/Store/Shops/es151175/MediaGallery/PDF-Dateien/Die\_KPdSU\_in\_Resolutionen\_und\_Beschluessen\_Band\_2.pdf
 
 [^20]: W. I. Lenin, Eleventh Congress Of The R.C.P.(B.), Political Report Of The Central Committee Of The R.C.P. (B.) March 27, 1922, in: works, vol. 33. P. 288
 

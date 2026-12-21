@@ -101,7 +101,7 @@ June 28, 1918
 
 July 1918
 
-**Start of the counterrevolution**. In fact, the counterrevolution began a little earlier. 29 May - uprising of Czechoslovakians in the Urals. 30 May - State of siege in Moscow. 6 July - Armed uprising of the left \[social\] revolutionaries in Moscow. 29 July - Start of Allied intervention in Murmansk. 30 July - Czechoslovakians conquer Kazan. September 5: Assassination attempt on Lenin. Start of the Red Terror.
+**Start of the counterrevolution**. In fact, the counterrevolution began a little earlier. 29 May — uprising of Czechoslovakians in the Urals. 30 May — State of siege in Moscow. 6 July — Armed uprising of the left \[social\] revolutionaries in Moscow. 29 July — Start of Allied intervention in Murmansk. 30 July — Czechoslovakians conquer Kazan. September 5: Assassination attempt on Lenin. Start of the Red Terror.
 
 21 August 1918
 
@@ -117,7 +117,7 @@ Number of companies in the consumer industry/number of workers: 6675 / 1,185,000
 
 October 1919
 
-nationalized 2,522 / 750,000; April 1920 - nationalized 4,141 / 983,000
+nationalized 2,522 / 750,000; April 1920 — nationalized 4,141 / 983,000
 
 20 November 1920
 
@@ -217,7 +217,7 @@ January 1919
 
 8 March 1919
 
-**8th Party Congress - the population is forced to join consumer cooperatives**. Until now, there were two cooperatives in each city: one bourgeois and one proletarian. These were now merged into "consumer cooperatives," which were combined in Centrosojus (Central Cooperative) and led by Narcomprod.
+**8th Party Congress — the population is forced to join consumer cooperatives**. Until now, there were two cooperatives in each city: one bourgeois and one proletarian. These were now merged into "consumer cooperatives," which were combined in Centrosojus (Central Cooperative) and led by Narcomprod.
 
 1 June 1919
 
