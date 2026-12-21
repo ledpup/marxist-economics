@@ -47,7 +47,7 @@ This repository collects texts on the economics of the first phase of communism.
 - Commentary, summaries, and opinions go in `notes-ledpup/`, never in a source file.
 - **Read Castoriadis in Curtis's translation.** For Castoriadis on workers' councils, read and quote David Ames Curtis's *On the Content of Socialism* (`Documents/On_the_Content_of_Socialism.md`), not Maurice Brinton's *Workers' Councils and the Economics of a Self-Managed Society*. Brinton drops words: where Curtis has each council "in charge of policing its own area", Brinton has only "in charge of its own area". Use Brinton's only to compare. Part Two, the text both translated, is `Documents/On_the_Content_of_Socialism/02_Part_Two.md`; `notes/On_the_Content_of_Socialism-02_Part_Two.md` compares the two translations and says why the collection presents Curtis's.
 - A book exists both as a single file and as a chapter folder. **A correction in one must be made in the other.**
-- An extract (such as `Critique_of_the_Gotha_Programme-certificates.md`) must say in `README.md` what it is extracted from, and link to the full text.
+- An extract (such as `The_Anarchist_Collectives-money.md`) must say in `README.md` what it is extracted from, and link to the full text.
 
 ## Header of a single-file text
 

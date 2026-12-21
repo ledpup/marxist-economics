@@ -94,7 +94,7 @@ The reason capitalist machines run fast is that the machine is an investment tha
 
 Wear on machines is a small share of a pair, so slower machines alone cost almost nothing. A machine run slower may also wear less per hour, which would lower f further; that depends on the machine and isn't counted here. What costs hours is people working more slowly. That cost is real, and the books show it, which is the point: the community can see what a gentler pace costs in hours and decide.
 
-Marx's *Critique of the Gotha Programme* says labour, "to serve as a measure, must be defined by its duration or intensity" ([text](../Documents/Critique_of_the_Gotha_Programme-certificates.md)). The GIC counts duration only. Intensity never enters the books directly; it shows up as production time. *My reading:* that is what makes slowing possible without anyone losing pay, and also what makes it visible.
+Marx's *Critique of the Gotha Programme* says labour, "to serve as a measure, must be defined by its duration or intensity" ([text](../Documents/Marx_on_labour_certificates.md)). The GIC counts duration only. Intensity never enters the books directly; it shows up as production time. *My reading:* that is what makes slowing possible without anyone losing pay, and also what makes it visible.
 
 One constraint from the GIC's own rules: products pass on at the branch's social average, and a unit well above that average "cannot replace its inputs" and is asked to explain ([8 d](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity); [the model note](fundamental-principles-economic-model.md#control)). A factory that slows down with nothing to show for it looks unproductive.
 
@@ -115,7 +115,7 @@ Suggestions only; nothing in the plans has been changed.
 
 ## Sources
 
-- Marx, *Capital* I, [ch. 15, section 3 c, "Intensification of Labour"](https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm#S3c); *[Critique of the Gotha Programme](../Documents/Critique_of_the_Gotha_Programme-certificates.md)*
+- Marx, *Capital* I, [ch. 15, section 3 c, "Intensification of Labour"](https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm#S3c); *[Critique of the Gotha Programme](../Documents/Marx_on_labour_certificates.md)*
 - GIC, *[Fundamental Principles](../Documents/fundamental_principles/README.md)*, [8 d](../Documents/fundamental_principles/08_Average_Working_Hour_as_Basis_of_Production.md#d-the-difference-in-company-productivity)
 - Watson, [*Counter-Planning on the Shop Floor*](../notes/From_Wildcat_Strike_to_Total_Self-Management/Counter-Planning_on_the_Shop_Floor.md)
 - Pace and health: [NIOSH (Purdue 1981, poultry inspection)](https://stacks.cdc.gov/view/cdc/198907/cdc_198907_DS1.pdf); [NIOSH (pace and object transfers)](https://stacks.cdc.gov/view/cdc/211680/cdc_211680_DS1.pdf); [*Ergonomics* 2010 (autonomy and piecework)](https://informahealthcare.com/doi/abs/10.1080/00140139.2010.520745); [Silverstein, Fine and Armstrong (via NIOSH)](https://stacks.cdc.gov/view/cdc/185178/cdc_185178_DS1.pdf)

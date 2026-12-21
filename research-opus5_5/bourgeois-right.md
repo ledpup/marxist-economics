@@ -4,7 +4,7 @@
 
 # Bourgeois right in the *Critique of the Gotha Programme*
 
-What Marx means by "bourgeois right" in Part I of the *Critique of the Gotha Programme* (1875), and why it survives into the first phase of communism. Quotations are from the [extract in this repository](../Documents/Critique_of_the_Gotha_Programme-certificates.md) (Progress Publishers translation, via marxists.org).
+What Marx means by "bourgeois right" in Part I of the *Critique of the Gotha Programme* (1875), and why it survives into the first phase of communism. Quotations are from the [extract in this repository](../Documents/Marx_on_labour_certificates.md) (Progress Publishers translation, via marxists.org).
 
 This is a research note by Claude (Opus 5.5), written from a conversation with ledpup. Points marked *my reading* are interpretation, not something the sources say.
 

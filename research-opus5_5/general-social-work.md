@@ -44,7 +44,7 @@ The GSW fund is the second and third of Marx's deductions "before this is divide
 
 > First, the general costs of administration not belonging to production. ... Second, that which is intended for the common satisfaction of needs, such as schools, health services, etc. From the outset, this part grows considerably in comparison with present-day society, and it grows in proportion as the new society develops. Third, funds for those unable to work, etc.
 
-The GIC says it reached the same solution before reading this text ([ch. 10 f](../Documents/fundamental_principles/10_The_General_Social_Work.md#f-the-marxist-solution)). The [extract in this repository](../Documents/Critique_of_the_Gotha_Programme-certificates.md) starts after this passage.
+The GIC says it reached the same solution before reading this text ([ch. 10 f](../Documents/fundamental_principles/10_The_General_Social_Work.md#f-the-marxist-solution)). The passage is in [Marx on labour certificates](../Documents/Marx_on_labour_certificates.md#critique-of-the-gotha-programme-part-i-1875).
 
 ## Where else the distinction comes up
 

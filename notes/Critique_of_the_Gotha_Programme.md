@@ -26,7 +26,7 @@ Engels's letter to Bebel of 18–28 March 1875, which marxists.org lists in the 
 | Part I, 1 | in short, once could just as well have copied | **one** could | Sense |
 | Part I, 1 | "One sees that such hollow phrases are the foundations of society, etc." repeated | Repetition removed | German has the sentence once: "Man sieht, man kann solche hohlen Phrasen drehn und wenden, wie man will." |
 | Part I, 2 | In England, the capitalist class is usually not even the owner of the land on which his factory stands | the **capitalist** is | German "der Kapitalist"; "his factory" |
-| Part I, 3 | an equal performance of labor, and hence an equal in the social consumption fund | an equal **share** in | German "gleichem Anteil"; as already restored in the [extract](../Documents/Critique_of_the_Gotha_Programme-certificates.md) from *The Marx-Engels Reader* (1972) |
+| Part I, 3 | an equal performance of labor, and hence an equal in the social consumption fund | an equal **share** in | German "gleichem Anteil"; as already restored in [Marx on labour certificates](../Documents/Marx_on_labour_certificates.md) from *The Marx-Engels Reader* (1972) |
 | Part I, 4 | obsolete modes of production. thus, they | **Thus** | Sense |
 | Part I, 4 (marxists.org's bracketed note on the "Marat of Berlin") | cheif editor | **chief** | Spelling |
 | Part II (quoting the programme) | socialist society: that abolition of the wage system | **the** abolition | German "die Aufhebung des Lohnsystems" |

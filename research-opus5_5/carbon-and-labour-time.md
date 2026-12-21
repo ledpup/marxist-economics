@@ -83,7 +83,7 @@ The *Critique of the Gotha Programme* opens by rejecting the Programme's first s
 
 > Labour is not the source of all wealth. Nature is just as much the source of use values (and it is surely of such that material wealth consists!) as labour, which itself is only the manifestation of a force of nature, human labour power.
 
-The [extract in this repository](../Documents/Critique_of_the_Gotha_Programme-certificates.md) starts later in Part I, so this passage isn't in it. Labour time measures what society spends of its members' lives. It says nothing about what is taken from nature. A second record is consistent with Marx's own distinction.
+[Marx on labour certificates](../Documents/Marx_on_labour_certificates.md) starts later in Part I, so this passage isn't in it; see the [full text](../Documents/Critique_of_the_Gotha_Programme.md#i). Labour time measures what society spends of its members' lives. It says nothing about what is taken from nature. A second record is consistent with Marx's own distinction.
 
 On the earth as a whole, *Capital* vol. 3, ch. 46:
 

@@ -111,7 +111,7 @@ Libertarian critics also charge that Parecon keeps a wage relation in a new form
 
 Engels's *Principles of Communism* (1847), the draft of the *Manifesto*, asks in Question 19: "Will it be possible for this revolution to take place in one country alone?" His answer begins "No", on the ground that big industry and the world market had already bound the peoples of the earth together. *The German Ideology* (1845–46) has communism "only possible as the act of the dominant peoples 'all at once' and simultaneously".
 
-The *Critique of the Gotha Programme* is more careful. Marx accepts that the working class must organise "at home", but objects to the Programme's claim to work "within the framework of the present-day national state": that framework, he says, is itself "economically 'within the framework' of the world market" (*unchecked*: the second phrase is quoted in a secondary source). The [extract in this repository](../Documents/Critique_of_the_Gotha_Programme-certificates.md) does not include this part.
+The *Critique of the Gotha Programme* is more careful. Marx accepts that the working class must organise "at home", but objects to the Programme's claim to work "within the framework of the present-day national state": that framework, he says, is itself "economically 'within the framework' of the world market" (*unchecked*: the second phrase is quoted in a secondary source). [Marx on labour certificates](../Documents/Marx_on_labour_certificates.md) does not include this part; see the [full text](../Documents/Critique_of_the_Gotha_Programme.md#i).
 
 ### Stalin: yes
 
