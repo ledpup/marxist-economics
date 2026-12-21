@@ -21,7 +21,9 @@ All three copies of Perlman's introduction were made by OCR from the printed boo
 
 That comparison ignores italics, so they were checked separately, in Rubin's text and in Perlman's introduction. The scan's text layer names its fonts, which say which words are italic. Its words were aligned with ours, once for the body and again for what was left over (mostly the notes, which the book prints at the foot of each page), and every place where the two disagreed, about 345, was looked at on the page images. Where the text layer was wrong (mostly short words such as "of" and "the" beside an italic phrase) our text was kept. The changes are listed under "Italics" below.
 
-Not checked: punctuation, which the comparison ignores; the italics of words that could not be aligned, though the longer italic phrases among them were looked up one by one; and readings where the scan's text layer and the transcription happen to share an error. The book has not been read through for its own misprints; the six below were found during the comparison.
+Punctuation was checked last, in Rubin's text and in Perlman's introduction, notes included. The scan was read a second time by another OCR engine (the one built into Windows), so that there were two independent readings of the page. The corrected text was aligned with each, and at each of its 126,000 gaps between words the punctuation, hyphens and dashes were compared; all but about 850 gaps could be compared with at least one of the two readings. About 390 places where the scan's text layer disagreed with our text were looked at on the page images. So were 86 of the likeliest places where only the Windows reading disagreed: our text was right in all of them, so errors that our text shares with the scan's text layer should be rare. Capitals, paragraph breaks and the places of the footnote markers were compared too. The corrections are listed under "Punctuation" below. After them the comparison was run again, and what was left was the OCR's misreadings (mostly commas read as full stops), specks on the page, and the corrections of misprints.
+
+Not checked: the punctuation of the 850 gaps that neither reading covered, mostly in formulas, tables and garbled words, beyond a look at those where the marks seemed to differ; the italics of words that could not be aligned, though the longer italic phrases among them were looked up one by one; and readings where the scan's text layer and the transcription happen to share an error. The book has not been read through for its own misprints; those below were found during the comparisons and by a spelling check.
 
 ## Errors in the marxists.org transcription, corrected
 
@@ -125,6 +127,75 @@ Found later, during the italics check:
 
 **Not followed.** The book sets chapter numbers ("*Chapter One*") in italics; Markdown headings here are plain.
 
+## Punctuation
+
+Errors in the web copies, corrected to the printed reading.
+
+**Text out of order** (p. 31). marxists.org has "separated particular forms and *types* of production [note 2] Marx analyzed these relations among people in a capitalist society types of production relations in the following sequence". The book has "separated particular forms and *types* of production relations among people in a capitalist society.[note 2] Marx analyzed these types of production relations in the following sequence."
+
+**Words run together**, mostly where a page of the book ends: people.We (10); valueand (82); politicaleconomy (90); directlyenter (96); thestate (101); literaturedirected (111); variouspassages (113); Aworking (114); propertieswhich (116); theform (117; 121, note); productsof (127); labor,we (131); alwaysaccompanied (132); isnot (136); mentionedearlier (142, note); laborbut (146, note); valuedialectially (147); denMehrwert (156, note); labortime, for labor-time (157); characteristicof (158); isa (159); twopairs (160); ofqualification (164); profession,among (165); Smith,was (166, note); andthe (180); besmaller (181); theory,Campbell (xxxi, libcom).
+
+**Wrong words and signs:**
+
+| Web copy | Printed (restored) | Page |
+| --- | --- | --- |
+| Korac (three times) | Korać | xviii |
+| etc. ^the horizontal coordinates) | etc. (the horizontal coordinates) | 214 |
+| / means 100,000 units, // means 200,000 | *I* means 100,000 units, *II* means 200,000 | 214 |
+| the rate of surplus value *~;* | the rate of surplus value m/v; | 238 |
+| That\\ the latter | That the latter | 258 |
+| in Volume II, part II | in Volume II, Part II | 39, note |
+| they mUst take | they must take | 80 |
+| Karl Liebkneckt | Karl Liebknecht | 162, note |
+| production." it is known | production." It is known | 210 |
+| i ne-proizvoditel'nom trade | i neproizvoditel'nom trude | 272, note |
+
+**Dashes.** marxists.org often sets the book's long dash as a bare hyphen, so that it can't be told from a real one ("abstract labor-value-production price-distribution of capital" for four separate terms). They are written " - ", as the rest of the text has them, in about 45 places: pp. 6, 91, 175, 178, 189, 190, 203, 218, 224, 226, 231, 235, 237, 249, 250, 252, 258, 260, 262, 266 and 272. In the formulas C-M-C and M-C-M the hyphens are kept. A dash was missing altogether at "wage-labor - he calls it" (xv) and "the product of labor - the form which" (xxiv), and one was added at "the given *sphere of production* and to the individual products" (202).
+
+**Marks changed or restored:**
+
+| Page | Corrected text |
+| --- | --- |
+| xi | traditional economics?" (closing quotation mark); not merely Samuelson's: and it clearly (was ;); the merits ..." (was ') |
+| xii–xiii, notes | Chicago Press, 1964; *Manuscripts of 1844*, New York (each had a full stop for the comma) |
+| xiii | Hegel "confirms (had a stray ]); *apparent* criticism." (was ') |
+| xx, xxv, notes | 1963, p. 191; Irwin, Inc. (each had a full stop for the comma) |
+| xxvi | the exchange of things; the relation (was :); of capital"; the "personification; *Manuscripts of 1844* (note; had a stray ') |
+| xxvii | per annum . . ." |
+| xxix | the material environment; it takes (was :) |
+| xxxiii, notes | *Ibid.*, p. 133; *Ibid.*, p. 37 |
+| xxxiv | life of the epoch, by determining; carried out" |
+| xxxv–xxxvi | *Das Kapital* (1867); does not exist'" (was "') |
+| xxxviii | among producers; mutual (was :); of their labor; the connection (was ,); material production; 'reification' (was :) |
+| 3, 50, 73 | commodity-capitalist |
+| 3, 26, notes | Chicago, Charles Kerr (had ,.); Research)," (was ):") |
+| 16 | Volume III, Part 2 |
+| 31 | capitalist society. (full stop) |
+| 36–41 | C., III, p. 269; *Ibid.*, p. 54; Vol. III, p. 383; C., III, p. 323; Cf., C., I; C., I, p. 129; *(Ibid.)* (commas and full stops) |
+| 42 | p. 201; Theorien (was ,) |
+| 48, 98, 102 | Marx's system. / probably indispensable. / commodity producers. (full stops) |
+| 52 | (p. 25) |
+| 79, 109, 130, 135, 143, 172 | *(C., I* (was *(C, I*) |
+| 94, 103, notes | (Russian edition, 1918, p. 23). (had a full stop for the comma, and no bracket); Theory of Value and Capital], (was )) |
+| 119 | "reified" form, i.e., value (was ?) |
+| 128 | present the problem; these are (was ,) |
+| 141, note; 144; 148 | (C., I, p. 197); (C., I, p. 67); 1875, p. 29 |
+| 145, 153, notes | K. Marx, "Introduction; that "labor for Marx (was ') |
+| 147, 183 | abstractly-general; the socially-necessary |
+| 163, 168, notes | p. 210 (was P·); Böhm-Bawerk, *Op. Cit.* |
+| 175–182 | market-value, with a hyphen, eight times where the book has it (it has "market value" elsewhere); socially-necessary (177, note) |
+| 179, note; 181 | I.R.) (was I.R..)); *power of labor.* In (full stop) |
+| 188, 213, notes | 451-452; N. Shaposhnikov |
+| 189 | an *equilibrium amount*, which |
+| 227, 230, 231 | rates and to establish (had a stray '); K and K<sub>1</sub>, then; p. 152), (was }) |
+| 251, 263, 265 | The first theory; p. 389); from products created (each had a stray ', " or /) |
+
+**Paragraphs.** Seven breaks that the book doesn't have are closed: at "And, since the prevailing mode" (xxxiv), "In another place", "Ganilh is quite right" (set as a block quotation), "Ganilh is right" and "The form of value is supplemented" (121–122), "4) The economic interpretation" (198), and "This price 'stabilizer'" (251).
+
+**Spacing** is made regular and not listed: footnote markers stand against the word before them, with a space after; ". .." is "..."; page references have a space after "p.".
+
+**Not settled.** Three semicolons in lists look like colons on the page: "a social product; 2)" (127), "other branches; on this, see below" (175) and "among the peasants; 3)" (186). Their neighbours in the same lists are semicolons and the type is worn, so the transcription's semicolons are kept.
+
 ## Perlman's introduction: errors in libcom's text, corrected
 
 libcom's text was compared with the scan's pages ix–xxxviii in the same way, by `compare_with_pdf.py`; every word the two disagree on that was not plainly the scan's misreading was checked against the page images. A second pass listed the places where libcom and the scan's text layer differ in capitals or in the punctuation after a word; the plausible ones were checked against the images too. The printed reading is restored. "Note" marks a footnote on that page.
@@ -169,7 +240,7 @@ In libcom's copy the marker of note 29 (p. xviii, after "*human title* …") is 
 
 Found later, during the italics check: "in one particular (*i.e.*, (that it assumes" has a bracket too many; the book has "(*i.e.*, that it assumes" (p. xxxi).
 
-**Not checked** in the introduction: punctuation where libcom and the scan's text layer agree. libcom writes ellipses "..." where the book prints spaced points ". . .", as the Rubin text from marxists.org mostly does; they are kept.
+The introduction's punctuation was later compared with the page again, with Rubin's; the corrections are under "Punctuation" above. libcom writes ellipses "..." where the book prints spaced points ". . .", as the Rubin text from marxists.org mostly does; they are kept.
 
 ## Misprints in the book, corrected
 
@@ -181,9 +252,33 @@ Found later, during the italics check: "in one particular (*i.e.*, (that it assu
 | *Die Wertlehre bei Marx und Lasalle* | *Die Wertlehre bei Marx und Lassalle* | 185, note | Grigorovici's title |
 | Bottomore and Rubell, *op. cit.* | Bottomore and Rubel, *op. cit.* | xxix, note 62 (Perlman) | Perlman's notes 14, 23 and 28, which name the same editor Rubel |
 | rents and royalities | rents and royalties | xxxvi (Perlman) | The sense alone; the passage quotes Samuelson's *Economics*, which was not checked |
+| "transcient and objective reflex" | "transient and objective reflex" | 11 | The spelling; the book quotes *Capital*, which was not checked |
+| (constant and variable, fixed and circulating, examined | (constant and variable, fixed and circulating), examined | 38 | The bracket is never closed; the sense alone |
+| C., III, pp 824-5 | C., III, pp. 824-5 | 39 | The book's other references |
+| *seztende* | *setzende* | 69 | The German word |
+| pp. 22-23. | pp. 22-23). | 87, note | The bracket is never closed |
+| *dvernih grekov* | *drevnih grekov* | 88, note | The Russian word (древних, "of the ancient"), two letters transposed |
+| der Marxchen Oekonomie | der Marxschen Oekonomie | 93, note | The spelling elsewhere in the notes |
+| *(C, I, p. 36)* | *(C., I, p. 36)* | 106 | The book's other references |
+| are, thus, one and the same *(Kapital* | are, thus, one and the same" *(Kapital* | 115 | The quotation is never closed |
+| politicheskoi ekonimii | politicheskoi ekonomii | 114, note | The spelling elsewhere in the notes |
+| No. 2, p. 337. | No. 2, p. 337). | 114, note | The bracket is never closed |
+| *Volkswirtschaft und Besteurung* | *Volkswirtschaft und Besteuerung* | 131, note | The same title on p. 185, note |
+| *ekonmisty na Zapade* | *ekonomisty na Zapade* | 134, note | The same title on p. 94 |
+| in a given proportion. with all other | in a given proportion, with all other | 142 | The sense alone |
+| to derive value dialectially | to derive value dialectically | 147 | "dialectically", in the same phrase on p. 136 |
+| Wilhelm Liebkneckt | Wilhelm Liebknecht | 162, note | The spelling elsewhere in the same note |
+| Leipzig; F. Meiner | Leipzig: F. Meiner | 185, note | The same reference on p. 131, note |
+| equilibirum | equilibrium | 215 | The spelling |
+| to VI—i.e.. to 600,000 | to VI - i.e., to 600,000 | 218 | The book's other uses of "i.e.," |
+| Tugan-Baronovskii | Tugan-Baranovskii | 236 | The spelling elsewhere in the book |
+
+The web copies had already corrected these misprints without saying so, and their readings are kept: ususally (18), divison (51), distrub (86), dispproved (201) and "diagram No: 3" (220) in Rubin's text; in Perlman's, a missing full stop after "the habit of everyday life" (xxiii), and commas missing after a title or the word before it in the notes on pp. xiv ("editors, *Karl Marx*"), xvii ("*Manuscripts of 1844*, New York") and xxii ("*The Marxists*, New York").
 
 ## Readings kept as printed
 
 - **Missing umlauts in some notes.** The book prints "Uber den Subjektivismus" and *Archiv fur Sozialwissenschaft* (p. 87, note), *Uber die Elemente der politischen Oekonomie* (p. 133, note), and Grunberg's *Archiv fur* (p. 134, note) without umlauts, though it prints them elsewhere. These are kept.
 - **The headings** follow the book's table of contents ("Chapter One. Objective Basis of Commodity Fetishism"); the book sets them in capitals over two lines. The tables keep the book's own headings, in capitals where it sets them so.
+- **An odd quotation mark** (p. 97): "social only because it takes the form of abstract universal labor," i.e., the form of equalization with all other forms of labor" *(Critique, p. 30)*. One mark is missing or one is too many; which can't be told from the page.
+- **"approximately *IV* i.e., at the price of 2 roubles"** (p. 214) has no comma after *IV*, though the next such sentence has.
 - **marxists.org's header lines** (Published, Translated, Transcribed, Proofed, HTML Markup) are kept at the top of the text, as the source prints them, including its misspelling "Gosudasrstvennoe".
