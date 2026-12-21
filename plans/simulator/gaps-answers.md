@@ -743,6 +743,16 @@ While Claude was revising the plans:
 
 *Outcome:* the plans are now [Shoe chain](shoe-chain.md) and [Bread chain](bread-chain.md), and the notes above use the new names too. The [glossary](glossary.md#the-simulation-only) defines chain, town and scenario. The shoe chain's page still describes the town as well; it can be split when bread comes in.
 
+## 2026-12-18: cleaners at the start, and the councils' pace (gaps 55 and 75)
+
+*Context:* on 2026-12-12 the cleaner's role was dropped, and gap 75 had no permanent cleaners or guards: all cleaning and patrols were rostered among everyone from the start of phase 1d.
+
+> I was premature on cleaning, potentially security too. In capitalism, cleaning is a role someone has. This simulation is to start immediately after the revolution. We want to enable people to take on other roles. A cleaner can become a trainee shoemaker. But this is up to the OU to encourage and organise this.
+>
+> Maybe some cleaners who are close to retirement will just continue as a cleaner. Maybe a young person will take up a trainee role in a new field and do 50-50 for a while. Maybe some OUs will immediately take on all cleaning and security roles from day one and institute the roster.
+
+*Outcome:* the cleaner's role is restored as one the town inherits (gap 55), and gap 75, still open, becomes "Cleaning and patrols: from inherited roles to a roster". Each unit's council decides, person by person, among three ways: a cleaner or guard carries on; splits their week with a trainee's place in another trade; or leaves the role at once, with the unit's cleaning or patrols all rostered. The roster is unchanged where it is used. Claude proposed the rest: a duty's shifts are covered first by the cleaners or guards on their usual shifts, and the roster fills what is left, so the data model needs no new field; trainees come forward to phase 1d, at a pace the scenario sets; whether the town inherits security guards is *to decide*, with the proposal that it inherits the 10 or so people the patrols need; and phase 1d's scenario uses all three ways, so that its check sees each. The shoe factory has 35 shoemakers and a cleaner until its cleaning is rostered, then 36 shoemakers.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)
