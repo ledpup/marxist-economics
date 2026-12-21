@@ -114,7 +114,7 @@ public sealed record World(IReadOnlyList<Person> People, IReadOnlyList<Equipment
 public sealed record Equipment(string Product, int Count);
 
 /// <summary>Someone who works (plans: data model, Person). The name is plain text, not translated.</summary>
-/// <param name="Id">The lowest free id is chosen first when several people could take a step.</param>
+/// <param name="Id">The lowest goes first when several people have equal claim to a step.</param>
 /// <param name="Role">Their work. For now one each, at standard pace.</param>
 /// <param name="DayOff">Their weekday off (gap 44). None: they have chosen to work all five days.</param>
 /// <param name="Starts">When their shift starts, if it isn't when the day does: a part-timer's afternoon.</param>

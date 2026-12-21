@@ -29,6 +29,7 @@ public sealed class Simulation
     private readonly Dictionary<string, long> inUse;
     private readonly Dictionary<int, WorkLogEntry> open = [];
     private readonly List<WorkLogEntry> closed = [];
+    private readonly Dictionary<int, (long OnCrates, long Waiting)> shared = [];
 
     public Simulation(Definitions definitions, World world, Clock clock, ProductionOrder? order = null)
     {
@@ -167,7 +168,7 @@ public sealed class Simulation
 
     /// <summary>
     /// People go back to the steps they left first. Then the oldest run goes first, then the lower step id; of the
-    /// free people with the role, the lowest id. A step with a crew starts only while people are working;
+    /// free people with the role, the one who has spent least of their time on crates. A step with a crew starts only while people are working;
     /// a machine left running alone can start at any time.
     /// </summary>
     private void StartSteps(List<SimEvent> events)
@@ -212,14 +213,24 @@ public sealed class Simulation
 
     private bool IsFree(Person person) => clock.AtWork(person, Now) && !on.ContainsKey(person.Id);
 
-    /// <summary>Finds a step's crew, those who were on it before going first. If there aren't enough, says which role is short.</summary>
+    /// <summary>
+    /// The share of someone's time spent on crates so far, breaks and cleaning left out. A share and not a number of
+    /// minutes, so that part-timers and those back from a day off aren't loaded with work to catch up.
+    /// </summary>
+    private decimal ShareOnCrates(Person person) =>
+        shared.TryGetValue(person.Id, out var time) ? (decimal)time.OnCrates / (time.OnCrates + time.Waiting) : 0;
+
+    /// <summary>
+    /// Finds a step's crew: those who were on it before go first, then whoever has spent the least of their time on
+    /// crates, so that the work is shared evenly, and then the lowest id. If there aren't enough, says which role is short.
+    /// </summary>
     private (IReadOnlyList<int> Crew, string? ShortOf) FindCrew(StepState state)
     {
         var found = new List<int>();
         foreach (var line in state.Step.Crew)
         {
             var some = people.Where(p => p.Role == line.Role && IsFree(p) && !found.Contains(p.Id))
-                .OrderByDescending(p => state.Crew.Contains(p.Id)).ThenBy(p => p.Id)
+                .OrderByDescending(p => state.Crew.Contains(p.Id)).ThenBy(ShareOnCrates).ThenBy(p => p.Id)
                 .Take(line.People).Select(p => p.Id).ToList();
             if (some.Count < line.People)
                 return (found, line.Role);
@@ -320,6 +331,11 @@ public sealed class Simulation
                 entry = pooled is null && on[person.Id] is var (run, state)
                     ? new WorkLogEntry(person.Id, run.Id, state.Step.Id, Now, 1)
                     : new WorkLogEntry(person.Id, null, null, Now, 1, pooled);
+                var (onCrates, waiting) = shared.GetValueOrDefault(person.Id);
+                if (pooled is null)
+                    shared[person.Id] = (onCrates + 1, waiting);
+                else if (pooled is PooledWork.Waiting)
+                    shared[person.Id] = (onCrates, waiting + 1);
             }
 
             if (before is not null && entry is not null

@@ -60,7 +60,9 @@ public class FactoryTests
     {
         var people = Scenario.World.People;
 
-        Assert.All(people, p => Assert.InRange(p.DayOff!.Value, DayOfWeek.Monday, DayOfWeek.Friday));
+        // Two have chosen to work all five days (gap 44).
+        Assert.Equal(2, people.Count(p => p.DayOff is null));
+        Assert.All(people.Where(p => p.DayOff is not null), p => Assert.InRange(p.DayOff!.Value, DayOfWeek.Monday, DayOfWeek.Friday));
         // Over the factory, and within each role, no weekday has more than one person more off than another.
         foreach (var group in people.GroupBy(p => p.Role).Append(people.GroupBy(_ => "everyone").Single()))
         {
@@ -70,7 +72,7 @@ public class FactoryTests
     }
 
     [Fact]
-    public void A_full_timer_works_32_hours_and_a_part_timer_16()
+    public void A_full_timer_works_32_hours_or_40_by_choice_and_a_part_timer_16()
     {
         var scenario = Scenario;
         var log = Week(scenario).Simulation.WorkLog;
@@ -78,7 +80,7 @@ public class FactoryTests
         foreach (var person in scenario.World.People)
         {
             var partTime = person.Starts is not null || person.Ends is not null;
-            Assert.Equal((partTime ? 16 : 32) * 60, Minutes(log.Where(w => w.Person == person.Id)));
+            Assert.Equal((partTime ? 16 : person.DayOff is null ? 40 : 32) * 60, Minutes(log.Where(w => w.Person == person.Id)));
         }
     }
 
@@ -119,10 +121,10 @@ public class FactoryTests
         var simulation = Week(scenario).Simulation;
 
         // Three counts that don't come from each other: the crates' own hours, the pooled entries, and the hours
-        // everyone was due to work: 41 full-timers for 32 hours and 2 part-timers for 16.
+        // everyone was due to work: 39 full-timers for 32 hours, 2 for 40 and 2 part-timers for 16.
         var onCrates = simulation.Runs.Sum(r => r.WorkedHere.Seconds) / 60;
         var pooled = Minutes(simulation.WorkLog.Where(w => w.Pooled is not null));
-        Assert.Equal((41 * 32 + 2 * 16) * 60, onCrates + pooled);
+        Assert.Equal((39 * 32 + 2 * 40 + 2 * 16) * 60, onCrates + pooled);
         Assert.Equal(Minutes(simulation.WorkLog.Where(w => w.Pooled is null)), onCrates);
     }
 
@@ -138,6 +140,22 @@ public class FactoryTests
         for (long t = 0; t < 5 * Day; t++)
             if (scenario.Clock.StoppedFor(t) is { } stop)
                 Assert.All(log.Where(w => w.Start <= t && w.Start + w.Minutes > t), w => Assert.Equal(stop, w.Pooled));
+    }
+
+    [Fact]
+    public void The_work_is_shared_evenly_among_the_shoemakers()
+    {
+        // The share of each shoemaker's working time that went on crates, part-timers and five-day people included.
+        var scenario = Scenario;
+        var log = Week(scenario).Simulation.WorkLog;
+        var shares = scenario.World.People.Where(p => p.Role == "role.shoemaker").Select(p =>
+        {
+            var theirs = log.Where(w => w.Person == p.Id).ToList();
+            var onCrates = Minutes(theirs.Where(w => w.Pooled is null));
+            return (decimal)onCrates / (onCrates + Minutes(theirs.Where(w => w.Pooled is PooledWork.Waiting)));
+        }).ToList();
+
+        Assert.InRange(shares.Max() - shares.Min(), 0, 0.10m);
     }
 
     // The machines.

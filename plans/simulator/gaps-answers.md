@@ -753,6 +753,14 @@ While Claude was revising the plans:
 
 *Outcome:* the cleaner's role is restored as one the town inherits (gap 55), and gap 75, still open, becomes "Cleaning and patrols: from inherited roles to a roster". Each unit's council decides, person by person, among three ways: a cleaner or guard carries on; splits their week with a trainee's place in another trade; or leaves the role at once, with the unit's cleaning or patrols all rostered. The roster is unchanged where it is used. Claude proposed the rest: a duty's shifts are covered first by the cleaners or guards on their usual shifts, and the roster fills what is left, so the data model needs no new field; trainees come forward to phase 1d, at a pace the scenario sets; whether the town inherits security guards is *to decide*, with the proposal that it inherits the 10 or so people the patrols need; and phase 1d's scenario uses all three ways, so that its check sees each. The shoe factory has 35 shoemakers and a cleaner until its cleaning is rostered, then 36 shoemakers.
 
+## 2026-12-21: who works on which crate, and the five-day week (gaps 44 and 57)
+
+*Context:* [build step](build-steps.md) 5b ran a week at the shoe factory. A free step always went to the free person with the lowest id (gap 57), so the first shoemaker spent 28 hours of the week on crates and the last full-timer 40 minutes. Claude asked whether to share the work more evenly, and whether one or two people should work all five days, since the factory's year came to 676 hours less than the book's 62,500.
+
+> share the work more evenly between the shoemakers. some working a 5-day week is fine.
+
+*Outcome:* a step now goes to the free person who has spent the least of their time on crates. It goes by share of their time, not by minutes, so part-timers aren't loaded with work to catch up. Each four-day shoemaker now spends 18 to 19 hours of the week on crates. Two shoemakers, chosen by Claude, work all five days, which brings the year to 62,560 hours.
+
 ---
 
 [↑ Plans](README.md) · [Gaps in the brief](gaps-in-the-brief.md)

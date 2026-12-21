@@ -59,7 +59,7 @@ Running steps in parallel changes how long a batch takes, not how much labour it
 
 Batches overlap too. A new batch starts when its inputs are in stock and the crew and machines of its starting steps are free, so a function can have several batches in progress, each at a different step, as on a production line. In the example, the cutter on step 2 is free from minute 8 to minute 16, and can cut the linings of the next batch. This is the overlap worker–machine charts are drawn to find: hand work done while a machine runs.
 
-A person works one step at a time. When steps compete for a person or a machine, a fixed rule decides (the oldest batch first, then the lower step id, and of the free people with the role and skill, the lowest id), so a run repeats exactly ([gap 35](gaps-decided.md#the-simulation)).
+A person works one step at a time. When steps compete for a person or a machine, a fixed rule decides (the oldest batch first, then the lower step id, and of the free people with the role and skill, the one who has spent the least of their time on batches), so a run repeats exactly ([gap 35](gaps-decided.md#the-simulation)).
 
 ### Pace in place of rating
 

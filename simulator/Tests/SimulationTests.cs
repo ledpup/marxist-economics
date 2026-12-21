@@ -65,7 +65,7 @@ public class SimulationTests
     public void Who_works_which_step_of_cutting_follows_the_fixed_rule()
     {
         // Steps 1 and 2 start together, the lower step id taking the lower person id. Ben goes on to step 3;
-        // step 4 waits for all three, and at 09:40 both are free, so Ana (id 1) takes it.
+        // step 4 waits for all three, and at 09:40 both are free. Ben has waited since 09:00, so it goes to Ben.
         var simulation = ThroughFactory().Simulation;
         var first = Scenario.Clock.FirstTick;
 
@@ -74,7 +74,7 @@ public class SimulationTests
             new WorkLogEntry(2, 1, 2, first, 40),
             new WorkLogEntry(2, 1, 3, first + 40, 20),
             new WorkLogEntry(1, 1, 1, first, 100),
-            new WorkLogEntry(1, 1, 4, first + 100, 20),
+            new WorkLogEntry(2, 1, 4, first + 100, 20),
         ], simulation.WorkLog.Where(w => w.Run == 1));
     }
 
@@ -167,7 +167,7 @@ public class SimulationTests
             new WorkLogEntry(2, 1, 2, tuesday, 10),
             new WorkLogEntry(2, 1, 3, tuesday + 10, 20),
             new WorkLogEntry(1, 1, 1, tuesday, 70),
-            new WorkLogEntry(1, 1, 4, tuesday + 70, 20),
+            new WorkLogEntry(2, 1, 4, tuesday + 70, 20),
         ], OnCrates(simulation));
         Assert.Equal(tuesday + 90, cutting.Finished);
         Assert.Equal(Hours.From(3), cutting.L);
