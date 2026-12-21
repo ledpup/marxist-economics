@@ -64,7 +64,6 @@ ledpup prefers em dashes with a space either side ("open"), because closed-up on
 
 | Text | Closed up | Open | Other forms | Status |
 | --- | ---: | ---: | --- | --- |
-| [History and Class Consciousness](../Documents/History_and_Class_Consciousness.md) | 566 | 0 | None | To space |
 | [Towards a New Socialism](../Documents/towards_a_new_socialism.md) | 159 | 3 | 35 en dashes in compounds ("input–output"), which stay. 12 of the closed-up dashes have a space after them only | To space |
 | [Workers' Councils](../Documents/Pannekoek-Workers_Councils.md)<br>Pannekoek | 138 | 0 | One `--`, before "The Editor" | To space |
 | [Eclipse and Re-emergence of the Communist Movement](../Documents/Eclipse_and_Re-emergence_of_the_Communist_Movement.md) | 87 | 0 | 2 of the closed-up dashes have a space after them only | To space |
@@ -80,6 +79,7 @@ Every dash in the running text of these has a space either side. Some texts have
 
 | Text | Em dashes | En dashes | Other forms | How |
 | --- | ---: | ---: | --- | --- |
+| [History and Class Consciousness](../Documents/History_and_Class_Consciousness.md) | 567 | 0 | None. Ranges have en dashes ("pp. 47–8") | Changed, December 2026 |
 | [On the Content of Socialism](../Documents/On_the_Content_of_Socialism.md) | 280 | 0 | None | Changed, December 2026 (Part One) |
 | [The Time of Our Lives](../Documents/The_Time_of_Our_Lives.md) | 262 | 0 | None | Changed, December 2026 |
 | [Essays on Marx's Theory of Value](../Documents/Essays_on_Marxs_Theory_of_Value.md) | 153 | 0 | 17 em dashes for empty values in tables, which stay | Changed, December 2026 |

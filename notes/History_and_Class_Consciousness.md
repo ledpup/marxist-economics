@@ -32,6 +32,7 @@ The printed reading is restored.
 
 | marxists.org | Printed (restored) | Page |
 | --- | --- | --- |
+| the social- democratic opportunists | the social-democratic opportunists | xviii (Preface, 1967) |
 | *History and Class Consciousness* began its | … should begin its | xix (Preface, 1967) |
 | wished to dominate everything | wished to eliminate everything | xx |
 | already mentioned the objectification | already mentioned that objectification | xxxv |
@@ -42,8 +43,10 @@ The printed reading is restored.
 | came to now itself | came to know itself | 16 |
 | *relation to the totality (to* the whole | *relation to the totality* (to the whole | 22 |
 | action and the milieu of | action and the milieux of | 23 |
+| impure contact with—capitalist- existence | impure contact with—capitalist—existence | 22 |
 | can only he understood | can only be understood | 38–39 |
 | evolution of *contents, of* men | evolution of *contents*, of men | 47 |
+| subject to history in every -respect | subject to history in every respect | 47 |
 | economy objectives itself | economy objectifies itself | 49 |
 | is it *intact* possible | is it *in fact* possible | 52 |
 | comparison with medieval feudalism | comparison with mediaeval feudalism | 54 |
@@ -92,7 +95,7 @@ The printed reading is restored.
 
 **Stray punctuation**, left by marxists.org's OCR, removed or set right (59 places, each checked against the scan): "theory. into", "made. to remove", "Berkeley. and Hume", "*et. seq*", "the methodological. need", "in the mind ,of the author", "because of the .heterogeneous", "their own interests. . Without", "capitalism,, i.e.", "without ,,negating", "Thomas Aquinas) . If", "in Kant’s words *(note)* , spontaneous" (now "words," before the note marker), "the bourgeoisie,, and", and others like them. "‘obedience to laws , in the sense" is "‘obedience to laws’, in the sense".
 
-**Dashes.** marxists.org sets most dashes as spaced en dashes ("A – B") and some as hyphens ("that-for quite different reasons-there"); the book prints closed-up em dashes ("A—B"), which are used throughout. About 15 hyphens that stood for dashes were found in the comparison, and marxists.org sets 34 more as spaced hyphens ("A - B"); all were checked against the scan, which prints each as a dash. "This irrationality – this highly problematic – ‘systematisation’ ,of the whole which diverges, *qualitatively*" is, as printed, "This irrationality, this—highly problematic—‘systematisation’ of the whole which diverges *qualitatively*". Number ranges ("pp. 47–8") take an en dash, as printed.
+**Dashes.** marxists.org sets most dashes as spaced en dashes ("A – B") and some as hyphens ("that-for quite different reasons-there"); the book prints closed-up em dashes ("A—B"). Here they are em dashes with a space either side ("A — B"), 567 in all, by ledpup's decision (December 2026), because they are easier to read. The one dash the book prints before a semicolon ("independent objects—; it is assumed") has a space before it only. The readings quoted in this file keep the dashes of the copy they come from. About 15 hyphens that stood for dashes were found in the comparison, and marxists.org sets 34 more as spaced hyphens ("A - B"); all were checked against the scan, which prints each as a dash. "This irrationality – this highly problematic – ‘systematisation’ ,of the whole which diverges, *qualitatively*" is, as printed, "This irrationality, this—highly problematic—‘systematisation’ of the whole which diverges *qualitatively*". Number ranges ("pp. 47–8") take an en dash, as printed.
 
 **Quotation marks** restored where marxists.org closed a quotation with an opening mark or dropped the closing one: “…end in itself” lies; sacrificed.”; totality.”; given.”; increasingly. ...”; "“Here lies the chief difference,” she explains, “between"; ‘fixed magnitude’; ‘direct action’; and four places where an italic phrase ended with “ for ”. Fifteen full stops and commas are moved outside the closing quotation mark, where the book prints them (grips the masses”.; imaginary movement”.; in Marxism”.; and others). marxists.org's straight quotation marks in some passages are made curly like the rest.
 
