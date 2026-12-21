@@ -151,7 +151,7 @@ Errors in the web copies, corrected to the printed reading.
 | 36.11 pounds - tr] | 36.11 pounds—*tr.*] | 201, note |
 | i ne-proizvoditel'nom trade | i neproizvoditel'nom trude | 272, note |
 
-**Dashes.** The web copies write the book's long dash as a spaced hyphen, " - ". It is an em dash here, in about 165 places, each found on the scan: spaced in Perlman's introduction and closed up in Rubin's text, as the book sets them. In four places the spaced hyphen stood for a plain hyphen, which is restored: self-understood (42), commodity-capitalist society (141), socially-equal and physiologically-equal (155). The minus signs in "m = C - c - v = C - (c + v) = C - k" (237) stay as they were.
+**Dashes.** The web copies write the book's long dash as a spaced hyphen, " - ". It is an em dash here, in about 165 places, each found on the scan, and has a space either side throughout. The book spaces its dashes in Perlman's introduction and closes them up in Rubin's text ("connecting people—the role of", on the first page of chapter 4); Rubin's are spaced here by ledpup's decision, because they are easier to read. In four places the spaced hyphen stood for a plain hyphen, which is restored: self-understood (42), commodity-capitalist society (141), socially-equal and physiologically-equal (155). The minus signs in "m = C - c - v = C - (c + v) = C - k" (237) stay as they were.
 
 marxists.org also often sets the long dash as a bare hyphen, so that it can't be told from a real one ("abstract labor-value-production price-distribution of capital" for four separate terms). These are em dashes now too, in about 45 places: pp. 6, 91, 175, 178, 189, 190, 203, 218, 224, 226, 231, 235, 237, 249, 250, 252, 258, 260, 262, 266 and 272. In the formulas C-M-C and M-C-M the hyphens are kept. A dash was missing altogether at "wage-labor — he calls it" (xv) and "the product of labor — the form which" (xxiv), and one was added at "the given *sphere of production* and to the individual products" (202).
 
@@ -274,7 +274,7 @@ The introduction's punctuation was later compared with the page again, with Rubi
 | Leipzig; F. Meiner | Leipzig: F. Meiner | 185, note | The same reference on p. 131, note |
 | equilibirum | equilibrium | 215 | The spelling |
 | will, in the last analysis, determined the average value | will, in the last analysis, determine the average value | 179, note | The sense: "will" needs the infinitive |
-| to VI—i.e.. to 600,000 | to VI—i.e., to 600,000 | 218 | The book's other uses of "i.e.," |
+| to VI—i.e.. to 600,000 | to VI — i.e., to 600,000 | 218 | The book's other uses of "i.e.," |
 | Tugan-Baronovskii | Tugan-Baranovskii | 236 | The spelling elsewhere in the book |
 
 The web copies had already corrected these misprints without saying so, and their readings are kept: ususally (18), divison (51), distrub (86), dispproved (201) and "diagram No: 3" (220) in Rubin's text; in Perlman's, a missing full stop after "the habit of everyday life" (xxiii), and commas missing after a title or the word before it in the notes on pp. xiv ("editors, *Karl Marx*"), xvii ("*Manuscripts of 1844*, New York") and xxii ("*The Marxists*, New York").
