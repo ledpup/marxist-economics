@@ -40,7 +40,7 @@ Cottrell, Allin *Social Classes in Marxist Theory*, London: Routledge & Kegan Pa
 
 Cottrell, Allin and W. Paul Cockshott ‘Calculation, complexity and planning: the socialist calculation debate once again’, *Review of Political Economy*, vol. 5, no. 1, 1993a, 73–112.
 
-Cottrell, Allin and W. Paul Cockshott ‘Socialist planning after the collapse of the Soviet Union’, *Revue Européene des Sciences Sociales*, vol. XXXI, 1993b, 167–85.
+Cottrell, Allin and W. Paul Cockshott ‘Socialist planning after the collapse of the Soviet Union’, *Revue Européenne des Sciences Sociales*, vol. XXXI, 1993b, 167–85.
 
 Dasgupta, Partha ‘Positive freedom, markets and the welfare state’, *Oxford Review of Economic Policy*, vol. 2, no. 2, Summer 1986, 25–36.
 

@@ -82,7 +82,7 @@ Whether an egalitarian pre-tax income of £560 per week seems a large or a modes
 
 The *New Earnings Survey* (published annually by the UK government) shows that 100% of female manual workers and 99% of male manual workers earned less than the egalitarian income of £14 per hour.
 
-Table 2.2 shows a more detailed breakdown of earnings. It can be seen that more than 89% of women manual workers earned less than half the egalitarian wage £7 per hour. Even among non-manual workers workers, only 11% earned more than the egalitarian wage.
+Table 2.2 shows a more detailed breakdown of earnings. It can be seen that more than 89% of women manual workers earned less than half the egalitarian wage £7 per hour. Even among non-manual workers, only 11% earned more than the egalitarian wage.
 
 Table 2.2: Employees earning less than £X per hour in the UK, 1997
 
@@ -98,7 +98,7 @@ Table 2.2: Employees earning less than £X per hour in the UK, 1997
 
 Source: *New Earnings Survey*, 1997.
 
-It is clear that the entire manual working class would would see their incomes massively increased by payment on socialist lines, the majority seeing their income more than doubled. Furthermore, the great majority of working women would see substantial increases in their incomes.
+It is clear that the entire manual working class would see their incomes massively increased by payment on socialist lines, the majority seeing their income more than doubled. Furthermore, the great majority of working women would see substantial increases in their incomes.
 
 The only significant categories earning above the £14 level are the top 29% of male white collar workers, along with 11% of female white collar workers. What this shows is that the vast majority of employees are exploited. The gains that they would make if they were no longer exploited would more than offset any erosion of differentials that they might suffer under an egalitarian pay scheme. The very substantial increase that almost all employees would experience is possible because property income is abolished under a socialist system of payment. Socialism involves employees as a group benefiting at the expense of shareholders and other property owners.
 
@@ -238,7 +238,7 @@ Socialist politicians, whether in the East or the West, are rarely keen on ‘le
 
 The secretaries and cleaners would soon be saying: ‘Now hold on there. What kind of socialism is it that makes one of you worth four of us?’. That notorious proletarian levelling tendency (so primitive and unsophisticated), would come to the fore: ‘We’re a’ Jock Tamson’s bairns’; ‘A man’s a man for a’ that’. This democratic sentiment has been at the heart of every proletarian revolutionary movement. By the late 19th century, the assertion that one man’s labour was as good as another’s had become the guiding doctrine of what was still called Social Democracy. Where bourgeois democracy proclaimed ‘All men are equal’, whilst qualifying this with, ‘before the law’, Social Democracy went on to demand real economic equality. What equal voting rights were to bourgeois democracy, equality of labour was to the proletariat.
 
-Enemies of political democracy like South African whites deplore the way the doctrine of one man one vote ignores natural human inequality. Is a civilised white man really to be compared with a nigger fresh out of the bush? Enemies of economic democracy deplore the Marxist doctrine of the labour theory of value for the way it falsely homogenises people. As a visiting Chinese student put it to to one of us: could he with his years of education count for no more than an ignorant drunken worker?
+Enemies of political democracy like South African whites deplore the way the doctrine of one man one vote ignores natural human inequality. Is a civilised white man really to be compared with a nigger fresh out of the bush? Enemies of economic democracy deplore the Marxist doctrine of the labour theory of value for the way it falsely homogenises people. As a visiting Chinese student put it to one of us: could he with his years of education count for no more than an ignorant drunken worker?
 
 True, people are different. The work of a college professor is different from that of a labourer. The culture of a Boer is different from that of a Zulu. A man is different from a woman. To those at the top of the heap, difference justifies differentials. The view from the bottom is different.
 

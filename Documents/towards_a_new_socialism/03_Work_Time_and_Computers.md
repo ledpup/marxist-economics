@@ -118,7 +118,7 @@ Thus if we knew the value of oil in terms of labour we could work out the value 
 
 value of 3,000 barrels = 1,000 person-weeks + value of 500 barrels (3.3)
 
-Thus 2,500 barrels must be worth 1,000 person-weeks and one barrel must be worth 0.4 or two fifths of a person-week. using result (3.2) we can now work out the value of bread:
+Thus 2,500 barrels must be worth 1,000 person-weeks and one barrel must be worth 0.4 or two fifths of a person-week. Using result (3.2) we can now work out the value of bread:
 
 value of bread = (1.40)/20 = 0.07 person-weeks
 

@@ -29,7 +29,7 @@ We thus have four distinct relations that define property rights. These derive f
 
 A given pair of entities, for instance a trader on the wheat futures market (A) and a shipment of wheat (B), may be members of more than one of these sets. In this case the pair (wheat futures trader, wheat shipment) would be included in the relations Sale and Purchase. This is because the Sale relation includes all pairings of potential sellers with all that they can potentially sell, and similarly for Purchase.
 
-A property right between a class of owners **P** and a class of owned things **Q** can therefore be characterised by the set of property relations that pairs (**p,q**) can belong to, there **p** is an instance of **P** and **q** of **Q**. A property right between classes of entities is therefore a set of between 0 and 4 relations.
+A property right between a class of owners **P** and a class of owned things **Q** can therefore be characterised by the set of property relations that pairs (**p,q**) can belong to, where **p** is an instance of **P** and **q** of **Q**. A property right between classes of entities is therefore a set of between 0 and 4 relations.
 
 ### Encoding property rights
 

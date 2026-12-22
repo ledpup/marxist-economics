@@ -96,7 +96,7 @@ With administration chosen by lot, anyone might be called to serve, producing a 
 
 For all his desire for a state run by pastry-cooks, Lenin was unable to conceive of the constitutional forms needed to achieve it. Referring to the workers’ state he wrote
 
-> Representative institutions remain, but there is no parliamentarism here as a special system, as the division of labour between the the legislative and the executive, as a privileged position for the deputies. We cannot imagine democracy, even proletarian democracy, without representative institutions (Lenin, 1964, p. 424)
+> Representative institutions remain, but there is no parliamentarism here as a special system, as the division of labour between the legislative and the executive, as a privileged position for the deputies. We cannot imagine democracy, even proletarian democracy, without representative institutions (Lenin, 1964, p. 424)
 
 Lenin here completely misses the point. The reason why parliamentarism is a form of state suited to propertarian interests has its basis in election, a principle that Aristotle has shown long ago to be anti-democratic. A proletarian dictatorship can be established by an elected assembly, as in the Paris Commune, where the electors and the candidates were exclusively drawn from the proletariat. But it cannot long be sustained by election.
 
@@ -104,7 +104,7 @@ Lenin here completely misses the point. The reason why parliamentarism is a form
 
 Lenin’s notion of ‘democratic centralism’, whereby the outstanding class-conscious members of the working class, organised in a Communist Party, are elected through a system of workers’ councils to form a workers’ government, is fundamentally flawed. It seeks to build a democracy on an instrument of class rule: elections. The fact that the vote is restricted to workers does not stop elections being an aristocratic system in the classical sense. Politics becomes a matter for the politicos. Like all aristocracies, it degenerates into a self-serving oligarchy, and is eventually replaced by an ‘honest’ bourgeois plutocracy.
 
-The idea that a right of recall would be an effective constraint on this process is laughable. The right of recall is written into the state constitution of Arizona, and was in Stalin’s Soviet Constitution without noticeable effect. It takes the collection of tens or hundreds of thousands of signatures to secure the recall of an official. It is bound to be a rare event compared to regular elections, but if elections do not keep officials in line why should recall? As for average workmens’ wages, who is to enforce this? What is to stop elected officials voting themselves other benefits?
+The idea that a right of recall would be an effective constraint on this process is laughable. The right of recall is written into the state constitution of Arizona, and was in Stalin’s Soviet Constitution without noticeable effect. It takes the collection of tens or hundreds of thousands of signatures to secure the recall of an official. It is bound to be a rare event compared to regular elections, but if elections do not keep officials in line why should recall? As for average workmen’s wages, who is to enforce this? What is to stop elected officials voting themselves other benefits?
 
 ## Is democracy possible today?
 
@@ -154,7 +154,7 @@ The other powers of demarchic councils would stem from their command over resour
 
 A council will also be entrusted with mobile public property in the form of machinery, vehicles and raw materials. This is more significant for demarchies administering manufacturing processes, but would affect them all to some extent. We assume that all such mobile property is ultimately allocated by the national plan. A council running a project has the use of the property unless and until a more urgent use arises.
 
-Finally a council disposes of the labour of the members of its project. Since this labour is a fraction of society’s total labour, and could potentially be devoted to other activities, it is, from the standpoint of the national accounts, abstract social labour. Similarly, the flow of mobile public property into the project presupposes a fraction of society’s labour being devoted to the reproduction of these items. As a flow, therefore, it too is abstract social labour. The dynamic economic power of a council is, finally. command over social labour.
+Finally a council disposes of the labour of the members of its project. Since this labour is a fraction of society’s total labour, and could potentially be devoted to other activities, it is, from the standpoint of the national accounts, abstract social labour. Similarly, the flow of mobile public property into the project presupposes a fraction of society’s labour being devoted to the reproduction of these items. As a flow, therefore, it too is abstract social labour. The dynamic economic power of a council is, finally, command over social labour.
 
 The magnitude of its power is measured in the hours of its labour budget. But by what right does it gain this power and who regulates its magnitude?
 

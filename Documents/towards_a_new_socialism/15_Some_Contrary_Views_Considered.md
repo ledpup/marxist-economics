@@ -51,7 +51,7 @@ As we have already said, we are well aware that our arguments run against the re
 
 In this section we consider some of the market socialist views; we shall argue that market socialism is seriously inadequate as a goal of socialist politics. We agree with Devine (1988) that market socialism reflects not a bold new conception on the part of socialist theorists, but a damaging accommodation to the dominance of the right. Whereas Gramsci called for ‘pessimism of the intellect, optimism of the will’ (i.e. hard-headed realism combined with a passionate commitment to socialist objectives) the market socialism of the 1980s betrays a ‘pessimism of the will’, a debilitating loss of confidence in the ability of socialism to offer any really distinctive long-term political project.
 
-We obviously cannot offer detailed comments on all the market socialist arguments that have been put forward lately. For our purposes here, we focus on one recent contribution in the West, that of Diane Elson, and one from the East, that of Abel Agabegyan.
+We obviously cannot offer detailed comments on all the market socialist arguments that have been put forward lately. For our purposes here, we focus on one recent contribution in the West, that of Diane Elson, and one from the East, that of Abel Aganbegyan.
 
 ### Diane Elson: the socialised market?
 

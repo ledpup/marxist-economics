@@ -27,7 +27,7 @@ All this effort is necessary because information is treated as private property.
 
 ## Requirements of a statistical service
 
-Let us consider what is needed in the way of a national statistical service for planning, and how it could be built by technically feasible means. (By technically feasible means, we do not mean items one could could go out and buy immediately, but technologies which could be implemented within the current state of the art.)
+Let us consider what is needed in the way of a national statistical service for planning, and how it could be built by technically feasible means. (By technically feasible means, we do not mean items one could go out and buy immediately, but technologies which could be implemented within the current state of the art.)
 
 ### Product coding
 
@@ -99,7 +99,7 @@ The idea that monetary incentives are a pre-eminent human motivation is an outgr
 
 One need only think of non-mercantile professions to see the importance that can attach to other criteria of success,—glory for the soldier, relief of suffering for the nurse, esteem for the scholar, fame for the actor—to realise there can be rewards every bit as potent as money. Though the poor may have no choice but to desire money for survival, the wealthy desire it primarily because of it is the mark of success, status and standing.
 
-The fervour with which our conservatives hold onto their belief in the efficacy and necessity of salvation through monetary motivation still has to be explained. For capital the measure of success is its self-expansion, this is indeed it’s raison d’être. Its criterion of success is of necessity monetary. For the individual capitalist, and his theoretical expression the vulgar economist, all appears reversed: money seems the necessary incentive or reward for action. In fact, the psychology that gives such prestige to the pursuit of money is itself called forth by, is a mental reflection of, the inner imperative of capital. As capital’s agents, managers and entrepreneurs are obliged to see money as the ultimate driving force of human motivation.
+The fervour with which our conservatives hold onto their belief in the efficacy and necessity of salvation through monetary motivation still has to be explained. For capital the measure of success is its self-expansion, this is indeed its raison d’être. Its criterion of success is of necessity monetary. For the individual capitalist, and his theoretical expression the vulgar economist, all appears reversed: money seems the necessary incentive or reward for action. In fact, the psychology that gives such prestige to the pursuit of money is itself called forth by, is a mental reflection of, the inner imperative of capital. As capital’s agents, managers and entrepreneurs are obliged to see money as the ultimate driving force of human motivation.
 
 Paradoxically, of course, the profits of a capitalist are determined not by his hard work, but on how hard his employees work for him. For the majority in capitalist society, any hard work will enrich others long before they benefit. It is on the self-denying altruism of these philanthropists that the capitalists’ ultimate success rests. Were the sermons preached to the East by Western laissez faire economists, on the necessity of self-motivation, to be taken at face value, one would be forced to conclude that capitalism was impossible. For how could so many millions be voluntarily persuaded to devote themselves to the good of their employers?[^3]
 
