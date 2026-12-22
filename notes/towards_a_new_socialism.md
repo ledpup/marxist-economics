@@ -8,6 +8,11 @@ Extra material about [Towards a New Socialism](../Documents/towards_a_new_social
 
 PDFs downloaded while researching the reception are in [PDFs/](../PDFs/): Brewster's review, Cockshott's reply to it, Tesch's and Sutterlütti's articles, and Cockshott and Cottrell's 2003 paper.
 
+## Conversion
+
+- **Dashes.** The print closes up its em dashes ("‘Democratic centralism’—a dead end"), except for 12 with a space after only and 3 with spaces both sides, which look like slips of the typesetting. All 162 are written with a space either side ("‘Democratic centralism’ — a dead end"), by ledpup's preference, as in the other texts of the collection (December 2026). The heading's anchor changed with it, to `#democratic-centralism--a-dead-end`, and the two links to it in `research-opus5_5/` were updated.
+- **En dashes** in compounds ("input–output", "economic–political") and in ranges ("pp. 188–9") are kept closed up, as printed. Four had a space after them ("input– output" three times, "pp. 21– 22") where the PDF breaks the line after the dash; the space was a conversion slip, and is removed.
+
 ## Misprints in the book, corrected
 
 The book's own misprints are corrected in the text (December 2026). They were found by a spelling check of the whole text, a search for doubled words, a search for stray punctuation, and a comparison of the Markdown, word for word and number for number, with the PDF's text layer (which found no conversion errors: only notes, equation numbers and running heads placed differently). Each was checked in the PDF (`PDFs/TOWARDS A NEW SOCIALISM.pdf`, identical to the [PDF on Allin Cottrell's site](https://ricardo.ecn.wfu.edu/~cottrell/socialism_book/)). Pages are the PDF's printed page numbers.

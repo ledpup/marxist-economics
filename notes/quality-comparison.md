@@ -64,7 +64,6 @@ ledpup prefers em dashes with a space either side ("open"), because closed-up on
 
 | Text | Closed up | Open | Other forms | Status |
 | --- | ---: | ---: | --- | --- |
-| [Towards a New Socialism](../Documents/towards_a_new_socialism.md) | 159 | 3 | 35 en dashes in compounds ("input–output"), which stay. 12 of the closed-up dashes have a space after them only | To space |
 | [Workers' Councils](../Documents/Pannekoek-Workers_Councils.md)<br>Pannekoek | 138 | 0 | One `--`, before "The Editor" | To space |
 | [Eclipse and Re-emergence of the Communist Movement](../Documents/Eclipse_and_Re-emergence_of_the_Communist_Movement.md) | 87 | 0 | 2 of the closed-up dashes have a space after them only | To space |
 | [Marx's critique of socialist labor-money schemes](../Documents/Marxs_Critique_of_Socialist_Labor-Money_Schemes.md) | 19 | 0 | None | To space |
@@ -82,6 +81,7 @@ Every dash in the running text of these has a space either side. Some texts have
 | [History and Class Consciousness](../Documents/History_and_Class_Consciousness.md) | 567 | 0 | None. Ranges have en dashes ("pp. 47–8") | Changed, December 2026 |
 | [On the Content of Socialism](../Documents/On_the_Content_of_Socialism.md) | 280 | 0 | None | Changed, December 2026 (Part One) |
 | [The Time of Our Lives](../Documents/The_Time_of_Our_Lives.md) | 262 | 0 | None | Changed, December 2026 |
+| [Towards a New Socialism](../Documents/towards_a_new_socialism.md) | 162 | 0 | None. En dashes in compounds and ranges ("input–output", "pp. 188–9") stay closed up | Changed, December 2026 |
 | [Essays on Marx's Theory of Value](../Documents/Essays_on_Marxs_Theory_of_Value.md) | 153 | 0 | 17 em dashes for empty values in tables, which stay | Changed, December 2026 |
 | [Fundamental Principles](../Documents/fundamental_principles_of_communist_production_and_distribution.md) | 93 | 0 | None. Ranges have en dashes ("1917–1927") | Changed, December 2026 |
 | [Critique of the Gotha Programme](../Documents/Critique_of_the_Gotha_Programme.md) | 50 | 0 | None | Changed, December 2026 |
