@@ -45,7 +45,7 @@ The school, the child care unit and the medical centre make the payout factor fa
 
 ### The climate
 
-Warm temperate: hot summers and mild winters, like many of the places where the world's shoes are made ([gap 80](gaps-decided.md#the-data)). Workplaces are lit and cooled, by fans on the shop floor and air conditioning in the offices, and not heated. Each building has a daily use of its own, apart from what its recipes use, charged to its unit with the pooled time. For the shoe factory it is about 150 kWh and 1.4 m³ on an open day; for the other workplaces, until they have floor areas, about 5 kWh and 45 litres for each person at work. All are *estimates*. The seasons come in with the farm, in phase 2.
+Warm temperate: hot summers and mild winters, like many of the places where the world's shoes are made ([gap 80](gaps-decided.md#the-data)). Workplaces are lit and cooled, by fans on the shop floor and air conditioning in the offices, and not heated. Each building has a daily use of its own, apart from what its recipes use, charged to its unit with the pooled time. For the shoe factory it is about 150 kWh and 1.4 m³ on an open day (132 kWh in the scenario, [fitted](#the-shoe-factorys-wear-and-what-comes-through-the-gate) to the book's electricity; its water isn't in the scenario yet, since the book's c has no line for water); for the other workplaces, until they have floor areas, about 5 kWh and 45 litres for each person at work. All are *estimates*. The seasons come in with the farm, in phase 2.
 
 ### Where the buildings stand
 
@@ -177,6 +177,48 @@ How many of each machine and tool the factory has (*Claude's calculation*, 2026-
 
 With one press, one board, one skiving machine or six sewing machines, fewer than 8 crates a day come out.
 
+### The shoe factory's wear and what comes through the gate
+
+*Invented* (2026-12-26), for build step 6, and fitted so that a year of 2,000 crates gives the book's f of 1,250 hours and c of 61,250 to the second. The scenario gives them in the book's money, the money books of the year before day one, and the key number (0.80 an hour) converts them once.
+
+Each machine and tool wears by its hours over its life for each hour it is worked, charged to the crate it is worked on; tooling wears for each pair made with it; the building for each day the factory is open, to pooled time ([Wear and tear](accounting.md#wear-and-tear-f)).
+
+| Asset | Number | Hours each | Life | Wear a crate (seconds) |
+| --- | --- | --- | --- | --- |
+| Clicking press | 2 | 400 | 20,000 hours used | 120 |
+| Set of cutting dies | 2 | 50 | 100,000 pairs made | 36 |
+| Clicking board | 2 | 20 | 12,000 hours used | 6 |
+| Knife | 2 | 1.5 | 1,800 hours used | 3 |
+| Skiving machine | 2 | 150 | 20,000 hours used | 27 |
+| Marking bench | 1 | 50 | 15,000 hours used | 6 |
+| Sewing machine | 8 | 50 | 15,000 hours used | 72 |
+| Eyeleting machine | 1 | 200 | 20,000 hours used | 18 |
+| Pair of lasts | 120 | 1 | 1,000 pairs made | 72 |
+| Back-part moulding machine | 1 | 400 | 20,000 hours used | 36 |
+| Toe-lasting machine | 1 | 1,500 | 20,000 hours used | 180 |
+| Seat and side lasting machine | 1 | 1,500 | 20,000 hours used | 180 |
+| Heat setter | 1 | 300 | 20,000 hours used | 9 |
+| Roughing machine | 1 | 200 | 20,000 hours used | 24 |
+| Activator | 1 | 100 | 20,000 hours used | 15 |
+| Sole press | 1 | 400 | 20,000 hours used | 60 |
+| Chiller | 1 | 200 | 20,000 hours used | 9 |
+| Last-removing jack | 1 | 100 | 20,000 hours used | 9 |
+| Brushing and polishing machine | 1 | 150 | 20,000 hours used | 18 |
+| **A crate** | | | | **900** (0.25 hours; 500 hours a year) |
+| Building | 1 | 37,500 | 50 years of 250 open days | 3 hours a day, 750 a year |
+
+The gate's prices are the factory's purchases in the year before day one, so they are a quantity for a sum of money, and a rate is kept as hours over quantity ([Numbers](accounting.md#numbers)). The lines are the [book's figures](#shoe-factory-the-books-figures-a-year); the split of the gate's other goods and of the freight is invented:
+
+| Line | Products: a year's quantity, money (freight) | Hours a crate |
+| --- | --- | --- |
+| Upper leather | 8,800 m², 24,000 (520) | 15 |
+| Soles | 40,000 pairs, 11,200 (400) | 7 |
+| Lining, boxes, adhesive, eyelets | Lining 6,000 m², 2,100 (140); sock lining 1,600 m², 540 (20); eyelets 400,000, 540 (20); edge-folding cement 200 kg, 160 (20); insoles, toe puffs and heel stiffeners 40,000 pairs each, 1,080 (80), 540 (20) and 540 (20); shanks 80,000, 540 (20); lasting cement 400 kg, 320 (20); sole adhesive 800 kg, 480 (20); finishing cream 200 kg, 160 (20); boxes 40,000, 1,000 (240) | 5 |
+| Electricity | 75,000 kWh, 2,000: 21 kWh a crate for the machines and 132 kWh an open day for the building | 0.7, and 4.4 hours a day for the building |
+| Inbound freight | The figures in brackets, 1,600 in all | 1 |
+| Laces, thread | Thread 1,000 km, 1,000 (20); laces 40,000 pairs, 1,200 (20) | 1.375 |
+| **c** | **49,000**, the money books' circulating means | **30.075**, and 1,100 hours a year for the building |
+
 ## Starting from money
 
 The figures above are in hours, as the book gives them. The scenario starts from money books, converted on day one at the key number ([gap 5](gaps-decided.md#the-economics)); [The key number](key-number.md) gives the dollar figures at $60 an hour, which are *estimates*. Converting them gives back the hours above.
@@ -252,6 +294,7 @@ One aggregate unit at a gate on the edge of the map ([gap 4](gaps-decided.md#the
 
 - Units run 08:00–16:00, Monday to Friday ([gap 44](gaps-decided.md#the-economics)). Each full-timer has one weekday off, and the days off are spread evenly over the week, so the factory runs at capacity every day; a few choose all five days. Everyone has 6 weeks of paid leave a year: two on the ten weekdays the units close, and four when they choose, agreed with their council, which spreads them over the year ([gap 74](gaps-decided.md#the-economics)). Part-time shifts are 08:00–12:00 or 12:00–16:00, and part-timers may add a fifth day. People travel from home to work; how they get there (on foot, by bike, bus or car) is not modelled ([gap 16](gaps-decided.md#the-economics)).
 - **Two of the shoe factory's shoemakers work all five days** (2026-12-21). With them its 43 people work 1,360 hours a week, or 62,560 in a year of 46 weeks, against the book's 62,500; without them it would be 61,824.
+- **Paid leave in the shoe factory** (*invented*, 2026-12-26). The factory closes on the ten weekdays from 20 to 31 December. Everyone takes their other four weeks as two blocks of two, one in each half of the year, staggered so that three or four of the 43 are away in any open week, and never both clerks, both storepeople or both fitters. Nobody takes leave in the week before the closure, so the line is left at the closure as it was found after the last one, and a year's books show the same work in progress at both ends.
 - **Breaks and cleaning in the shoe factory** (*invented*, 2026-12-21). Everyone at work stops together, for a break at 10:00 (15 minutes) and lunch at 12:30 (30 minutes). At 15:48 they clean until 16:00: 12 minutes each comes to about 34 hours a week, the one full-time equivalent of cleaning in [Support work](#support-work), until it is rostered in phase 1d. All of it is worked time, and pooled.
 - Everyone has one pair of shoes, which lasts a year ([gap 18](gaps-decided.md#the-economics)). In the later version with three kinds of shoe, a leather pair lasts 2 years, a synthetic pair 1 and a textile pair 9 months ([gap 51](gaps-decided.md#the-economics)). At the start, each pair has a random age, so pairs wear out on different days. When a pair is worn out, its owner goes to the store for a new one, paid from the household's certificates.
 - Most households are families; a few are sharehouses, and one is a commune ([gap 26](gaps-decided.md#the-data)). The mix is *invented*. Some people work for two units ([gap 25](gaps-decided.md#the-data)), like the child carers who also work in the shoe factory.

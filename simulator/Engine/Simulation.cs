@@ -9,6 +9,9 @@ namespace Simulator.Engine;
 /// With a production order, its batches start at the function it names each time the shift starts.
 /// For now there is no stock: a run's steps wait for each other, for a crew, and for a free machine.
 /// Every minute that anyone is at work goes in the work log, on a crate or to pooled time.
+/// With the means of production, a run takes what it needs from the gate when it starts (c), and each minute a
+/// machine or tool is worked passes on its wear (f); tooling wears by the units made with it. Each open day the
+/// building passes on its wear and uses its own electricity, to the unit's pooled time.
 /// </summary>
 public sealed class Simulation
 {
@@ -18,7 +21,10 @@ public sealed class Simulation
     private readonly List<Person> people;
     private readonly Clock clock;
     private readonly ProductionOrder? order;
+    private readonly MeansOfProduction? means;
+    private readonly HashSet<string> fromOutside;
     private readonly List<Run> runs = [];
+    private readonly List<Run> open = [];
     private readonly List<SimEvent> pending = [];
     private readonly List<Wait> waits = [];
     private int crates;
@@ -27,16 +33,31 @@ public sealed class Simulation
     private readonly Dictionary<int, (Run Run, StepState State)> on = [];
     private readonly Dictionary<string, int> free;
     private readonly Dictionary<string, long> inUse;
-    private readonly Dictionary<int, WorkLogEntry> open = [];
+    private readonly Dictionary<int, Person> byId;
+    private readonly Dictionary<int, WorkLogEntry> current = [];
     private readonly List<WorkLogEntry> closed = [];
     private readonly Dictionary<int, (long OnCrates, long Waiting)> shared = [];
+    private readonly Dictionary<int, int> lastWait = [];
+    private readonly List<Withdrawal> withdrawals = [];
+    private readonly List<AssetUse> assetUses = [];
+    private readonly Dictionary<(int Run, string Asset), int> lastUse = [];
+    private readonly Dictionary<string, decimal> taken = [];
+    private decimal buildingDays;
 
-    public Simulation(Definitions definitions, World world, Clock clock, ProductionOrder? order = null)
+    // Who works today, worked out once a day.
+    private long today = -1;
+    private bool openToday;
+    private readonly HashSet<int> workToday = [];
+
+    public Simulation(Definitions definitions, World world, Clock clock, ProductionOrder? order = null, MeansOfProduction? means = null)
     {
         functions = definitions.Functions;
+        this.means = means;
+        fromOutside = Definitions.InputsFromOutside(functions).Select(i => i.Product).ToHashSet();
         equipment = world.Equipment;
         supportRoles = definitions.Roles.Where(r => r.Work == RoleWork.Support).Select(r => r.Id).ToHashSet();
         people = world.People.OrderBy(p => p.Id).ToList();
+        byId = people.ToDictionary(p => p.Id);
         free = equipment.ToDictionary(e => e.Product, e => e.Count);
         inUse = equipment.ToDictionary(e => e.Product, _ => 0L);
         this.clock = clock;
@@ -56,7 +77,16 @@ public sealed class Simulation
     /// entries, so no two of a person's entries overlap.
     /// </summary>
     public IReadOnlyList<WorkLogEntry> WorkLog =>
-        [.. closed, .. people.Where(p => open.ContainsKey(p.Id)).Select(p => open[p.Id])];
+        [.. closed, .. people.Where(p => current.ContainsKey(p.Id)).Select(p => current[p.Id])];
+
+    /// <summary>What the unit took from the gate, in the order it took it: for a run's inputs, or for the building's own use.</summary>
+    public IReadOnlyList<Withdrawal> Withdrawals => withdrawals;
+
+    /// <summary>The wear passed on by the machines, tools and building, in the order the uses began.</summary>
+    public IReadOnlyList<AssetUse> AssetUses => assetUses;
+
+    /// <summary>The runs not yet done, oldest first.</summary>
+    public IReadOnlyList<Run> OpenRuns => open;
 
     /// <summary>
     /// The times a crate stood still while people were working: none of its steps was being worked on, and the
@@ -82,13 +112,29 @@ public sealed class Simulation
     public IReadOnlyList<EquipmentUse> EquipmentUse =>
         equipment.Select(e => new EquipmentUse(e.Product, e.Count, inUse[e.Product])).ToList();
 
+    /// <summary>
+    /// The unit's books for a stretch of time, from its entries: f is the wear passed on, c what was taken from the
+    /// gate, l the minutes in the work log, and the output what the last function finished. A stretch that starts or
+    /// ends in the middle of a work log entry takes the minutes of it that fall inside.
+    /// </summary>
+    public UnitBooks Books(long from, long to)
+    {
+        bool In(long tick) => tick >= from && tick < to;
+        var last = functions.Single(f => functions.All(g => g.Inputs.All(i => i.Product != f.MainOutput.Product)));
+        return new UnitBooks(
+            new Hours(assetUses.Where(u => In(u.Start)).Sum(u => u.Hours.Seconds)),
+            new Hours(withdrawals.Where(w => In(w.Tick)).Sum(w => (w.Goods + w.Freight).Seconds)),
+            Hours.FromMinutes(WorkLog.Sum(w => Math.Max(0, Math.Min(to, w.Start + w.Minutes) - Math.Max(from, w.Start)))),
+            (long)runs.Where(r => r.Function == last && r.Finished is { } done && In(done)).Sum(r => r.Function.MainOutput.Quantity));
+    }
+
     /// <summary>The working minutes so far: those in the shift, less breaks and cleaning.</summary>
     public long WorkingMinutes { get; private set; }
 
     /// <summary>Starts a new crate at a function now. Its steps start at the next tick that has a crew, a machine and a shift for them.</summary>
     public Run StartRun(Function function)
     {
-        var run = NewRun(++crates, function, new Hours(0));
+        var run = NewRun(++crates, function, default, default, default);
         pending.Add(new RunStarted(Now, run.Crate, function.Id, run.L));
         return run;
     }
@@ -99,6 +145,7 @@ public sealed class Simulation
         var events = new List<SimEvent>();
         for (var i = 0; i < ticks; i++)
         {
+            Today();
             ShiftChanges(events);
             events.AddRange(pending);
             pending.Clear();
@@ -113,17 +160,106 @@ public sealed class Simulation
         return events;
     }
 
-    /// <summary>Whether this minute is in the shift, and not a break or the cleaning.</summary>
-    private bool Working => clock.OnShift(Now) && clock.StoppedFor(Now) is null;
-
-    private Run NewRun(int crate, Function function, Hours carriedIn)
+    /// <summary>
+    /// Runs the clock up to a tick, without keeping the events. Stretches when nobody is at work and nothing is
+    /// running are passed over at once, since nothing can happen in them: nights, weekends and closures.
+    /// </summary>
+    public void RunTo(long end)
     {
-        var run = new Run(runs.Count + 1, crate, function, Now, carriedIn);
+        while (Now < end)
+        {
+            Today();
+            if (Idle())
+                Now = Math.Min(end, NextShift());
+            else
+                Step();
+        }
+    }
+
+    /// <summary>Nobody at work, no shift starting or ending, and no step running or about to start on its own.</summary>
+    private bool Idle() =>
+        pending.Count == 0
+        && !(openToday && (clock.InShiftHours(Now) || clock.IsDayEnd(Now)))
+        && !open.Any(r => r.Steps.Any(s => s.Phase == StepPhase.Running
+            || s.Phase == StepPhase.Waiting && s.Step.Crew.Count == 0 && s.Step.After.All(r.IsDone)));
+
+    /// <summary>The start of the next shift after now.</summary>
+    private long NextShift()
+    {
+        var start = clock.FirstTick % Clock.MinutesPerDay;
+        for (var day = clock.DateOf(Now); ; day = day.AddDays(1))
+        {
+            var tick = clock.Midnight(day) + start;
+            if (tick > Now && clock.IsOpen(day))
+                return tick;
+        }
+    }
+
+    /// <summary>Works out once a day whether the units are open and who is at work.</summary>
+    private void Today()
+    {
+        var day = Now / Clock.MinutesPerDay;
+        if (day == today)
+            return;
+        today = day;
+        var date = clock.DateOf(Now);
+        openToday = clock.IsOpen(date);
+        workToday.Clear();
+        foreach (var person in people)
+            if (clock.WorksOn(person, date))
+                workToday.Add(person.Id);
+    }
+
+    private bool AtWork(Person person) => workToday.Contains(person.Id) && clock.InTheirHours(person, Now);
+
+    /// <summary>Whether this minute is in the shift, and not a break or the cleaning.</summary>
+    private bool Working => openToday && clock.InShiftHours(Now) && clock.StoppedFor(Now) is null;
+
+    /// <summary>A run starts at a function, with what the crate carries in, and takes what it needs from the gate.</summary>
+    private Run NewRun(int crate, Function function, Hours f, Hours c, Hours l)
+    {
+        var run = new Run(runs.Count + 1, crate, function, Now, f, c, l);
         runs.Add(run);
+        open.Add(run);
+        if (means is not null)
+            foreach (var input in function.Inputs.Where(i => fromOutside.Contains(i.Product)))
+                run.C += Take(input.Product, input.Quantity, run.Id);
         return run;
     }
 
-    private IEnumerable<Run> Open => runs.Where(r => !r.Done).OrderBy(r => r.Started).ThenBy(r => r.Id);
+    /// <summary>Takes a quantity from the gate, and enters it in the books. Its hours are the goods and the freight on them.</summary>
+    private Hours Take(string product, decimal quantity, int? run)
+    {
+        var price = means!.PriceOf(product)!;
+        var before = taken.GetValueOrDefault(product);
+        var after = taken[product] = before + quantity;
+        var goods = price.Goods(after) - price.Goods(before);
+        var freight = price.Freight(after) - price.Freight(before);
+        withdrawals.Add(new Withdrawal(Now, run, product, quantity, goods, freight));
+        return goods + freight;
+    }
+
+    /// <summary>
+    /// Passes on an asset's wear for some use, to a run or, with none, to pooled time. Its hours are what the run's
+    /// total use of it has reached less what it had reached before. Use by the same run in the minute after its
+    /// last goes on the same entry.
+    /// </summary>
+    private Hours Wear(Run? run, string asset, decimal use, int minutes, Func<decimal, Hours> wear, decimal before)
+    {
+        var hours = wear(before + use) - wear(before);
+        var key = (run?.Id ?? 0, asset);
+        if (minutes > 0 && lastUse.TryGetValue(key, out var last) && assetUses[last] is var entry
+            && entry.Start + entry.Minutes == Now)
+        {
+            assetUses[last] = entry with { Minutes = entry.Minutes + minutes, Use = entry.Use + use, Hours = entry.Hours + hours };
+            return hours;
+        }
+        lastUse[key] = assetUses.Count;
+        assetUses.Add(new AssetUse(Now, minutes, asset, run?.Id, use, hours));
+        return hours;
+    }
+
+    private IEnumerable<Run> Open => open;
 
     /// <summary>
     /// At the start of the day its batches start. When anyone goes home, the step they are on pauses, keeping its
@@ -134,6 +270,12 @@ public sealed class Simulation
         if (clock.IsDayStart(Now))
         {
             events.Add(new DayStarted(Now));
+            if (means?.Building is { } building)
+            {
+                Wear(null, building.Id, 1, 0, means.BuildingWear, buildingDays++);
+                foreach (var use in building.DailyUse)
+                    Take(use.Product, use.Quantity, null);
+            }
             if (order is not null)
             {
                 var function = functions.Single(f => f.Id == order.Function);
@@ -145,15 +287,15 @@ public sealed class Simulation
         var dayEnds = clock.IsDayEnd(Now);
         if (dayEnds)
             events.Add(new DayEnded(Now));
-        else if (clock.StoppedFor(Now) is { } stop && clock.StoppedFor(Now - 1) != stop)
+        else if (openToday && clock.StoppedFor(Now) is { } stop && clock.StoppedFor(Now - 1) != stop)
             events.Add(new EveryoneStopped(Now, stop));
-        else if (clock.OnShift(Now) && clock.StoppedFor(Now) is null && clock.StoppedFor(Now - 1) is { } over)
+        else if (openToday && clock.InShiftHours(Now) && clock.StoppedFor(Now) is null && clock.StoppedFor(Now - 1) is { } over)
             events.Add(new EveryoneBack(Now, over));
 
         foreach (var run in Open)
             foreach (var state in run.Steps.Where(s => s.Phase == StepPhase.Running))
             {
-                if (state.Crew.All(id => clock.AtWork(people.Single(p => p.Id == id), Now)))
+                if (state.Crew.All(id => AtWork(byId[id])))
                     continue;
                 state.Phase = StepPhase.Paused;
                 foreach (var person in state.Crew)
@@ -176,7 +318,7 @@ public sealed class Simulation
         if (Working)
             foreach (var run in Open)
                 foreach (var state in run.Steps.Where(s => s.Phase == StepPhase.Paused))
-                    if (state.Crew.All(id => IsFree(people.Single(p => p.Id == id))))
+                    if (state.Crew.All(id => IsFree(byId[id])))
                         Start(run, state, state.Crew, events);
 
         foreach (var run in Open)
@@ -211,7 +353,7 @@ public sealed class Simulation
             : new StepStarted(Now, run.Crate, run.Function.Id, state.Step.Id, crew, run.L));
     }
 
-    private bool IsFree(Person person) => clock.AtWork(person, Now) && !on.ContainsKey(person.Id);
+    private bool IsFree(Person person) => AtWork(person) && !on.ContainsKey(person.Id);
 
     /// <summary>
     /// The share of someone's time spent on crates so far, breaks and cleaning left out. A share and not a number of
@@ -283,18 +425,21 @@ public sealed class Simulation
                 continue;
             if (before != now)
                 events.Add(new StepWaits(Now, run.Crate, run.Function.Id, now.Step, now.For, run.L));
-            var last = waits.FindLastIndex(w => w.Run == run.Id);
-            if (last >= 0 && waits[last] is var wait
+            if (lastWait.TryGetValue(run.Id, out var last) && waits[last] is var wait
                 && (wait.Step, wait.For) == now && wait.Start + wait.Minutes == Now)
                 waits[last] = wait with { Minutes = wait.Minutes + 1 };
             else
+            {
+                lastWait[run.Id] = waits.Count;
                 waits.Add(new Wait(run.Crate, run.Id, now.Step, now.For, Now, 1));
+            }
         }
     }
 
     /// <summary>
     /// One minute on every running step: those with a crew only while people are working, a machine left alone at
-    /// any time. Each person on a step adds a minute of work to the run's l.
+    /// any time. Each person on a step adds a minute of work to the run's l, and each machine or tool it works with
+    /// a minute of its wear to the run's f.
     /// </summary>
     private void Work()
     {
@@ -305,6 +450,10 @@ public sealed class Simulation
                     continue;
                 state.MinutesWorked++;
                 run.L += Hours.FromMinutes(state.Crew.Count);
+                if (means is not null)
+                    foreach (var line in state.Step.Equipment)
+                        if (means.AssetOf(line.Product) is { Life.Measure: LifeMeasure.HoursUsed } asset)
+                            run.F += Wear(run, line.Product, line.Count / 60m, 1, asset.Wear, run.Used(line.Product, line.Count / 60m));
             }
 
         if (!Working)
@@ -320,9 +469,9 @@ public sealed class Simulation
         var stoppedFor = clock.StoppedFor(Now);
         foreach (var person in people)
         {
-            var before = open.GetValueOrDefault(person.Id);
+            var before = current.GetValueOrDefault(person.Id);
             WorkLogEntry? entry = null;
-            if (clock.AtWork(person, Now))
+            if (AtWork(person))
             {
                 var pooled = stoppedFor
                     ?? (supportRoles.Contains(person.Role) ? PooledWork.Support
@@ -341,15 +490,15 @@ public sealed class Simulation
             if (before is not null && entry is not null
                 && (before.Run, before.Step, before.Pooled) == (entry.Run, entry.Step, entry.Pooled))
             {
-                open[person.Id] = before with { Minutes = before.Minutes + 1 };
+                current[person.Id] = before with { Minutes = before.Minutes + 1 };
                 continue;
             }
             if (before is not null)
                 closed.Add(before);
             if (entry is null)
-                open.Remove(person.Id);
+                current.Remove(person.Id);
             else
-                open[person.Id] = entry;
+                current[person.Id] = entry;
         }
     }
 
@@ -362,6 +511,13 @@ public sealed class Simulation
                 state.Phase = StepPhase.Done;
                 foreach (var person in state.Crew)
                     on.Remove(person);
+                if (means is not null)
+                    foreach (var line in state.Step.Equipment)
+                        if (means.AssetOf(line.Product) is { Life.Measure: LifeMeasure.UnitsMade } tooling)
+                        {
+                            var made = run.Function.MainOutput.Quantity;
+                            run.F += Wear(run, line.Product, made, 0, tooling.Wear, run.Used(line.Product, made));
+                        }
                 foreach (var hold in run.Holds.Where(h => h.Until == state.Step.Id))
                     free[hold.Product] += hold.Count;
                 run.Holds.RemoveAll(h => h.Until == state.Step.Id);
@@ -370,6 +526,7 @@ public sealed class Simulation
             if (run.Steps.All(s => s.Phase == StepPhase.Done))
             {
                 run.Finished = Now;
+                open.Remove(run);
                 events.Add(new RunFinished(Now, run.Crate, run.Function.Id, run.L));
                 MoveOn(run, events);
             }
@@ -386,7 +543,7 @@ public sealed class Simulation
         var next = functions.FirstOrDefault(f => f.Inputs.Any(i => i.Product == product));
         if (next is null)
             return;
-        var moved = NewRun(run.Crate, next, run.L);
+        var moved = NewRun(run.Crate, next, run.F, run.C, run.L);
         events.Add(new RunStarted(Now, moved.Crate, next.Id, moved.L));
     }
 }
@@ -394,13 +551,17 @@ public sealed class Simulation
 /// <summary>A crate being made at one function: where its hours build up, step by step (plans: data model, Run).</summary>
 public sealed class Run
 {
-    internal Run(int id, int crate, Function function, long started, Hours carriedIn)
+    internal Run(int id, int crate, Function function, long started, Hours carriedF, Hours carriedC, Hours carriedIn)
     {
         Id = id;
         Crate = crate;
         Function = function;
         Started = started;
+        CarriedF = carriedF;
+        CarriedC = carriedC;
         CarriedIn = carriedIn;
+        F = carriedF;
+        C = carriedC;
         L = carriedIn;
         Steps = function.Steps.OrderBy(s => s.Id).Select(s => new StepState(s)).ToList();
     }
@@ -426,6 +587,30 @@ public sealed class Run
 
     /// <summary>The hours worked on it at this function.</summary>
     public Hours WorkedHere => L - CarriedIn;
+
+    /// <summary>The wear and the materials the crate came in with, from the functions before this one.</summary>
+    public Hours CarriedF { get; }
+
+    public Hours CarriedC { get; }
+
+    /// <summary>Fixed means of production so far: the wear on the machines and tools it was worked with.</summary>
+    public Hours F { get; internal set; }
+
+    /// <summary>Circulating means of production so far: what it took from the gate, with the freight on it.</summary>
+    public Hours C { get; internal set; }
+
+    /// <summary>All its hours: f + c + l.</summary>
+    public Hours Product => F + C + L;
+
+    private readonly Dictionary<string, decimal> used = [];
+
+    /// <summary>Adds use of an asset at this function, and says how much there was before.</summary>
+    internal decimal Used(string asset, decimal use)
+    {
+        var before = used.GetValueOrDefault(asset);
+        used[asset] = before + use;
+        return before;
+    }
 
     /// <summary>The machines and tools it has taken, and won't share until it frees them (gap 79).</summary>
     internal List<Hold> Holds { get; } = [];
@@ -468,6 +653,19 @@ public enum PooledWork { Waiting, Break, Cleaning, Support }
 
 /// <summary>A stretch in which a crate stood still while people were working, and the machine or role it stood for.</summary>
 public sealed record Wait(int Crate, int Run, int Step, string For, long Start, int Minutes);
+
+/// <summary>
+/// Something taken from the gate (plans: accounting, withdrawn from the community): for a run's inputs, or with no
+/// run for the building's own use. Its hours are the goods' and the freight's, both c.
+/// </summary>
+public sealed record Withdrawal(long Tick, int? Run, string Product, decimal Quantity, Hours Goods, Hours Freight);
+
+/// <summary>
+/// An asset's past labour passing into a product as f (plans: data model, AssetUse). Charged to a run, or with none
+/// to the unit's pooled time, as the building's day is. Use is in the asset's own measure: hours used, units made or
+/// days; minutes is how long it was used for, and none for use that isn't timed.
+/// </summary>
+public sealed record AssetUse(long Start, int Minutes, string Asset, int? Run, decimal Use, Hours Hours);
 
 /// <summary>How many there are of a machine or tool, and the working minutes they were taken, added up.</summary>
 public sealed record EquipmentUse(string Product, int Count, long Minutes);

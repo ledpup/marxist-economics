@@ -46,13 +46,20 @@ AnsiConsole.WriteLine();
 var crate = CrateOnPaper.Build(scenario.Definitions, messages);
 crate.WriteToConsole();
 
-// Steps 3 to 5b: the clock starts, and many crates go through the factory over a week.
+// Steps 3 to 5b: the clock starts, and many crates go through the factory over its first week.
 var (week, weekLog) = WeekAtFactory.Build(scenario, messages);
 var factoryTitle = messages.Get("run.title", ("unit", messages.Get(scenario.Unit.NameKey)));
 var logTitle = messages.Get("week.log-title", ("unit", messages.Get(scenario.Unit.NameKey)));
 AnsiConsole.Write(new Rule($"[bold]{Markup.Escape(factoryTitle)}[/]").LeftJustified());
 AnsiConsole.WriteLine();
 week.WriteToConsole();
+
+// Step 6: a year at the factory, with its books month by month beside step 1's.
+var yearTitle = messages.Get("year.title", ("unit", messages.Get(scenario.Unit.NameKey)));
+var year = AnsiConsole.Status().Start(messages.Get("year.running"), _ => YearAtFactory.Build(scenario, messages));
+AnsiConsole.Write(new Rule($"[bold]{Markup.Escape(yearTitle)}[/]").LeftJustified());
+AnsiConsole.WriteLine();
+year.WriteToConsole();
 
 // The run's reports: a folder per run under runs/, with a README.md that says what was run.
 var scenarioName = Path.GetFileName(scenarioFile);
@@ -63,10 +70,11 @@ Directory.CreateDirectory(folder);
 File.WriteAllText(Path.Combine(folder, "crate.md"), crate.ToMarkdown(messages.Get("crate.title")));
 File.WriteAllText(Path.Combine(folder, "week.md"), week.ToMarkdown(factoryTitle));
 File.WriteAllText(Path.Combine(folder, "log.md"), weekLog.ToMarkdown(logTitle));
+File.WriteAllText(Path.Combine(folder, "year.md"), year.ToMarkdown(yearTitle));
 File.WriteAllText(Path.Combine(folder, "README.md"), new Page()
     .Table([messages.Get("report.scenario"), messages.Get("report.build")], [[scenarioName, build]])
     .Text(messages.Get("report.contents") + ":")
-    .Text($"- [{messages.Get("crate.title")}](crate.md)\n- [{factoryTitle}](week.md)\n- [{logTitle}](log.md)")
+    .Text($"- [{messages.Get("crate.title")}](crate.md)\n- [{factoryTitle}](week.md)\n- [{logTitle}](log.md)\n- [{yearTitle}](year.md)")
     .ToMarkdown(messages.Get("report.title", ("scenario", scenarioName))));
 AnsiConsole.WriteLine(messages.Get("report.saved", ("folder", Path.GetFullPath(folder))));
 

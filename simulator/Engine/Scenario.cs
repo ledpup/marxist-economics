@@ -6,11 +6,16 @@ namespace Simulator.Engine;
 /// <summary>
 /// What a scenario file holds. For now: one unit's yearly books in money, the recipes of its functions,
 /// when the clock starts and the working day, the people who work, the machines and tools they work with,
-/// and how many batches to start each day.
+/// how many batches to start each day, the year its books are kept for, and what comes in through the gate.
 /// </summary>
+/// <param name="Year">The year the books are kept for. The run starts before it, so the line is full when it opens.</param>
+/// <param name="Gate">What the rest of the economy supplies, at its day-one prices (gap 4).</param>
 public sealed record Scenario(
-    decimal MoneyPerHour, MoneyBooks Unit, Definitions Definitions, Clock Clock, World World, ProductionOrder Production)
+    decimal MoneyPerHour, MoneyBooks Unit, Definitions Definitions, Clock Clock, World World, ProductionOrder Production,
+    DateRange? Year = null, IReadOnlyList<GatePrice>? Gate = null)
 {
+    public IReadOnlyList<GatePrice> Gate { get; init; } = Gate ?? [];
+
     private static readonly JsonSerializerOptions Options = new(JsonSerializerDefaults.Web)
     {
         // A missing or misspelt field stops the run, rather than being read as zero.
@@ -28,6 +33,14 @@ public sealed record Scenario(
         scenario.Clock.Check();
         scenario.World.Check(scenario.Definitions, scenario.Clock);
         scenario.Production.Check(scenario.Definitions);
+        if (scenario.Year is { } year)
+        {
+            year.Check("The year");
+            if (year.From < scenario.Clock.StartDate)
+                throw new ScenarioException("The year starts before the clock does.");
+        }
+        if (scenario.Gate.Count > 0 || scenario.World.Building is not null)
+            MeansOfProduction.Open(scenario);
         return scenario;
     }
 }
@@ -54,3 +67,10 @@ public sealed record ProductionOrder(string Function, int BatchesPerDay)
             throw new ScenarioException("Production order: fewer than no batches a day.");
     }
 }
+
+/// <summary>
+/// A product the gate supplies, priced as the money books of the year before day one give it: how much was bought,
+/// what it cost, and the freight on it. Converted once by the key number, then kept in hours (gap 52).
+/// </summary>
+/// <param name="Line">The line of the unit's books it goes in, as a translation key (upper leather, soles, the gate's other goods).</param>
+public sealed record GatePrice(string Product, decimal Quantity, decimal Money, decimal Freight, string Line);

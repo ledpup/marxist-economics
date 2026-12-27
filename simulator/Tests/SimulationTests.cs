@@ -55,9 +55,9 @@ public class SimulationTests
         var cutting = ThroughFactory().Simulation.Runs[0];
 
         Assert.Equal("fn.cutting", cutting.Function.Id);
-        Assert.Equal(new DateTime(2027, 1, 4, 8, 0, 0), clock.At(cutting.Started));
+        Assert.Equal(new DateTime(2026, 12, 14, 8, 0, 0), clock.At(cutting.Started));
         Assert.Equal(DayOfWeek.Monday, clock.At(cutting.Started).DayOfWeek);
-        Assert.Equal(new DateTime(2027, 1, 4, 10, 0, 0), clock.At(cutting.Finished!.Value));
+        Assert.Equal(new DateTime(2026, 12, 14, 10, 0, 0), clock.At(cutting.Finished!.Value));
         Assert.Equal(Hours.From(3), cutting.L);
     }
 
@@ -97,7 +97,7 @@ public class SimulationTests
 
         Assert.Equal(["fn.cutting", "fn.closing", "fn.lasting", "fn.finishing"], runs.Select(r => r.Function.Id));
         Assert.All(runs, r => Assert.Equal(1, r.Crate));
-        Assert.Equal(new DateTime(2027, 1, 5, 15, 5, 0), clock.At(runs[^1].Finished!.Value));
+        Assert.Equal(new DateTime(2026, 12, 15, 15, 5, 0), clock.At(runs[^1].Finished!.Value));
         Assert.Equal(DayOfWeek.Tuesday, clock.At(runs[^1].Finished!.Value).DayOfWeek);
         Assert.Equal(Hours.From(20), runs[^1].L);
     }
@@ -125,7 +125,7 @@ public class SimulationTests
 
         var waits = Assert.Single(events.OfType<RunWaits>());
         Assert.Equal(new RunWaits(clock.FirstTick + 8 * 60, 1, "fn.closing", Hours.From(12.5m)), waits);
-        Assert.Equal(new DateTime(2027, 1, 5, 8, 0, 0), clock.At(closing.Steps.Single(s => s.Step.Id == 8).Started!.Value));
+        Assert.Equal(new DateTime(2026, 12, 15, 8, 0, 0), clock.At(closing.Steps.Single(s => s.Step.Id == 8).Started!.Value));
     }
 
     [Fact]
